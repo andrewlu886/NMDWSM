@@ -1,0 +1,25 @@
+import collect5 as c
+rows=[]
+def add(n,i,label,cat,note,reading=None,stratum='unsupportedCpu'):
+ rows.append(dict(id=f'h5b05-{n:03}-i{i:02}',label=label,category=cat,legibility='legible',stratum=stratum,unitGroup=f'h5:page05:{n:03}',reading=reading or ({'model':label} if label else {}),environmentNote=note))
+add(256,3,'i9-14900F','盒裝','Physical full-model box on dark sofa with CPU back in front',stratum='main')
+add(260,1,'i7-8700K','散片','Loose CPU on white paper',{'model':'i7-8700K','sSpec':'SR3QR','fpo':'L837E095'})
+add(261,2,'i7-8700K','散片','Installed CPU under magenta RGB light',{'model':'i7-8700K','sSpec':'SR3QR','fpo':'V832B863'})
+add(263,2,'i7-9700K','散片','Upside-down installed CPU in socket; complete K model',{'model':'i7-9700K','sSpec':'SRELT','fpo':'L836E525'})
+add(268,2,'i5-10400F','盒裝','Factory label on physical box on gray carpet',{'model':'i5-10400F','sSpec':'SRH3D','fpo':'X044C237','serial':'U0C39P4803111'})
+add(270,1,'i5-11400F','散片','Loose CPU on wood',{'model':'i5-11400F','sSpec':'SRKP1','fpo':'V144G136'})
+add(271,1,'i5-11400F','散片','Close physical CPU on white background',{'model':'i5-11400F','sSpec':'SRKP1','fpo':'X144L564'})
+add(279,1,'i7-11700K','散片','Installed CPU on black board',{'model':'i7-11700K','sSpec':'SRKNL','fpo':'X101J372'})
+add(280,1,'R7-3700X','散片','CPU in clear holder on white paper',{'model':'R7-3700X','opn':'100-000000071','batch':'1943PGT','serial':'9HT1016V0475'})
+add(286,1,'R9-5950X','散片','CPU on black molded tray',{'model':'R9-5950X','opn':'100-000000059','batch':'2038SUS','serial':'9JF2571U00018'})
+add(292,3,'R5-2600X','散片','Actual X suffix, search query2600; loose CPU on warm paper',{'model':'R5-2600X','opn':'YD260XBCM6IAF','batch':'1846SUS','serial':'9HG0685W80188'})
+add(294,3,'R5-2600','散片','Installed CPU, lower identity obscured by glare; model complete')
+add(296,1,'R5-2600X','散片','CPU on blue-black foam; actual X suffix search query2600',{'model':'R5-2600X','opn':'YD260XBCM6IAF','batch':'1902SUS','serial':'9HK7829M90253'})
+add(298,1,'i3-12100F','散片','CPU in clamshell on stone',{'model':'i3-12100F','sSpec':'SRL63','fpo':'X209M507'})
+add(299,1,'i3-12100F','盒裝','Physical box on brown desk')
+add(306,3,'Athlon 200GE','盒裝','Physical box window outdoors on tree stump',{'model':'Athlon 200GE','opn':'YD200GC6M2OFB','batch':'1908SUS','serial':'9HK1448N90278'})
+add(308,4,'R7-1700X','散片','CPU in clamshell on dark desk',{'model':'R7-1700X','opn':'YD170XBCM88AE','batch':'1714SUS','serial':'9GZ7914W70240'})
+for n,i,note in [(304,1,'Physical red CPU cooler on speckled desk'),(305,1,'Physical Arctic Alpine11 cooler'),(307,1,'Physical AMD cooler on wood'),(310,1,'Physical AMD cooler on orange wood'),(312,2,'Physical laptop RAM on desk'),(313,2,'Physical Crucial SODIMM'),(314,1,'Physical pair of desktop DIMMs'),(315,1,'Four physical Samsung DIMMs'),(316,1,'Physical Micron DIMMs'),(319,2,'Physical graphics cards in foam box'),(320,1,'Physical GTX1070Ti retail package held in hand'),(321,1,'Physical triple-fan graphics card on dark desk'),(322,2,'Physical EVGA graphics card on wood'),(323,1,'Physical MSI graphics card on wood'),(324,1,'Physical M2 SSD modules on wood'),(325,1,'Physical SATA SSD on wood'),(326,1,'Physical Samsung SATA SSD on gray fabric'),(327,1,'Physical HPE SATA SSD'),(328,1,'Physical Intenso SSD package on wood')]:add(n,i,None,'非CPU',note,stratum='nonCpu')
+reject=[]
+for n,reason in [(255,'Tiny dim complete model not reliably readable'),(257,'CPU hidden by cooler'),(258,'CPU identity covered by paper'),(259,'CPU hidden by cooler'),(262,'CPU hidden by cooler'),(266,'Unusual nonstandard S-spec typography; authenticity uncertain'),(269,'Catalog render'),(273,'CPU hidden by cooler'),(275,'Mixed components and box too small'),(276,'CPU back only, monitor/screen photographs'),(277,'CPU hidden by cooler; unrelated hardware packaging'),(278,'Logo sticker only'),(285,'Advertisement; other view has glare'),(289,'Mixed advertisement and hardware; CPU hidden'),(290,'Same PC as289 plus ad'),(291,'Software screens and hidden CPU'),(297,'Phone camera watermark'),(303,'Phone advertisement screenshot'),(318,'Catalog/render'),(329,'Software screenshot')]:reject.append({'idPrefix':f'h5b05-{n:03}-','reason':reason})
+c.save(c.RUN/'human-review-05h.json',{'reviewedRange':'snapshot-all-next19 ten pages and snapshot-all-next20 six pages; retained CPU readings viewed at original size','eligible':rows,'rejectedGroups':reject,'otherUnselectedReason':'Same-unit surplus, soft complete model, auxiliary packaging, hardware-hidden CPU or screenshots'})

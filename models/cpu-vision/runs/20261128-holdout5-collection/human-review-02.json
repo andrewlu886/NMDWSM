@@ -1,0 +1,23 @@
+{
+  "method":"Human contact-sheet and original-size visual review, no OCR/model",
+  "eligible":[
+    {"id":"h5b02-004-i02","label":null,"category":"盒裝","legibility":"notLegible","stratum":"notLegibleSupportedCpu","unitGroup":"h5:yahoo:t1152008524","reading":{"model":null},"environmentNote":"Small faint CPU-window writing on Ryzen box over light wood; full model/suffix not robustly legible"},
+    {"id":"h5b02-004-i03","label":"R5-7600","category":"散片","legibility":"legible","stratum":"main","unitGroup":"h5:yahoo:t1152008524","reading":{"model":"AMD Ryzen 5 7600","serial":null},"environmentNote":"CPU on box beside Wraith cooler on light wood; full etched 7600 model visible; serial too small","identityNote":"Provisional source-gallery identity"},
+    {"id":"h5b02-006-i02","label":"R5-7600","category":"散片","legibility":"legible","stratum":"main","unitGroup":"h5:amd:9LS3834W20304","reading":{"model":"AMD Ryzen 5 7600","opn":"100-000001015","batch":"2246SUY","serial":"9LS3834W20304"},"environmentNote":"Clamshell CPU on plain white table"},
+    {"id":"h5b02-006-i04","label":"R5-7600","category":"盒裝","legibility":"legible","stratum":"main","unitGroup":"h5:amd:9LS3834W20304","reading":{"model":"AMD Ryzen 5 7600","serial":"9LS3834W20304"},"environmentNote":"Same unit as i02, close photo of real box label and Japanese distributor sticker"},
+    {"id":"h5b02-007-i01","label":"R5-7600","category":"盒裝","legibility":"legible","stratum":"main","unitGroup":"h5:donanimhaber:155817812","reading":{"model":"AMD Ryzen 5 7600","opn":"100-000001015","batch":"2247SUY","serialTentative":"9LL5752BU20300"},"environmentNote":"Box window on light wood shelf against beige wall; complete model clearly readable","identityNote":"Serial B/8 needs reviewer recheck; preserve tentative reading, do not claim verified independent unit"}
+  ],
+  "rejectedGroups":[
+    {"idPrefix":"h5b02-012-","reason":"Original-size CPU reads X334P191, known same FPO as formal i5-14600K; exclude entire review unit, despite no whole-image hash hit"},
+    {"idPrefix":"h5b02-014-","reason":"CHIP digital logo visible on product photographs; remaining files are benchmark charts or display-size duplicates, no eligible physical photos"},
+    {"idPrefix":"h5b02-021-","reason":"Digital GECID logo watermark on photograph"},
+    {"idPrefix":"h5b02-024-","reason":"Digital GVN360 watermark on photograph"},
+    {"idPrefix":"h5b02-028-","reason":"Large faint HEXUS X watermark at lower left, visible in original-size photograph; reject all copies of same shot"}
+  ],
+  "otherExcluded":[
+    {"id":"h5b02-004-i01","reason":"Same source unit already has two views across main/challenge"},
+    {"id":"h5b02-006-i01","reason":"Same unit additional wide packaging view, two-view cap"},
+    {"id":"h5b02-006-i03","reason":"Same CPU back, two-view cap"}
+  ],
+  "status":"Eligibility only, not frozen; serial and source leakage review still required"
+}

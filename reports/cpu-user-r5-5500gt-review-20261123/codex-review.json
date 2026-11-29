@@ -1,0 +1,167 @@
+{
+  "reviewer": "codex",
+  "utc": "2026-11-22T17:42:00.677772+00:00",
+  "claudeReplyMessageId": 73,
+  "originalChecks": "New six images and old eleven originals visually inspected; uncertain characters were not filled from filenames or partial OCR.",
+  "disagreements": [
+    {
+      "attachmentNumber": 3,
+      "field": "serial",
+      "codexPreliminary": "9ACF517M40258",
+      "claude": "9ACF317M40258",
+      "codexAfterOriginalPixelRecheck": "9ACF317M40258",
+      "status": "resolved-agree-Claude",
+      "inspectionViewport": [
+        980,
+        1550,
+        1260,
+        1665
+      ],
+      "inspectionOnlyFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-user-r5-5500gt-inspection-only\\attachment-03-serial-viewport.png",
+      "inspectionViewportExcludedFromDatasetAndDerivedImages": true
+    }
+  ],
+  "unresolvedSkuOrOpnDisagreements": [],
+  "oldImageIndependentChecks": [
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\散片\\R5-5500GT_散片_001.jpg",
+      "sha256": "3e30ec6f9b2c5f03e827b36b0bfa917b30df6d8eaebfe83bfe4ba2e84eb6a246",
+      "codexFpo": "2348SUS",
+      "codexSerial": "9ACA348M40070",
+      "status": "readable",
+      "usedForDefiniteIdentityMatch": true
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_001.jpg",
+      "sha256": "0225d0d0353575e1a1d44784ecb276039df2108d1d3aa6e6abf07d709b9ccf52",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_002.jpg",
+      "sha256": "0e511ed864cd531a4e744dba02c50c6f48b3e3838adae31a712a583184424dc2",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_003.jpg",
+      "sha256": "45e5f88e1202f47825a9287761112918ce9aa8080c9d4cf440b3f3294bd22688",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_004.jpg",
+      "sha256": "d63f33ae94dd35ebe171dce9769e4b9642d5624c11cf55b489fc855d1c95af6a",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_005.jpg",
+      "sha256": "451450e073a0088f3bf3fe707f709044a6adf0265ddb8bc966c327277c7f2dcb",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_006.jpg",
+      "sha256": "366d160ed5e3b63be6f99ec58f888545430a422e500289c9e6b889e60678f538",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_007.jpg",
+      "sha256": "bf5ec63efd39c573bd2aa1afdcc04ad0eb9df58ca6798b9260571e0a7a47fe2d",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_008.jpg",
+      "sha256": "0b6b8c20d17d47e912f81b242ea11f82b3525a2ee1327e374d40eb69e3ce0752",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_009.jpg",
+      "sha256": "9b8485180e081c8e25732db0e08440d28f74f37ce7c8e125c36885c40069f43f",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_010.jpg",
+      "sha256": "0e8cb965500c52f8b52e5b1e5773630f64cc21b780af42f2a9208670a0069a84",
+      "codexFpo": null,
+      "codexSerial": null,
+      "status": "not-reliably-readable-at-original-resolution",
+      "usedForDefiniteIdentityMatch": false
+    }
+  ],
+  "claudeOldPartialReadingsAcceptedAsDefiniteIdentity": false,
+  "potentialHistoricalBatchLinks": {
+    "attachment1": [
+      "R5-5500GT/盒裝/R5-5500GT_盒裝_004.jpg",
+      "R5-5500GT/盒裝/R5-5500GT_盒裝_007.jpg"
+    ],
+    "basis": "Claude partial 2347SUS?; unresolved, not a verified duplicate or verified distinct CPU"
+  },
+  "qualityPassDoesNotProveNewPhysicalCpu": true,
+  "imagePass": [
+    1,
+    2,
+    3
+  ],
+  "uncertain": [
+    4,
+    6
+  ],
+  "rejectDuplicate": [
+    5
+  ],
+  "conservativeEntityGroupingUnchanged": {
+    "sameGroup": [
+      3,
+      4,
+      5
+    ],
+    "entityGroup": "user5500gt:2349SUS"
+  },
+  "shortfall": {
+    "targetAdditionalDifferentBareCpus": 4,
+    "qualityPassedBareImages": 1,
+    "qualityPassedBareImagesIfWatermark4Accepted": 2,
+    "provisionalAdditionalBareImagesNeeded": [
+      2,
+      3
+    ],
+    "finalDifferentEntityShortfall": null,
+    "limit": "2-3 is provisional image-quality count only; full historical identity exclusion and user policy decision may increase shortfall."
+  },
+  "pendingUserDecisions": [
+    {
+      "item": "attachment4-watermark",
+      "recommendation": "Keep pending or replace with a clean original unless the mark can be confirmed acceptable under the no-account-name rule. Do not crop/remove it."
+    },
+    {
+      "item": "AMD-entity-dedup-policy",
+      "recommendation": "Use legible complete SKU+serial as primary identity when both reviewers agree; use batch code for warnings/conservative grouping when serial is unreadable. No policy or split change before user decision."
+    }
+  ],
+  "formalAdmissions": 0,
+  "trainingStarted": false
+}

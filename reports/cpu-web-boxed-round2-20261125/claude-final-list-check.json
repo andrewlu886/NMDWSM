@@ -1,0 +1,31 @@
+{
+  "reviewer": "claude",
+  "checkedAt": "2026-11-25",
+  "file": "final-admission-list.json",
+  "fileSha256prefix": "50e6f88425",
+  "result": "agree",
+  "rows": 60,
+  "quota": 59,
+  "extra": 1,
+  "models": 45,
+  "shaAllMatch": true,
+  "distinctEntityGroups": true,
+  "perModelQuotaEqualsNeed": true,
+  "cropsOnly": [
+    "Ultra 9 285K ba820a8ae6 box-crop",
+    "Ultra 5 250KF Plus 534d26b10a label-crop"
+  ],
+  "excludedConfirmed": [
+    "e1d89bc3c6",
+    "aa90cffbd6",
+    "d73389c3d0",
+    "de0a856c77",
+    "ba820a8ae6 parent",
+    "534d26b10a parent",
+    "8bb4e790c1",
+    "9a2a20f377",
+    "c1457992f6",
+    "0f8480db77",
+    "e9fec94629"
+  ]
+}

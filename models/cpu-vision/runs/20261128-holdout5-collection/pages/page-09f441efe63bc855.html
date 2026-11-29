@@ -1,0 +1,14 @@
+<script>
+    (function () {
+        const defaultHash = "4e2b8fac0a40d053d5c0626b9bc815351eb742dd16d5ff92d3858aa13a01f33f";
+        const start = performance.now();
+        const duration = 800 + Math.random() * 500;
+        let x = 0;
+        while (performance.now() - start < duration) {
+            x = (x * 1664525 + 1013904223) & 0xffffffff;
+        }
+        document.cookie = "challenge_passed=" + defaultHash +
+            "; max-age=1800; path=/; samesite=Lax";
+        location.reload();
+    })();
+</script>

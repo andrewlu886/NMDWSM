@@ -1,0 +1,2234 @@
+{
+  "mainCoreTarget": 100,
+  "mainCoreActual": 100,
+  "mainCoreRemaining": 0,
+  "categoryTargetAdvisory": {
+    "散片": 50,
+    "盒裝": 50
+  },
+  "categoryActual": {
+    "散片": 51,
+    "盒裝": 49
+  },
+  "supportedLabels": 114,
+  "representedCoreLabels": 66,
+  "labelsWithoutCorePhotos": [
+    "R3-4100",
+    "R3-4350G-PRO",
+    "R5-4500",
+    "R5-4600G",
+    "R5-5500GT",
+    "R5-5500X3D",
+    "R5-5600GT",
+    "R5-5600XT",
+    "R5-9500F",
+    "R5-9600",
+    "R5-9600X",
+    "R7-5700X3D",
+    "R9-7900",
+    "R9-9950X3D2",
+    "Ultra 5 225",
+    "Ultra 5 225F",
+    "Ultra 5 235",
+    "Ultra 5 245",
+    "Ultra 5 245K",
+    "Ultra 5 245KF",
+    "Ultra 5 250KF Plus",
+    "Ultra 7 265F",
+    "Ultra 7 265K",
+    "Ultra 9 285",
+    "i3-12100",
+    "i3-13100",
+    "i3-14100",
+    "i3-14100F",
+    "i5-12500",
+    "i5-12600",
+    "i5-13400",
+    "i5-13600",
+    "i5-14400",
+    "i5-14400F",
+    "i5-14600",
+    "i5-14600K",
+    "i7-12700",
+    "i7-12700F",
+    "i7-12700KF",
+    "i7-13700F",
+    "i7-14700",
+    "i7-14700F",
+    "i9-12900",
+    "i9-12900F",
+    "i9-12900KS",
+    "i9-13900",
+    "i9-14900",
+    "i9-14900F"
+  ],
+  "rows": [
+    {
+      "label": "R3-3200G",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R3-4100",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R3-4350G-PRO",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "R5-3400G",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-3600",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R5-4500",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-4600G",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "R5-5500",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R5-5500GT",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "R5-5500X3D",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R5-5600",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "R5-5600G",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-5600GT",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-5600X",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-5600XT",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R5-7500F",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "R5-7600",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-7600X",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-8400F",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-8500G",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-8600G",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R5-9500F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "R5-9600",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R5-9600X",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R7-4750G-PRO",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R7-5700",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R7-5700G",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R7-5700X",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R7-5700X3D",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R7-5800X",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R7-5800X3D",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R7-5800XT",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R7-7700",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R7-7700X",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R7-7800X3D",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R7-8700F",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R7-9700X",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R7-9800X3D",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R7-9850X3D",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R9-5900X",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R9-7900",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R9-7900X",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R9-7900X3D",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R9-7950X",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R9-7950X3D",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R9-9900X",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R9-9900X3D",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R9-9950X",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "R9-9950X3D",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "R9-9950X3D2",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "Ultra 5 225",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "Ultra 5 225F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "Ultra 5 235",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "Ultra 5 245",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "Ultra 5 245K",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "Ultra 5 245KF",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "Ultra 5 250K Plus",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "Ultra 5 250KF Plus",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "Ultra 7 265F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "Ultra 7 265K",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "Ultra 7 265KF",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "Ultra 7 270K Plus",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "Ultra 9 285",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "Ultra 9 285K",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i3-12100",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i3-13100",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i3-13100F",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i3-14100",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i3-14100F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i5-12400",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-12400F",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-12500",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-12600",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "i5-12600K",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-12600KF",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-13400",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-13400F",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-13500",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-13600",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "i5-13600K",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-13600KF",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-14400",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-14400F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-14500",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i5-14600",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i5-14600K",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i5-14600KF",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i7-12700",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i7-12700F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i7-12700K",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i7-12700KF",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i7-13700",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i7-13700F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i7-13700K",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i7-13700KF",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i7-14700",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i7-14700F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i7-14700K",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i7-14700KF",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i9-12900",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-12900F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-12900K",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "i9-12900KF",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-12900KS",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-13900",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-13900F",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-13900K",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-13900KF",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i9-13900KS",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-14900",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      }
+    },
+    {
+      "label": "i9-14900F",
+      "mainCorePhotos": 0,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 2
+      },
+      "盒裝": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-14900K",
+      "mainCorePhotos": 1,
+      "priorityBecauseH5Missing": true,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 1,
+        "H5Missing": 1
+      },
+      "盒裝": {
+        "mainCorePhotos": 1,
+        "unitGroups": 1,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 1
+      }
+    },
+    {
+      "label": "i9-14900KF",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    },
+    {
+      "label": "i9-14900KS",
+      "mainCorePhotos": 2,
+      "priorityBecauseH5Missing": false,
+      "散片": {
+        "mainCorePhotos": 0,
+        "unitGroups": 0,
+        "historical170PhotoPriorityTarget": 0,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      },
+      "盒裝": {
+        "mainCorePhotos": 2,
+        "unitGroups": 2,
+        "historical170PhotoPriorityTarget": 1,
+        "historicalPriorityUnfilled": 0,
+        "H5Missing": 0
+      }
+    }
+  ],
+  "interpretation": "Historical170-photo label/category quotas are priority context only; not100-photo deficits. No unsafe substitutes or additional collection authorized by this report."
+}

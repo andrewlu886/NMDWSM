@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": [
+    "118 code audits complete",
+    "114 model source coverage",
+    "202 strict lookup records",
+    "primary-source URL and exact AMD product match including Dual Edition",
+    "known wrong-code mappings",
+    "multiple Intel stepping coverage",
+    "unverified excluded",
+    "114 model entity report and 1502 image reconciliation",
+    "1037 admitted/465 excluded preserved"
+  ],
+  "protectedFilesChecked": 136,
+  "protectedFilesChanged": [],
+  "protectedFilesMissing": [],
+  "lookupSha256": "1f4a345d4b3b2d2297d1b6d68b0b065acefc3bb9a1a9903989e89e3d294c2542",
+  "trainingRun": false,
+  "newRecognitionComparisonRun": false,
+  "packageInstallation": false,
+  "websiteCodeChanged": false,
+  "physicalCpuCountsExact": false,
+  "trainGroupsWithoutIdentityRecord": 456
+}

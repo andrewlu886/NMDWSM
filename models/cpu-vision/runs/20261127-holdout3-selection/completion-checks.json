@@ -1,0 +1,100 @@
+{
+  "createdUtc": "2026-11-27T15:53:51.655914+00:00",
+  "selectionSha256": "b8540314eb8a3e71f74a7cdf333e704c355722fe47b0c35ef7f20c4d7085fde3",
+  "checkedSourceImages": 628,
+  "checkedFormalImages": 1637,
+  "checkedBlindImages": 194,
+  "sourceChanges": [],
+  "inputManifestChanges": [],
+  "allSourcePathsStillPresent": true,
+  "newSourceImagePaths": 0,
+  "modelInferenceExecuted": false,
+  "modelResultsRead": false,
+  "summary": {
+    "selectedImages": 6,
+    "selectedGroups": 3,
+    "legible": 3,
+    "notLegible": 3,
+    "newSource": 6,
+    "sameSourceAsFormal": 0,
+    "byVisualModel": {
+      "R7-5700X": {
+        "legibleImages": 1,
+        "散片": 0,
+        "盒裝": 1,
+        "groups": 1
+      },
+      "i9-12900K": {
+        "legibleImages": 1,
+        "散片": 1,
+        "盒裝": 0,
+        "groups": 1
+      },
+      "i9-13900K": {
+        "legibleImages": 1,
+        "散片": 1,
+        "盒裝": 0,
+        "groups": 1
+      }
+    },
+    "unknownVisualModel": 3,
+    "byFolderLabel": {
+      "i9-12900K": 3,
+      "i9-13900K": 2,
+      "R7-5700X": 1
+    },
+    "byCategory": {
+      "散片": 4,
+      "盒裝": 2
+    },
+    "rejectedImages": 622,
+    "rejectedPrimaryReasons": {
+      "formal_sha256": 130,
+      "near_duplicate_formal_or_blind": 27,
+      "blind_sha256": 196,
+      "render": 9,
+      "possible_same_shoot_as_formal": 1,
+      "watermark": 8,
+      "same_source_as_blind": 54,
+      "parent_of_formal_crop": 20,
+      "notCpuPhoto": 26,
+      "same_formal_listing_or_unresolved_shoot": 97,
+      "same_fpo_as_formal": 2,
+      "advertisement": 18,
+      "screenPhoto": 6,
+      "screenshot": 11,
+      "textOverlay": 5,
+      "same_shoot_as_formal_cpu": 1,
+      "identity_unresolved": 1,
+      "renderComposite": 2,
+      "labelConflict": 3,
+      "identityConflict": 3,
+      "same_serial_as_blind": 1,
+      "webScreenshot": 1
+    },
+    "rejectedReasonsOverlapping": {
+      "formal_sha256": 130,
+      "near_duplicate_formal_or_blind": 27,
+      "blind_sha256": 196,
+      "same_source_as_blind": 252,
+      "render": 9,
+      "same_formal_listing_or_unresolved_shoot": 126,
+      "possible_same_shoot_as_formal": 1,
+      "watermark": 8,
+      "parent_of_formal_crop": 23,
+      "notCpuPhoto": 26,
+      "same_fpo_as_formal": 2,
+      "advertisement": 18,
+      "screenPhoto": 6,
+      "screenshot": 11,
+      "textOverlay": 5,
+      "same_shoot_as_formal_cpu": 1,
+      "identity_unresolved": 1,
+      "renderComposite": 2,
+      "labelConflict": 3,
+      "identityConflict": 3,
+      "same_serial_as_blind": 1,
+      "webScreenshot": 1
+    }
+  }
+}

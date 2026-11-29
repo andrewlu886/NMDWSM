@@ -1,0 +1,672 @@
+{
+ "scope": "legacy pending validation+test images (419)",
+ "verdicts": {
+  "confirmed": 309,
+  "mismatch": 20,
+  "unreadable": 90
+ },
+ "issueTypes": {
+  "conflict-sspec": 5,
+  "digital-mask-ocr-verified": 8,
+  "conflict-edited": 7,
+  "watermark": 6,
+  "digital-mask": 3,
+  "different-sku": 4,
+  "conflict-multi": 4
+ },
+ "trainable": 300,
+ "classesWithZeroTrainableFromThisQueue": [
+  "R5-9600"
+ ],
+ "perClass": {
+  "R3-3200G": {
+   "confirmed": 2,
+   "trainable": 2,
+   "unreadable": 3
+  },
+  "R3-4100": {
+   "confirmed": 2,
+   "trainable": 2,
+   "unreadable": 1
+  },
+  "R3-4350G-PRO": {
+   "confirmed": 4,
+   "trainable": 4
+  },
+  "R5-3400G": {
+   "confirmed": 4,
+   "trainable": 4,
+   "unreadable": 1
+  },
+  "R5-3600": {
+   "unreadable": 3,
+   "trainable": 4,
+   "confirmed": 4
+  },
+  "R5-4500": {
+   "unreadable": 1,
+   "trainable": 4,
+   "confirmed": 4
+  },
+  "R5-4600G": {
+   "unreadable": 2,
+   "trainable": 2,
+   "confirmed": 2
+  },
+  "R5-5500": {
+   "confirmed": 1,
+   "trainable": 1,
+   "unreadable": 2
+  },
+  "R5-5500GT": {
+   "unreadable": 2,
+   "trainable": 2,
+   "confirmed": 2
+  },
+  "R5-5500X3D": {
+   "confirmed": 3,
+   "trainable": 3,
+   "unreadable": 1
+  },
+  "R5-5600": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "R5-5600G": {
+   "unreadable": 3,
+   "trainable": 1,
+   "confirmed": 1
+  },
+  "R5-5600GT": {
+   "unreadable": 1,
+   "trainable": 2,
+   "confirmed": 2
+  },
+  "R5-5600X": {
+   "unreadable": 2,
+   "trainable": 3,
+   "confirmed": 3
+  },
+  "R5-5600XT": {
+   "confirmed": 1,
+   "trainable": 1,
+   "mismatch": 1
+  },
+  "R5-7500F": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "R5-7600": {
+   "confirmed": 4,
+   "trainable": 3,
+   "unreadable": 1
+  },
+  "R5-7600X": {
+   "confirmed": 3,
+   "trainable": 3,
+   "unreadable": 1,
+   "mismatch": 1
+  },
+  "R5-8400F": {
+   "confirmed": 2,
+   "trainable": 2
+  },
+  "R5-8500G": {
+   "confirmed": 4,
+   "trainable": 4
+  },
+  "R5-8600G": {
+   "confirmed": 3,
+   "trainable": 3,
+   "unreadable": 2
+  },
+  "R5-9500F": {
+   "confirmed": 1,
+   "trainable": 1
+  },
+  "R5-9600": {
+   "unreadable": 1,
+   "trainable": 0
+  },
+  "R5-9600X": {
+   "confirmed": 4,
+   "trainable": 4,
+   "unreadable": 1
+  },
+  "R7-4750G-PRO": {
+   "confirmed": 2,
+   "trainable": 2
+  },
+  "R7-5700": {
+   "confirmed": 1,
+   "trainable": 1
+  },
+  "R7-5700G": {
+   "confirmed": 4,
+   "trainable": 3,
+   "unreadable": 2
+  },
+  "R7-5700X": {
+   "confirmed": 3,
+   "trainable": 3,
+   "unreadable": 2
+  },
+  "R7-5700X3D": {
+   "confirmed": 3,
+   "trainable": 3,
+   "unreadable": 2
+  },
+  "R7-5800X": {
+   "confirmed": 3,
+   "trainable": 3,
+   "unreadable": 3,
+   "mismatch": 1
+  },
+  "R7-5800X3D": {
+   "unreadable": 4,
+   "trainable": 2,
+   "confirmed": 2
+  },
+  "R7-5800XT": {
+   "confirmed": 2,
+   "trainable": 1,
+   "unreadable": 1
+  },
+  "R7-7700": {
+   "confirmed": 3,
+   "trainable": 3,
+   "unreadable": 2
+  },
+  "R7-7700X": {
+   "confirmed": 4,
+   "trainable": 4
+  },
+  "R7-7800X3D": {
+   "confirmed": 5,
+   "trainable": 5,
+   "mismatch": 1,
+   "unreadable": 1
+  },
+  "R7-8700F": {
+   "confirmed": 1,
+   "trainable": 1
+  },
+  "R7-9700X": {
+   "confirmed": 3,
+   "trainable": 3,
+   "mismatch": 1,
+   "unreadable": 1
+  },
+  "R7-9800X3D": {
+   "confirmed": 5,
+   "trainable": 5
+  },
+  "R7-9850X3D": {
+   "confirmed": 2,
+   "trainable": 2
+  },
+  "R9-5900X": {
+   "confirmed": 4,
+   "trainable": 4,
+   "unreadable": 3
+  },
+  "R9-7900": {
+   "confirmed": 2,
+   "trainable": 2,
+   "mismatch": 1
+  },
+  "R9-7900X": {
+   "unreadable": 1,
+   "trainable": 2,
+   "confirmed": 2
+  },
+  "R9-7900X3D": {
+   "confirmed": 3,
+   "trainable": 3,
+   "unreadable": 2
+  },
+  "R9-7950X": {
+   "confirmed": 6,
+   "trainable": 6,
+   "unreadable": 1
+  },
+  "R9-7950X3D": {
+   "confirmed": 3,
+   "trainable": 3,
+   "unreadable": 3
+  },
+  "R9-9900X": {
+   "mismatch": 1,
+   "trainable": 3,
+   "unreadable": 1,
+   "confirmed": 3
+  },
+  "R9-9900X3D": {
+   "confirmed": 2,
+   "trainable": 2,
+   "mismatch": 1
+  },
+  "R9-9950X": {
+   "unreadable": 2,
+   "trainable": 3,
+   "confirmed": 3
+  },
+  "R9-9950X3D": {
+   "confirmed": 4,
+   "trainable": 3,
+   "mismatch": 1
+  },
+  "Ultra 5 225": {
+   "unreadable": 1,
+   "trainable": 1,
+   "confirmed": 1
+  },
+  "Ultra 5 225F": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "Ultra 5 235": {
+   "confirmed": 1,
+   "trainable": 1
+  },
+  "Ultra 5 245K": {
+   "confirmed": 2,
+   "trainable": 2
+  },
+  "Ultra 5 245KF": {
+   "confirmed": 2,
+   "trainable": 2
+  },
+  "Ultra 5 250K Plus": {
+   "confirmed": 1,
+   "trainable": 1
+  },
+  "Ultra 5 250KF Plus": {
+   "confirmed": 1,
+   "trainable": 1,
+   "mismatch": 1
+  },
+  "Ultra 7 265K": {
+   "confirmed": 5,
+   "trainable": 5
+  },
+  "Ultra 7 265KF": {
+   "confirmed": 3,
+   "trainable": 3,
+   "mismatch": 1
+  },
+  "Ultra 7 270K Plus": {
+   "confirmed": 2,
+   "trainable": 2
+  },
+  "Ultra 9 285K": {
+   "unreadable": 2,
+   "trainable": 1,
+   "confirmed": 1
+  },
+  "i3-12100": {
+   "confirmed": 5,
+   "trainable": 5
+  },
+  "i3-13100": {
+   "confirmed": 4,
+   "trainable": 4,
+   "mismatch": 1
+  },
+  "i3-13100F": {
+   "confirmed": 4,
+   "trainable": 4,
+   "unreadable": 1
+  },
+  "i3-14100": {
+   "mismatch": 2,
+   "trainable": 1,
+   "confirmed": 1
+  },
+  "i5-12400": {
+   "confirmed": 4,
+   "trainable": 3,
+   "unreadable": 1
+  },
+  "i5-12400F": {
+   "confirmed": 7,
+   "trainable": 6
+  },
+  "i5-12500": {
+   "confirmed": 6,
+   "trainable": 5,
+   "unreadable": 1
+  },
+  "i5-12600K": {
+   "confirmed": 5,
+   "trainable": 4
+  },
+  "i5-12600KF": {
+   "confirmed": 5,
+   "trainable": 5
+  },
+  "i5-13400": {
+   "confirmed": 2,
+   "trainable": 2,
+   "unreadable": 1,
+   "mismatch": 2
+  },
+  "i5-13400F": {
+   "confirmed": 6,
+   "trainable": 6
+  },
+  "i5-13500": {
+   "confirmed": 3,
+   "trainable": 3,
+   "mismatch": 1,
+   "unreadable": 1
+  },
+  "i5-13600K": {
+   "unreadable": 1,
+   "trainable": 6,
+   "confirmed": 6
+  },
+  "i5-13600KF": {
+   "confirmed": 2,
+   "trainable": 2,
+   "unreadable": 1
+  },
+  "i5-14400": {
+   "confirmed": 2,
+   "trainable": 1,
+   "unreadable": 1
+  },
+  "i5-14400F": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "i5-14500": {
+   "confirmed": 2,
+   "trainable": 2,
+   "unreadable": 2
+  },
+  "i5-14600K": {
+   "confirmed": 2,
+   "trainable": 2
+  },
+  "i5-14600KF": {
+   "confirmed": 4,
+   "trainable": 4
+  },
+  "i7-12700": {
+   "confirmed": 3,
+   "trainable": 3,
+   "mismatch": 1
+  },
+  "i7-12700F": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "i7-12700K": {
+   "confirmed": 5,
+   "trainable": 5
+  },
+  "i7-12700KF": {
+   "confirmed": 5,
+   "trainable": 5
+  },
+  "i7-13700": {
+   "confirmed": 5,
+   "trainable": 5
+  },
+  "i7-13700F": {
+   "confirmed": 6,
+   "trainable": 6
+  },
+  "i7-13700K": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "i7-13700KF": {
+   "confirmed": 4,
+   "trainable": 4
+  },
+  "i7-14700": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "i7-14700F": {
+   "confirmed": 2,
+   "trainable": 2
+  },
+  "i7-14700K": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "i7-14700KF": {
+   "confirmed": 2,
+   "trainable": 2,
+   "unreadable": 1
+  },
+  "i9-12900": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "i9-12900F": {
+   "confirmed": 5,
+   "trainable": 5
+  },
+  "i9-12900K": {
+   "unreadable": 3,
+   "trainable": 2,
+   "confirmed": 2
+  },
+  "i9-12900KF": {
+   "confirmed": 4,
+   "trainable": 4,
+   "unreadable": 1
+  },
+  "i9-12900KS": {
+   "unreadable": 2,
+   "trainable": 1,
+   "confirmed": 1
+  },
+  "i9-13900": {
+   "mismatch": 1,
+   "trainable": 1,
+   "confirmed": 1,
+   "unreadable": 1
+  },
+  "i9-13900F": {
+   "confirmed": 5,
+   "trainable": 5,
+   "unreadable": 1
+  },
+  "i9-13900K": {
+   "confirmed": 1,
+   "trainable": 1,
+   "unreadable": 3
+  },
+  "i9-13900KF": {
+   "confirmed": 3,
+   "trainable": 3
+  },
+  "i9-13900KS": {
+   "confirmed": 2,
+   "trainable": 2,
+   "unreadable": 3
+  },
+  "i9-14900K": {
+   "unreadable": 2,
+   "trainable": 1,
+   "confirmed": 1
+  },
+  "i9-14900KF": {
+   "confirmed": 4,
+   "trainable": 4,
+   "mismatch": 1
+  },
+  "i9-14900KS": {
+   "confirmed": 1,
+   "trainable": 1,
+   "unreadable": 1
+  }
+ },
+ "mismatches": [
+  {
+   "image": "i3-14100/散片/i3-14100_盒裝_028.jpg",
+   "label": "i3-14100",
+   "observedModel": "unknown",
+   "issueType": "conflict-sspec",
+   "readText": "i3-14100 with S-spec SRMX1, V421J607",
+   "note": "SRMX1 is the 14100 S-spec? 14100 seen as SRN26 at train #84; needs official lookup"
+  },
+  {
+   "image": "i5-13500/散片/i5-13500_散片_001.jpg",
+   "label": "i5-13500",
+   "observedModel": "unknown",
+   "issueType": "conflict-edited",
+   "readText": "IHS 'i5-13500' with S-spec SRMBD and FPO X233K601",
+   "note": "SRMBD + FPO X233K601 match the i5-13600K seen at train #41/#464 -> model line edited"
+  },
+  {
+   "image": "R9-9900X/散片/R9-9900X_散片_003.jpg",
+   "label": "R9-9900X",
+   "observedModel": "unknown",
+   "issueType": "conflict-edited",
+   "readText": "IHS 'AMD Ryzen 9 9900X' with QR code but no OPN/serial lines",
+   "note": "OPN and serial lines absent -> rendered/edited image"
+  },
+  {
+   "image": "R9-7900/盒裝/R9-7900_盒裝_001.jpg",
+   "label": "R9-7900",
+   "observedModel": "unknown",
+   "issueType": "conflict-edited",
+   "readText": "IHS 'AMD Ryzen 9 7900' with logo/model line partly erased (glare + rendering artifacts), OPN ...0590",
+   "note": "model text area appears overwritten; not reliable"
+  },
+  {
+   "image": "R7-5800X/散片/R7-5800X_散片_008.jpg",
+   "label": "R7-5800X",
+   "observedModel": "R7-5700X",
+   "issueType": "different-sku",
+   "readText": "AMD Ryzen 7 5700X",
+   "note": "IHS on white"
+  },
+  {
+   "image": "R7-9700X/盒裝/R7-9700X_盒裝_001.jpg",
+   "label": "R7-9700X",
+   "observedModel": "unknown",
+   "issueType": "conflict-edited",
+   "readText": "AMD Ryzen 7 97?0X with digit erased and OPN line blanked",
+   "note": "model digit and OPN digits look digitally removed -> edited"
+  },
+  {
+   "image": "i9-13900/散片/i9-13900_散片_002.jpg",
+   "label": "i9-13900",
+   "observedModel": "unknown",
+   "issueType": "conflict-edited",
+   "readText": "i9-13900, S-spec SRL4H, FPO V134I690",
+   "note": "FOURTH image of FPO V134I690 (train #240/#355/#546); SRL4H = 12900K -> model line edited"
+  },
+  {
+   "image": "R7-7800X3D/散片/R7-7800X3D_散片_002.jpg",
+   "label": "R7-7800X3D",
+   "observedModel": "unknown",
+   "issueType": "conflict-multi",
+   "readText": "AMD Ryzen 7 7800X3D, 100-000000910",
+   "note": "CPU in tray (sticker reads 9000 SERIES, CPU is 7800X3D -> box/sticker mismatch noted); case badge says 9000 SERIES while CPU is 7000-series -> package/CPU conflict"
+  },
+  {
+   "image": "i5-13400/盒裝/i5-13400_盒裝_003.jpg",
+   "label": "i5-13400",
+   "observedModel": "unknown",
+   "issueType": "conflict-multi",
+   "readText": "two boxes: i3-12100 LGA1700 and i5-13400 LGA1700",
+   "note": "two different SKUs in one image"
+  },
+  {
+   "image": "R5-5600XT/盒裝/R5-5600XT_盒裝_001.jpg",
+   "label": "R5-5600XT",
+   "observedModel": "R5-5600X",
+   "issueType": "different-sku",
+   "readText": "AMD Ryzen 5 5600X, 100-000000065",
+   "note": "CPU in front of Ryzen 5 box + cooler"
+  },
+  {
+   "image": "Ultra 5 250KF Plus/盒裝/Ultra 5 250KF Plus_盒裝_002.jpg",
+   "label": "Ultra 5 250KF Plus",
+   "observedModel": "unknown",
+   "issueType": "conflict-multi",
+   "readText": "two boxes: Ultra 5 250K Plus and Ultra 5 250KF Plus",
+   "note": "two different SKUs in one image (store shelf)"
+  },
+  {
+   "image": "R9-9900X3D/散片/R9-9900X3D_散片_001.jpg",
+   "label": "R9-9900X3D",
+   "observedModel": "R9-9900X3D",
+   "issueType": "conflict-edited",
+   "readText": "AMD Ryzen 9 9900X3D, serial F411259U4000 but OPN and lot lines absent",
+   "note": "IHS missing OPN/date lines that AMD always prints -> edited/rendered image"
+  },
+  {
+   "image": "R5-7600X/盒裝/R5-7600X_盒裝_007.jpg",
+   "label": "R5-7600X",
+   "observedModel": "R5-7500X",
+   "issueType": "different-sku",
+   "readText": "AMD Ryzen 5 7500X (read at sheet scale; zoom crop missed window)",
+   "note": "CPU in 7000 series Ryzen 5 box window; record observed SKU for mismatch check"
+  },
+  {
+   "image": "i3-13100/散片/i3-13100_散片_015.jpg",
+   "label": "i3-13100",
+   "observedModel": "unknown",
+   "issueType": "conflict-sspec",
+   "readText": "i3-13100 with S-spec SRL63 (SRL63 read on i3-12100 at train #551) and FPO X137M553",
+   "note": "SKU vs S-spec conflict -> needs official lookup"
+  },
+  {
+   "image": "i5-13400/盒裝/i5-13400_盒裝_009.jpg",
+   "label": "i5-13400",
+   "observedModel": "unknown",
+   "issueType": "conflict-multi",
+   "readText": "multiple boxes: i5-13400F and i5-13400",
+   "note": "different SKUs in one image"
+  },
+  {
+   "image": "i3-14100/散片/i3-14100_散片_025.jpg",
+   "label": "i3-14100",
+   "observedModel": "unknown",
+   "issueType": "conflict-sspec",
+   "readText": "i3-14100 with S-spec SRMX1, X331M203",
+   "note": "same SKU/S-spec pair as val/test #9; needs official lookup (train #84 shows i3-14100 SRN26)"
+  },
+  {
+   "image": "R9-9950X3D/散片/R9-9950X3D_散片_008.jpg",
+   "label": "R9-9950X3D",
+   "observedModel": "unknown",
+   "issueType": "conflict-edited",
+   "readText": "IHS 'AMD Ryzen 9 9950X 3D' but OPN 100-000000910 (7800X3D OPN) and date/serial digits blanked",
+   "note": "OPN does not match SKU, digits erased -> edited image"
+  },
+  {
+   "image": "Ultra 7 265KF/散片/Ultra 7 265KF_散片_004.jpg",
+   "label": "Ultra 7 265KF",
+   "observedModel": "Ultra 7 265K",
+   "issueType": "different-sku",
+   "readText": "INTEL CORE ULTRA 7 265K SRQCW X440K318",
+   "note": "installed in ROG STRIX B860-F"
+  },
+  {
+   "image": "i7-12700/散片/i7-12700_散片_005.jpg",
+   "label": "i7-12700",
+   "observedModel": "unknown",
+   "issueType": "conflict-sspec",
+   "readText": "i7-12700 with S-spec SRL4P (SRL4P = 12700KF per train #231/#386), V135I202",
+   "note": "SKU vs S-spec conflict -> isolate"
+  },
+  {
+   "image": "i9-14900KF/散片/i9-14900KF_散片_009.jpg",
+   "label": "i9-14900KF",
+   "observedModel": "unknown",
+   "issueType": "conflict-sspec",
+   "readText": "i9-14900KF with S-spec SRN48 (SRN48 = 14900K per train #203/#622/#674), X333P762",
+   "note": "SKU vs S-spec conflict -> isolate"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "h5b04-274-i03",
+  "label": "R9-7950X",
+  "stratumHint": null,
+  "sourceUrl": "https://www.pcmasters.de/testbericht/133711884-amd-ryzen-9-7950x-test-review-vergleich-benchmark.html",
+  "sourceDomain": "pcmasters.de",
+  "sourceGroup": "pcmasters.de",
+  "sourceGroupEvidence": "Conservative whole domain, no public photographic owner established",
+  "publicProfileLinkSha256": null,
+  "imageUrl": "https://www.pcmasters.de/system/photos/18007/original/Ryzen-9-7950x.png",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable image asset URL/path present in saved public HTML",
+  "pageSha256": "63e1521d81b1a2a86685c56a87a62d3d006029110afa60582e317dc133476db4",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pages\\page-ae1692ab1125eb65.html",
+  "sha256": "1ce1d01e7e398c4c593436256b397d8128797a95c636cee5e9b99f1655dd29ce",
+  "pixelHash": "1f02a8eff103d8042a4b5919de2f868b9859402e932044be8a5cbe4a955d8004",
+  "dHash": "d4c6ced4d2929ae7",
+  "size": [
+    603,
+    603
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-274-i03_1ce1d01e7e.png",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://www.pcmasters.de/system/photos/18007/original/Ryzen-9-7950x.png",
+  "dedup": {
+    "referencesCompared": 2599,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\R7-7700\\盒裝\\codex_r2_20261125_R7-7700_1d726fdfab.jpg",
+        "label": "R7-7700",
+        "sha256": "1d726fdfab0d7069915d60717ee87dd286d919cc38f3e675257cb5b89f56b52a",
+        "dHashDistance": 8,
+        "rgb24Mae": 4.634837962962963,
+        "scopes": [
+          "auto",
+          "cpu-all"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_152a462dac.jpg",
+        "label": "i9-13900K",
+        "sha256": "152a462dac43a83ac135ec447e002ae0550a6e8969b86bd98ae7d2e113b57827",
+        "dHashDistance": 7,
+        "rgb24Mae": 8.344907407407407,
+        "scopes": [
+          "cpu-all"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

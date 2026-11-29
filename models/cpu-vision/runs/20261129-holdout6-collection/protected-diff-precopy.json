@@ -1,0 +1,33 @@
+{
+  "compared": 26289,
+  "differences": [
+    {
+      "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\metadata.json",
+      "before": "5722273e89edab40c47d88ad1f08ac054e6469e380c1bdde6dc784314f2e7aba",
+      "after": "f2311f74db44ddd79cf48aac08a9db181fe1227415e1eb6f42c2e46dc05b8729",
+      "kind": "modified"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\scripts\\cpu_vision\\common.py",
+      "before": "0fc092c3e1ec814a1cc78b9ab3eb287b84b5b56cd61b563f1420b9eaec9ecca0",
+      "after": "a798c4ba5f7ee49ce28d5df2ca099ab5becabb85145e5134c6727a525339a5e0",
+      "kind": "modified"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\scripts\\cpu_vision\\test_recognition.py",
+      "before": "e62cf2a26b5e36dfbc0a6c68aee2a6062551edb7ad4754d5ab14093fe93d030c",
+      "after": "eacf7b5f33a4c4f3b9ec901649b777657ee56b08347d977c139dde4277268a44",
+      "kind": "modified"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\scripts\\cpu_vision\\text_v3.py",
+      "before": "bb560a274eb0bae568403190cd3e78eb5006eae7b20249097ea6c9482aeef32c",
+      "after": "a7dbda9e0202a17bd3503540b3c0e6b2adab357c4604a1f33212c64e8d077414",
+      "kind": "modified"
+    }
+  ],
+  "differenceCount": 4,
+  "newRunExcluded": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection",
+  "checksExistingFiles": true,
+  "recognitionExecuted": false
+}

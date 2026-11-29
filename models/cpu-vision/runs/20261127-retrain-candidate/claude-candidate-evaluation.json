@@ -1,0 +1,338 @@
+{
+  "checkedAt": "2026-11-27",
+  "run": "20261127-retrain-candidate",
+  "split": "models/cpu-vision/runs/20261126-12100-fix/split-plan.json (SHA efbc9429...)",
+  "liveModelSha256": "19af836a437c64939c7c6caf530cdd91d6e72edc8d99130e41ecbdbfa7bdbc6c",
+  "candidateModelSha256": "2fca3f9d972fa32d32e55c491fd9da45010df68ba692cfd931967121e2800da7",
+  "protectedChecked": 2299,
+  "protectedChanged": [],
+  "trainerReport": {
+    "splits": {
+      "train": 775,
+      "validation": 193,
+      "test": 191,
+      "holdout2": 11
+    },
+    "bestEpoch": 5,
+    "policy": {
+      "topK": 1,
+      "ocrMinConfidence": 0.3,
+      "enabled": true,
+      "allowFamily": true,
+      "familyMinProbability": 0.5,
+      "allowBrand": true,
+      "brandMinProbability": 0.7
+    },
+    "baselinePolicy": {
+      "topK": 1,
+      "ocrMinConfidence": 0.3,
+      "enabled": true,
+      "allowFamily": false,
+      "familyMinProbability": 0.5,
+      "allowBrand": true,
+      "brandMinProbability": 0.7
+    },
+    "elapsedSeconds": 137
+  },
+  "trainerEvaluation": {
+    "candidate": {
+      "fixedComparisonTest": {
+        "samples": 138,
+        "visualTop1Accuracy": 0.12318840579710146,
+        "visualTop5Accuracy": 0.2753623188405797,
+        "visualFamilyAccuracy": 0.391304347826087,
+        "visualBrandAccuracy": 0.9637681159420289,
+        "fusion": {
+          "accepted": 20,
+          "correct": 20,
+          "precision": 1.0,
+          "coverage": 0.14492753623188406
+        }
+      },
+      "approvedReferenceDiagnostic": {
+        "samples": 44,
+        "visualTop1Accuracy": 0.0,
+        "visualTop5Accuracy": 0.20454545454545456,
+        "visualFamilyAccuracy": 0.36363636363636365,
+        "visualBrandAccuracy": 1.0,
+        "fusion": {
+          "accepted": 13,
+          "correct": 13,
+          "precision": 1.0,
+          "coverage": 0.29545454545454547
+        }
+      },
+      "newClassTest": {
+        "samples": 9,
+        "visualTop1Accuracy": 0.0,
+        "visualTop5Accuracy": 0.0,
+        "visualFamilyAccuracy": 0.2222222222222222,
+        "visualBrandAccuracy": 1.0,
+        "fusion": {
+          "accepted": 1,
+          "correct": 1,
+          "precision": 1.0,
+          "coverage": 0.1111111111111111
+        }
+      },
+      "holdout2": {
+        "samples": 11,
+        "visualTop1Accuracy": 0.0,
+        "visualTop5Accuracy": 0.09090909090909091,
+        "visualFamilyAccuracy": 0.0,
+        "visualBrandAccuracy": 1.0,
+        "fusion": {
+          "accepted": 4,
+          "correct": 4,
+          "precision": 1.0,
+          "coverage": 0.36363636363636365
+        }
+      },
+      "validation": {
+        "samples": 193,
+        "visualTop1Accuracy": 0.09326424870466321,
+        "visualTop5Accuracy": 0.2849740932642487,
+        "visualFamilyAccuracy": 0.38341968911917096,
+        "visualBrandAccuracy": 0.9585492227979274,
+        "fusion": {
+          "accepted": 40,
+          "correct": 40,
+          "precision": 1.0,
+          "coverage": 0.20725388601036268
+        }
+      }
+    },
+    "baseline": {
+      "fixedComparisonTest": {
+        "samples": 138,
+        "visualTop1Accuracy": 0.07246376811594203,
+        "visualTop5Accuracy": 0.26811594202898553,
+        "visualFamilyAccuracy": 0.41304347826086957,
+        "visualBrandAccuracy": 0.9420289855072463,
+        "fusion": {
+          "accepted": 19,
+          "correct": 19,
+          "precision": 1.0,
+          "coverage": 0.13768115942028986
+        },
+        "unsupportedSamples": 0
+      },
+      "approvedReferenceDiagnostic": {
+        "samples": 44,
+        "visualTop1Accuracy": 0.0,
+        "visualTop5Accuracy": 0.20454545454545456,
+        "visualFamilyAccuracy": 0.4318181818181818,
+        "visualBrandAccuracy": 1.0,
+        "fusion": {
+          "accepted": 13,
+          "correct": 13,
+          "precision": 1.0,
+          "coverage": 0.29545454545454547
+        },
+        "unsupportedSamples": 0
+      }
+    }
+  },
+  "websitePipelineComparison": {
+    "summary": {
+      "fixedComparisonTest|散片": {
+        "n": 62,
+        "live": [
+          62,
+          13,
+          13,
+          3.8
+        ],
+        "cand": [
+          62,
+          14,
+          14,
+          3.8
+        ]
+      },
+      "fixedComparisonTest|盒裝": {
+        "n": 76,
+        "live": [
+          76,
+          17,
+          17,
+          4.8
+        ],
+        "cand": [
+          76,
+          17,
+          17,
+          4.8
+        ]
+      },
+      "fixedComparisonTest|ALL": {
+        "n": 138,
+        "live": [
+          138,
+          30,
+          30,
+          4.4
+        ],
+        "cand": [
+          138,
+          31,
+          31,
+          4.3
+        ]
+      },
+      "approvedReferenceDiagnostic|散片": {
+        "n": 40,
+        "live": [
+          40,
+          12,
+          12,
+          4.3
+        ],
+        "cand": [
+          40,
+          12,
+          12,
+          4.3
+        ]
+      },
+      "approvedReferenceDiagnostic|盒裝": {
+        "n": 4,
+        "live": [
+          4,
+          3,
+          3,
+          4.3
+        ],
+        "cand": [
+          4,
+          3,
+          3,
+          4.3
+        ]
+      },
+      "approvedReferenceDiagnostic|ALL": {
+        "n": 44,
+        "live": [
+          44,
+          15,
+          15,
+          4.3
+        ],
+        "cand": [
+          44,
+          15,
+          15,
+          4.3
+        ]
+      },
+      "newClassTest|散片": {
+        "n": 7,
+        "live": [
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "cand": [
+          7,
+          3,
+          3,
+          4.1
+        ]
+      },
+      "newClassTest|盒裝": {
+        "n": 2,
+        "live": [
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "cand": [
+          2,
+          0,
+          0,
+          1.4
+        ]
+      },
+      "newClassTest|ALL": {
+        "n": 9,
+        "live": [
+          0,
+          0,
+          0,
+          0.0
+        ],
+        "cand": [
+          9,
+          3,
+          3,
+          3.5
+        ]
+      },
+      "holdout2|散片": {
+        "n": 11,
+        "live": [
+          11,
+          5,
+          5,
+          4.2
+        ],
+        "cand": [
+          11,
+          5,
+          5,
+          4.2
+        ]
+      },
+      "holdout2|ALL": {
+        "n": 11,
+        "live": [
+          11,
+          5,
+          5,
+          4.2
+        ],
+        "cand": [
+          11,
+          5,
+          5,
+          4.2
+        ]
+      }
+    },
+    "wrongAccepted": [],
+    "regressions": [],
+    "improvements": [
+      [
+        "fixedComparisonTest",
+        "R5-5600",
+        "散片"
+      ],
+      [
+        "newClassTest",
+        "i9-14900F",
+        "散片"
+      ],
+      [
+        "newClassTest",
+        "i5-12600",
+        "散片"
+      ],
+      [
+        "newClassTest",
+        "i5-13600",
+        "散片"
+      ]
+    ]
+  },
+  "limitations": [
+    "i3-12100_散片_016 (test) carries a cellphoneS watermark; left as is to keep the frozen test.",
+    "Several models have some appearances only in train, so per-model test coverage is incomplete.",
+    "holdout2 was pre-screened by the website model; not an independent generalization test.",
+    "newClassTest has 9 images only; live model cannot answer these classes at all.",
+    "Visual top-1 accuracy is low for both models (about 7-12%); acceptance relies on reading the printed text."
+  ],
+  "recommendation": "replace-after-user-approval",
+  "reasoning": "No regressions and no wrong accepted answers on any frozen set; +1 correct on the fixed comparison test; candidate supports 10 new classes the live model cannot answer (3 of 9 new-class test images answered correctly); same speed."
+}

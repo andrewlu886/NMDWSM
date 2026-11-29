@@ -1,0 +1,815 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+		
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta charset="utf-8">
+	<meta name="author" content="gamegpu">
+	<meta name="description" content="The latest version (2021) contains additional optimizations for hybrid L12 caches. This means that everything">
+	<meta name="generator" content="Joomla! - Open Source Content Management">
+	<title>Sandra Update 2021.12.31.117: Supports Ryzen processors with 3D V-Cache and more Intel Core 13th Gen series</title>
+	<link href="https://en.gamegpu.com/news/igry/obnovlenie-sisoftware-sandra-20-21-obespechivaet-podderzhku-protsessorov-amd-ryzen-7000x3d" rel="canonical">
+	<link href="https://gamegpu.com/images/favicone.ico" rel="icon" type="image/vnd.microsoft.icon">
+<link href="https://gamegpu.com/media/plg_system_webauthn/css/button.min.css?92b932" rel="stylesheet">
+	<link href="https://gamegpu.com/media/vendor/joomla-custom-elements/css/joomla-alert.min.css?0.4.1" rel="stylesheet">
+	<link href="https://gamegpu.com/plugins/content/jux_ba_load_shortcode/assets/css/juxba.css" rel="stylesheet">
+	<link href="https://gamegpu.com/plugins/content/jux_ba_load_shortcode/assets/css/slick.css" rel="stylesheet">
+	<link href="https://gamegpu.com/plugins/content/jux_ba_load_shortcode/assets/css/slick-theme.css" rel="stylesheet">
+	<link href="https://gamegpu.com/templates/games/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://gamegpu.com/plugins/system/helixultimate/assets/css/chosen.css" rel="stylesheet">
+	<link href="https://gamegpu.com/plugins/system/helixultimate/assets/css/system-j4.min.css" rel="stylesheet">
+	<link href="https://gamegpu.com/media/system/css/joomla-fontawesome.min.css?92b932" rel="stylesheet">
+	<link href="https://gamegpu.com/templates/games/css/template.css" rel="stylesheet">
+	<link href="https://gamegpu.com/templates/games/css/presets/preset1.css" rel="stylesheet">
+	<style>body{font-family: 'Arial', sans-serif;font-size: 16px;line-height: 1.56;text-decoration: none;}
+@media (min-width:768px) and (max-width:991px){body{font-size: 14px;}
+}
+@media (max-width:767px){body{font-size: 13px;}
+}
+</style>
+	<style>.logo-image {height:50px;}.logo-image-phone {height:50px;}</style>
+<script src="https://gamegpu.com/media/vendor/jquery/js/jquery.min.js?3.7.1"></script>
+	<script src="https://gamegpu.com/media/vendor/jquery/js/jquery-noconflict.min.js?3.7.1"></script>
+	<script src="https://gamegpu.com/media/mod_menu/js/menu.min.js?92b932" type="module"></script>
+	<script type="application/json" class="joomla-script-options new">{"data":{"breakpoints":{"tablet":991,"mobile":480},"header":{"stickyOffset":"100"}},"joomla.jtext":{"PLG_SYSTEM_WEBAUTHN_ERR_CANNOT_FIND_USERNAME":"Не удалось найти поле логина в модуле входа на сайт. Если на сайте не используется альтернативный модуль входа, аутентификация с помощью технологии Passkeys будет невозможна.","PLG_SYSTEM_WEBAUTHN_ERR_EMPTY_USERNAME":"Введите логин без пароля перед нажатием кнопки входа в систему с помощью технологии Passkeys.","PLG_SYSTEM_WEBAUTHN_ERR_INVALID_USERNAME":"Логин не соответствует учетной записи, которой разрешен вход в систему с помощью технологии Passkeys.","JSHOWPASSWORD":"Показать пароль","JHIDEPASSWORD":"Hide пароль","ERROR":"Ошибка","MESSAGE":"Сообщение","NOTICE":"Внимание","WARNING":"Предупреждение","JCLOSE":"Закрыть","JOK":"Ок","JOPEN":"Открыть"},"system.paths":{"root":"","rootFull":"https:\/\/gamegpu.com\/","base":"","baseFull":"https:\/\/gamegpu.com\/"},"csrf.token":"815f002f07b91be72529aa0d3b42e9d4","system.keepalive":{"interval":300000,"uri":"\/component\/ajax?format=json"}}</script>
+	<script src="https://gamegpu.com/media/system/js/core.min.js?a3d8f8"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/alert.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/button.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/carousel.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/collapse.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/dropdown.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/modal.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/offcanvas.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/popover.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/scrollspy.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/tab.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/vendor/bootstrap/js/toast.min.js?5.3.8" type="module"></script>
+	<script src="https://gamegpu.com/media/system/js/showon.min.js?e51227" type="module"></script>
+	<script src="https://gamegpu.com/media/system/js/keepalive.min.js?08e025" type="module"></script>
+	<script src="https://gamegpu.com/media/system/js/fields/passwordview.min.js?61f142" defer=""></script>
+	<script src="https://gamegpu.com/media/system/js/messages.min.js?9a4811" type="module"></script>
+	<script src="https://gamegpu.com/media/plg_system_webauthn/js/login.min.js?92b932" defer=""></script>
+	<script src="https://gamegpu.com/plugins/content/jux_ba_load_shortcode/assets/js/slick.js"></script>
+	<script src="https://gamegpu.com/plugins/content/jux_ba_load_shortcode/assets/js/jquery.event.move.js"></script>
+	<script src="https://gamegpu.com/plugins/content/jux_ba_load_shortcode/assets/js/jquery.jux-before-after.js"></script>
+	<script src="https://cdn.gtranslate.net/widgets/latest/flags.js" data-gt-orig-url="/news/igry/obnovlenie-sisoftware-sandra-20-21-obespechivaet-podderzhku-protsessorov-amd-ryzen-7000x3d" data-gt-orig-domain="gamegpu.com" data-gt-widget-id="110" defer=""></script>
+	<script src="https://gamegpu.com/cache/com_templates/templates/games/48003843917328a708922aa0f3855abc.js"></script>
+	<script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":"BreadcrumbList","@id":"https:\/\/en.gamegpu.com\/#\/schema\/BreadcrumbList\/17","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https:\/\/en.gamegpu.com\/","name":"Home"}},{"@type":"ListItem","position":2,"item":{"@id":"https:\/\/en.gamegpu.com\/news","name":"News"}},{"@type":"ListItem","position":3,"item":{"@id":"https:\/\/en.gamegpu.com\/news\/igry","name":"GAMES"}},{"@type":"ListItem","position":4,"item":{"name":"Sandra Update 2021.12.31.117: Supports Ryzen processors with 3D V-Cache and more Intel Core 13th Gen series"}}]}</script>
+	<script type="application/ld+json">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Organization","@id":"https:\/\/en.gamegpu.com\/#\/schema\/Organization\/base","name":"GameGPU","url":"https:\/\/gamegpu.com\/","logo":{"@type":"ImageObject","@id":"https:\/\/en.gamegpu.com\/#\/schema\/ImageObject\/logo","url":"images\/04.23\/msi\/logo_gamegpu.webp","contentUrl":"images\/04.23\/msi\/logo_gamegpu.webp","width":1080,"height":1080},"image":{"@id":"https:\/\/en.gamegpu.com\/#\/schema\/ImageObject\/logo"},"sameAs":["https:\/\/x.com\/GameGPU_com"]},{"@type":"WebSite","@id":"https:\/\/en.gamegpu.com\/#\/schema\/WebSite\/base","url":"https:\/\/en.gamegpu.com\/","name":"GameGPU","publisher":{"@id":"https:\/\/en.gamegpu.com\/#\/schema\/Organization\/base"}},{"@type":"WebPage","@id":"https:\/\/en.gamegpu.com\/#\/schema\/WebPage\/base","url":"https:\/\/en.gamegpu.com\/news\/igry\/obnovlenie-sisoftware-sandra-20-21-obespechivaet-podderzhku-protsessorov-amd-ryzen-7000x3d","name":"Sandra Update 2021.12.31.117: Supports Ryzen processors with 3D V-Cache and more Intel Core 13th Gen series","description":"The latest version (2021) contains additional optimizations for hybrid L12 caches. This means that everything","isPartOf":{"@id":"https:\/\/en.gamegpu.com\/#\/schema\/WebSite\/base"},"about":{"@id":"https:\/\/en.gamegpu.com\/#\/schema\/Organization\/base"},"inLanguage":"en"},{"@type":"Article","@id":"https:\/\/en.gamegpu.com\/#\/schema\/com_content\/article\/14460","name":"Sandra Update 2021.12.31.117: Supports Ryzen processors with 3D V-Cache and more Intel Core 13th Gen series","headline":"Sandra Update 2021.12.31.117: Supports Ryzen processors with 3D V-Cache and more Intel Core 13th Gen series","inLanguage":"en","author":{"@type":"Person","name":"gamegpu"},"articleSection":"NEWS, GAMES","dateCreated":"2023-03-01T11:47:52+00:00","interactionStatistic":{"@type":"InteractionCounter","userInteractionCount":3390},"isPartOf":{"@id":"https:\/\/en.gamegpu.com\/#\/schema\/WebPage\/base"}}]}</script>
+	<script>template="games";</script>
+	<script>window.gtranslateSettings = window.gtranslateSettings || {};window.gtranslateSettings['110'] = {"default_language":"ru","languages":["en","ar","zh-CN","fr","de","ja","ko","pl","pt","es","uk"],"url_structure":"sub_domain","wrapper_selector":"#gt-wrapper-110","globe_size":60,"flag_size":32,"flag_style":"3d","custom_domains":"","float_switcher_open_direction":"top","switcher_open_direction":"top","native_language_names":0,"add_new_line":1,"select_language_label":"Select Language","detect_browser_language":0,"custom_css":"","rewrite_assets":true,"alt_flags":{"en":"usa"},"switcher_horizontal_position":"left","switcher_vertical_position":"bottom","horizontal_position":"inline","vertical_position":"inline"};</script>
+	<meta property="og:title" content="Sandra Update 2021.12.31.117: Supports Ryzen processors with 3D V-Cache and more Intel Core 13th Gen series">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://en.gamegpu.com/news/igry/obnovlenie-sisoftware-sandra-20-21-obespechivaet-podderzhku-protsessorov-amd-ryzen-7000x3d">
+	<meta property="og:description" content="The latest version (2021) contains additional optimizations for hybrid L12 caches. This means that everything">
+	<meta property="og:site_name" content="GameGPU">
+<meta name="robots" content="max-image-preview:large">
+			</head>
+	<body class="site helix-ultimate hu com_content com-content view-article layout-blog task-none itemid-1068 ru-ru ltr sticky-header layout-fluid offcanvas-init offcanvs-position-right"><a href="https://en.gamegpu.com/cdn-cgi/content?id=nNUmAZWDQuNj2yD7J2NFXMBIcyq5qBws8sXugeSTx9o-1795853357.2422917-1.2.1.1-CLNk00S.47LuFDq0IWI46VulBcwA7ldw4p6BDAeAmZlmpl8hw3jLIsOsi4oRKpRk" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+
+		
+		
+		<div class="body-wrapper">
+			<div class="body-innerwrapper">
+								<main id="sp-main">
+					
+<section id="sp-top-banners" class=" d-none d-sm-none d-md-none d-lg-block">
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-main-banner-central" class="col-lg-6 "><div class="sp-column main-banner-left"><div class="sp-module "><div class="sp-module-content"><div class="mod-banners bannergroup">
+
+    <div class="mod-banners__item banneritem">
+                                                                                                                                                                                                                                                                                                                                                                <a href="https://www.asus.com/motherboards-components/graphics-cards/all-series/filter?Spec=16332,625&SubSpec=354088,354188,354288,354388,376554,376651,388139" target="_blank" rel="noopener noreferrer" title="asus">
+                            <img src="https://gamegpu.com/images/banners-2025/asus/gamegpu-rtx50-cross-series_310x954_2_gpu.webp" alt="ASUS banner">                        </a>
+                                                            </div>
+
+</div>
+</div></div></div></div><div id="sp-main-banner-central" class="col-lg-6 "><div class="sp-column main-banner-right"><div class="sp-module "><div class="sp-module-content"><div class="mod-banners bannergroup">
+
+    <div class="mod-banners__item banneritem">
+                                                                                                                                                                                                                                                                                                                                                                <a href="https://www.asus.com/motherboards-components/graphics-cards/all-series/filter?Spec=16332,625&SubSpec=354088,354188,354288,354388,376554,376651,388139" target="_blank" rel="noopener noreferrer" title="asus">
+                            <img src="https://gamegpu.com/images/banners-2025/asus/gamegpu-rtx50-cross-series_310x954_2_gpu.webp" alt="ASUS banner">                        </a>
+                                                            </div>
+
+</div>
+</div></div></div></div></div>
+							</div>
+			</div>
+			
+	</section>
+
+<section id="sp-top-head">
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-top1" class="col-lg-4 "><div class="sp-column "><div class="sp-module "><div class="sp-module-content"><div class="gtranslate_wrapper" id="gt-wrapper-110"></div></div></div></div></div><div id="sp-title" class="col-lg-2 "><div class="sp-column "></div></div><div id="sp-top2" class="col-lg-6 "><div class="sp-column "><div class="sp-module "><div class="sp-module-content">
+<div id="mod-custom111" class="mod-custom custom">
+    <div class="social-community">
+<div class="social-icons-container"><a href="/search" target="_blank" rel="noopener" class="social-icon-link" title="Site search" aria-label="Поиск по сайту"> <i class="fa-solid fa-magnifying-glass social-icon"></i></a> <!--noindex--><a rel="nofollow" href="https://x.com/GameGPU_com" target="_blank" class="social-icon-link" title="Our account on X (Twitter)" aria-label="Наш аккаунт в X (Twitter)"><i class="fa-brands fa-x-twitter social-icon"></i></a><!--/noindex--> <!--noindex--><a rel="nofollow" href="https://disqus.com/home/forums/https-en-gamegpu-com" target="_blank" class="social-icon-link" title="Discussions on Disqus" aria-label="Обсуждения на Disqus"><span class="social-icon-wrapper"><i class="fa-solid fa-comment social-icon-bg"></i><i class="fa-solid fa-d social-icon-overlay"></i></span></a><!--/noindex--> <!--noindex--><a rel="nofollow" href="https://www.facebook.com/groups/gamegpu/" target="_blank" class="social-icon-link" title="Our Facebook group" aria-label="Наша группа в Facebook"><i class="fa-brands fa-facebook social-icon"></i></a><!--/noindex--> <a href="https://www.instagram.com/gamegpu/" target="_blank" rel="noopener" class="social-icon-link" title="Our Instagram" aria-label="Наш Instagram"><i class="fa-brands fa-instagram social-icon"></i></a> <!--noindex--><a rel="nofollow" href="https://www.linkedin.com/groups/9297374/" target="_blank" class="social-icon-link" title="Our LinkedIn group" aria-label="Наша группа в LinkedIn"><i class="fa-brands fa-linkedin social-icon"></i></a><!--/noindex--> <!--noindex--><a rel="nofollow" href="https://www.youtube.com/@gamegpu/posts" target="_blank" class="social-icon-link" title="Our YouTube channel" aria-label="Наш YouTube-канал"><i class="fa-brands fa-youtube social-icon"></i></a><!--/noindex--> <!--noindex--><a rel="nofollow" href="https://steamcommunity.com/groups/gamegpu" target="_blank" class="social-icon-link" title="Our Steam group" aria-label="Наша группа в Steam"><i class="fa-brands fa-steam social-icon"></i></a><!--/noindex--></div>
+</div></div>
+</div></div></div></div></div>
+							</div>
+			</div>
+			
+	</section>
+
+<header id="sp-header">
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-logo" class="col-lg-2 "><div class="sp-column "><div class="logo"><a href="/">
+				<img class="logo-image  d-none d-lg-inline-block" srcset="https://gamegpu.com/logo.svg 1x, https://gamegpu.com/images/logo-retina.svg 2x" src="https://gamegpu.com/logo.svg" height="50" alt="Video card test and IT technology news">
+				<img class="logo-image-phone d-inline-block d-lg-none" src="https://gamegpu.com/logo-mobile.svg" alt="Video card test and IT technology news"></a></div></div></div><div id="sp-menu" class="col-lg-6 "><div class="sp-column  justify-content-end"><nav class="sp-megamenu-wrapper d-flex" role="navigation" aria-label="навигация"><a id="offcanvas-toggler" aria-label="Меню" class="offcanvas-toggler-right d-flex d-lg-none" href="#"><div class="burger-icon" aria-hidden="true"><span></span><span></span><span></span></div></a><ul class="sp-megamenu-parent menu-animation-fade-up d-none d-lg-block"><li class="sp-menu-item HUXSSCHK582g30it"><a href="/svodnaya-ierarkhiya-videokart/tablitsa-sootvetstviya-videokart-k-cpu" title="Correspondence table GPU/CPU">Correspondence table GPU/CPU</a></li><li class="sp-menu-item sp-has-child"><a href="/" title="Video card and game tests">Home</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 180px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a href="/svodnaya-ierarkhiya-videokart/kak-vybrat-videokartu-dlya-igr" title="Video card selection">Video card selection</a></li><li class="sp-menu-item"><a href="/svodnaya-ierarkhiya-videokart/httpgamegpucomua" title="Summary hierarchy of video cards">Summary hierarchy of video cards</a></li><li class="sp-menu-item"><a href="/svodnaya-ierarkhiya-videokart/rejting-proizvoditelnosti-videokart-v-majninge" title="Mining">Mining</a></li></ul></div></div></li><li class="sp-menu-item sp-has-child HUXSSCHK36ndwqsx"><a href="/test-gpu" title=" Tests"> Tests</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 180px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a href="/test-gpu/action-fps-tps" title="Action/FPS/TPS">Action/FPS/TPS</a></li><li class="sp-menu-item"><a href="/test-gpu/rts-strategii" title="RTS / Strategy">RTS / Strategy</a></li><li class="sp-menu-item"><a href="/test-gpu/rpgrolevye" title="RPG/Role playing">RPG/Role playing</a></li><li class="sp-menu-item"><a href="/test-gpu/racing-simulators-gonki" title="Racing Simulators / Racing">Racing Simulators / Racing</a></li><li class="sp-menu-item"><a href="/test-gpu/mmorpg-onlajn-igry" title="MMORPG / Online games">MMORPG / Online games</a></li><li class="sp-menu-item"><a href="/test-gpu/videoobzory" title="Video reviews">Video reviews</a></li><li class="sp-menu-item"><a href="/test-gpu/retro-test-gpu" title="Retro benchmarks">Retro benchmarks</a></li><li class="sp-menu-item"><a href="/test-gpu/preview-gamegpu" title="Game previews">Game previews</a></li><li class="sp-menu-item"><a href="/test-gpu/history" title="History">History</a></li><li class="sp-menu-item"><a href="/test-gpu/test-apu" title="APU test">APU test</a></li><li class="sp-menu-item"><a href="/test-gpu/test-video-cards" title="Video card test">Video card test</a></li><li class="sp-menu-item"><a href="/test-gpu/monitory" title="Monitors">Monitors</a></li><li class="sp-menu-item"><a href="/test-gpu/obzory-igr" title="Game reviews">Game reviews</a></li><li class="sp-menu-item"><a href="/svodnaya-ierarkhiya-videokart" title="Summary hierarchy of video cards">Summary hierarchy of video cards</a></li><li class="sp-menu-item"><a href="/test-gpu/playstation" title="PlayStation">PlayStation</a></li><li class="sp-menu-item"><a href="/test-gpu/nintendo" title="Nintendo">Nintendo</a></li><li class="sp-menu-item"><a href="/test-gpu/blogi" title="Blog">Blog</a></li><li class="sp-menu-item"><a href="/test-gpu/materinskie-platy" title="motherboards">motherboards</a></li><li class="sp-menu-item"><a href="/test-gpu/it" title="IT">IT</a></li><li class="sp-menu-item"><a href="/test-gpu/user-tests" title="User Tests">User Tests</a></li></ul></div></div></li><li class="sp-menu-item sp-has-child alias-parent-active"><a href="/news" title="News">News</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 180px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a href="/news/zhelezo" title="HARDWARE">HARDWARE</a></li><li class="sp-menu-item active"><a href="/news/igry" title="GAMES">GAMES</a></li><li class="sp-menu-item"><a href="/?Itemid=308" title="Gaming news (archive)">Gaming news (archive)</a></li><li class="sp-menu-item"><a href="/?Itemid=1014" title="News (archive)">News (archive)</a></li><li class="sp-menu-item"><a href="/?Itemid=309" title="Iron News (archive)">Iron News (archive)</a></li><li class="sp-menu-item"><a href="/?Itemid=410" title="News archive">News archive</a></li><li class="sp-menu-item"><a href="/news/pressrelizy" title="Press Releases">Press Releases</a></li><li class="sp-menu-item"><a href="/news/soft" title="Soft">Soft</a></li></ul></div></div></li><li class="sp-menu-item sp-has-child"><a href="/nvidia" title="NVIDIA">NVIDIA</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 180px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><!--noindex--><a rel="noopener noreferrer" href="http://www.nvidia.ru/Download/index.aspx?lang=ru" target="_blank" title="NVIDIA Drivers">Drivers</a><!--/noindex--></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/o-kompanii-nvidia" title="About NVIDIA">About NVIDIA</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-riva-series" title="GeForce Riva series">GeForce Riva series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-2-series" title="GeForce 2 series">GeForce 2 series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-3-series" title="GeForce 3 series">GeForce 3 series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-4-series" title="GeForce 4 series">GeForce 4 series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-fx-series" title="GeForce FX Series">GeForce FX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-6-series" title="GeForce 6 series">GeForce 6 series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-7-series" title="GeForce 7 series">GeForce 7 series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-8-series" title="GeForce 8 series">GeForce 8 series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-9-series" title="GeForce 9 series">GeForce 9 series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-gt-200-series" title="GeForce GT 200 Series">GeForce GT 200 Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-gtx-4xx-series" title="GeForce GTX 4XX Series">GeForce GTX 4XX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-gtx-5xx-series" title="GeForce GTX 5XX Series">GeForce GTX 5XX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-gtx-6xx-series" title="GeForce GTX 6XX Series">GeForce GTX 6XX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-gtx-7xx-series" title="GeForce GTX 7XX Series">GeForce GTX 7XX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-gtx-9xx-series" title="GeForce GTX 9XX Series">GeForce GTX 9XX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-gtx-1khxx-series" title="GeForce GTX 1XXX Series">GeForce GTX 1XXX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-rtx-2khxx-series" title="GeForce RTX 2XXX Series">GeForce RTX 2XXX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-rtx-3khxx-series" title="GeForce RTX 3XXX Series">GeForce RTX 3XXX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-rtx-4khxx-series" title="GeForce RTX 4XXX Series">GeForce RTX 4XXX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-rtx-5khxx-series" title="GeForce RTX 5XXX Series">GeForce RTX 5XXX Series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-nvidia/geforce-rtx-6khxx-series" title="GeForce RTX 6XXX Series">GeForce RTX 6XXX Series</a></li></ul></div></div></li><li class="sp-menu-item sp-has-child"><a href="/videokarty/videokarty-amd" title="AMD">AMD</a><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 180px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><!--noindex--><a rel="noopener noreferrer" href="http://support.amd.com/en-us/download" target="_blank" title="AMD Drivers">Drivers</a><!--/noindex--></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/o-kompanii-amd" title="About AMD">About AMD</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/rage-series" title="Rage series AMD">Rage series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-series" title="Radeon AMD series">Radeon series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-7xxx-series" title="Radeon 7xxx series AMD">Radeon 7xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-8xxx-series" title="Radeon 8xxx series AMD">Radeon 8xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-9xxx-series" title="Radeon 9xxx series AMD">Radeon 9xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-xxxx-series" title="Radeon Xxxx series AMD">Radeon Xxxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-x1xxx-series" title="Radeon X1xxx series AMD">Radeon X1xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-hd2xxx-series" title="Radeon HD2xxx series AMD">Radeon HD2xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-hd3xxx-series" title="Radeon HD3xxx series AMD">Radeon HD3xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-hd4xxx-series" title="Radeon HD4xxx series AMD">Radeon HD4xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-hd5xxx-series" title="Radeon HD5xxx series AMD">Radeon HD5xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-hd6xxx-series" title="Radeon HD6xxx series AMD">Radeon HD6xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-hd7xxx-series" title="Radeon HD7xxx series AMD">Radeon HD7xxx series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-r-2xx-series" title="Radeon R 2XX series AMD">Radeon R 2XX series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-r-3xx-series" title="Radeon R 3XX series AMD">Radeon R 3XX series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-r-4xx-series" title="Radeon R 4XX series AMD">Radeon R 4XX series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-r-5xx-series" title="Radeon R 5XX series AMD">Radeon R 5XX series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-r-5xxx-series" title="Radeon R 5XXX series AMD">Radeon R 5XXX series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-r-6xxx-series" title="Radeon R 6XXX series AMD">Radeon R 6XXX series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-r-7xxx-series" title="Radeon R 7XXX series AMD">Radeon R 7XXX series</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-amd/radeon-r-9xxx-series" title="Radeon R 9XXX series AMD">Radeon R 9XXX series</a></li></ul></div></div></li><li class="sp-menu-item sp-has-child"><span class=" sp-menu-separator">Drivers</span><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 180px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><!--noindex--><a rel="noopener noreferrer" href="http://www.nvidia.ru/Download/index.aspx?lang=ru" target="_blank" title="NVIDIA Drivers">NVIDIA Drivers</a><!--/noindex--></li><li class="sp-menu-item"><!--noindex--><a rel="noopener noreferrer" href="http://support.amd.com/en-us/download" target="_blank" title="AMD Drivers">AMD Drivers</a><!--/noindex--></li><li class="sp-menu-item"><!--noindex--><a rel="nofollow" target="_blank" href="https://www.intel.com/content/www/us/en/download-center/home.html">Intel Drivers</a><!--/noindex--></li></ul></div></div></li><li class="sp-menu-item sp-has-child"><span class=" sp-menu-separator">Retro 3D</span><div class="sp-dropdown sp-dropdown-main sp-menu-right" style="width: 180px;"><div class="sp-dropdown-inner"><ul class="sp-dropdown-items"><li class="sp-menu-item"><a href="/proizvoditelnost-3d/predistoriya-gpu" title="Prehistory GPU">Prehistory GPU</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-3dfx" title="Video cards 3dfx">Video cards 3dfx</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-matrox" title="Video cards Matrox">Video cards Matrox</a></li><li class="sp-menu-item"><a href="/videokarty/videokarty-s3" title="S3 graphics cards">S3 graphics cards</a></li></ul></div></div></li></ul></nav></div></div><div id="sp-search" class="col-lg-2 d-lg-none d-xl-none d-xxl-none"><div class="sp-column "><div class="sp-module "><div class="sp-module-content">
+<div id="mod-custom119" class="mod-custom custom">
+    <div class="social-mobilecommunity-wrapper">
+<div class="social-mobilecommunity">
+<div class="social-mobileicons-container"><a href="/search" target="_blank" rel="noopener noreferrer nofollow" class="social-mobileicon-link" title="Site search" aria-label="Поиск по сайту"> <i class="fa-solid fa-magnifying-glass social-mobileicon"></i> </a> <!--noindex--><a href="https://x.com/GameGPU_com" target="_blank" rel="noopener noreferrer nofollow" class="social-mobileicon-link" title="Our account on X (Twitter)" aria-label="Наш аккаунт в X (Twitter)"> <i class="fa-brands fa-x-twitter social-mobileicon"></i> </a><!--/noindex--> <!--noindex--><a href="https://disqus.com/home/forums/https-en-gamegpu-com" target="_blank" rel="noopener noreferrer nofollow" class="social-mobileicon-link" title="Discussions on Disqus" aria-label="Обсуждения на Disqus"> <span class="social-mobileicon-wrapper"> <i class="fa-solid fa-comment social-mobileicon-bg"></i> <i class="fa-solid fa-d social-mobileicon-overlay"></i> </span> </a><!--/noindex--></div>
+<button type="button" class="social-toggle-btn" aria-expanded="false" aria-controls="socialMobileDropdown" aria-label="Показать дополнительные социальные сети"> <i class="fa-solid fa-chevron-down social-toggle-icon"></i> </button></div>
+<div id="socialMobileDropdown" class="social-mobileicons-dropdown">
+<div class="social-mobileicons-grid"><!--noindex--><a href="https://www.facebook.com/groups/gamegpu/" target="_blank" rel="noopener noreferrer nofollow" class="social-mobileicon-link" title="Our Facebook group" aria-label="Наша группа в Facebook"> <i class="fa-brands fa-facebook social-mobileicon"></i> </a><!--/noindex--> <a href="https://www.instagram.com/gamegpu/" target="_blank" rel="noopener noreferrer nofollow" class="social-mobileicon-link" title="Our Instagram" aria-label="Наш Instagram"> <i class="fa-brands fa-instagram social-mobileicon"></i> </a> <!--noindex--><a href="https://www.linkedin.com/groups/9297374/" target="_blank" rel="noopener noreferrer nofollow" class="social-mobileicon-link" title="Our LinkedIn group" aria-label="Наша группа в LinkedIn"> <i class="fa-brands fa-linkedin social-mobileicon"></i> </a><!--/noindex--> <!--noindex--><a href="https://www.youtube.com/@gamegpu/posts" target="_blank" rel="noopener noreferrer nofollow" class="social-mobileicon-link" title="Our YouTube channel" aria-label="Наш YouTube-канал"> <i class="fa-brands fa-youtube social-mobileicon"></i> </a><!--/noindex--> <!--noindex--><a href="https://steamcommunity.com/groups/gamegpu" target="_blank" rel="noopener noreferrer nofollow" class="social-mobileicon-link" title="Our Steam group" aria-label="Наша группа в Steam"> <i class="fa-brands fa-steam social-mobileicon"></i> </a><!--/noindex--></div>
+</div>
+</div></div>
+</div></div></div></div><div id="sp-user1" class="col-lg-2 "><div class="sp-column "><div class="sp-module "><div class="sp-module-content">
+<div id="mod-custom114" class="mod-custom custom">
+    <button type="button" id="threeDotsBtn" class="three-dots-btn" aria-expanded="false" aria-controls="threeDotsDropdown"> <i class="fa-solid fa-ellipsis-vertical"></i> </button>
+<div id="threeDotsDropdown" class="three-dots-dropdown">
+<div class="three-dots-dropdown-content">
+<div class="three-dots-module-container"><form id="login-form-16" class="mod-login" action="/news/igry?start=7295" method="post">
+
+    
+    <div class="mod-login__userdata userdata">
+        <div class="mod-login__username form-group mb-3">
+                            <div class="input-group">
+                    <input id="modlgn-username-16" type="text" name="username" class="form-control" autocomplete="username" placeholder="Login">
+                    <label for="modlgn-username-16" class="visually-hidden">
+                        Login                    </label>
+                    <span class="input-group-text" title="Login">
+                        <span class="icon-user icon-fw" aria-hidden="true"></span>
+                    </span>
+                </div>
+                    </div>
+
+        <div class="mod-login__password form-group mb-3">
+                            <div class="input-group">
+                    <input id="modlgn-passwd-16" type="password" name="password" autocomplete="current-password" class="form-control" placeholder="Password">
+                    <label for="modlgn-passwd-16" class="visually-hidden">
+                        Password                    </label>
+                    <button type="button" class="btn btn-secondary input-password-toggle">
+                        <span class="icon-eye icon-fw" aria-hidden="true"></span>
+                        <span class="visually-hidden">Show password</span>
+                    </button>
+                </div>
+                    </div>
+
+        <!-- Remember me -->
+                    <div class="mod-login__remember form-group mb-3">
+                <div id="form-login-remember-16" class="form-check">
+                    <input type="checkbox" name="remember" class="form-check-input" value="yes" id="form-login-input-remember-16">
+                    <label class="form-check-label" for="form-login-input-remember-16">
+                        Remember me                    </label>
+                </div>
+            </div>
+        
+                    <div class="mod-login__submit form-group">
+                <button type="button" class="btn btn-secondary w-100 plg_system_webauthn_login_button" data-webauthn-form="login-form-16" title="Login without a password" id="plg_system_webauthn-XmSsb56Q8yVC-BCQsFiVr">
+                                            <svg aria-hidden="true" id="Passkey" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g id="icon-passkey"><circle id="icon-passkey-head" cx="10.5" cy="6" r="4.5"></circle><path id="icon-passkey-key" d="M22.5,10.5a3.5,3.5,0,1,0-5,3.15V19L19,20.5,21.5,18,20,16.5,21.5,15l-1.24-1.24A3.5,3.5,0,0,0,22.5,10.5Zm-3.5,0a1,1,0,1,1,1-1A1,1,0,0,1,19,10.5Z"></path><path id="icon-passkey-body" d="M14.44,12.52A6,6,0,0,0,12,12H9a6,6,0,0,0-6,6v2H16V14.49A5.16,5.16,0,0,1,14.44,12.52Z"></path></g></svg>
+                                        Login without a password                </button>
+            </div>
+        
+        <div class="mod-login__submit form-group mb-3">
+            <button type="submit" name="Submit" class="btn btn-primary w-100">
+                Sign In            </button>
+        </div>
+
+                <ul class="mod-login__options list-unstyled">
+            <li>
+                <a href="/component/users/reset">
+                    Forgot your password?                </a>
+            </li>
+            <li>
+                <a href="/component/users/remind">
+                    Forgot your username?                </a>
+            </li>
+                    </ul>
+
+        <input type="hidden" name="option" value="com_users">
+        <input type="hidden" name="task" value="user.login">
+        <input type="hidden" name="return" value="aW5kZXgucGhwP0l0ZW1pZD0xMDE=">
+        <input type="hidden" name="6f94ef0f33aef2405217470e0d50e955" value="1">    </div>
+    </form>
+</div>
+</div>
+</div></div>
+</div></div></div></div></div>
+							</div>
+			</div>
+			
+	</header>
+
+<section id="sp-bread-crumbs">
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-breadcrumbs" class="col-lg-12 "><div class="sp-column "><div class="sp-module "><div class="sp-module-content"><nav class="mod-breadcrumbs__wrapper" aria-label="Хлебные крошки">
+    <ol class="mod-breadcrumbs breadcrumb px-3 py-2">
+                    <li class="mod-breadcrumbs__divider float-start">
+                <span class="divider icon-location icon-fw" aria-hidden="true"></span>
+            </li>
+        
+        <li class="mod-breadcrumbs__item breadcrumb-item"><a href="/news" class="pathway"><span>News</span></a></li><li class="mod-breadcrumbs__item breadcrumb-item"><a href="/news/igry" class="pathway"><span>GAMES</span></a></li>    </ol>
+    </nav>
+</div></div></div></div></div>
+							</div>
+			</div>
+			
+	</section>
+
+<section id="sp-main-body">
+
+										<div class="container">
+					<div class="container-inner">
+						
+	
+<div class="row">
+	
+<div id="sp-component" class="col-lg-12 ">
+	<div class="sp-column ">
+		<div id="system-message-container" aria-live="polite"></div>
+
+
+		
+		<div class="article-details " itemscope="" itemtype="https://schema.org/Article">
+    <meta itemprop="inLanguage" content="en-US">
+
+    
+    
+    
+            <div class="article-header">
+                            <h1 itemprop="headline">
+                    Sandra Update 2021.12.31.117: Supports Ryzen processors with 3D V-Cache and more Intel Core 13th Gen series                </h1>
+            
+            
+            
+                    </div>
+    
+    <div class="article-can-edit d-flex flex-wrap justify-content-between">
+                
+            </div>
+
+            <div class="article-info">
+
+	
+					<span class="createdby" itemprop="author" itemscope="" itemtype="https://schema.org/Person" title="Author: gamegpu">
+				<span itemprop="name">gamegpu</span>	</span>
+		
+		
+					<span class="category-name" title="Category: GAMES">
+			<a href="/news/igry">GAMES</a>
+	</span>
+		
+		
+					<span class="published" title="Published: March 01 2023">
+	<time datetime="2023-03-01T13:47:52+02:00" itemprop="datePublished">
+		March 01 2023	</time>
+</span>
+		
+		
+	
+			
+		
+					<span class="hits">
+	<meta itemprop="interactionCount" content="UserPageVisits:3391">
+	Views: 3391</span>
+				
+			</div>
+    
+        
+                
+    
+        
+        
+        
+        <div class="com-content-article__body" itemprop="articleBody">
+            <p style="text-align: center;"><img src="https://gamegpu.com/images/2023/03.23/Box-Open.jpg" width="800" alt="Box open"></p>
+<p>Sandra software has received a new update 2021.12.31.117, which contains additional optimizations for hybrid L3 caches. All three new Ryzen processors with 3D V-Cache will now be correctly recognized by software, including the third 8-core model expected to launch next month.</p>
+<p>Sandra is a comprehensive CPU and GPU benchmarking tool designed for scientific applications and focused on complex algorithms. The latest update to Sandra also adds support for more 13th Gen Intel Core processor series, including the mobile H, P, and U series, and updates the CUDA SDK used by the built-in benchmarks. GPU.</p>
+<p>The software development team published a review of the 7950X3D processor, based on a collection of results from other reviewers who shared their data. The review assessed the processor's performance in various benchmarks.</p>
+<p>It should be noted that using the Ryzen 7000X3D processor for scientific research is a different story, and Sandra is just one of many tools that can be used in scientific work.</p>
+<p>The Sandra update demonstrates ongoing work to optimize performance and expand support for new processors and GPUs. This is important for benchmarking and evaluating the performance of computer hardware today.</p>
+<p>Tom's Hardware published an article reviewing the 7950X3D processor and evaluating its performance. This is another example of how processors are rated in various publications and may be useful for those looking for information on the performance of new processors.</p>
+<p class="gt-block"><!--noindex--><a rel="nofollow" target="_blank" href="https://telemart.ua/ua/processor/filter/amd/">You can buy an AMD processor using the link from our partner</a><!--/noindex--></p>        </div>
+<!-- GameGPU X Discussion Box (Responsive & Self-Contained) -->
+<style>
+    .gpu-x-box {
+        background: #141418 !important;
+        border: 1px solid #282830 !important;
+        border-radius: 8px !important;
+        padding: 20px 24px !important;
+        margin: 35px auto !important;
+        width: 100% !important;
+        max-width: 850px !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 20px !important;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.4) !important;
+        clear: both !important;
+    }
+    .gpu-x-left {
+        display: flex !important;
+        align-items: center !important;
+        gap: 16px !important;
+    }
+    .gpu-x-icon-wrap {
+        background: #000000 !important;
+        border: 1px solid #333333 !important;
+        border-radius: 50% !important;
+        width: 52px !important;
+        height: 52px !important;
+        min-width: 52px !important;
+        min-height: 52px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        flex-shrink: 0 !important;
+    }
+    .gpu-x-btn-link {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-weight: 700 !important;
+        font-size: 14px !important;
+        padding: 10px 22px !important;
+        border-radius: 20px !important;
+        text-decoration: none !important;
+        white-space: nowrap !important;
+        flex-shrink: 0 !important;
+        transition: all 0.2s ease !important;
+    }
+
+    /* Адаптация под мобильные (до 680px) */
+    @media screen and (max-width: 680px) {
+        .gpu-x-box {
+            flex-direction: column !important;
+            align-items: stretch !important;
+            padding: 18px !important;
+            text-align: center !important;
+        }
+        .gpu-x-left {
+            flex-direction: column !important;
+            text-align: center !important;
+            gap: 12px !important;
+        }
+        .gpu-x-btn-link {
+            width: 100% !important;
+            box-sizing: border-box !important;
+            margin-top: 10px !important;
+        }
+    }
+</style>
+
+<div class="gpu-x-box">
+    <div class="gpu-x-left">
+        <div class="gpu-x-icon-wrap">
+            <svg viewBox="0 0 1200 1227" width="24" height="24" style="width: 24px !important; height: 24px !important; fill: #ffffff !important; display: block !important;">
+                <path d="M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 620.016L144.111 81.332H306.697L611.238 517.22L658.706 585.032L1055.08 1150.88H892.492L569.165 687.828Z"></path>
+            </svg>
+        </div>
+        <div style="display: flex !important; flex-direction: column !important;">
+            <span style="font-size: 11px !important; font-weight: 700 !important; letter-spacing: 1px !important; color: #ff3b30 !important; text-transform: uppercase !important; margin-bottom: 2px !important; display: block !important;">DISCUSSION CENTER</span>
+            <h3 class="notranslate" style="margin: 0 !important; font-size: 18px !important; font-weight: 700 !important; color: #ffffff !important; line-height: 1.2 !important; border: none !important; padding: 0 !important;">@GameGPU_com</h3>
+            <p style="margin: 4px 0 0 0 !important; font-size: 13px !important; color: #9a9ab0 !important; line-height: 1.4 !important; padding: 0 !important;">Join the discussion, share your benchmark results, and debate hardware performance in X.</p>
+        </div>
+    </div>
+    <!--noindex--><a rel="nofollow" href="https://x.com/GameGPU_com" target="_blank" class="gpu-x-btn-link">
+        Discuss on X
+    </a><!--/noindex-->
+</div>
+        
+        
+        
+    
+
+        
+    
+
+    
+                </div>
+
+    
+
+			</div>
+</div>
+</div>
+											</div>
+				</div>
+						
+	</section>
+
+<section id="sp-bottom">
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-bottom3" class="col-lg-6 "><div class="sp-column "><div class="sp-module "><h3 class="sp-module-title">GAMES</h3><div class="sp-module-content"><ul class="mod-articlescategory category-module mod-list">
+                    <li>
+                                    <a href="/news/igry/neofitsialnyj-port-gta-vi-poluchil-launcher-klbf-lab-s-podderzhkoj-amd-fsr-4" class="mod-articles-category-title ">The unofficial GTA VI port received the KLBF Lab launcher with AMD FSR 4 support.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/sravnenie-gta-6-s-rannimi-trejlerami-pokazalo-sushchestvennoe-razlichiya-v-grafike" class="mod-articles-category-title ">Comparison of GTA 6 with early trailers revealed significant differences in graphics</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/moddery-znachitelno-uskorili-rabotu-eksklyuziva-ps5-ghost-of-yotei-na-pk-cherez-sloj-anykyty" class="mod-articles-category-title ">Modders have significantly sped up the PS5 exclusive Ghost of Yotei on PC using the AnyKyty layer.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/marvels-spider-man-2099-mozhet-stat-novym-proektom-insomniac-games" class="mod-articles-category-title ">Marvel's Spider-Man 2099 could be a new project from Insomniac Games</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/korporatsiya-sony-gotovit-krupnejshuyu-linejku-eksklyuzivov-na-2027-god-pered-vykhodom-playstation-6" class="mod-articles-category-title ">Sony is preparing its largest lineup of exclusives for 2027 ahead of the release of the PlayStation 6.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/versiya-2-2-0-neofitsialnogo-porta-gta-vi-sokratila-zaderzhki-kopirovaniya-kadrov-na-78" class="mod-articles-category-title ">Version 2.2.0 of the unofficial GTA VI port has reduced frame rate lag by 78%.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/grand-theft-auto-6-zapustili-na-vzlomannykh-playstation-5-s-proshivkami-13-60-i-11-60" class="mod-articles-category-title ">Grand Theft Auto 6 launched on hacked PlayStation 5s running firmware versions 13.60 and 11.60.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/sony-polnostyu-prekratit-vypusk-igr-na-fizicheskikh-diskakh-v-yanvare-2028-goda" class="mod-articles-category-title ">Sony will completely stop releasing games on physical discs in January 2028.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/vladeltsy-playstation-nashli-sposob-poluchit-skidku-25-na-ps-plus-v-chernuyu-pyatnitsu" class="mod-articles-category-title ">PlayStation owners have found a way to get a 25% discount on PS Plus on Black Friday.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/gta-6-mozhet-poluchit-ofitsialnyj-rezhim-60-fps-na-ps5-pro-v-2027-godu" class="mod-articles-category-title ">GTA 6 may get an official 60 FPS mode on PS5 Pro in 2027</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/killzone-2-poluchila-neofitsialnyj-nativnyj-port-dlya-pk-spustya-17-let-posle-reliza-na-ps3" class="mod-articles-category-title ">Killzone 2 gets an unofficial native port for PC 17 years after its PS3 release.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/dlss-4-5-v-cyberpunk-2077-stala-bystree-na-25-na-radeon-rx-7800-xt-blagodarya-neuralhub" class="mod-articles-category-title ">DLSS 4.5 in Cyberpunk 2077 became 25% faster Radeon RX 7800 XT thanks to NeuralHub</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/xbox-store-mozhet-lishitsya-shesti-igr-do-kontsa-dekabrya-2026-goda" class="mod-articles-category-title ">The Xbox Store may lose six games by the end of December 2026.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/akter-ozvuchivaniya-chernoj-pantery-oproverg-slukhi-ob-odnoknopochnom-gejmplee-v-igre-marvel-1943" class="mod-articles-category-title ">Black Panther's voice actor has dismissed rumors of one-button gameplay in Marvel 1943.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/igry/neofitsialnyj-port-gta-vi-vydvl-12-fps-na-pk-s-ryzen-5-4500-i-rx-6600" class="mod-articles-category-title "> Unofficial port of GTA VI delivered 12 FPS on PC with Ryzen 5 4500 and RX 6600</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+    </ul>
+</div></div></div></div><div id="sp-bottom4" class="col-lg-6 "><div class="sp-column "><div class="sp-module "><h3 class="sp-module-title">HARDWARE</h3><div class="sp-module-content"><ul class="mod-articlescategory category-module mod-list">
+                    <li>
+                                    <a href="/news/zhelezo/reliz-playstation-6-ozhidaetsya-v-kontse-2027-goda-posle-vykhoda-glavnykh-eksklyuzivov-ps5" class="mod-articles-category-title ">The PlayStation 6 is expected to be released in late 2027 after the release of major PS5 exclusives.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/obnovlenie-nvidia-hdr-converter-gui-3-0-2-uskorilo-apparatnuyu-perekodirovku-hdr10-video-v-tri-raza" class="mod-articles-category-title ">NVIDIA HDR Converter GUI 3.0.2 update triples the speed of HDR10 video hardware encoding.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/v-chernuyu-pyatnitsu-stoimost-sapphire-pulse-radeon-rx-9070-xt-podorozhala-na-gbp74" class="mod-articles-category-title ">Sapphire Pulse Black Friday Price Radeon RX 9070 XT increased in price by £74</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/honeywell-ptm7950-snizila-nagrev-khotspota-radeon-rx-6950-xt-so-110-do-70" class="mod-articles-category-title ">Honeywell PTM7950 reduces hotspot heat Radeon RX 6950 XT from 110° to 70°</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/antivirusy-massovo-prinyali-svezhij-ustanovshchik-furmark-1-39-4-za-opasnyj-troyan" class="mod-articles-category-title ">Antivirus programs have widely identified the latest FurMark 1.39.4 installer as a dangerous Trojan.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/raznitsa-v-tsene-400-usd-zastavila-vybrat-asus-prime-radeon-rx-9070-xt-vmesto-rtx-5070-ti" class="mod-articles-category-title ">The $400 price difference made me choose the ASUS Prime. Radeon RX 9070 XT instead of RTX 5070 Ti</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/vladelets-am4-na-b450m-zamenil-ryzen-7-3800x-na-5800x3d-i-rx-580-na-rx-9060-xt" class="mod-articles-category-title ">AM4 owner on B450M replaced Ryzen 7 3800X with 5800X3D and RX 580 with RX 9060 XT</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/obnovlenie-nvidia-621-40-ispravilo-zapis-na-ssd-no-privelo-k-chernym-ekranam-v-igrakh" class="mod-articles-category-title ">NVIDIA update 621.40 fixed the SSD write issue but caused black screens in games.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/ocherednaya-rtx-5090-s-oplavlennym-razjomom-vyzvala-voprosy-k-nvidia" class="mod-articles-category-title ">Another RTX 5090 with a melted connector has raised questions for NVIDIA.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/entuziast-perekrasil-poderzhannuyu-videokartu-msi-radeon-rx-6800-xt-v-belyj-tsvet" class="mod-articles-category-title ">An enthusiast repainted a used MSI graphics card. Radeon RX 6800 XT in white</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/razryv-v-tsenakh-do-600-eur-zastavil-igrokov-sravnivat-radeon-rx-9070-xt-s-bazovoj-rtx-5070" class="mod-articles-category-title ">The price gap of up to €600 forced players to compare Radeon RX 9070 XT with a base RTX 5070</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/rtx-4070-i-rtx-2070-super-obedinili-dlya-generatsii-kadrov-lossless-scaling-5x-v-4k" class="mod-articles-category-title ">RTX 4070 and RTX 2070 Super combined to generate 5x Lossless Scaling frames in 4K</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/amd-radeon-vega-8-ogranichivaet-rabotu-generatora-kadrov-lossless-scaling-na-otmetke-220-fps" class="mod-articles-category-title ">AMD Radeon Vega 8 caps Lossless Scaling frame generator at 220 FPS</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/u-vladeltsa-videokarty-nvidia-geforce-rtx-4080-founders-edition-oplavilsya-komplektnyj-perekhodnik-pitaniya-na-16-kontaktov" class="mod-articles-category-title ">The owner of an NVIDIA GeForce RTX 4080 FE graphics card experienced a meltdown of the included 12VHPWR.</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+<li>
+                                    <a href="/news/zhelezo/nvidia-vyplatit-usd290-mln-investoram-iz-za-sokrytiya-dokhodov-ot-majninga-kriptovalyut" class="mod-articles-category-title ">NVIDIA to pay $290 million to investors for concealing cryptocurrency mining revenue</a>    
+    
+    
+    
+    
+    
+    
+    </li>
+    </ul>
+</div></div></div></div></div>
+							</div>
+			</div>
+			
+	</section>
+
+<section id="sp-bottom-info">
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-position7" class="col-lg-12 "><div class="sp-column "><div class="sp-module "><div class="sp-module-content">
+<div id="mod-custom118" class="mod-custom custom">
+    <div class="copyright-bottom">
+<p class="gt-block main-copyright">Copyright © 2009 - 2026 gamegpu.com<br>All rights reserved. Full or partial use of www.gamegpu.com materials only on condition that our site is referenced as a source</p>
+<p class="warning">Using our benchmark results or creating charts based on them requires an active indexed link to our resource. We monitor even changed data and in case of violation we will submit a blocking request through Google without warning.</p>
+<div class="links-container"><a href="/zhelezo/razmeshchenie-seo-statej" target="_blank" class="link-item seo">Posting SEO Articles</a><a href="/zhelezo/razmeshchenie-press-relizov" target="_blank" class="link-item press">Posting press releases</a></div>
+</div></div>
+</div></div></div></div></div>
+							</div>
+			</div>
+			
+	</section>
+
+<footer id="sp-footer">
+
+						<div class="container">
+				<div class="container-inner">
+			
+	
+<div class="row">
+	<div id="sp-footer1" class="col-lg-12 "><div class="sp-column "><div class="sp-module "><div class="sp-module-content">
+<div id="mod-custom125" class="mod-custom custom">
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-KX4XNNC5YD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // Убедитесь, что Google Signals отключены
+  gtag('config', 'G-KX4XNNC5YD', {
+    'allow_google_signals': false,
+    'linker': {
+      'domains': [],
+      'accept_incoming': false,
+      'decorate_forms': false
+    }
+  });
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "sth04o3lo8");
+</script></div>
+</div></div></div></div></div>
+							</div>
+			</div>
+			
+	</footer>
+				</main>
+			</div>
+		</div>
+
+		<!-- Off Canvas Menu -->
+		<div class="offcanvas-overlay"></div>
+		<!-- Rendering the offcanvas style -->
+		<!-- If canvas style selected then render the style -->
+		<!-- otherwise (for old templates) attach the offcanvas module position -->
+					<div class="offcanvas-menu left-1" tabindex="-1" inert="">
+	<div class="d-flex align-items-center p-3 pt-4">
+		<div class="logo"><a href="/">
+				<img class="logo-image  d-none d-lg-inline-block" srcset="https://gamegpu.com/logo.svg 1x, https://gamegpu.com/images/logo-retina.svg 2x" src="https://gamegpu.com/logo.svg" height="50" alt="Video card test and IT technology news">
+				<img class="logo-image-phone d-inline-block d-lg-none" src="https://gamegpu.com/logo-mobile.svg" alt="Video card test and IT technology news"></a></div>		<a href="#" class="close-offcanvas" role="button" aria-label="Закрыть вне холста">
+			<div class="burger-icon" aria-hidden="true">
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+		</a>
+	</div>
+	
+	<div class="offcanvas-inner">
+		<div class="d-flex header-modules mb-3">
+			
+					</div>
+		
+					<div class="sp-module "><div class="sp-module-content"><ul class="mod-menu mod-list menu nav-pills">
+<li class="item-1593 HUXSSCHK582g30it"><a href="/svodnaya-ierarkhiya-videokart/tablitsa-sootvetstviya-videokart-k-cpu" title="Correspondence table GPU/CPU">Correspondence table GPU/CPU</a></li><li class="item-1594 menu-deeper menu-parent"><a href="/" title="Video card and game tests">Home<span class="menu-toggler"></span></a><ul class="mod-menu__sub list-unstyled small menu-child"><li class="item-1595"><a href="/svodnaya-ierarkhiya-videokart/kak-vybrat-videokartu-dlya-igr" title="Video card selection">Video card selection</a></li><li class="item-1596"><a href="/svodnaya-ierarkhiya-videokart/httpgamegpucomua" title="Summary hierarchy of video cards">Summary hierarchy of video cards</a></li><li class="item-1597"><a href="/svodnaya-ierarkhiya-videokart/rejting-proizvoditelnosti-videokart-v-majninge" title="Mining">Mining</a></li></ul></li><li class="item-1598 menu-deeper menu-parent HUXSSCHK36ndwqsx"><a href="/test-gpu" title=" Tests"> Tests<span class="menu-toggler"></span></a><ul class="mod-menu__sub list-unstyled small menu-child"><li class="item-1599"><a href="/test-gpu/action-fps-tps" title="Action/FPS/TPS">Action/FPS/TPS</a></li><li class="item-1600"><a href="/test-gpu/rts-strategii" title="RTS / Strategy">RTS / Strategy</a></li><li class="item-1601"><a href="/test-gpu/rpgrolevye" title="RPG/Role playing">RPG/Role playing</a></li><li class="item-1602"><a href="/test-gpu/racing-simulators-gonki" title="Racing Simulators / Racing">Racing Simulators / Racing</a></li><li class="item-1603"><a href="/test-gpu/mmorpg-onlajn-igry" title="MMORPG / Online games">MMORPG / Online games</a></li><li class="item-1604"><a href="/test-gpu/videoobzory" title="Video reviews">Video reviews</a></li><li class="item-1605"><a href="/test-gpu/retro-test-gpu" title="Retro benchmarks">Retro benchmarks</a></li><li class="item-1606"><a href="/test-gpu/preview-gamegpu" title="Game previews">Game previews</a></li><li class="item-1607"><a href="/test-gpu/history" title="History">History</a></li><li class="item-1608"><a href="/test-gpu/test-apu" title="APU test">APU test</a></li><li class="item-1609"><a href="/test-gpu/test-video-cards" title="Video card test">Video card test</a></li><li class="item-1610"><a href="/test-gpu/monitory" title="Monitors">Monitors</a></li><li class="item-1611"><a href="/test-gpu/obzory-igr" title="Game reviews">Game reviews</a></li><li class="item-1612"><a href="/svodnaya-ierarkhiya-videokart" title="Summary hierarchy of video cards">Summary hierarchy of video cards</a></li><li class="item-1613"><a href="/test-gpu/playstation" title="PlayStation">PlayStation</a></li><li class="item-1614"><a href="/test-gpu/nintendo" title="Nintendo">Nintendo</a></li><li class="item-1615"><a href="/test-gpu/blogi" title="Blog">Blog</a></li><li class="item-1616"><a href="/test-gpu/materinskie-platy" title="motherboards">motherboards</a></li><li class="item-1617"><a href="/test-gpu/it" title="IT">IT</a></li><li class="item-1618"><a href="/test-gpu/user-tests" title="User Tests">User Tests</a></li></ul></li><li class="item-1619 alias-parent-active menu-deeper menu-parent"><a href="/news" title="News">News<span class="menu-toggler"></span></a><ul class="mod-menu__sub list-unstyled small menu-child"><li class="item-1621"><a href="/news/zhelezo" title="HARDWARE">HARDWARE</a></li><li class="item-1622 current active"><a href="/news/igry" title="GAMES">GAMES</a></li><li class="item-1623"><a href="/?Itemid=308" title="Gaming news (archive)">Gaming news (archive)</a></li><li class="item-1624"><a href="/?Itemid=1014" title="News (archive)">News (archive)</a></li><li class="item-1625"><a href="/?Itemid=309" title="Iron News (archive)">Iron News (archive)</a></li><li class="item-1626"><a href="/?Itemid=410" title="News archive">News archive</a></li><li class="item-1620"><a href="/news/pressrelizy" title="Press Releases">Press Releases</a></li><li class="item-1627"><a href="/news/soft" title="Soft">Soft</a></li></ul></li><li class="item-1628 menu-deeper menu-parent"><a href="/nvidia" title="NVIDIA">NVIDIA<span class="menu-toggler"></span></a><ul class="mod-menu__sub list-unstyled small menu-child"><li class="item-1629"><!--noindex--><a rel="nofollow" href="http://www.nvidia.ru/Download/index.aspx?lang=ru" title="NVIDIA Drivers" target="_blank">Drivers</a><!--/noindex--></li><li class="item-1631"><a href="/videokarty/videokarty-nvidia/o-kompanii-nvidia" title="About NVIDIA">About NVIDIA</a></li><li class="item-1632"><a href="/videokarty/videokarty-nvidia/geforce-riva-series" title="GeForce Riva series">GeForce Riva series</a></li><li class="item-1633"><a href="/videokarty/videokarty-nvidia/geforce-2-series" title="GeForce 2 series">GeForce 2 series</a></li><li class="item-1634"><a href="/videokarty/videokarty-nvidia/geforce-3-series" title="GeForce 3 series">GeForce 3 series</a></li><li class="item-1635"><a href="/videokarty/videokarty-nvidia/geforce-4-series" title="GeForce 4 series">GeForce 4 series</a></li><li class="item-1636"><a href="/videokarty/videokarty-nvidia/geforce-fx-series" title="GeForce FX Series">GeForce FX Series</a></li><li class="item-1637"><a href="/videokarty/videokarty-nvidia/geforce-6-series" title="GeForce 6 series">GeForce 6 series</a></li><li class="item-1638"><a href="/videokarty/videokarty-nvidia/geforce-7-series" title="GeForce 7 series">GeForce 7 series</a></li><li class="item-1639"><a href="/videokarty/videokarty-nvidia/geforce-8-series" title="GeForce 8 series">GeForce 8 series</a></li><li class="item-1640"><a href="/videokarty/videokarty-nvidia/geforce-9-series" title="GeForce 9 series">GeForce 9 series</a></li><li class="item-1641"><a href="/videokarty/videokarty-nvidia/geforce-gt-200-series" title="GeForce GT 200 Series">GeForce GT 200 Series</a></li><li class="item-1642"><a href="/videokarty/videokarty-nvidia/geforce-gtx-4xx-series" title="GeForce GTX 4XX Series">GeForce GTX 4XX Series</a></li><li class="item-1643"><a href="/videokarty/videokarty-nvidia/geforce-gtx-5xx-series" title="GeForce GTX 5XX Series">GeForce GTX 5XX Series</a></li><li class="item-1644"><a href="/videokarty/videokarty-nvidia/geforce-gtx-6xx-series" title="GeForce GTX 6XX Series">GeForce GTX 6XX Series</a></li><li class="item-1645"><a href="/videokarty/videokarty-nvidia/geforce-gtx-7xx-series" title="GeForce GTX 7XX Series">GeForce GTX 7XX Series</a></li><li class="item-1646"><a href="/videokarty/videokarty-nvidia/geforce-gtx-9xx-series" title="GeForce GTX 9XX Series">GeForce GTX 9XX Series</a></li><li class="item-1647"><a href="/videokarty/videokarty-nvidia/geforce-gtx-1khxx-series" title="GeForce GTX 1XXX Series">GeForce GTX 1XXX Series</a></li><li class="item-1648"><a href="/videokarty/videokarty-nvidia/geforce-rtx-2khxx-series" title="GeForce RTX 2XXX Series">GeForce RTX 2XXX Series</a></li><li class="item-1649"><a href="/videokarty/videokarty-nvidia/geforce-rtx-3khxx-series" title="GeForce RTX 3XXX Series">GeForce RTX 3XXX Series</a></li><li class="item-1650"><a href="/videokarty/videokarty-nvidia/geforce-rtx-4khxx-series" title="GeForce RTX 4XXX Series">GeForce RTX 4XXX Series</a></li><li class="item-1651"><a href="/videokarty/videokarty-nvidia/geforce-rtx-5khxx-series" title="GeForce RTX 5XXX Series">GeForce RTX 5XXX Series</a></li><li class="item-1652"><a href="/videokarty/videokarty-nvidia/geforce-rtx-6khxx-series" title="GeForce RTX 6XXX Series">GeForce RTX 6XXX Series</a></li></ul></li><li class="item-1653 menu-deeper menu-parent"><a href="/videokarty/videokarty-amd" title="AMD">AMD<span class="menu-toggler"></span></a><ul class="mod-menu__sub list-unstyled small menu-child"><li class="item-1654"><!--noindex--><a rel="nofollow" href="http://support.amd.com/en-us/download" title="AMD Drivers" target="_blank">Drivers</a><!--/noindex--></li><li class="item-1656"><a href="/videokarty/videokarty-amd/o-kompanii-amd" title="About AMD">About AMD</a></li><li class="item-1657"><a href="/videokarty/videokarty-amd/rage-series" title="Rage series AMD">Rage series</a></li><li class="item-1658"><a href="/videokarty/videokarty-amd/radeon-series" title="Radeon AMD series">Radeon series</a></li><li class="item-1659"><a href="/videokarty/videokarty-amd/radeon-7xxx-series" title="Radeon 7xxx series AMD">Radeon 7xxx series</a></li><li class="item-1660"><a href="/videokarty/videokarty-amd/radeon-8xxx-series" title="Radeon 8xxx series AMD">Radeon 8xxx series</a></li><li class="item-1661"><a href="/videokarty/videokarty-amd/radeon-9xxx-series" title="Radeon 9xxx series AMD">Radeon 9xxx series</a></li><li class="item-1662"><a href="/videokarty/videokarty-amd/radeon-xxxx-series" title="Radeon Xxxx series AMD">Radeon Xxxx series</a></li><li class="item-1663"><a href="/videokarty/videokarty-amd/radeon-x1xxx-series" title="Radeon X1xxx series AMD">Radeon X1xxx series</a></li><li class="item-1664"><a href="/videokarty/videokarty-amd/radeon-hd2xxx-series" title="Radeon HD2xxx series AMD">Radeon HD2xxx series</a></li><li class="item-1665"><a href="/videokarty/videokarty-amd/radeon-hd3xxx-series" title="Radeon HD3xxx series AMD">Radeon HD3xxx series</a></li><li class="item-1666"><a href="/videokarty/videokarty-amd/radeon-hd4xxx-series" title="Radeon HD4xxx series AMD">Radeon HD4xxx series</a></li><li class="item-1667"><a href="/videokarty/videokarty-amd/radeon-hd5xxx-series" title="Radeon HD5xxx series AMD">Radeon HD5xxx series</a></li><li class="item-1668"><a href="/videokarty/videokarty-amd/radeon-hd6xxx-series" title="Radeon HD6xxx series AMD">Radeon HD6xxx series</a></li><li class="item-1669"><a href="/videokarty/videokarty-amd/radeon-hd7xxx-series" title="Radeon HD7xxx series AMD">Radeon HD7xxx series</a></li><li class="item-1670"><a href="/videokarty/videokarty-amd/radeon-r-2xx-series" title="Radeon R 2XX series AMD">Radeon R 2XX series</a></li><li class="item-1671"><a href="/videokarty/videokarty-amd/radeon-r-3xx-series" title="Radeon R 3XX series AMD">Radeon R 3XX series</a></li><li class="item-1672"><a href="/videokarty/videokarty-amd/radeon-r-4xx-series" title="Radeon R 4XX series AMD">Radeon R 4XX series</a></li><li class="item-1673"><a href="/videokarty/videokarty-amd/radeon-r-5xx-series" title="Radeon R 5XX series AMD">Radeon R 5XX series</a></li><li class="item-1674"><a href="/videokarty/videokarty-amd/radeon-r-5xxx-series" title="Radeon R 5XXX series AMD">Radeon R 5XXX series</a></li><li class="item-1675"><a href="/videokarty/videokarty-amd/radeon-r-6xxx-series" title="Radeon R 6XXX series AMD">Radeon R 6XXX series</a></li><li class="item-1676"><a href="/videokarty/videokarty-amd/radeon-r-7xxx-series" title="Radeon R 7XXX series AMD">Radeon R 7XXX series</a></li><li class="item-1677"><a href="/videokarty/videokarty-amd/radeon-r-9xxx-series" title="Radeon R 9XXX series AMD">Radeon R 9XXX series</a></li></ul></li><li class="item-1678 menu-divider  menu-deeper menu-parent"><span class="menu-separator ">Drivers<span class="menu-toggler"></span></span>
+<ul class="mod-menu__sub list-unstyled small menu-child"><li class="item-1679"><!--noindex--><a rel="nofollow" href="http://www.nvidia.ru/Download/index.aspx?lang=ru" title="NVIDIA Drivers" target="_blank">NVIDIA Drivers</a><!--/noindex--></li><li class="item-1680"><!--noindex--><a rel="nofollow" href="http://support.amd.com/en-us/download" title="AMD Drivers" target="_blank">AMD Drivers</a><!--/noindex--></li><li class="item-5513"><!--noindex--><a rel="nofollow" target="_blank" href="https://www.intel.com/content/www/us/en/download-center/home.html">Intel Drivers</a><!--/noindex--></li></ul></li><li class="item-1691 menu-divider  menu-deeper menu-parent"><span class="menu-separator ">Retro 3D<span class="menu-toggler"></span></span>
+<ul class="mod-menu__sub list-unstyled small menu-child"><li class="item-1693"><a href="/proizvoditelnost-3d/predistoriya-gpu" title="Prehistory GPU">Prehistory GPU</a></li><li class="item-1707"><a href="/videokarty/videokarty-3dfx" title="Video cards 3dfx">Video cards 3dfx</a></li><li class="item-1716"><a href="/videokarty/videokarty-matrox" title="Video cards Matrox">Video cards Matrox</a></li><li class="item-1726"><a href="/videokarty/videokarty-s3" title="S3 graphics cards">S3 graphics cards</a></li></ul></li></ul>
+</div></div>		
+		
+		
+		
+					
+				
+		<!-- custom module position -->
+		
+	</div>
+</div>				
+
+		
+		
+
+		<!-- Go to top -->
+					<a href="#" class="sp-scroll-up" aria-label="Прокрутить вверх" role="button"><span class="fas fa-angle-up" aria-hidden="true"></span></a>
+					
+<script data-cfasync="false" src="https://tdns6.gtranslate.net/tdn-bin/queue.js"></script></body></html>

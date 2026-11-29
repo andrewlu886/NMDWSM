@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+    <html lang="fr-FR">
+<head><meta charset="UTF-8"/><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>(()=>{class RocketLazyLoadScripts{constructor(){this.v="1.2.6",this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this.t.bind(this),this.touchStartHandler=this.i.bind(this),this.touchMoveHandler=this.o.bind(this),this.touchEndHandler=this.h.bind(this),this.clickHandler=this.u.bind(this),this.interceptedClicks=[],this.interceptedClickListeners=[],this.l(this),window.addEventListener("pageshow",(t=>{this.persisted=t.persisted,this.everythingLoaded&&this.m()})),this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",(t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))})),document.addEventListener("DOMContentLoaded",(()=>{this.k()})),this.delayedScripts={normal:[],async:[],defer:[]},this.trash=[],this.allJQueries=[]}p(t){document.hidden?t.t():(this.triggerEvents.forEach((e=>window.addEventListener(e,t.userEventHandler,{passive:!0}))),window.addEventListener("touchstart",t.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",t.touchStartHandler),document.addEventListener("visibilitychange",t.userEventHandler))}_(){this.triggerEvents.forEach((t=>window.removeEventListener(t,this.userEventHandler,{passive:!0}))),document.removeEventListener("visibilitychange",this.userEventHandler)}i(t){"HTML"!==t.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),t.target.addEventListener("click",this.clickHandler),this.L(t.target,!0),this.S(t.target,"onclick","rocket-onclick"),this.C())}o(t){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),t.target.removeEventListener("click",this.clickHandler),this.L(t.target,!1),this.S(t.target,"rocket-onclick","onclick"),this.M()}h(){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}u(t){t.target.removeEventListener("click",this.clickHandler),this.L(t.target,!1),this.S(t.target,"rocket-onclick","onclick"),this.interceptedClicks.push(t),t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),this.M()}O(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach((t=>{t.target.dispatchEvent(new MouseEvent("click",{view:t.view,bubbles:!0,cancelable:!0}))}))}l(t){EventTarget.prototype.addEventListenerWPRocketBase=EventTarget.prototype.addEventListener,EventTarget.prototype.addEventListener=function(e,i,o){"click"!==e||t.windowLoaded||i===t.clickHandler||t.interceptedClickListeners.push({target:this,func:i,options:o}),(this||window).addEventListenerWPRocketBase(e,i,o)}}L(t,e){this.interceptedClickListeners.forEach((i=>{i.target===t&&(e?t.removeEventListener("click",i.func,i.options):t.addEventListener("click",i.func,i.options))})),t.parentNode!==document.documentElement&&this.L(t.parentNode,e)}D(){return new Promise((t=>{this.P?this.M=t:t()}))}C(){this.P=!0}M(){this.P=!1}S(t,e,i){t.hasAttribute&&t.hasAttribute(e)&&(event.target.setAttribute(i,event.target.getAttribute(e)),event.target.removeAttribute(e))}t(){this._(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this.R.bind(this)):this.R()}k(){let t=[];document.querySelectorAll("script[type=rocketlazyloadscript][data-rocket-src]").forEach((e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){0===i.indexOf("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}})),t=[...new Map(t.map((t=>[JSON.stringify(t),t]))).values()],this.T(t,"preconnect")}async R(){this.lastBreath=Date.now(),this.j(this),this.F(this),this.I(),this.W(),this.q(),await this.A(this.delayedScripts.normal),await this.A(this.delayedScripts.defer),await this.A(this.delayedScripts.async);try{await this.U(),await this.H(this),await this.J()}catch(t){console.error(t)}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.D().then((()=>{this.O()})),this.N()}W(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)}))}async B(t){if(await this.G(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise((e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.indexOf("Firefox/")>0||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach((t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))})),t.text&&(i.text=t.text),i.hasAttribute("src")?(i.addEventListener("load",o),i.addEventListener("error",(function(){i.setAttribute("data-rocket-status","failed-network"),e()})),setTimeout((()=>{i.isConnected||e()}),1)):(i.text=t.text,o()),t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o),t.addEventListener("error",(i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: data-uri blocked by CSP -> fallback"),t.removeAttribute("src"),this.B(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())})),s?(t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}}));t.setAttribute("data-rocket-status","skipped")}async A(t){const e=t.shift();return e&&e.isConnected?(await this.B(e),this.A(t)):Promise.resolve()}q(){this.T([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}T(t,e){var i=document.createDocumentFragment();t.forEach((t=>{const o=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(o&&!o.startsWith("data:")){const s=document.createElement("link");s.href=o,s.rel=e,"preconnect"!==e&&(s.as="script"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(s.crossOrigin=!0),t.crossOrigin&&(s.crossOrigin=t.crossOrigin),t.integrity&&(s.integrity=t.integrity),i.appendChild(s),this.trash.push(s)}})),document.head.appendChild(i)}j(t){let e={};function i(i,o){return e[o].eventsToRewrite.indexOf(i)>=0&&!t.everythingLoaded?"rocket-"+i:i}function o(t,o){!function(t){e[t]||(e[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},eventsToRewrite:[]},t.addEventListener=function(){arguments[0]=i(arguments[0],t),e[t].originalFunctions.add.apply(t,arguments)},t.removeEventListener=function(){arguments[0]=i(arguments[0],t),e[t].originalFunctions.remove.apply(t,arguments)})}(t),e[t].eventsToRewrite.push(o)}function s(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o||function(){},set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}o(document,"DOMContentLoaded"),o(window,"DOMContentLoaded"),o(window,"load"),o(window,"pageshow"),o(document,"readystatechange"),s(document,"onreadystatechange"),s(window,"onload"),s(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}F(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map((t=>"load"===t||0===t.indexOf("load.")?"rocket-jquery-load":t)).join(" ")}function o(o){function s(t){const e=o.fn[t];o.fn[t]=o.fn.init.prototype[t]=function(){return this[0]===window&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e}))),e.apply(this,arguments),this}}o&&o.fn&&!t.allJQueries.includes(o)&&(o.fn.ready=o.fn.init.prototype.ready=function(e){return t.domReadyFired?e.bind(document)(o):document.addEventListener("rocket-DOMContentLoaded",(()=>e.bind(document)(o))),o([])},s("on"),s("one"),t.allJQueries.push(o)),e=o}o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}async H(t){const e=document.querySelector("script[data-webpack]");e&&(await async function(){return new Promise((t=>{e.addEventListener("load",t),e.addEventListener("error",t)}))}(),await t.K(),await t.H(t))}async U(){this.domReadyFired=!0;try{document.readyState="interactive"}catch(t){}await this.G(),document.dispatchEvent(new Event("rocket-readystatechange")),await this.G(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.G(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.G(),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}async J(){try{document.readyState="complete"}catch(t){}await this.G(),document.dispatchEvent(new Event("rocket-readystatechange")),await this.G(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.G(),window.dispatchEvent(new Event("rocket-load")),await this.G(),window.rocketonload&&window.rocketonload(),await this.G(),this.allJQueries.forEach((t=>t(window).trigger("rocket-jquery-load"))),await this.G();const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.G(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted}),this.windowLoaded=!0}m(){document.onreadystatechange&&document.onreadystatechange(),window.onload&&window.onload(),window.onpageshow&&window.onpageshow({persisted:this.persisted})}I(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript;i||console.error("WPRocket unable to document.write this: "+e);const o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async G(){Date.now()-this.lastBreath>45&&(await this.K(),this.lastBreath=Date.now())}async K(){return document.hidden?new Promise((t=>setTimeout(t))):new Promise((t=>requestAnimationFrame(t)))}N(){this.trash.forEach((t=>t.remove()))}static run(){const t=new RocketLazyLoadScripts;t.p(t)}}RocketLazyLoadScripts.run()})();</script>
+	
+	
+	<meta name="viewport" content="initial-scale=1.0"/>
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+
+    
+    
+    <script type="text/javascript" src=https://cache.consentframework.com/js/pa/35680/c/EW88U/stub></script>
+<script type="text/javascript" src=https://choices.consentframework.com/js/pa/35680/c/EW88U/cmp async></script>
+    <script>
+        var createUniqueVarForWpRocket = '';
+        var glxm = glxm || {};
+        glxm.que = glxm.que || [];
+        (function() {
+            var glxmId = '68426403';
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = '//cdn.galaxiemedia.fr/'+glxmId+'/script.min.js';
+            var n = document.getElementsByTagName('script')[0];
+            n.parentNode.insertBefore(s, n);
+        })();
+        glxm.que.push(function(){
+            glxm.setTargeting({'tag':["intel", "actualite", "processeurs"] })
+            glxm.start();
+        });
+    </script>
+
+        <script>
+        window._taboola = window._taboola || [];
+        _taboola.push({article:'auto'});
+        glxm.que.push(function(){
+            glxm.insertTaboola('purcheu-tomshardwarefrnew')
+        });
+        if(window.performance && typeof window.performance.mark == 'function')
+        {window.performance.mark('tbl_ic');}
+
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ 'event': 'taboola-library-loaded' });
+    </script>
+        <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO Premium plugin v21.5 (Yoast SEO v23.1) - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Core i9-12900KS : lancement le 5 avril au prix de 739 dollars</title>
+<link rel="preload" as="font" href="https://www.tomshardware.fr/content/themes/purch-uas/dist/assets/fonts/pt-sans-v9-latin/pt-sans-v9-latin-regular.woff2" crossorigin>
+<link rel="preload" as="font" href="https://www.tomshardware.fr/content/themes/purch-uas/dist/assets/fonts/pt-sans-v9-latin/pt-sans-v9-latin-700.woff2" crossorigin>
+<link rel="preload" as="font" href="https://www.tomshardware.fr/content/themes/purch-uas/dist/assets/fonts/pt-sans-v9-latin/pt-sans-v9-latin-italic.woff2" crossorigin>
+<link rel="preload" as="font" href="https://www.tomshardware.fr/content/plugins/tablepress/css/tablepress.woff" crossorigin>
+	<meta name="description" content="Intel a officialisé ces informations hier. L&#039;entreprise consacrera un live stream à ce processeur le jour de son lancement." />
+	<link rel="canonical" href="https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/" />
+	<meta property="og:locale" content="fr_FR" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Core i9-12900KS : lancement le 5 avril au prix de 739 dollars" />
+	<meta property="og:description" content="Intel a officialisé ces informations hier. L&#039;entreprise consacrera un live stream à ce processeur le jour de son lancement." />
+	<meta property="og:url" content="https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/" />
+	<meta property="og:site_name" content="Tom’s Hardware" />
+	<meta property="article:publisher" content="https://www.facebook.com/TomsHardwareFrance/" />
+	<meta property="article:published_time" content="2022-03-29T07:50:00+00:00" />
+	<meta property="article:modified_time" content="2023-06-22T14:59:19+00:00" />
+	<meta property="og:image" content="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080.jpg" />
+	<meta property="og:image:width" content="1920" />
+	<meta property="og:image:height" content="1080" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Rémi Bouvet" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@tomshardware_fr" />
+	<meta name="twitter:site" content="@tomshardware_fr" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/#article","isPartOf":{"@id":"https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/"},"author":{"name":"Rémi Bouvet","@id":"https://www.tomshardware.fr/#/schema/person/5ccbd8cbd7e2cc86da6a517f62b4d005"},"headline":"Core i9-12900KS : lancement le 5 avril au prix de 739 dollars","datePublished":"2022-03-29T07:50:00+00:00","dateModified":"2023-06-22T14:59:19+00:00","mainEntityOfPage":{"@id":"https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/"},"wordCount":617,"commentCount":0,"publisher":{"@id":"https://www.tomshardware.fr/#organization"},"image":{"@id":"https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/#primaryimage"},"thumbnailUrl":"https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080.jpg","keywords":["Intel"],"articleSection":["Actualité","Processeurs"],"inLanguage":"fr-FR","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/#respond"]}]},{"@type":"WebPage","@id":"https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/","url":"https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/","name":"Core i9-12900KS : lancement le 5 avril au prix de 739 dollars","isPartOf":{"@id":"https://www.tomshardware.fr/#website"},"primaryImageOfPage":{"@id":"https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/#primaryimage"},"image":{"@id":"https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/#primaryimage"},"thumbnailUrl":"https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080.jpg","datePublished":"2022-03-29T07:50:00+00:00","dateModified":"2023-06-22T14:59:19+00:00","description":"Intel a officialisé ces informations hier. L'entreprise consacrera un live stream à ce processeur le jour de son lancement.","inLanguage":"fr-FR","potentialAction":[{"@type":"ReadAction","target":["https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/"]}]},{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https://www.tomshardware.fr/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg/#primaryimage","url":"https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080.jpg","contentUrl":"https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080.jpg","width":1920,"height":1080},{"@type":"WebSite","@id":"https://www.tomshardware.fr/#website","url":"https://www.tomshardware.fr/","name":"Tom’s Hardware","description":"Toute l&#039;info hardware et gaming !","publisher":{"@id":"https://www.tomshardware.fr/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.tomshardware.fr/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"fr-FR"},{"@type":"Organization","@id":"https://www.tomshardware.fr/#organization","name":"Tom’s Hardware","url":"https://www.tomshardware.fr/","logo":{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https://www.tomshardware.fr/#/schema/logo/image/","url":"https://www.tomshardware.fr/content/uploads/sites/3/2023/06/th.png","contentUrl":"https://www.tomshardware.fr/content/uploads/sites/3/2023/06/th.png","width":1000,"height":1000,"caption":"Tom’s Hardware"},"image":{"@id":"https://www.tomshardware.fr/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/TomsHardwareFrance/","https://x.com/tomshardware_fr"]},{"@type":"Person","@id":"https://www.tomshardware.fr/#/schema/person/5ccbd8cbd7e2cc86da6a517f62b4d005","name":"Rémi Bouvet","image":{"@type":"ImageObject","inLanguage":"fr-FR","@id":"https://www.tomshardware.fr/#/schema/person/image/","url":"https://secure.gravatar.com/avatar/a08bb358c2a9fc36265e8f3225c5de08?s=64&d=mm&r=g","contentUrl":"https://secure.gravatar.com/avatar/a08bb358c2a9fc36265e8f3225c5de08?s=64&d=mm&r=g","caption":"Rémi Bouvet"},"description":"Pas du tout convaincu que \"c'était mieux avant\", je préfère m'intéresser à demain plutôt que fantasmer hier. Alors devant une carte Voodoo, j'aurais certainement la même attitude qu'un singe devant une œuvre d'art. Pour finir, je le confesse, je préfère Fallout 4 à Fallout, Doom 2016 à Doom, Civilization VI à Civilization, eFootball à PE... non, là, faut tout de même pas déconner.","sameAs":["www.linkedin.com/in/rémi-bouvet-96049a151"],"honorificPrefix":"Sieur","gender":"Homme","knowsLanguage":["Français","Anglais","Burgonde"],"jobTitle":"Rédacteur","worksFor":"Galaxie Media","url":"https://www.tomshardware.fr/author/remi/"}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<link rel='dns-prefetch' href='//ajax.googleapis.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//fonts.gstatic.com' />
+<link rel='dns-prefetch' href='//cdn.taboola.com' />
+<link rel='dns-prefetch' href='//cdn.galaxiemedia.fr' />
+<link rel='dns-prefetch' href='//cdn.priice.net' />
+<link rel='dns-prefetch' href='//c.disquscdn.com' />
+<link rel='dns-prefetch' href='//disqus.com' />
+<link rel='dns-prefetch' href='//c.amazon-adsystem.com' />
+<link rel='dns-prefetch' href='//cdn.blaick.com' />
+<link rel='dns-prefetch' href='//connect.facebook.net' />
+<link rel='dns-prefetch' href='//sdk.privacy-center.org' />
+<link rel='dns-prefetch' href='//z.moatads.com' />
+<link rel='dns-prefetch' href='//tag.agrvt.com' />
+<link rel='dns-prefetch' href='//kvm.galaxiemedia.fr' />
+<link rel='dns-prefetch' href='//boot.pbstck.com' />
+<link rel='dns-prefetch' href='//api.dmcdn.net' />
+<link rel='dns-prefetch' href='//cdn.permutive.com' />
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<link rel='dns-prefetch' href='//puffypaste.com' />
+<link rel='dns-prefetch' href='//px.moatads.com' />
+<link rel='dns-prefetch' href='//mb.moatads.com' />
+<link rel='dns-prefetch' href='//ib.adnxs.com' />
+<link rel='dns-prefetch' href='//trc.taboola.com' />
+<link rel='dns-prefetch' href='//api.dailymotion.com' />
+<link rel='dns-prefetch' href='//www.facebook.com' />
+<link rel='dns-prefetch' href='//ad.doubleclick.net' />
+<link rel='dns-prefetch' href='//tpc.googlesyndication.com' />
+<link rel='dns-prefetch' href='//api.permutive.com' />
+<link rel='dns-prefetch' href='//cdn.beta.pbstck.com' />
+<link rel='dns-prefetch' href='//images.taboola.com' />
+<link rel='dns-prefetch' href='//secure.adnxs.com' />
+<link rel='dns-prefetch' href='//cache.consentframework.com' />
+<link rel='dns-prefetch' href='//choices.consentframework.com' />
+
+<link rel='stylesheet' id='dashicons-css' href='https://www.tomshardware.fr/wp-includes/css/dashicons.min.css?ver=6.6.12' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.tomshardware.fr/wp-includes/css/dist/block-library/style.min.css?ver=6.6.12' type='text/css' media='all' />
+<style id='gma-plugin-style-inline-css' type='text/css'>
+
+.gma-results p{margin:10px 0;text-align:center}.gma-results ul{border:1px solid #e3e4e7;list-style-type:none;margin-top:10px}.gma-results li{margin:0;overflow:auto;padding:10px}.gma-results li:not(:first-child){border-top:1px solid #e3e4e7}.gma-results li:hover{background:#efefef;cursor:pointer}.gma-results img{float:left;height:32px;margin-right:4px;width:32px}
+
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link data-minify="1" rel='stylesheet' id='wp-pagenavi-css' href='https://www.tomshardware.fr/content/cache/min/3/content/plugins/wp-pagenavi/pagenavi-css.css?ver=1787214458' type='text/css' media='all' />
+<link rel='stylesheet' id='tablepress-custom-css' href='https://www.tomshardware.fr/content/uploads/sites/3/tablepress-custom.min.css?ver=36' type='text/css' media='all' />
+<style id='rocket-lazyload-inline-css' type='text/css'>
+.rll-youtube-player{position:relative;padding-bottom:56.23%;height:0;overflow:hidden;max-width:100%;}.rll-youtube-player:focus-within{outline: 2px solid currentColor;outline-offset: 5px;}.rll-youtube-player iframe{position:absolute;top:0;left:0;width:100%;height:100%;z-index:100;background:0 0}.rll-youtube-player img{bottom:0;display:block;left:0;margin:auto;max-width:100%;width:100%;position:absolute;right:0;top:0;border:none;height:auto;-webkit-transition:.4s all;-moz-transition:.4s all;transition:.4s all}.rll-youtube-player img:hover{-webkit-filter:brightness(75%)}.rll-youtube-player .play{height:100%;width:100%;left:0;top:0;position:absolute;background:url(https://www.tomshardware.fr/content/plugins/wp-rocket/assets/img/youtube.png) no-repeat center;background-color: transparent !important;cursor:pointer;border:none;}
+</style>
+<link data-minify="1" rel='stylesheet' id='theme-style-css' href='https://www.tomshardware.fr/content/cache/min/3/content/themes/toms2/dist/assets/style-red.th.min.css?ver=1787214458' type='text/css' media='all' />
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="post-views-counter-frontend-js-before">
+/* <![CDATA[ */
+var pvcArgsFrontend = {"mode":"js","postID":707861,"requestURL":"https:\/\/www.tomshardware.fr\/wp-admin\/admin-ajax.php","nonce":"3fcce379c8","dataStorage":"cookies","multisite":3,"path":"\/","domain":""};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://www.tomshardware.fr/content/cache/min/3/content/plugins/post-views-counter/js/frontend.js?ver=1787214458" id="post-views-counter-frontend-js" defer></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.tomshardware.fr/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js" defer></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.tomshardware.fr/content/plugins/gm-affiliate/src/Frontend//../../../public/assets/js/frontend.min.js?ver=3.0.1" id="gmma-affiliate-frontend-js" defer></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.tomshardware.fr/content/plugins/gm-affiliate/src/Frontend//../../../public/assets/js/sticky.min.js?ver=1.0" id="gmma-affiliate-sticky-js" defer></script>
+<script type="text/javascript" id="tg_th_loadmore_related-js-extra">
+/* <![CDATA[ */
+var tg_th_loadmore_related_params = {"ajaxurl":"https:\/\/www.tomshardware.fr\/wp-admin\/admin-ajax.php","custom_query_args":{"posts_per_page":10,"post__not_in":[707861],"orderby":"date","post_type":"post","post_status":"publish","order":"DESC"},"current_page":"1","max_page":"0"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://www.tomshardware.fr/content/cache/min/3/content/themes/toms2/dist/assets/tg_th_loadmore_related.js?ver=1787214458" id="tg_th_loadmore_related-js" defer></script>
+<script type="text/javascript" src="https://www.tomshardware.fr/content/cache/e95dbc74-bdd6-4f7b-8bee-84120e296623/ec350cd2dfaf1671c5a31736c689605263fd5f4b.js?ver=1795698616" id="affilizz-rendering-js" defer="defer" data-wp-strategy="defer"></script>
+<link rel="https://api.w.org/" href="https://www.tomshardware.fr/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.tomshardware.fr/wp-json/wp/v2/posts/707861" /><link rel='shortlink' href='https://www.tomshardware.fr/?p=707861' />
+<style>*,::after,::before{border-width:0;border-style:solid;}.gm-product-logo{height:32px;}@media (min-width:768px){.md\:justify-end{justify-content:flex-end!important;}.md\:ml-0{margin-left:0!important;}.md\:text-left{text-align:left;}.md\:pb-0{padding-bottom:0!important;}.md\:w-auto{width:auto;}.md\:flex-1{flex:1 1 0%;}.md\:mr-4{margin-right:1rem;}.md\:ml-0{margin-left:0;}.md\:mx-auto{margin-left:auto;margin-right:auto;}.md\:flex-wrap{flex-wrap:wrap;}.md\:flex{display:flex;}.md\:w-1\/4{width:25%!important;}.md\:w-3\/4{width:75%!important;}}.mt-2{margin-top:.5rem;}.w-full{width:100%;}.border{border-width:1px;}.pt-3{padding-top:.75rem;}.m-auto{margin:auto;}.pb-2{padding-bottom:.5rem;}.px-4{padding-left:1rem;padding-right:1rem;}.py-1{padding-top:.25rem;padding-bottom:.25rem;}.py-2{padding-top:.5rem;padding-bottom:.5rem;}.text-base{font-size:1.1rem;}.h-full{height:100%;}.font-bold{font-weight:700;}.mt-6{margin-top:1.5rem;}.mb-4{margin-bottom:1rem;}.inline-block{display:inline-block;}.overflow-y-auto{overflow-y:auto;}.border-dashed{border-style:dashed;}.mr-4{margin-right:0.5rem;}.pb-4{padding-bottom:1rem;}.mr-auto{margin-right:auto;}.text-lg{font-size:1.125rem;}.border-gray-300{--border-opacity:1;border-color:#e2e8f0;border-color:rgba(226,232,240,var(--border-opacity));}.cursor-pointer{cursor:pointer;}.w-10{width:2.5rem;}.w-auto{width:auto;}.uppercase{text-transform:uppercase;}.mb-2{margin-bottom:.5rem;}.text-center{text-align:center;}.px-3{padding-left:.75rem;padding-right:.75rem;}.text-xs{font-size:1rem;}.flex-1{flex:1 1 0%;}.ml-auto{margin-left:auto;}.h-10{height:2.5rem;}.divide-y&gt;:not(template)~:not(template){--divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--divide-y-reverse)));border-bottom-width:calc(1px * var(--divide-y-reverse));}.divide-gray-300&gt;:not(template)~:not(template){--divide-opacity:1;border-color:#e2e8f0;border-color:rgba(226,232,240,var(--divide-opacity));}.divide-y&gt;:not(template)~:not(template){--divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--divide-y-reverse)));border-bottom-width:calc(1px * var(--divide-y-reverse));}.w-56{width:18rem;}.justify-center{justify-content:center;}.items-center{align-items:center;}.w-16{width:4rem;}.flex-col{flex-direction:column;}.flex{display:flex;}.w-8,.h-8{width:4rem;}.bg-white{--bg-opacity:1;background-color:#fff;background-color:rgba(255,255,255,var(--bg-opacity));}h3{font-weight:bold;}.gmma-products-listing .gm-button{width:200px;}.gmma-products .gm-button{display:flex;justify-content:center;align-items:center;border-radius:5px;text-decoration:none !important;color:#fff !important;}.gm-product-image,.gm-product-image img{display:block;width:60% !important;margin:0 auto;max-height:200px;object-fit:contain;}.gm-product-affiliate{margin:10px 0;}.gmma-products-priice .gm-product-affiliate{display:none;}@media (min-width:768px){.gmma-products-priice .gm-product-affiliate{display:inline-block;}.gm-product-image,.gm-product-image img{width:100% !important;height:150px;}.gmma-products .gm-product-title{text-align:left;}.gm-product-affiliate{margin:none;margin-right:auto;}}}.gmma-products .slick-dots li{margin:0 5px;}.gmma-products .slick-dots li button,.gmma-products .slick-prev,.gmma-products .slick-next{box-shadow:none;}.gmma-products .slick-prev:before,.gmma-products .slick-next:before{color:#000;}.gmma-products .gm-product-title{line-height:1.3 !important;text-align:center;font-size:1.2rem;}.gmma-products #header_ad{display:none !important;}.text-block .gmma-products li{margin-left:0;}.text-block .gmma-products p{margin-bottom:10px;}.bg-black{background-color:#c0262c!important;}.dark-theme .gmma-products{background-color:#012d42!important;}.dark-theme .border-gray-300{border-color:#001c29!important;}.dark-theme .text-gray-800,.dark-theme .text-gray-700{color:#d0d0d0!important;}.gm-affiliate-display-none{display:none;}.gm-affiliate-show-more{cursor:pointer;background:#ececec;margin-top:10px;padding:10px;color:#3E3E3E;border-radius:0px;}.dark-theme .gm-affiliate-show-more{background:#565656;color:#d0d0d0;}.gm-affiliate-display-show{display:flex!important;}.gm-affiliate-rotate{transform:rotate(180deg);transition:all .5s;}.gm-affiliate-no-margin{margin-bottom:0!important;}.md\:w-2\/3{width:100%;}.gmma-products-priice ul{padding:0!important;}.gmma-products-carousel{display:flex;flex-direction:column;overflow-x:auto;}.gmma-product-carousel{width:100%;border:1px solid #e2e8f0;}.dark-theme .gmma-product-carousel{border:1px solid #001c29;}@media (min-width:768px){.gmma-product-carousel{width:100%;border:1px solid #e2e8f0;}.dark-theme .gmma-product-carousel{border:1px solid #001c29;}.gmma-products-carousel{flex-direction:row;overflow-x:auto;}}.gmma-products-carousel .p-4{padding:13px!important;}@media (min-width:768px){.text-base{font-size:1.0rem;}.w-8,.h-8{width:2rem;}.w-56{width:14rem;}.gmma-products .gm-product-title{font-size:1.1rem;}.text-xs{font-size:0.75rem;}}.ml-4{margin-left:1rem;}.pl-0{padding-left:0!important;}.gmma-products-listing .gm-product-listing-light .gm-button{width:90px;}.gmma-products-listing .gm-product-listing-light .gm-button:before{content:"Voir";}.gmma-products-listing .gm-product-listing-light .merchant-name{display:block;width:100px;text-align:left;font-size:0.9rem;}.gmma-products-listing .gm-product-listing-light .w-10{width:1.5rem;}.gmma-products-listing .gm-product-listing-light .h-10{height:1.5rem;}.gmma-products-listing .gm-product-listing-light .py-1{padding-top:0.5rem;padding-bottom:0.5rem;}.gmma-products-listing .gm-product-listing-light li{border-bottom:1px solid #dedada;}.gmma-products-listing .gm-product-listing-light .gm-product-title{font-size:1.2rem;}.dark-theme .gmma-products-listing .gm-product-listing-light li{border-bottom:1px solid #001c29;}.gmma-products-listing .gm-product-listing-light li:last-child{border-bottom:unset;}.gmma-products-listing .gm-product-listing-light .gm-button{padding:5px 0;}.gmma-products-listing div.item-card > div:nth-child(2){order:2;}.gmma-products-listing div.item-card > div:nth-child(1){order:1;}.gmma-products-listing div.item-card > div:nth-child(3){order:3;}.gmma-products-listing-light .gm-product-title{font-size:1.2rem;}@media (min-width:768px){.md\:flex-row{flex-direction:row;}.gmma-products-listing div.item-card > div:nth-child(2){order:2;}.gmma-products-listing div.item-card > div:nth-child(1){order:1;}.gmma-products-listing div.item-card > div:nth-child(3){order:3;}.gmma-products-listing .gm-product-listing-light .gm-button{width:200px;}.gmma-products-listing .gm-product-listing-light .gm-button:before{content:"Découvrir l'offre";}}.flex-row{flex-direction:row;}.align-self-center{align-self:center;}.gm-affiliate-promote .gm-product-price,.gm-affiliate-promote .merchant-name{font-size:1.250rem!important;color:#c0262c!important;}.sticky_price{bottom:0;margin:0 auto;left:0;right:0;max-width:1100px;height:65px;z-index:999999999999999999;position:fixed;width:100%;background-color:#eaeaea;padding:0 15px;display:none;cursor:pointer;}.gmma-products .sticky_price .gm-button{width:80px!important;height:40px;}.sticky_price .gm-button:before{content:""!important;margin-right:0;}.sticky_price .text-lg{font-size:0.8rem!important;text-decoration:underline;flex:1;padding-left:15px;}.sticky_price .gm-product-price{font-size:1.2rem!important;text-decoration:none;}.sticky_price .gm-button-close{color:#6C7C9B;border-radius:50px;border:1px solid #6C7C9B;margin-right:30px;position:absolute;background-color:white;right:-15px;top:-15px;cursor:pointer;}.gm-sticky-percentage{position:absolute;top:0;left:0;background-color:black;color:white;width:25px;border-radius:0 0 10px 0;}@media (min-width:768px){.sticky_price{border-radius:10px 10px 0 0;height:80px;}.gmma-products .sticky_price .gm-button{width:150px!important;height:auto;}.sticky_price .gm-button:before{content:"Voir l'offre"!important;margin-right:10px;}.sticky_price .gm-button-content{margin-right:15px;width:150px;}.sticky_price .gm-button-close{color:#6C7C9B;border-radius:50px;border:1px solid #6C7C9B;margin-right:30px;position:relative;top:unset;right:unset;background-color:transparent;}.gm-sticky-percentage{border-radius:10px 0;}.sticky_price .text-lg{font-size:1.2rem!important;}}.dark-theme .sticky_price{background-color:#012d42;}.gmma-products-listing-tabs nav{display:grid;align-items:start;margin:8px 0 2px 0;padding:0 0 8px 0;border-style:solid;border-width:0 0 3px 0;border-color:#E4E7EA;}.gmma-products-listing-tabs nav ol{min-width:0;list-style:none;padding:0;display:flex;margin:0 0 0 10px;overflow-x:auto;white-space:nowrap;-ms-overflow-style:none;scrollbar-width:none;}.gmma-products-listing-tabs nav li{flex-shrink:0;cursor:pointer;max-width:100%;margin:0 6px 0 0;padding:0 8px 0 8px;background-color:#FFFFFF;border-style:solid;border-width:1px;border-color:#ffffff;border-radius:6px;font-size:14px;line-height:14px * 1.25;color:#48484A;font-weight:bold;text-align:left;transition:color .25s,background-color .25s,border-color .25s;}.gmma-products-listing-tabs nav li:hover{background-color:#ffffff;border-color:#48484A;font-size:14px;color:#48484A;font-weight:bold;text-align:left;}.gmma-products-listing-tabs nav li.active{cursor:default;background-color:#ffffff;border-color:#c0262c;font-size:14px;color:#c0262c;font-weight:bold;text-align:left;}</style><style>.widget_gm_vpn_widget .heading-text{padding:8px 10px;margin-bottom:20px;align-items:center;font-weight:400;display:flex;height:40px;text-decoration:none;border-radius:5px;justify-content:center;font-size:16px;color:#fff;background:#6a6a6a}.widget_gm_vpn_widget .gm-vpn-item{position:absolute;color:#fff;display:flex;align-items:center;left:-1px;font-size:17px;top:0;padding-left:5px;z-index:1;justify-content:center;height:18px;width:20px;background:#c0262c}.widget_gm_vpn_widget .gm-vpn-item:after{content:" ";position:absolute;left:20px;width:0;top:0;height:0;z-index:1;border-bottom:17px solid transparent;border-left:9px solid #c0262c}.gm-vpn-widget{display:flex;cursor:pointer;position:relative;padding:5px 20px;border-left:5px solid #c0262c;margin-bottom:15px;background:#fbfbfb}.dark-theme .gm-vpn-widget{background:#232323!important}.gm-vpn-widget img{max-height:80px}.ribbon-gm-vpn-widget{--f:10px;--r:10px;--t:10px;position:absolute;inset:var(--t) calc(-1*var(--f)) auto auto;height:35px;color:#fff;padding:0 10px var(--f) calc(10px + var(--r));clip-path:polygon(0 0,100% 0,100% calc(100% - var(--f)),calc(100% - var(--f)) 100%,calc(100% - var(--f)) calc(100% - var(--f)),0 calc(100% - var(--f)),var(--r) calc(50% - var(--f)/ 2));background:#c0262c;box-shadow:0 calc(-1*var(--f)) 0 inset #0005;display:flex;align-items:center;font-size:11px}.widget_gm_vpn_widget .gm-vpn-detail{display:flex;flex-direction:column;align-items:center;align-self:center;color:#c0262c;font-family:sans-serif;font-size:20px;flex:50%}.widget_gm_vpn_widget .gm-vpn-detail a{color:#c0262c;font-size:14px;font-family:sans-serif;margin-top:15px}.widget_gm_vpn_widget .gm-vpn-detail a:hover{text-decoration:underline}</style><script type="rocketlazyloadscript" data-rocket-type="text/javascript">window.addEventListener('DOMContentLoaded', function() {!(function(o,_name){o[_name]=o[_name]||function $(){($.q=$.q||[]).push(arguments)},o[_name].v=o[_name].v||2;!(function(o,t,n,f,e,i){function c(f,e){(f=(function(t,n){try{if(n=(t=o.localStorage).getItem("_aQS02Mjc0NDg2NDY2NzZCMjM1RTg0REEwOEYtMg"))return JSON.parse(n).lgk||[];if((t.getItem("v4ac1eiZr0")||"").split(",")[4]>0)return[[_name+"-engaged","true"]]}catch(f){}})())&&typeof f.forEach===n&&(e=o[t].pubads())&&f.forEach((function(o){o&&o[0]&&e.setTargeting(o[0],o[1]||"")}))}(i=o[t]=o[t]||{}).cmd=i.cmd||[],typeof i.pubads===n?c():typeof i.cmd.unshift===n?i.cmd.unshift(c):i.cmd.push(c)})(window,"googletag","function");})(window,decodeURI('ad%6d%69%72a%6c'));!(function(t,c,i){i=t.createElement(c),t=t.getElementsByTagName(c)[0],i.async=1,i.src="https://seatsmoke.com/files/a56326a4efa6d1100eeba0409767c6c8dedc.js",t.parentNode.insertBefore(i,t)})(document,"script");});</script>    <script type="application/ld+json">{"@context":"http:\/\/schema.org","publisher":{"@type":"Organization","name":"Tom’s Hardware","logo":{"@type":"ImageObject","url":"https:\/\/www.tomshardware.fr\/content\/uploads\/sites\/3\/2023\/06\/th.png","width":1000,"height":1000}},"@type":"BlogPosting","mainEntityOfPage":"https:\/\/www.tomshardware.fr\/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg\/","headline":"Core i9-12900KS : lancement le 5 avril au prix de 739 dollars","datePublished":"2022-03-29T07:50:00+02:00","dateModified":"2023-06-22T14:59:19+02:00","author":{"@type":"Person","url":"https:\/\/www.tomshardware.fr\/author\/remi\/","name":"Rémi Bouvet"},"image":"https:\/\/www.tomshardware.fr\/content\/uploads\/sites\/3\/2022\/03\/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080.jpg","articleBody":"Intel a officialisé ces informations hier. L'entreprise consacrera un live stream à ce processeur le jour de son lancement.\nMise à jour 29\/03 : Intel a publié un communiqué de presse annonçant la commercialisation du Core i9-12900K le 5 avril au prix recommandé de 739 dollars.\n\n\n\n\n\n\n\nD'autre part, concernant les cartes mères, il semble que les mises à jour BIOS soient optionnelles. C'est en tout cas ce qui transparait d'un communiqué de presse de MSI : \"Dans une volonté d’améliorer continuellement la compatibilité de ses produits avec les solutions d’Intel, MSI annonce la disponibilité d’un nouveau BIOS pour les cartes mères MSI Intel 600-Series proposant une compatibilité améliorée avec le processeur Intel Core i9-12900KS.La gamme de cartes mères MSI Intel 600-Series supporte déjà nativement le processeur Intel Core i9-12900KS, cette mise à jour permet donc d’en libérer toutes les performances grâce à une série d’optimisations dédiées, que l'on retrouve par ailleurs déjà sur les cartes mères MSI Z690\".\n\n\n\n\n\n\n\nArticle original publié le 28\/03\n\n\n\nIntel a évoqué le Core i9-12900KS en début d’année et le processeur se trouve chez des détaillants depuis quelques semaines. Néanmoins, il n’y a toujours pas eu de lancement officiel pour cette puce. Par le biais d'un Tweet, Intel a annoncé la date d'un live stream consacré à ce Core i9-12900KS : le 5 avril.\n\n\n\n\nhttps:\/\/twitter.com\/IntelTech\/status\/1507786969853616138\n\n\n\n\nQuelques heures avant la publication de ce tweet, Newegg avait listé le processeur, levant ainsi le voile sur ses spécifications et son prix. Le détaillant propose la puce à 799,99 dollars, soit 210 dollars de plus que le Core i9-12900K ; un tarif proche de celui pratiqué par Bottom Line Telecommunications en février dernier (791 dollars).\n\n\n\nDes hausses de fréquences comprises entre 100 et 300 MHz\n\n\n\nComme le Core i9-12900K, le Core i9-12900KS est un 16 cœurs \/ 24 threads (8 P-cores et 8 E-cores) doté de 14 Mo de cache L2 et 30 Mo de cache L3. Il conserve également un iGPU UHD 770 à 32 unités d’exécution. La puce se distingue essentiellement par ses fréquences plus élevées. En janvier, Intel avait annoncé une fréquence Turbo de 5,5 GHz sur un cœur Golden Cove et 5,2 GHz sur tous les cœurs.\n\n\n\nPour ce type de cœurs, Newegg renseigne effectivement une fréquence de base 3,4 GHz et une fréquence Turbo de 5,5 GHz, c’est-à-dire des valeurs respectivement 200 MHz et 300 MHz supérieures à celles du Core i9-12900K. Les cœurs Gracemont s’avèrent aussi légèrement plus véloces, avec une hausse de 100 MHz.\n\n\n\nContrairement à ce que suggéraient de précédentes fuites, le MTP (Maximum Turbo Power) ne change pas&nbsp;: il est toujours de 241 W et non de 260 W. Le PBP (Processor Base Power) augmente bien de 25 W, pour s’établir à 150 W au lieu de 125 W.\n\n\n\nProcesseurCœurs \/ ThreadsFréquence de base \/ Boost E-CoresFréquence de base \/ All Core \/ Max P-coresL2 + L3iGPUPBP \/ MTPMSRPi9-12900KS&nbsp;8P+8E\/24T2,5 \/ 4 GHz3,4 \/ 5,2 \/ 5,5 GHz14 + 30 MoUHD770150 \/ 260W799 dollarsi9-12900K\/KF&nbsp;8P+8E\/24T2,4 \/ 3,9 GHz3,2 \/ 5,1 \/ 5,2 GHz14 + 30 MoUHD770125 \/ 241W589 \/ 564 dollars\n\n\n\nPour quelles cartes mères ?\n\n\n\nNos confrères de Tom’s Hardware US, qui préparent actuellement un test du Core i9-12900KS, rapportent que ces fréquences plus élevées sont soutenues par le sixième niveau de la technologie ETVB (Enhanced Thermal Velocity Boost). Celle-ci augmente les fréquences des cœurs lorsque la température du CPU est inférieure à 70°C. Sa mise en œuvre nécessiterait toutefois des BIOS mis à jour.\n"}</script>
+    <meta name="affilizz-media" content="670d3d0fa862884285efd542" />
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="theme-color" content="#ffffff">
+	<meta name="application-name" content="BFF">
+	<link rel="apple-touch-icon" sizes="57x57" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/apple-touch-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="60x60" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/apple-touch-icon-60x60.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/apple-touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/apple-touch-icon-76x76.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/apple-touch-icon-114x114.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/apple-touch-icon-120x120.png">
+	<link rel="apple-touch-icon" sizes="144x144" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/apple-touch-icon-144x144.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/apple-touch-icon-152x152.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/apple-touch-icon-180x180.png">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+	<meta name="apple-mobile-web-app-title" content="BFF">
+	<link rel="icon" type="image/png" sizes="228x228" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/coast-228x228.png">
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="msapplication-TileImage" content="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/mstile-144x144.png">
+	<meta name="msapplication-config" content="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/browserconfig.xml">
+	<link rel="yandex-tableau-widget" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/yandex-browser-manifest.json">
+	<!-- Standard favicons from /assets/img/favicons/index_sd.html -->
+	<link rel="icon" type="image/png" sizes="16x16" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/favicon-16x16.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/favicon-32x32.png">
+	<link rel="shortcut icon" href="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/favicons/th/favicon.ico">		<style type="text/css" id="wp-custom-css">
+			ul#menu-menu-secondaire li.menu-item-906458 a { color: #00A17F; font-weight: bold; }		</style>
+		<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript></head>
+
+<body class="post-template-default single single-post postid-707861 single-format-standard remi actualite processeurs edito">
+
+<div id="main">
+	<header id="header" class="header" role="banner">
+
+		<div class="header__main">
+			<div class="container">
+				<div class="header__holder">
+
+                    <div class="header__holder__top">
+
+                        <div class="head-menu-trigger">
+                            <div id="js-menu-trigger" class="menu-trigger">
+                                <button type="button" id="js-menu-open"
+                                        class="menu-trigger__open button button--small button--round">
+                                    <svg class="button__icon icon icon-menu" aria-hidden="true" role="img">
+                                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-menu"></use>
+                                    </svg>
+                                </button>
+                                <button type="button" id="js-menu-close"
+                                        class="menu-trigger__close button button--small button--round">
+                                    <svg class="button__icon icon icon-close" aria-hidden="true" role="img">
+                                        <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-close"></use>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="header__logo">                            <a href="https://www.tomshardware.fr" class="header__logo-link">
+                                                                <img width="auto" height="auto" alt="logo header" class="entry__img"
+                                     src="https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png"
+                                     srcset="https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png 1200w"
+                                     sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-skip-lazy/>
+                            </a>
+
+                            </div>
+                        <div class="head-menu__btn-group">
+                            <div class="menu__btn-group" style="display: none">
+                                                                    <span class="obs header__social-link" data-target="_blank" data-url="aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL1RvbXNIYXJkd2FyZUZyYW5jZS8=">
+										<svg class="icon icon-facebook-color" aria-hidden="true" role="img">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-facebook-color"></use>
+										</svg>
+										<span class="visuallyhidden">Facebook</span>
+									</span>
+                                                                                                    <span class="obs header__social-link" data-target="_blank" data-url="aHR0cHM6Ly90d2l0dGVyLmNvbS90b21zaGFyZHdhcmVfZnI=">
+										<svg class="icon icon-twitter-color" aria-hidden="true" role="img">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-twitter-color"></use>
+										</svg>
+										<span class="visuallyhidden">Twitter</span>
+									</span>
+                                                                                                    <span class="obs header__social-link" data-target="_blank" data-url="aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS90b21zLmhhcmR3YXJl">
+										<svg class="icon icon-instagram-color" aria-hidden="true" role="img">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-instagram-color"></use>
+										</svg>
+										<span class="visuallyhidden">Facebook</span>
+									</span>
+                                                                                                                                    <button class="dark-theme-icon button button--small button--round">
+                                        <svg class="icon icon-contrast" aria-hidden="true" role="img">
+                                            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-contrast"></use>
+                                        </svg>
+                                    </button>
+                                                            </div>
+                            <button class="button button--small button--round search-trigger" data-target="#header-searchform">
+                                <svg class="icon icon-search" aria-hidden="true" role="img">
+                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-search"></use>
+                                </svg>
+                                <svg class="icon icon-close" aria-hidden="true" role="img">
+                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-close"></use>
+                                </svg>
+                                <span class="visuallyhidden">Rechercher</span>
+                            </button>
+                        </div>
+
+                    </div>
+
+
+                    <div class="header__menu">
+                        <nav id="menu" class="menu" role="navigation" tabindex="-1" aria-label="Navigation Principal">
+
+                            <ul id="menu-menu-principal" class="menu__list sf-men"><li id="menu-item-22041" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children menu-item-22041"><a href="https://www.tomshardware.fr/category/actualite/">Actualités</a>
+<ul class="sub-menu">
+	<li id="menu-item-817545" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor menu-item-has-children menu-item-817545"><a href="https://www.tomshardware.fr/category/informatique/">Informatique</a>
+	<ul class="sub-menu">
+		<li id="menu-item-817658" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-817658"><a href="https://www.tomshardware.fr/category/informatique/ordinateurs/">Ordinateurs</a></li>
+		<li id="menu-item-817659" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-817659"><a href="https://www.tomshardware.fr/category/informatique/portables-gaming/">Portables Gaming</a></li>
+		<li id="menu-item-818023" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-818023"><a href="https://www.tomshardware.fr/category/informatique/processeurs/">Processeurs</a></li>
+		<li id="menu-item-818720" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-818720"><a href="https://www.tomshardware.fr/category/informatique/cartes-graphiques/">Cartes graphiques</a></li>
+		<li id="menu-item-819103" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-819103"><a href="https://www.tomshardware.fr/category/informatique/ssd/">SSD</a></li>
+		<li id="menu-item-819553" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-819553"><a href="https://www.tomshardware.fr/category/informatique/cartes-meres/">Cartes mères</a></li>
+		<li id="menu-item-819943" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-819943"><a href="https://www.tomshardware.fr/category/informatique/memoires/">Mémoires</a></li>
+		<li id="menu-item-820291" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-820291"><a href="https://www.tomshardware.fr/category/informatique/alimentations/">Alimentations</a></li>
+		<li id="menu-item-821048" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-821048"><a href="https://www.tomshardware.fr/category/informatique/boitiers/">Boitiers</a></li>
+		<li id="menu-item-821434" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-821434"><a href="https://www.tomshardware.fr/category/informatique/refroidissement/">Refroidissement</a></li>
+	</ul>
+</li>
+	<li id="menu-item-821913" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-821913"><a href="https://www.tomshardware.fr/category/peripheriques/">Périphériques</a>
+	<ul class="sub-menu">
+		<li id="menu-item-822125" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-822125"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L3BlcmlwaGVyaXF1ZXMvZWNyYW5zLw==" class="obs">Ecrans</a></li>
+		<li id="menu-item-822712" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-822712"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L3BlcmlwaGVyaXF1ZXMvY2xhdmllcnMv" class="obs">Claviers</a></li>
+		<li id="menu-item-823457" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-823457"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L3BlcmlwaGVyaXF1ZXMvc291cmlzLw==" class="obs">Souris</a></li>
+		<li id="menu-item-823803" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-823803"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L3BlcmlwaGVyaXF1ZXMvbWFuZXR0ZXMv" class="obs">Manettes</a></li>
+		<li id="menu-item-823804" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-823804"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L3BlcmlwaGVyaXF1ZXMvY2FzcXVlcy8=" class="obs">Casques</a></li>
+	</ul>
+</li>
+	<li id="menu-item-824340" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-824340"><a href="https://www.tomshardware.fr/category/gaming/">Gaming</a>
+	<ul class="sub-menu">
+		<li id="menu-item-824341" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-824341"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2dhbWluZy9jb25zb2xlcy8=" class="obs">Consoles</a></li>
+		<li id="menu-item-824342" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-824342"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2dhbWluZy9qZXV4LXZpZGVvLw==" class="obs">Jeux-vidéo</a></li>
+		<li id="menu-item-825010" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-825010"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2dhbWluZy9vdmVyY2xvY2tpbmcv" class="obs">Overclocking</a></li>
+		<li id="menu-item-825011" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-825011"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2dhbWluZy9jbG91ZC1nYW1pbmcv" class="obs">Cloud Gaming</a></li>
+		<li id="menu-item-825012" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-825012"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2dhbWluZy9yZWFsaXRlLXZpcnR1ZWxsZS1ldC1hdWdtZW50ZWUv" class="obs">RV et RA</a></li>
+	</ul>
+</li>
+	<li id="menu-item-825827" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-825827"><a href="https://www.tomshardware.fr/category/logiciels/">Logiciels</a>
+	<ul class="sub-menu">
+		<li id="menu-item-825829" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-825829"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2xvZ2ljaWVscy9kcml2ZXJzLw==" class="obs">Pilotes (Drivers)</a></li>
+		<li id="menu-item-825828" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-825828"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2xvZ2ljaWVscy9hcHBsaWNhdGlvbnMv" class="obs">Applications</a></li>
+		<li id="menu-item-825830" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-825830"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2xvZ2ljaWVscy9saW51eC8=" class="obs">Linux</a></li>
+		<li id="menu-item-825831" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-825831"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2xvZ2ljaWVscy9hbmRyb2lkLw==" class="obs">Android</a></li>
+		<li id="menu-item-825832" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-825832"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2xvZ2ljaWVscy93aW5kb3dzLw==" class="obs">Windows</a></li>
+		<li id="menu-item-825834" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-825834"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2xvZ2ljaWVscy9pb3MtbWFjb3Mv" class="obs">iOS et MacOS</a></li>
+	</ul>
+</li>
+	<li id="menu-item-827641" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-827641"><a href="https://www.tomshardware.fr/category/objets-connectes/">Objets connectés</a>
+	<ul class="sub-menu">
+		<li id="menu-item-827643" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-827643"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L29iamV0cy1jb25uZWN0ZXMvbW9udHJlcy1jb25uZWN0ZWVzLw==" class="obs">Montres connectées</a></li>
+		<li id="menu-item-827642" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-827642"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L29iamV0cy1jb25uZWN0ZXMvZG9tb3RpcXVlLw==" class="obs">Domotique</a></li>
+		<li id="menu-item-827644" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-827644"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L29iamV0cy1jb25uZWN0ZXMvdHYv" class="obs">TV</a></li>
+	</ul>
+</li>
+	<li id="menu-item-827796" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-827796"><a href="https://www.tomshardware.fr/category/mobilite/">Mobilité</a>
+	<ul class="sub-menu">
+		<li id="menu-item-827797" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-827797"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L21vYmlsaXRlL2F1dG9tb2JpbGUv" class="obs">Automobile</a></li>
+		<li id="menu-item-827798" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-827798"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L21vYmlsaXRlL3NtYXJ0cGhvbmVzLw==" class="obs">Smartphones</a></li>
+		<li id="menu-item-827799" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-827799"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L21vYmlsaXRlL3RhYmxldHRlcy8=" class="obs">Tablettes</a></li>
+		<li id="menu-item-827800" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-827800"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L21vYmlsaXRlL2Fwbi8=" class="obs">APN</a></li>
+	</ul>
+</li>
+	<li id="menu-item-815683" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-815683"><a href="https://www.tomshardware.fr/category/entreprises/">Entreprises</a>
+	<ul class="sub-menu">
+		<li id="menu-item-817025" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-817025"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2VudHJlcHJpc2VzL2RldmVsb3BwZW1lbnQv" class="obs">Développement</a></li>
+		<li id="menu-item-817346" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-817346"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2VudHJlcHJpc2VzL2ludGVsbGlnZW5jZS1hcnRpZmljaWVsbGUv" class="obs">IA</a></li>
+		<li id="menu-item-815971" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-815971"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2VudHJlcHJpc2VzL2ludGVybmV0LXRlbGVjb20v" class="obs">Internet &amp; Telecom</a></li>
+		<li id="menu-item-816782" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-816782"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2VudHJlcHJpc2VzL3ItZC8=" class="obs">R&amp;D</a></li>
+		<li id="menu-item-817210" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-817210"><a data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NhdGVnb3J5L2VudHJlcHJpc2VzL3NlY3VyaXRlLw==" class="obs">Sécurité</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-22043" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-22043"><a href="https://www.tomshardware.fr/category/test/">Tests</a></li>
+<li id="menu-item-203964" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-203964"><a href="https://www.tomshardware.fr/category/comparatif/">Guides d&#8217;achat</a></li>
+<li id="menu-item-869963" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-869963"><a href="https://www.tomshardware.fr/vpn/">Vpn</a></li>
+<li id="menu-item-880802" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-880802"><a href="https://www.tomshardware.fr/forfait-mobile-notre-selection-des-meilleures-offres/">Forfait mobile</a></li>
+<li id="menu-item-22042" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-22042"><a href="https://www.tomshardware.fr/category/dossier/">Dossiers</a></li>
+<li id="menu-item-705092" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-705092"><a href="https://www.tomshardware.fr/category/trucs-et-astuces/">Tutos</a></li>
+</ul>
+                            <div class="menu__btn-group">
+                                                                    <span class="obs header__social-link" data-target="_blank" data-url="aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL1RvbXNIYXJkd2FyZUZyYW5jZS8=">
+										<svg class="icon icon-facebook-color" aria-hidden="true" role="img">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-facebook-color"></use>
+										</svg>
+										<span class="visuallyhidden">Facebook</span>
+									</span>
+                                                                                                    <span class="obs header__social-link" data-target="_blank" data-url="aHR0cHM6Ly90d2l0dGVyLmNvbS90b21zaGFyZHdhcmVfZnI=">
+										<svg class="icon icon-twitter-color" aria-hidden="true" role="img">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-twitter-color"></use>
+										</svg>
+										<span class="visuallyhidden">Twitter</span>
+									</span>
+                                                                                                    <span class="obs header__social-link" data-target="_blank" data-url="aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS90b21zLmhhcmR3YXJl">
+										<svg class="icon icon-instagram-color" aria-hidden="true" role="img">
+											<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-instagram-color"></use>
+										</svg>
+										<span class="visuallyhidden">Facebook</span>
+									</span>
+                                                                                                                                    <button class="dark-theme-icon button button--small button--round">
+                                        <svg class="icon icon-contrast" aria-hidden="true" role="img">
+                                            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-contrast"></use>
+                                        </svg>
+                                    </button>
+                                                            </div>
+
+                            <div class="footer__bloc-group">
+
+                                                                    <div class="footer__bloc">
+                                        <ul id="menu-footer-entreprise" class="footer__menu"><li id="menu-item-483052" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-483052"><span data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NvbnRhY3Qv" class="obs">Contact</span></li>
+</ul>                                    </div>
+                                
+                            </div>
+
+                        </nav>
+                    </div>
+
+				</div>
+			</div>
+
+			<div id="header-searchform" class="header__search">
+				<div class="container">
+					<div class="searchform" id="searchform" tabindex="-1">
+	<form role="form" method="get" action="https://www.tomshardware.fr/">
+		<div class="searchform__row">
+			<label for="search">Recherchez</label>
+		</div>
+		<div class="searchform__row">
+			<input type="search" class="searchform__field" name="s" id="search" placeholder="Entrez un mot clé" aria-required="true" required="required">
+			<button type="submit" class="searchform__submit" name="submit" id="searchsubmit">
+				<span class="visuallyhidden">Lancer la recherche</span>
+				<svg class="icon icon-search" aria-hidden="true" role="img">
+					<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-search"></use>
+				</svg>
+			</button>
+		</div>
+	</form>
+</div>				</div>
+			</div>
+
+		</div>
+
+		<div class="header__sub">
+			<div class="container">
+				<div class="greedy">
+                    <div class="arrow-left"><</div>
+
+					<p class="greedy__label">Thèmes :</p>
+
+					<ul id="menu-menu-secondaire" class="greedy__items"><li id="menu-item-904310" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-904310"><a href="https://www.tomshardware.fr/category/logiciels/windows/">Windows</a></li>
+<li id="menu-item-904311" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-904311"><a href="https://www.tomshardware.fr/category/mobilite/smartphones/">Smartphones</a></li>
+<li id="menu-item-904309" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-904309"><a href="https://www.tomshardware.fr/tag/ssd/">SSD</a></li>
+<li id="menu-item-506327" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-506327"><a href="https://www.tomshardware.fr/tag/bons-plans/">Bons plans</a></li>
+<li id="menu-item-906458" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-906458"><a href="https://www.tomshardware.fr/tag/zendure/">Zendure</a></li>
+</ul>
+                    <div class="arrow-right">></div>
+				</div>
+			</div>
+		</div>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript">
+!function(){"use strict";function e(e){var t=!(arguments.length>1&&void 0!==arguments[1])||arguments[1],c=document.createElement("script");c.src=e,t?c.type="module":(c.async=!0,c.type="text/javascript",c.setAttribute("nomodule",""));var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(c,n)}!function(t,c){!function(t,c,n){var a,o,r;n.accountId=c,null!==(a=t.marfeel)&&void 0!==a||(t.marfeel={}),null!==(o=(r=t.marfeel).cmd)&&void 0!==o||(r.cmd=[]),t.marfeel.config=n;var i="https://sdk.mrf.io/statics";e("".concat(i,"/marfeel-sdk.js?id=").concat(c),!0),e("".concat(i,"/marfeel-sdk.es5.js?id=").concat(c),!1)}(t,c,arguments.length>2&&void 0!==arguments[2]?arguments[2]:{})}(window,5331,{} /* Config */)}();
+</script>
+	</header>
+
+    <div id="oop_ad" class="ad ad--skin"></div>
+
+	<main id="main__content" class="main__content" role="main" tabindex="-1" aria-label="Contenu Principal">
+
+        <div id="ctBoc">
+
+<div class="wrapper">
+    <div class="container">
+        	<div class="article__breadcrumb"><ul class="breadcrumb" itemscope itemtype="http://schema.org/BreadcrumbList"><li itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'><a href='https://www.tomshardware.fr'  rel='home' itemprop='item'><span itemprop='name'>Tomshardware.fr</span></a><meta itemprop='position' content='1'/></li><li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a href="https://www.tomshardware.fr/category/informatique/" title="Voir tous les articles dans Informatique" itemprop="item"><span itemprop="name">Informatique&nbsp;</span></a><meta itemprop="position" content="2"/></li><li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem"><a href="https://www.tomshardware.fr/category/informatique/processeurs/" title="Voir tous les articles dans Processeurs" itemprop="item"><span itemprop="name">Processeurs&nbsp;</span></a><meta itemprop="position" content="3"/></li> <li itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'><span itemprop='name'> Core i9-12900KS : lancement le 5 avril au prix de 739 dollars </span><meta itemprop='position' content='4' /></li> </ul></div>
+        
+
+        <div class="holder-title">
+            <div class="article">
+                <h1 class="article__title">Core i9-12900KS : lancement le 5 avril au prix de 739 dollars</h1>
+
+                <div class="article__head">
+
+    <div class="article__author">
+    <div class="article__meta">
+                                <img width="120" height="120" alt="Rémi Bouvet" class="entry__category__img"
+                 src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20120%20120'%3E%3C/svg%3E" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2023/03/IMG-20221005-WA0012-120x120.jpg"/><noscript><img width="120" height="120" alt="Rémi Bouvet" class="entry__category__img"
+                 src="https://www.tomshardware.fr/content/uploads/sites/3/2023/03/IMG-20221005-WA0012-120x120.jpg"/></noscript>
+            
+        
+        <div class="article__meta__detail">
+            <a href="https://www.tomshardware.fr/author/remi/" class="article__author"
+               title="Accéder aux articles rédigés par cet auteur">Rémi Bouvet</a>
+            <time datetime="2022-03-29 09:50:00">
+				, le 29 mars 2022            </time>
+
+        </div>
+
+    </div>
+    <div class="article__reviews">
+        <div class="article__comments">
+             <a href="#comments" class="article__social-link"> 0                 <svg class="icon icon-comments" aria-hidden="true" role="img">
+                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-comments"></use>
+                </svg>
+                <span class="visuallyhidden">Commentaires</span>
+            </a>
+        </div>
+    </div>
+</div>
+    <script type="rocketlazyloadscript">
+    function start()
+    {
+        var title = document.querySelector('.article__title').innerText;
+        var url = this.location.href;
+        if (navigator.share) {
+            navigator.share({ title: title, url: url });
+        } else {
+            this.location.href='mailto:?subject='+title+'&body='+url;
+        }
+    }
+</script>
+<div class="article__share gm-button-show-social">
+	<a data-href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F" target="_blank"
+	   class="article__social-link">
+		<svg class="icon icon-facebook-share" aria-hidden="true" role="img">
+			<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-facebook-share"></use>
+		</svg>
+		<span class="visuallyhidden">Facebook</span>
+	</a>
+    <a data-href="https://twitter.com/intent/tweet/?text=Core+i9-12900KS+%3A+lancement+le+5+avril+au+prix+de+739+dollars&amp;url=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F" target="_blank"
+       class="article__social-link">
+        <svg class="icon icon-twitter-share" aria-hidden="true" role="img">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-twitter-share"></use>
+        </svg>
+        <span class="visuallyhidden">Twitter</span>
+    </a>
+    <a data-href="https://api.whatsapp.com/send?text=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F" target="_blank"
+       class="article__social-link">
+        <svg class="icon icon-whatsapp-share" aria-hidden="true" role="img">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-whatsapp-share"></use>
+        </svg>
+        <span class="visuallyhidden">Whatsapp</span>
+    </a>
+    <a data-href="https://reddit.com/submit/?url=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F&amp;resubmit=true&amp;title=Core+i9-12900KS+%3A+lancement+le+5+avril+au+prix+de+739+dollars" target="_blank"
+       class="article__social-link">
+        <svg class="icon icon-reddit-share" aria-hidden="true" role="img">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-reddit-share"></use>
+        </svg>
+        <span class="visuallyhidden">Reddit</span>
+    </a>
+</div></div>
+            </div>
+        </div>
+
+        <div class="container">
+	<div class="ad_header ad-banner">
+		<div class="ad">
+            <div id="header_ad"></div>
+        </div>
+	</div>
+</div>
+        <div class="holder">
+            <div class="content">
+                <div id="js-sticky-content-inner" class="inner">
+                    <div class="article">
+                        <div class="article__body">
+	                                                        <div class="article__introduction">
+			                        <p>Intel a officialisé ces informations hier. L&#8217;entreprise consacrera un live stream à ce processeur le jour de son lancement.</p>
+                                </div>
+                            
+                            
+                            
+                            <div class="article__content">
+                                
+<p class="has-white-background-color has-background"><strong>Mise à jour 29/03 : </strong>Intel a publié un <a href="https://www.intel.com/content/www/us/en/newsroom/news/12th-gen-intel-core-i9-12900ks-worlds-fastest-desktop-processor.html#gs.vl9s98" target="_blank" rel="noreferrer noopener">communiqué de presse</a> annonçant la commercialisation du Core i9-12900K le 5 avril au prix recommandé de 739 dollars.</p>
+
+
+
+<div class="wp-block-image"><figure class="aligncenter size-large"><a href="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080.jpg"><img alt="Image 1 : Core i9-12900KS : lancement le 5 avril au prix de 739 dollars" fetchpriority="high" decoding="async" width="1024" height="576" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20576'%3E%3C/svg%3E" alt="" class="wp-image-707996" data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-1024x576.jpg 1024w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-300x169.jpg 300w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-150x84.jpg 150w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-200x113.jpg 200w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-250x141.jpg 250w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-350x197.jpg 350w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-400x225.jpg 400w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-450x253.jpg 450w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-500x281.jpg 500w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-550x309.jpg 550w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-600x338.jpg 600w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-640x360.jpg 640w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-710x399.jpg 710w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-755x425.jpg 755w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-1320x743.jpg 1320w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080.jpg 1920w" data-lazy-sizes="(max-width: 1024px) 100vw, 1024px" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-1024x576.jpg" /><noscript><img alt="Image 1 : Core i9-12900KS : lancement le 5 avril au prix de 739 dollars" fetchpriority="high" decoding="async" width="1024" height="576" src="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-1024x576.jpg" alt="" class="wp-image-707996" srcset="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-1024x576.jpg 1024w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-300x169.jpg 300w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-150x84.jpg 150w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-200x113.jpg 200w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-250x141.jpg 250w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-350x197.jpg 350w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-400x225.jpg 400w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-450x253.jpg 450w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-500x281.jpg 500w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-550x309.jpg 550w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-600x338.jpg 600w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-640x360.jpg 640w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-710x399.jpg 710w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-755x425.jpg 755w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080-1320x743.jpg 1320w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/intel-core-i9-12900ks-1-16x9-rendition-intel--web--1920-1080.jpg 1920w" sizes="(max-width: 1024px) 100vw, 1024px" /></noscript></a></figure></div>
+
+
+
+<p class="has-white-background-color has-background">D&#8217;autre part, concernant les cartes mères, il semble que les mises à jour BIOS soient optionnelles. C&#8217;est en tout cas ce qui transparait d&#8217;un communiqué de presse de MSI : <em>&#8220;Dans une volonté d’améliorer continuellement la compatibilité de ses produits avec les solutions d’Intel, MSI annonce la disponibilité d’un nouveau BIOS pour les cartes mères MSI Intel 600-Series proposant une compatibilité améliorée avec le processeur Intel Core i9-12900KS.</em><br><br><em>La gamme de cartes mères MSI Intel 600-Series supporte déjà nativement le processeur Intel Core i9-12900KS, cette mise à jour permet donc d’en libérer toutes les performances grâce à une série d’optimisations dédiées, que l&#8217;on retrouve par ailleurs déjà sur les cartes mères MSI Z690&#8243;.</em></p>
+
+
+
+<div class="wp-block-image"><figure class="aligncenter size-full"><a href="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi.jpg"><img alt="Image 2 : Core i9-12900KS : lancement le 5 avril au prix de 739 dollars" decoding="async" width="662" height="428" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20662%20428'%3E%3C/svg%3E" alt="" class="wp-image-707995" data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi.jpg 662w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-300x194.jpg 300w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-150x97.jpg 150w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-200x129.jpg 200w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-250x162.jpg 250w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-350x226.jpg 350w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-400x259.jpg 400w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-450x291.jpg 450w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-500x323.jpg 500w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-550x356.jpg 550w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-600x388.jpg 600w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-640x414.jpg 640w" data-lazy-sizes="(max-width: 662px) 100vw, 662px" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi.jpg" /><noscript><img alt="Image 2 : Core i9-12900KS : lancement le 5 avril au prix de 739 dollars" decoding="async" width="662" height="428" src="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi.jpg" alt="" class="wp-image-707995" srcset="https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi.jpg 662w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-300x194.jpg 300w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-150x97.jpg 150w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-200x129.jpg 200w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-250x162.jpg 250w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-350x226.jpg 350w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-400x259.jpg 400w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-450x291.jpg 450w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-500x323.jpg 500w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-550x356.jpg 550w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-600x388.jpg 600w, https://www.tomshardware.fr/content/uploads/sites/3/2022/03/msi-640x414.jpg 640w" sizes="(max-width: 662px) 100vw, 662px" /></noscript></a></figure></div>
+
+
+
+<h2 class="wp-block-heading">Article original publié le 28/03</h2>
+
+
+
+<p>Intel a évoqué le <a href="https://www.tomshardware.fr/plusieurs-photos-du-core-i9-12900ks-et-de-sa-boite/">Core i9-12900KS</a> en début d’année et le processeur se trouve chez des détaillants depuis quelques semaines. Néanmoins, il n’y a toujours pas eu de lancement officiel pour cette puce. Par le biais d&#8217;un Tweet, Intel a annoncé la date d&#8217;un <em>live stream</em> consacré à ce Core i9-12900KS : le 5 avril.</p>
+
+
+
+<figure class="wp-block-embed aligncenter is-type-rich is-provider-twitter wp-block-embed-twitter"><div class="wp-block-embed__wrapper">
+<div class="responsive-container"><blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">Join us as we build 4 PCs with industry experts and talk about the 12th Gen processor family features and its newest member!<br><br>📅 April 5, 2022<br>⌚ 12PM PT &amp; 3PM ET<br>Tune in here: <a href="https://t.co/c2XGOm9PJC">https://t.co/c2XGOm9PJC</a> <a href="https://t.co/Cs2Gl9oVQr">pic.twitter.com/Cs2Gl9oVQr</a></p>&mdash; Intel Technology (@IntelTech) <a href="https://twitter.com/IntelTech/status/1507786969853616138?ref_src=twsrc%5Etfw">March 26, 2022</a></blockquote><script type="rocketlazyloadscript" data-minify="1" async data-rocket-src="https://www.tomshardware.fr/content/cache/min/3/widgets.js?ver=1787214468" charset="utf-8"></script></div>
+</div></figure>
+
+
+
+<p>Quelques heures avant la publication de ce tweet, Newegg avait listé le processeur, levant ainsi le voile sur ses spécifications et son prix. Le détaillant propose la puce à 799,99 dollars, soit 210 dollars de plus que le Core i9-12900K ; un tarif proche de <a href="https://www.tomshardware.fr/le-core-i9-12900ks-liste-a-presque-800-dollars/">celui pratiqué par Bottom Line Telecommunications en février dernier (791 dollars)</a>.</p>
+
+
+
+<h2 class="wp-block-heading">Des hausses de fréquences comprises entre 100 et 300 MHz</h2>
+
+
+
+<p>Comme le Core i9-12900K, le Core i9-12900KS est un 16 cœurs / 24 threads (8 P-cores et 8 E-cores) doté de 14 Mo de cache L2 et 30 Mo de cache L3. Il conserve également un iGPU UHD 770 à 32 unités d’exécution. La puce se distingue essentiellement par ses fréquences plus élevées. En janvier, Intel avait annoncé une fréquence Turbo de 5,5 GHz sur un cœur Golden Cove et 5,2 GHz sur tous les cœurs.</p>
+
+
+
+<p>Pour ce type de cœurs, Newegg renseigne effectivement une fréquence de base 3,4 GHz et une fréquence Turbo de 5,5 GHz, c’est-à-dire des valeurs respectivement 200 MHz et 300 MHz supérieures à celles du Core i9-12900K. Les cœurs Gracemont s’avèrent aussi légèrement plus véloces, avec une hausse de 100 MHz.</p>
+
+
+
+<p>Contrairement à ce que suggéraient de précédentes fuites, le MTP (<em>Maximum Turbo Power</em>) ne change pas&nbsp;: il est toujours de 241 W et non de 260 W. Le PBP (<em>Processor Base Power</em>) augmente bien de 25 W, pour s’établir à 150 W au lieu de 125 W.</p>
+
+
+
+<figure class="wp-block-table"><div class="table-wrapper"><table><tbody><tr><td><strong>Processeur</strong></td><td>Cœurs / Threads</td><td><strong>Fréquence de base / Boost E-Cores</strong></td><td><strong>Fréquence de base / All Core / Max P-cores</strong></td><td><strong>L2 + L3</strong></td><td><strong>iGPU</strong></td><td><strong>PBP / MTP</strong></td><td><strong>MSRP</strong></td></tr><tr><td><strong>i9-12900KS</strong></td><td><strong>&nbsp;8P+8E/24T</strong></td><td><strong>2,5 / 4 GHz</strong></td><td><strong>3,4 / 5,2 / 5,5 GHz</strong></td><td><strong>14 + 30 Mo</strong></td><td><strong>UHD770</strong></td><td><strong>150 / 260W</strong></td><td><strong>799 dollars</strong></td></tr><tr><td><strong>i9-12900K/KF</strong></td><td>&nbsp;8P+8E/24T</td><td>2,4 / 3,9 GHz</td><td>3,2 / 5,1 / 5,2 GHz</td><td>14 + 30 Mo</td><td>UHD770</td><td>125 / 241W</td><td>589 / 564 dollars</td></tr></tbody></table></div></figure>
+
+
+
+<h2 class="wp-block-heading">Pour quelles cartes mères ?</h2>
+
+
+
+<p>Nos confrères de <a href="https://www.tomshardware.com/news/intel-core-i9-12900ks-available-at-newegg" target="_blank" rel="noreferrer noopener">Tom’s Hardware US</a>, qui préparent actuellement un test du Core i9-12900KS, rapportent que ces fréquences plus élevées sont soutenues par le sixième niveau de la technologie ETVB (<em>Enhanced Thermal Velocity Boost</em>). Celle-ci augmente les fréquences des cœurs lorsque la température du CPU est inférieure à 70°C. Sa mise en œuvre nécessiterait toutefois des BIOS mis à jour.</p>
+</p>                            </div> <!-- End .article__content -->
+                            
+
+                            <div class="entry__tags">
+    
+                    <a href="https://www.tomshardware.fr/tag/intel/" class="entry__tags__tag">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="16" height="16">
+                        <path d="M181.3 32.4c17.4 2.9 29.2 19.4 26.3 36.8L197.8 128h95.1l11.5-69.3c2.9-17.4 19.4-29.2 36.8-26.3s29.2 19.4 26.3 36.8L357.8 128H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H347.1L325.8 320H384c17.7 0 32 14.3 32 32s-14.3 32-32 32H315.1l-11.5 69.3c-2.9 17.4-19.4 29.2-36.8 26.3s-29.2-19.4-26.3-36.8l9.8-58.7H155.1l-11.5 69.3c-2.9 17.4-19.4 29.2-36.8 26.3s-29.2-19.4-26.3-36.8L90.2 384H32c-17.7 0-32-14.3-32-32s14.3-32 32-32h68.9l21.3-128H64c-17.7 0-32-14.3-32-32s14.3-32 32-32h68.9l11.5-69.3c2.9-17.4 19.4-29.2 36.8-26.3zM187.1 192L165.8 320h95.1l21.3-128H187.1z"/>
+                    </svg>
+                    <span>Intel</span></a>     </div>
+
+                            <!-- ajout de ma nouvelle widget area -->
+                                                        <!-- fin nouvelle widget area -->
+
+                            <div class="author">
+    <div class="author__footer">
+        <div class="author__info">
+            <div class="author__image">
+                                                                        <img width="120" height="120" alt="Rémi Bouvet" class="entry__category__img"
+                             src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20120%20120'%3E%3C/svg%3E" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2023/03/IMG-20221005-WA0012-120x120.jpg"/><noscript><img width="120" height="120" alt="Rémi Bouvet" class="entry__category__img"
+                             src="https://www.tomshardware.fr/content/uploads/sites/3/2023/03/IMG-20221005-WA0012-120x120.jpg"/></noscript>
+                    
+                            </div>
+            <div class="author__detail">
+                <div class="wrapper__title"><a href="https://www.tomshardware.fr/author/remi/">Rémi Bouvet</a></div>
+
+                <div class="author__social">
+                                                                <a data-href="www.linkedin.com/in/rémi-bouvet-96049a151" target="_blank"
+                           class="article__social-link">
+                            <svg class="icon icon-linkedin-share" aria-hidden="true" role="img">
+                                <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-linkedin-share"></use>
+                            </svg>
+                            <span class="visuallyhidden">LinkedIn</span>
+                        </a>
+                                    </div>
+            </div>
+        </div>
+        <div class="author__description">
+                        <p>Pas du tout convaincu que "c'était mieux avant", je préfère m'intéresser à demain plutôt que fantasmer hier.</p>
+        </div>
+    </div>
+</div>
+                            <div id='taboola-below-article-thumbnails'></div>
+
+                            <div class='yarpp yarpp-related yarpp-related-website yarpp-related-none yarpp-template-yarpp-template-thumbnail'>
+
+
+
+<h3>La rédaction vous conseille aussi...</h3>
+</div>
+                            
+                            <script type="rocketlazyloadscript">
+    function start()
+    {
+        var title = document.querySelector('.article__title').innerText;
+        var url = this.location.href;
+        if (navigator.share) {
+            navigator.share({ title: title, url: url });
+        } else {
+            this.location.href='mailto:?subject='+title+'&body='+url;
+        }
+    }
+</script>
+<div class="article__share gm-button-show-social">
+	<a data-href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F" target="_blank"
+	   class="article__social-link button-social-facebook">
+		<svg class="icon icon-facebook-share" aria-hidden="true" role="img">
+			<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-facebook-share"></use>
+		</svg>
+		<span class="visuallyhidden">Facebook</span>
+	</a>
+    <a data-href="fb-messenger://share/?link=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F" target="_blank"
+       class="article__social-link button-social-messenger">
+        <svg class="icon icon-messenger-share" aria-hidden="true" role="img">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-messenger-share"></use>
+        </svg>
+        <span class="visuallyhidden">Messenger</span>
+    </a>
+    <a data-href="https://twitter.com/intent/tweet/?text=Core+i9-12900KS+%3A+lancement+le+5+avril+au+prix+de+739+dollars&amp;url=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F" target="_blank"
+       class="article__social-link button-social-twitter">
+        <svg class="icon icon-twitter-share" aria-hidden="true" role="img">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-twitter-share"></use>
+        </svg>
+        <span class="visuallyhidden">Twitter</span>
+    </a>
+    <a data-href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F" target="_blank"
+       class="article__social-link button-social-linkedin">
+        <svg class="icon icon-linkedin-share" aria-hidden="true" role="img">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-linkedin-share"></use>
+        </svg>
+        <span class="visuallyhidden">Linkedin</span>
+    </a>
+    <a data-href="https://api.whatsapp.com/send?text=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F" target="_blank"
+       class="article__social-link button-social-whatsapp">
+        <svg class="icon icon-whatsapp-share" aria-hidden="true" role="img">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-whatsapp-share"></use>
+        </svg>
+        <span class="visuallyhidden">Whatsapp</span>
+    </a>
+    <a data-href="https://reddit.com/submit/?url=https%3A%2F%2Fwww.tomshardware.fr%2Fles-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg%2F&amp;resubmit=true&amp;title=Core+i9-12900KS+%3A+lancement+le+5+avril+au+prix+de+739+dollars" target="_blank"
+       class="article__social-link button-social-reddit">
+        <svg class="icon icon-reddit-share" aria-hidden="true" role="img">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-reddit-share"></use>
+        </svg>
+        <span class="visuallyhidden">Reddit</span>
+    </a>
+    <a class="article__social-link button-social-share" onclick="start()">
+        <svg class="icon icon-share" aria-hidden="true" role="img">
+            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-share"></use>
+        </svg>
+        <span class="visuallyhidden">Share</span>
+    </a>
+</div>
+                            <div id="bottom_ad" style="text-align:center"></div>
+
+                            
+                        </div>
+
+                        <div class="article__footer">
+	<div class="article__comments">
+		
+<!-- You can start editing here. -->
+
+
+			<!-- If comments are closed. -->
+		<p class="nocomments">Les commentaires sont fermés.</p>
+
+	
+	</div>
+	    <ul id="rp4wp_related_posts_widget-4" class="footer__items widget_rp4wp_related_posts_widget">
+    <div class="rp4wp-related-posts rp4wp-related-post">
+
+		<p class="article__footer-title">Les derniers articles</p>
+        <ul class="article__items rp4wp-posts-list">
+
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="image" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-120x120.png 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-120x120.png 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-240x170.png 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-240x170.png 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-240x170.png"/><noscript><img width="240" height="170" alt="image" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-240x170.png"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-120x120.png 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-120x120.png 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-240x170.png 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/image-2-240x170.png 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/black-friday-zendure-le-solarflow-4000-mix-ac-baisse-de-200-e-avec-un-powerhub-offert-des-deux-unites/" class="article__link">Black Friday Zendure : le SolarFlow 4000 Mix AC+ baisse de 200 € avec un PowerHub offert dès deux unités</a></div>
+                            <time datetime="2026-11-27">
+                                27 novembre 2026 07:50                            </time>
+                        </div>
+                </li>
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="samsung galaxy watch" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-240x170.jpg 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-240x170.jpg"/><noscript><img width="240" height="170" alt="samsung galaxy watch" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-240x170.jpg"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/samsung-galaxy-watch-240x170.jpg 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/samsung-offre-une-seconde-jeunesse-a-ses-anciennes-galaxy-watch-avec-ces-nouvelles-fonctionnalites/" class="article__link">Samsung offre une seconde jeunesse à ses anciennes Galaxy Watch avec ces nouvelles fonctionnalités</a></div>
+                            <time datetime="2026-11-27">
+                                27 novembre 2026 09:09                            </time>
+                        </div>
+                </li>
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="Toms11.27 NEW" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-240x170.jpg 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-240x170.jpg"/><noscript><img width="240" height="170" alt="Toms11.27 NEW" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-240x170.jpg"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/Toms11.27-NEW-240x170.jpg 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/windows-11-bientot-encore-plus-securise-grace-a-emerging-risks-passez-a-la-version-pro-pour-seulement-23-e/" class="article__link">Windows 11 bientôt encore plus sécurisé grâce à Emerging Risks : passez à la version Pro pour seulement 23 € pendant le Black Friday</a></div>
+                            <time datetime="2026-11-27">
+                                27 novembre 2026 08:45                            </time>
+                        </div>
+                </li>
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="intel core ultra" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-240x170.jpg 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-240x170.jpg"/><noscript><img width="240" height="170" alt="intel core ultra" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-240x170.jpg"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/intel-core-ultra-240x170.jpg 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/intel-core-ultra-4000-une-fuite-devoile-les-caracteristiques-de-sept-nouveaux-processeurs/" class="article__link">Intel Core Ultra 4000 : une fuite dévoile les caractéristiques de sept nouveaux processeurs</a></div>
+                            <time datetime="2026-11-27">
+                                27 novembre 2026 07:03                            </time>
+                        </div>
+                </li>
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="spacex" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-240x170.jpg 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-240x170.jpg"/><noscript><img width="240" height="170" alt="spacex" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-240x170.jpg"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/10/spacex-240x170.jpg 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/elon-musk-obtient-le-feu-vert-pour-envoyer-un-million-de-satellites-dans-lespace-les-astronomes-sinquietent/" class="article__link">Elon Musk obtient le feu vert pour envoyer un million de satellites dans l’espace, les astronomes s’inquiètent</a></div>
+                            <time datetime="2026-11-26">
+                                26 novembre 2026 16:29                            </time>
+                        </div>
+                </li>
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="barrettes ram" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-240x170.jpg 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-240x170.jpg"/><noscript><img width="240" height="170" alt="barrettes ram" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-240x170.jpg"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/06/barrettes-ram-240x170.jpg 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/la-chine-prend-sa-revanche-samsung-et-sk-hynix-convoitent-desormais-une-technologie-chinoise/" class="article__link">La Chine prend sa revanche : Samsung et SK hynix convoitent désormais une technologie chinoise</a></div>
+                            <time datetime="2026-11-26">
+                                26 novembre 2026 08:50                            </time>
+                        </div>
+                </li>
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="geforce rtx 5090" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-240x170.jpg 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-240x170.jpg"/><noscript><img width="240" height="170" alt="geforce rtx 5090" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-240x170.jpg"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/geforce-rtx-5090-240x170.jpg 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/le-prix-des-cartes-graphiques-nvidia-pourrait-encore-augmenter/" class="article__link">Le prix des cartes graphiques NVIDIA pourrait encore augmenter</a></div>
+                            <time datetime="2026-11-26">
+                                26 novembre 2026 07:40                            </time>
+                        </div>
+                </li>
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="macbook neo" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-240x170.jpg 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-240x170.jpg"/><noscript><img width="240" height="170" alt="macbook neo" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-240x170.jpg"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/macbook-neo-240x170.jpg 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/le-macbook-neo-2-arriverait-des-2027-avec-peu-de-nouveautes-au-programme/" class="article__link">Le MacBook Neo 2 arriverait dès 2027, avec peu de nouveautés au programme</a></div>
+                            <time datetime="2026-11-25">
+                                25 novembre 2026 15:26                            </time>
+                        </div>
+                </li>
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="WPS Pro Toms10" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-240x170.jpg 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-240x170.jpg"/><noscript><img width="240" height="170" alt="WPS Pro Toms10" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-240x170.jpg"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/WPS-Pro-Toms10-240x170.jpg 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/pdf-word-excel-powerpoint-et-ia-wps-office-sait-tout-faire-et-il-est-en-promo-sur-vip-urcdkey/" class="article__link">PDF, Word, Excel, PowerPoint et IA : WPS Office sait tout faire, et il est en promo sur VIP-URcdkey</a></div>
+                            <time datetime="2026-11-25">
+                                25 novembre 2026 12:04                            </time>
+                        </div>
+                </li>
+			                <li>
+						                            <div class="article__item-thumbnail">
+                                                                    <img width="240" height="170" alt="tesla vue autopilot_1600x900" class="related-img"
+                                         src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20240%20170'%3E%3C/svg%3E"
+                                         data-lazy-srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-240x170.jpg 1200w"
+                                         data-lazy-sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-lazy-src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-240x170.jpg"/><noscript><img width="240" height="170" alt="tesla vue autopilot_1600x900" class="related-img"
+                                         src="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-240x170.jpg"
+                                         srcset="https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-120x120.jpg 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-120x120.jpg 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-240x170.jpg 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2026/11/tesla-vue-autopilot_1600x900-240x170.jpg 1200w"
+                                         sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw"/></noscript>
+                            </div>
+						                        <div class="article__item-excerpt">
+                            <div class="related-title"><a href="https://www.tomshardware.fr/tesla-deploie-une-etonnante-nouveaute-qui-permet-de-voir-sa-voiture-rouler-de-lexterieur/" class="article__link">Tesla déploie une étonnante nouveauté qui permet de voir sa voiture rouler de l&#8217;extérieur</a></div>
+                            <time datetime="2026-11-25">
+                                25 novembre 2026 08:59                            </time>
+                        </div>
+                </li>
+			        </ul>
+        <div class="loader_home_ajax">
+            <img width="90" height="90" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2090%2090'%3E%3C/svg%3E" alt="chargement des articles" data-lazy-src="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/tg-loader.gif" /><noscript><img width="90" height="90" src="https://www.tomshardware.fr/content/themes/toms2/dist/assets/img/tg-loader.gif" alt="chargement des articles" /></noscript>
+        </div>
+    </div>
+</ul></div>                    </div>
+
+                </div>
+            </div>
+
+                            <div class="sidebar" data-sticky-container>
+                    <div id="widget-beapi-widget-advertising-3" class="widget widget-beapi-widget-advertising widget--ad"data-sticky-container style="height:1025px;">
+<div class="js-sticky">
+	<div class="ad">
+				<div id="side_ad"></div>
+			</div>
+</div></div><div id="widget-toms-widget-tendance-4" class="widget widget-toms-widget-tendance">    <div class="widget__tendance">
+        <div class="widget__head"><div class="widget__title">🔥 Les Tendances</div></div>
+        <div class="widget__body">
+            <div class="widget__tendance-list">
+                <ul class="widget__items">
+                                            <li>
+                            <a href="https://www.tomshardware.fr/category/informatique/memoires/">Prix RAM</a>
+                        </li>
+                                            <li>
+                            <a href="https://www.tomshardware.fr/tag/iphone/">Apple iPhone</a>
+                        </li>
+                                            <li>
+                            <a href="https://www.tomshardware.fr/tag/nvidia/">Nvidia</a>
+                        </li>
+                                            <li>
+                            <a href="https://www.tomshardware.fr/category/entreprises/intelligence-artificielle/">IA</a>
+                        </li>
+                                            <li>
+                            <a href="https://www.tomshardware.fr/tag/gta-6/">GTA 6</a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+</div>      <div id="mailpoet_form-3" class="widget widget_mailpoet_form">
+  
+  
+  <div class="
+    mailpoet_form_popup_overlay
+      "></div>
+  <div
+    id="mailpoet_form_5"
+    class="
+      mailpoet_form
+      mailpoet_form_widget
+      mailpoet_form_position_
+      mailpoet_form_animation_
+    "
+      >
+
+    <style type="text/css">
+     #mailpoet_form_5 .mailpoet_form {  }
+#mailpoet_form_5 .mailpoet_column_with_background { padding: 10px; }
+#mailpoet_form_5 .mailpoet_form_column:not(:first-child) { margin-left: 20px; }
+#mailpoet_form_5 .mailpoet_form_column { width: 100%; }
+#mailpoet_form_5 .moelpoet-column-responsive { display: flex; flex-basis: 100%; }
+#mailpoet_form_5 .mailpoet_paragraph { line-height: 20px; margin-bottom: 5px; }
+#mailpoet_form_5 .mailpoet_paragraph:first-child { flex: 4; }
+#mailpoet_form_5 .mailpoet_paragraph:last-child { flex: 1; text-align: center; margin-top: 15px; }
+#mailpoet_form_5 .mailpoet_segment_label, #mailpoet_form_5 .mailpoet_text_label, #mailpoet_form_5 .mailpoet_textarea_label, #mailpoet_form_5 .mailpoet_select_label, #mailpoet_form_5 .mailpoet_radio_label, #mailpoet_form_5 .mailpoet_checkbox_label, #mailpoet_form_5 .mailpoet_list_label, #mailpoet_form_5 .mailpoet_date_label { display: block; font-weight: normal; }
+#mailpoet_form_5 .mailpoet_text, #mailpoet_form_5 .mailpoet_textarea, #mailpoet_form_5 .mailpoet_select, #mailpoet_form_5 .mailpoet_date_month, #mailpoet_form_5 .mailpoet_date_day, #mailpoet_form_5 .mailpoet_date_year, #mailpoet_form_5 .mailpoet_date { display: block; }
+#mailpoet_form_5 .mailpoet_text, #mailpoet_form_5 .mailpoet_textarea { width: 100%; height: 30px; padding-left: 15px !important; }
+#mailpoet_form_5 .mailpoet_checkbox {  }
+#mailpoet_form_5 .mailpoet_submit {  }
+#mailpoet_form_5 .mailpoet_divider {  }
+#mailpoet_form_5 .mailpoet_message {  }
+#mailpoet_form_5 .mailpoet_form_loading { width: 30px; text-align: center; line-height: normal; }
+#mailpoet_form_5 .mailpoet_form_loading > span { width: 5px; height: 5px; background-color: #5b5b5b; }
+#mailpoet_form_5 input[type=submit].mailpoet_submit { background-image: unset !important; text-indent: inherit; text-transform: uppercase; width: 125px; font-size: 14px; font-weight: 700; height: 40px; margin: auto !important; }
+#mailpoet_form_5 .parsley-errors-list li, #mailpoet_form_5 .mailpoet_validate_error { color: red; }
+#mailpoet_form_5 .mailpoet_validate_success { color: green; }
+#mailpoet_form_5 .privacy { font-size: 12px; }#mailpoet_form_5{border-radius: 0px;text-align: left;}#mailpoet_form_5 form.mailpoet_form {padding: 20px;}#mailpoet_form_5{width: 100%;}#mailpoet_form_5 .mailpoet_message {margin: 0; padding: 0 20px;}#mailpoet_form_5 .mailpoet_paragraph.last {margin-bottom: 0} @media (max-width: 500px) {#mailpoet_form_5 {background-image: none;}} @media (min-width: 500px) {#mailpoet_form_5 .last .mailpoet_paragraph:last-child {margin-bottom: 0}}  @media (max-width: 500px) {#mailpoet_form_5 .mailpoet_form_column:last-child .mailpoet_paragraph:last-child {margin-bottom: 0}} 
+    </style>
+
+    <form
+      target="_self"
+      method="post"
+      action="https://www.tomshardware.fr/wp-admin/admin-post.php?action=mailpoet_subscription_form"
+      class="mailpoet_form mailpoet_form_form mailpoet_form_widget"
+      novalidate
+      data-delay=""
+      data-exit-intent-enabled=""
+      data-font-family=""
+      data-cookie-expiration-time=""
+    >
+      <input type="hidden" name="data[form_id]" value="5" />
+      <input type="hidden" name="token" value="b5d4f44c07" />
+      <input type="hidden" name="api_version" value="v1" />
+      <input type="hidden" name="endpoint" value="subscribers" />
+      <input type="hidden" name="mailpoet_method" value="subscribe" />
+
+      <label class="mailpoet_hp_email_label" style="display: none !important;">Veuillez laisser ce champ vide<input type="email" name="data[email]"/></label><p class="mailpoet_form_paragraph  mailpoet-has-font-size" style="text-align: center; font-size: 24px"><img class="emoji" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="📣" data-lazy-src="https://s.w.org/images/core/emoji/14.0.0/svg/1f4e3.svg"><noscript><img class="emoji" src="https://s.w.org/images/core/emoji/14.0.0/svg/1f4e3.svg" alt="📣"></noscript> Newsletter</p>
+<p class="mailpoet_form_paragraph " style="text-align: left">Abonnez-vous à notre newsletter pour recevoir nos dernières actus par mail !</p>
+<div class='mailpoet_form_columns_container'><div class="mailpoet_form_columns mailpoet_paragraph mailpoet_stack_on_mobile"><div class="mailpoet_form_column"><div class="mailpoet_paragraph "><label for="form_email_5" class="mailpoet-screen-reader-text"  data-automation-id="form_email_label" >Adresse e-mail <span class="mailpoet_required">*</span></label><input type="email" autocomplete="email" class="mailpoet_text" id="form_email_5" name="data[form_field_MWNhNGUxNjQ5YmFlX2VtYWls]" title="Adresse e-mail" value="" style="width:100%;box-sizing:border-box;padding:5px;margin: 0 auto 0 0;" data-automation-id="form_email"  placeholder="Adresse e-mail *" data-parsley-required="true" data-parsley-minlength="6" data-parsley-maxlength="150" data-parsley-type-message="This value should be a valid email." data-parsley-errors-container=".mailpoet_error_email_" data-parsley-required-message="Ce champ est nécessaire."/></div>
+<div class="mailpoet_paragraph "><input type="submit" class="mailpoet_submit" value="Je m’abonne !" data-automation-id="subscribe-submit-button" style="padding:5px;margin: 0 auto 0 0;border-color:transparent;" /><span class="mailpoet_form_loading"><span class="mailpoet_bounce1"></span><span class="mailpoet_bounce2"></span><span class="mailpoet_bounce3"></span></span></div>
+</div>
+</div></div>
+<div class="mailpoet_paragraph " ><a class="cursor privacy" data-href="https://www.tomshardware.fr/cnil-2/">Politique de confidentialité</a></div>
+
+      <div class="mailpoet_message">
+        <p class="mailpoet_validate_success"
+                style="display:none;"
+                >Vérifiez votre boite de réception ou votre répertoire d’indésirables pour confirmer votre abonnement.
+        </p>
+        <p class="mailpoet_validate_error"
+                style="display:none;"
+                >        </p>
+      </div>
+    </form>
+
+      </div>
+
+      </div>
+  <div id="widget-beapi-widget-advertising-5" class="widget widget-beapi-widget-advertising widget--ad"data-sticky-container style="height:100%;">
+<div class="js-sticky">
+	<div class="ad">
+				<div id="side_ad2"></div>
+			</div>
+</div></div>                </div>
+                    </div>
+    </div>
+</div>
+
+</div>  <!-- #ctBoc -->
+</main> <!-- Main content -->
+<footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+        <div class="footer__holder">
+            <div class="footer__col">
+
+                <div class="footer__bloc">
+                    
+<p class="footer__bloc-title">Suivez-nous</p>
+<div class="footer__social">
+				<span class="obs footer__social-link" data-url="aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL1RvbXNIYXJkd2FyZUZyYW5jZS8=">
+				<svg class="icon icon-facebook-color" aria-hidden="true" role="img">
+					<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-facebook-color"></use>
+				</svg>
+				<span class="visuallyhidden">Facebook</span>
+			</span>
+					<span class="obs footer__social-link" data-url="aHR0cHM6Ly90d2l0dGVyLmNvbS90b21zaGFyZHdhcmVfZnI=">
+				<svg class="icon icon-twitter-color" aria-hidden="true" role="img">
+					<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-twitter-color"></use>
+				</svg>
+				<span class="visuallyhidden">Twitter</span>
+			</span>
+					<span class="obs footer__social-link" data-url="aHR0cHM6Ly93d3cueW91dHViZS5jb20vY2hhbm5lbC9VQ0swSkhsRWJqUXlIczNhOHdzWUU1NUE=">
+				<svg class="icon icon-youtube-color" aria-hidden="true" role="img">
+					<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-youtube-color"></use>
+				</svg>
+				<span class="visuallyhidden">Youtube</span>
+			</span>
+					<span class="obs footer__social-link" data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2ZlZWQv">
+				<svg class="icon icon-rss-color" aria-hidden="true" role="img">
+					<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-rss-color"></use>
+				</svg>
+				<span class="visuallyhidden">RSS</span>
+			</span>
+					<span class="obs footer__social-link" data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL3NpbnNjcmlyZS1hLWxhLW5ld3NsZXR0ZXIv">
+				<svg class="icon icon-newsletter-color" aria-hidden="true" role="img">
+					<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#icon-newsletter-color"></use>
+				</svg>
+				<span class="visuallyhidden">Newsletter</span>
+			</span>
+		</div>                </div>
+
+                <div class="footer__bloc-group">
+
+					                        <div class="footer__bloc">
+                            <p class="footer__bloc-title">Entreprise</p>
+	                        <ul id="menu-menu-footer-gauche" class="footer__menu"><li id="menu-item-511727" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-511727"><span data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NuaWwtMi8=" class="obs">Confidentialité et Cookies</span></li>
+<li id="menu-item-511728" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-511728"><span data-url="aHR0cHM6Ly93d3cudG9tc2hhcmR3YXJlLmZyL2NvbmRpdGlvbnMtZ2VuZXJhbGVzLWR1dGlsaXNhdGlvbi8=" class="obs">Mentions légales et CGU</span></li>
+<li id="menu-item-528223" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-528223"><span data-url="Iw==" class="obs">Préférences Cookies</span></li>
+<li id="menu-item-868845" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-868845"><span data-url="aHR0cHM6Ly9nYWxheGllbWVkaWEuZnIv" class="obs">Qui sommes nous</span></li>
+</ul>                        </div>
+					
+					                        <div class="footer__bloc">
+                            <p class="footer__bloc-title">À propos</p>
+	                        <ul id="menu-footer-entreprise-1" class="footer__menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-483052"><a href="https://www.tomshardware.fr/contact/">Contact</a></li>
+</ul>                        </div>
+					
+                </div>
+
+				
+				                    <div class="footer__bloc">
+                        <div class="footer__copyright">
+							                            <img width="880" height="160"
+                                 alt="Tom's Hardware" class="footer__logo"
+                                 src="https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png"
+                                 srcset="https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png 300w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png 768w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png 1024w,
+							https://www.tomshardware.fr/content/uploads/sites/3/2018/11/th-logo-blanc-800-160-2.png 1200w"
+                                 sizes="(max-width: 709px) 100vw, (max-width: 909px) 100vw,
+	(max-width: 1362px) 100vw, 100vw" data-skip-lazy/>
+                            © 2026 Galaxie Media Tous droits réservés                        </div>
+                    </div>
+				
+            </div>
+
+			                <div class="footer__col">
+					<ul id="widget-beapi-widget-rss-feed-2" class="footer__items widget-beapi-widget-rss-feed">
+    <div class="footer__bloc">
+        <p class="footer__bloc-title"><a href="https://www.tomsguide.fr"><p class="footer__bloc-title widgettitle">Tom's Guide</p></a></p>
+        <ul class="footer__items"><li>
+                <div class="footer__item-thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="WELOCK baisse ses prix pour le Black Friday : quatre serrures connectées à découvrir dès 119€ !" data-lazy-src="https://www.tomsguide.fr/content/uploads/sites/2/2026/11/image-35-150x150.jpeg"><noscript><img src="https://www.tomsguide.fr/content/uploads/sites/2/2026/11/image-35-150x150.jpeg" alt="WELOCK baisse ses prix pour le Black Friday : quatre serrures connectées à découvrir dès 119€ !"></noscript>
+                </div>
+			            <div class="footer__item-excerpt">
+                <p>
+                    <time datetime="2026-11-27">27/11</time> <a href='https://www.tomsguide.fr/welock-baisse-ses-prix-pour-le-black-friday-quatre-serrures-connectees-a-decouvrir-des-119e/'>WELOCK baisse ses prix pour le Black Friday : quatre serrures connectées à découvrir dès 119€ !</a>
+                </p>
+            </div>
+			</li><li>
+                <div class="footer__item-thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Epic Games Store : ce jeu coop gratuit va mettre vos nerfs à rude épreuve, et il arrive avec un pack à 100 dollars" data-lazy-src="https://www.tomsguide.fr/content/uploads/sites/2/2026/11/shutterstock_2206768709-150x150.jpg"><noscript><img src="https://www.tomsguide.fr/content/uploads/sites/2/2026/11/shutterstock_2206768709-150x150.jpg" alt="Epic Games Store : ce jeu coop gratuit va mettre vos nerfs à rude épreuve, et il arrive avec un pack à 100 dollars"></noscript>
+                </div>
+			            <div class="footer__item-excerpt">
+                <p>
+                    <time datetime="2026-11-27">27/11</time> <a href='https://www.tomsguide.fr/epic-games-store-ce-jeu-coop-gratuit-va-mettre-vos-nerfs-a-rude-epreuve-et-il-arrive-avec-un-pack-a-100-dollars/'>Epic Games Store : ce jeu coop gratuit va mettre vos nerfs à rude épreuve, et il arrive avec un pack à 100 dollars</a>
+                </p>
+            </div>
+			</li><li>
+                <div class="footer__item-thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Black Friday : ces écouteurs Bose à réduction de bruit profitent de 45 % de remise sur Amazon !" data-lazy-src="https://www.tomsguide.fr/content/uploads/sites/2/2026/11/Bon-plan-Bose-QuietComfort-Earbuds-150x150.jpg"><noscript><img src="https://www.tomsguide.fr/content/uploads/sites/2/2026/11/Bon-plan-Bose-QuietComfort-Earbuds-150x150.jpg" alt="Black Friday : ces écouteurs Bose à réduction de bruit profitent de 45 % de remise sur Amazon !"></noscript>
+                </div>
+			            <div class="footer__item-excerpt">
+                <p>
+                    <time datetime="2026-11-26">26/11</time> <a href='https://www.tomsguide.fr/black-friday-ces-ecouteurs-bose-a-reduction-de-bruit-profitent-de-45-de-remise-sur-amazon/'>Black Friday : ces écouteurs Bose à réduction de bruit profitent de 45 % de remise sur Amazon !</a>
+                </p>
+            </div>
+			</li><li>
+                <div class="footer__item-thumbnail">
+                    <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="GTA 6 : pourquoi vous ne pouvez pas rejouer les missions" data-lazy-src="https://www.tomsguide.fr/content/uploads/sites/2/2026/11/MISSION-gta-150x150.jpg"><noscript><img src="https://www.tomsguide.fr/content/uploads/sites/2/2026/11/MISSION-gta-150x150.jpg" alt="GTA 6 : pourquoi vous ne pouvez pas rejouer les missions"></noscript>
+                </div>
+			            <div class="footer__item-excerpt">
+                <p>
+                    <time datetime="2026-11-26">26/11</time> <a href='https://www.tomsguide.fr/gta-6-pourquoi-vous-ne-pouvez-pas-rejouer-les-missions/'>GTA 6 : pourquoi vous ne pouvez pas rejouer les missions</a>
+                </p>
+            </div>
+			</li></ul>    </div>
+</ul>                </div>
+			
+        </div>
+    </div>
+</footer>
+</div><!-- Main -->
+<script type="text/javascript">
+    window._taboola = window._taboola || [];
+    _taboola.push({
+        mode: 'thumbnails-a',
+        container: 'taboola-below-article-thumbnails',
+        placement: 'Below Article Thumbnails',
+        target_type: 'mix'
+    });
+</script><script type="rocketlazyloadscript" async data-rocket-src="https://www.googletagmanager.com/gtag/js?id=G-6QF1M6F57G"></script>
+<script type="rocketlazyloadscript">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6QF1M6F57G', {'anonymize_ip': true});
+</script><script type="rocketlazyloadscript" data-minify="1" data-rocket-src="https://www.tomshardware.fr/content/cache/min/3/widget/wmain.js?ver=1787214458" async defer></script><svg class="svg-sprite"><symbol id="icon-arrow-down" viewBox="0 0 52.2 28.1"><path d="M26.6 28.138c1-.1 2-.5 2.8-1.2l21-18c2.2-1.7 2.5-4.9.8-7-1.7-2.2-4.9-2.5-7-.8-.1.1-.2.1-.2.2l-17.8 15.2-17.8-15.2c-2-1.9-5.2-1.7-7.1.3s-1.7 5.2.3 7.1c.1.1.2.1.2.2l21 18c1.1.8 2.4 1.3 3.8 1.2z"/></symbol><symbol id="icon-arrow-left" viewBox="0 0 28.1 52.2"><path d="M0 26.638c.1 1 .5 2 1.2 2.8l18 21c1.7 2.2 4.9 2.5 7 .8 2.2-1.7 2.5-4.9.8-7-.1-.1-.1-.2-.2-.2l-15.2-17.8 15.2-17.8c1.9-2 1.7-5.2-.3-7.1-2-1.9-5.2-1.7-7.1.3-.1.1-.1.2-.2.2l-18 21c-.9 1.1-1.3 2.4-1.2 3.8z"/></symbol><symbol id="icon-arrow-right" viewBox="0 0 28.1 52.2"><path d="M28.1 25.638c-.1-1-.5-2-1.2-2.8l-18-21c-1.7-2.2-4.9-2.5-7-.8-2.2 1.7-2.5 4.9-.8 7 .1.1.1.2.2.2l15.2 17.8-15.2 17.8c-1.9 2-1.7 5.2.3 7.1 2 1.9 5.2 1.7 7.1-.3.1-.1.1-.2.2-.2l18-21c.9-1.1 1.3-2.4 1.2-3.8z"/></symbol><symbol id="icon-close-circle" viewBox="0 0 7 7"><path d="M3.5 7C1.6 7 0 5.4 0 3.5S1.6 0 3.5 0 7 1.6 7 3.5 5.4 7 3.5 7zm1.6-4.4c.2-.2.2-.5 0-.7-.2-.2-.5-.2-.7 0l-.9.9-.9-.9c-.2-.2-.5-.2-.7 0-.2.2-.2.5 0 .7l.9.9-.9.9c-.2.2-.2.5 0 .7.2.2.5.2.7 0l.9-.9.9.9c.2.2.5.2.7 0 .2-.2.2-.5 0-.7l-.9-.9.9-.9z"/></symbol><symbol id="icon-close" viewBox="0 0 51.6 51.8"><path d="M42.9.138l-17 17L8.7.038 0 8.638l17.2 17.2L0 43.038l8.7 8.7 17.2-17.2 17 17 8.7-8.7-17-17 17-17-8.7-8.7z"/></symbol><symbol id="icon-facebook-color" viewBox="0 0 600 600"><path fill="#fff" d="M148 108.2h355V600H148z"/><path fill="#3d5a9a" d="M600.5 71.8v456.4c0 39.6-32.2 71.8-72 71.8H402.9c.1-.6.2-1.1.2-1.7V387h59.3c3.9 0 7.1-2.9 7.5-6.7l9-78.1c.2-2.2-.4-4.3-1.9-5.9-1.4-1.6-3.5-2.5-5.7-2.5H403v-49c0-14.8 8-22.3 23.6-22.3h44.6c4.2 0 7.6-3.4 7.6-7.6v-71.7c0-4.2-3.4-7.6-7.6-7.6h-61.5c-.4 0-1.4-.1-2.8-.1-7.5 0-27.9 1-49.5 10.9-9.3 4.2-18.8 10.1-27.6 18.2-32.5 29.9-26.4 65.8-26.9 71.9v57.3H249c-1.8 0-3.5.7-4.9 1.8-1.7 1.4-2.7 3.5-2.7 5.8v77.2c0 4.2 3.4 7.6 7.6 7.6h51.5v212.3c0 .6.1 1.1.2 1.7H72c-39.8 0-72-32.1-72-71.8V71.8C0 32.1 32.2 0 72 0h456.5c39.8 0 72 32.1 72 71.8z"/></symbol><symbol id="icon-facebook" viewBox="0 0 14.002 30"><path d="M7.986 30V14.98h4.956l.783-4.977H7.986V7.507c0-1.299.426-2.539 2.29-2.539h3.726V0H8.713C4.266 0 3.052 2.929 3.052 6.988V10H0v4.98h3.052V30h4.934z"/></symbol><symbol id="icon-google-plus-color" viewBox="0 0 600 600"><path fill="#ca4738" d="M528.5 0H72C32.2 0 0 32.1 0 71.8v456.6c0 39.7 32.2 71.8 72 71.8l456.5-.2c39.8 0 72-32.2 72-71.8V71.8c0-39.7-32.2-71.8-72-71.8z"/><path fill="#fff" d="M201.1 280.2v47.4h78.5c-3.2 20.3-23.7 59.7-78.5 59.7-47.3 0-85.8-39.1-85.8-87.4 0-48.2 38.6-87.4 85.8-87.4 26.9 0 44.9 11.5 55.2 21.4l37.6-36.2c-24.1-22.5-55.4-36.2-92.7-36.2-76.5 0-138.4 61.9-138.4 138.4s61.9 138.4 138.4 138.4c79.9 0 132.9-56.1 132.9-135.2 0-9.1-1-16-2.2-22.9H201.1zm276.8 0v-59.3h-39.5v59.3h-59.3v39.6h59.3v59.3h39.5v-59.3h59.3v-39.6z"/></symbol><symbol id="icon-google" viewBox="0 0 32 32"><path d="M16.319 13.713V19.2h9.075c-.369 2.356-2.744 6.9-9.075 6.9C10.856 26.1 6.4 21.575 6.4 16s4.456-10.1 9.919-10.1c3.106 0 5.188 1.325 6.375 2.469l4.344-4.181C24.25 1.576 20.638 0 16.319 0c-8.844 0-16 7.156-16 16s7.156 16 16 16c9.231 0 15.363-6.494 15.363-15.631 0-1.05-.113-1.85-.25-2.65l-15.113-.006z"/></symbol><symbol id="icon-instagram-color" viewBox="0 0 600 600"><path fill="#fff" stroke="#000" stroke-miterlimit="10" d="M61 79.2h484v449H61z"/><linearGradient id="a" x1="39.21" x2="475.211" y1="45.696" y2="469.029" gradientTransform="matrix(1 0 0 -1 0 599.2)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fcc010"/><stop offset=".507" stop-color="#e9473a"/><stop offset=".99" stop-color="#833e90"/></linearGradient><path fill="url(#a)" d="M373.1 142.1H227.4c-46.9 0-85 38.1-85 85v145.8c0 46.9 38.1 85 85 85h145.8c46.9 0 85-38.1 85-85V227.1c-.1-46.9-38.2-85-85.1-85zm-72.9 255c-53.7 0-97.2-43.5-97.2-97.2s43.5-97.2 97.2-97.2 97.2 43.5 97.2 97.2-43.5 97.2-97.2 97.2zm104.5-188.6c-7.2 0-12.9-5.8-12.9-12.9 0-7.2 5.8-12.9 12.9-12.9 7.2 0 12.9 5.8 12.9 12.9s-5.7 12.9-12.9 12.9z"/><linearGradient id="b" x1="39.103" x2="475.103" y1="45.806" y2="469.14" gradientTransform="matrix(1 0 0 -1 0 599.2)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fcc010"/><stop offset=".507" stop-color="#e9473a"/><stop offset=".99" stop-color="#833e90"/></linearGradient><path fill="url(#b)" d="M300.2 239.2c-33.5 0-60.7 27.2-60.7 60.7s27.3 60.7 60.7 60.7c33.5 0 60.7-27.3 60.7-60.7.1-33.4-27.2-60.7-60.7-60.7z"/><linearGradient id="c" x1="39.186" x2="475.186" y1="45.721" y2="469.054" gradientTransform="matrix(1 0 0 -1 0 599.2)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fcc010"/><stop offset=".507" stop-color="#e9473a"/><stop offset=".99" stop-color="#833e90"/></linearGradient><path fill="url(#c)" d="M528.5 0H72C32.2 0 0 32.1 0 71.8v456.4C0 567.8 32.2 600 72 600h456.5c39.8 0 72-32.1 72-71.8V71.8c0-39.7-32.2-71.8-72-71.8zm-33.9 372.8c0 67.1-54.4 121.5-121.5 121.5H227.4c-67.1 0-121.5-54.4-121.5-121.5V227.1c0-67.1 54.4-121.5 121.5-121.5h145.8c67.1 0 121.5 54.4 121.5 121.5v145.7h-.1z"/></symbol><symbol id="icon-instagram" viewBox="0 0 32 32"><path d="M16 2.881c4.275 0 4.781.019 6.462.094 1.563.069 2.406.331 2.969.55a4.952 4.952 0 011.837 1.194 5.015 5.015 0 011.2 1.838c.219.563.481 1.412.55 2.969.075 1.688.094 2.194.094 6.463s-.019 4.781-.094 6.463c-.069 1.563-.331 2.406-.55 2.969a4.94 4.94 0 01-1.194 1.837 5.02 5.02 0 01-1.837 1.2c-.563.219-1.413.481-2.969.55-1.688.075-2.194.094-6.463.094s-4.781-.019-6.463-.094c-1.563-.069-2.406-.331-2.969-.55a4.952 4.952 0 01-1.838-1.194 5.02 5.02 0 01-1.2-1.837c-.219-.563-.481-1.413-.55-2.969-.075-1.688-.094-2.194-.094-6.463s.019-4.781.094-6.463c.069-1.563.331-2.406.55-2.969a4.964 4.964 0 011.194-1.838 5.015 5.015 0 011.838-1.2c.563-.219 1.412-.481 2.969-.55 1.681-.075 2.188-.094 6.463-.094zM16 0c-4.344 0-4.887.019-6.594.094-1.7.075-2.869.35-3.881.744-1.056.412-1.95.956-2.837 1.85a7.833 7.833 0 00-1.85 2.831C.444 6.538.169 7.7.094 9.4.019 11.113 0 11.656 0 16s.019 4.887.094 6.594c.075 1.7.35 2.869.744 3.881.413 1.056.956 1.95 1.85 2.837a7.82 7.82 0 002.831 1.844c1.019.394 2.181.669 3.881.744 1.706.075 2.25.094 6.594.094s4.888-.019 6.594-.094c1.7-.075 2.869-.35 3.881-.744 1.05-.406 1.944-.956 2.831-1.844s1.438-1.781 1.844-2.831c.394-1.019.669-2.181.744-3.881.075-1.706.094-2.25.094-6.594s-.019-4.887-.094-6.594c-.075-1.7-.35-2.869-.744-3.881a7.506 7.506 0 00-1.831-2.844A7.82 7.82 0 0026.482.843C25.463.449 24.301.174 22.601.099c-1.712-.081-2.256-.1-6.6-.1z"/><path d="M16 7.781c-4.537 0-8.219 3.681-8.219 8.219s3.681 8.219 8.219 8.219 8.219-3.681 8.219-8.219A8.221 8.221 0 0016 7.781zm0 13.55a5.331 5.331 0 110-10.663 5.331 5.331 0 010 10.663zM26.462 7.456a1.919 1.919 0 11-3.838 0 1.919 1.919 0 013.838 0z"/></symbol><symbol id="icon-linkedin" viewBox="0 0 32 32"><path d="M12 12h5.535v2.837h.079c.77-1.381 2.655-2.837 5.464-2.837C28.92 12 30 15.637 30 20.367V30h-5.769v-8.54c0-2.037-.042-4.657-3.001-4.657-3.005 0-3.463 2.218-3.463 4.509V30H12V12zM2 12h6v18H2V12zm6-5a3 3 0 11-6 0 3 3 0 016 0z"/></symbol><symbol id="icon-menu" viewBox="153.6 192.1 76.8 64"><path d="M230.4 246.4v6.4c0 .9-.3 1.6-1 2.3-.6.6-1.4 1-2.3 1h-70.4c-.9 0-1.6-.3-2.3-1-.6-.6-.9-1.4-.9-2.3v-6.4c0-.9.3-1.6 1-2.3s1.4-1 2.3-1h70.4c.9 0 1.6.3 2.3 1 .6.7.9 1.5.9 2.3zm0-25.6v6.4c0 .9-.3 1.6-1 2.3s-1.4.9-2.3.9h-70.4c-.9 0-1.6-.3-2.3-.9-.6-.6-.9-1.4-.9-2.3v-6.4c0-.9.3-1.6 1-2.3s1.4-.9 2.2-.9h70.4c.9 0 1.6.3 2.3 1 .7.6 1 1.4 1 2.2zm0-25.6v6.4c0 .9-.3 1.6-1 2.3s-1.4 1-2.3 1h-70.4c-.9 0-1.6-.3-2.3-1s-.9-1.4-.9-2.3v-6.4c0-.9.3-1.6 1-2.3s1.4-.9 2.2-.9h70.4c.9 0 1.6.3 2.3 1s1 1.4 1 2.2z"/></symbol><symbol id="icon-newsletter-color" viewBox="0 0 600 600"><style/><path fill="#fff" stroke="#000" stroke-miterlimit="10" d="M80 113.2h463v367H80z"/><path fill="currentColor" d="M148.6 218.7v171.1c0 7.7 6.3 14 14 14h275.3c7.7 0 14-6.3 14-14V218.7L300.3 331.5 148.6 218.7z"/><path fill="currentColor" d="M435.4 196.1H165.2l135.1 100.4z"/><path fill="currentColor" d="M528.6 0H72.1C32.3 0 .1 32.1.1 71.8v456.4c0 39.6 32.2 71.8 72 71.8h456.5c39.8 0 72-32.1 72-71.8V71.8c0-39.7-32.3-71.8-72-71.8zm-48.5 389.9c0 23.2-18.9 42.1-42.1 42.1H162.7c-23.2 0-42.1-18.9-42.1-42.1V210.1c0-23.2 18.9-42.1 42.1-42.1H438c23.2 0 42.1 18.9 42.1 42.1v179.8z"/></symbol><symbol id="icon-print-color" viewBox="0 0 600 600"><style>.st2{fill:#fff}</style><path fill="#fff" stroke="#000" stroke-miterlimit="10" d="M80 160.2h463v367H80v-367z"/><path fill="currentColor" d="M528.6 0H72.1C32.3 0 .1 32.1.1 71.8v456.4c0 39.6 32.2 71.8 72 71.8h456.5c39.8 0 72-32.1 72-71.8V71.8c0-39.7-32.3-71.8-72-71.8z"/><path d="M150 226.6h55.2v-95.7c0-10 7.9-17.9 17.4-17.9h155.1c10 0 17.9 7.9 17.9 17.9v95.7h54.7c18.9 0 34.7 15.2 34.7 34.2v110.4c0 18.4-15.8 34.2-34.7 34.2h-54.7v64.2c0 9.5-7.9 17.4-17.9 17.4H222.5c-9.5 0-17.4-7.9-17.4-17.4v-64.2H150c-18.9 0-34.2-15.8-34.2-34.2V260.8c0-18.9 15.2-34.2 34.2-34.2zM378.7 366c0-4.2-3.7-7.9-7.9-7.9H229.9c-4.2 0-7.9 3.7-7.9 7.9v97.3c0 4.2 3.7 7.9 7.9 7.9h140.9c4.2 0 7.9-3.7 7.9-7.9V366zm-156.2-24.2h155.1c10 0 17.9 7.9 17.9 17.9V387h53.1c9.5 0 17.4-7.9 17.4-17.4V261.9c0-8.9-7.9-16.8-17.4-16.8H152c-9.5 0-17.4 7.9-17.4 16.8v107.8c0 9.5 7.9 17.4 17.4 17.4h53.1v-27.3c.1-10.1 8-18 17.4-18zm-.5-115.2h156.7v-89.9c0-4.2-3.7-7.4-7.9-7.4H229.9c-4.2 0-7.9 3.2-7.9 7.4v89.9z" class="st2"/><path d="M423.9 257.1h30v43.1h-30v-43.1zm4.8 4.8h20V295h-20v-33.1z" class="st2"/></symbol><symbol id="icon-rss-color" viewBox="0 0 600 600"><path fill="#fff" stroke="#000" stroke-miterlimit="10" d="M60 89.2h482v423H60z"/><path fill="#f18326" d="M528 .2H71.5C31.7.2-.5 32.3-.5 72v456.4c0 39.6 32.2 71.8 72 71.8H528c39.8 0 72-32.1 72-71.8V72C600 32.4 567.8.2 528 .2zM184.2 371c24.9 0 45.1 20.2 45.1 45.1s-20.2 45.1-45.1 45.1-45.1-20.2-45.1-45.1 20.2-45.1 45.1-45.1zm-44.7-62.2v-63c117.8 0 213.7 95.8 213.7 213.7h-63c0-83.1-67.6-150.7-150.7-150.7zm257.9 150.7c0-68.8-26.7-133.4-75.3-182s-113.2-75.3-182-75.3v-63c85.6 0 166 33.3 226.5 93.7 60.5 60.5 93.8 140.9 93.8 226.5h-63v.1z"/></symbol><symbol id="icon-search" viewBox="0 0 685.5 685.5"><path d="M429.7 493.7C385.2 525.4 330.8 544 272 544 121.8 544 0 422.2 0 272S121.8 0 272 0s272 121.8 272 272c0 58.8-18.6 113.2-50.3 157.7l178.7 178.7c17.6 17.6 17.5 45.8 0 63.2l-.8.8c-17.4 17.4-45.8 17.5-63.2 0L429.7 493.7zM272 480c114.9 0 208-93.1 208-208S386.9 64 272 64 64 157.1 64 272s93.1 208 208 208z"/></symbol><symbol id="icon-toms-guide-logo" viewBox="0 0 806.3 252.7"><style>.st0{fill:#fff}</style><g transform="matrix(.6 0 0 .6 21 13.2)"><g id="_Group_"><path id="_Group_2" d="M458.5 130h22.1v17c.3 5.2-1.1 10.4-3.9 14.8-3.5 4.3-8.2 7.6-13.4 9.6l-4.8-9.1c3-1.2 5.8-3 8.1-5.3 1.5-1.8 2.4-4.1 2.5-6.4h-10.6V130z" class="st0"/><path id="_Compound_Path_" d="M134.2 150.7h9.9v-16.8l33.6-10.6v27.6H195v23.7h-17.3v37.8c0 2.2.3 4.4 1 6.5.7 1.9 2.3 2.8 5 2.8 1.8-.1 3.6-.4 5.3-1 2.1-.6 4.1-1.3 6.1-2.1V242c-1.7.7-3.5 1.2-5.3 1.5-2.1.4-4.2.7-6.4 1l-6.1.6c-1.9 0-3.4.3-4.5.3-5.4.2-10.9-.7-15.9-2.8-3.6-1.6-6.5-4.3-8.5-7.7-2-3.7-3.3-7.8-3.7-12-.5-4.7-.8-10-.9-15.9v-32.5h-9.7v-23.8z" class="st0"/><path id="_Compound_Path_2" d="M249.6 244.5c-6.5 0-12.9-1-19.1-3-6-1.9-11.6-5-16.4-9.1-4.9-4.1-8.7-9.3-11.3-15.2-2.9-6.7-4.3-13.9-4.2-21.2-.1-7 1.5-13.9 4.5-20.2 2.7-5.7 6.6-10.8 11.3-14.9 4.7-4 10.1-7.1 15.9-9.1 5.9-2.1 12.1-3.1 18.3-3.1 6.8-.1 13.6 1.1 20.1 3.4 5.9 2.2 11.3 5.5 15.9 9.7 4.6 4.3 8.2 9.5 10.6 15.4 2.6 6.5 3.9 13.5 3.8 20.6.1 6.9-1.2 13.7-3.9 20-2.5 5.6-6.1 10.6-10.6 14.7-4.6 4.1-10 7.2-15.9 9.1-6 1.8-12.5 2.9-19 2.9zm0-23.4c1.9 0 3.8-.6 5.3-1.8 1.7-1.5 3-3.3 3.9-5.3 1.2-2.4 2.1-4.9 2.6-7.6.6-3.2.8-6.4.8-9.6 0-3.2-.3-6.4-.9-9.6-.6-2.7-1.5-5.4-2.8-7.9-1-2.1-2.4-3.9-4.1-5.3-1.7-1.3-3.7-2-5.8-1.9-1.8 0-3.6.6-5 1.8-1.7 1.5-3 3.3-3.9 5.3-1.2 2.4-2.1 5-2.7 7.7-.7 3.1-1 6.2-1 9.3-.3 6.3 1 12.5 3.9 18.1 1.7 3.9 5.5 6.6 9.7 6.8z" class="st0"/><path id="_Compound_Path_3" d="M357.9 242.1h-54v-23.9h7.7v-43.1h-7.7V151h34.5l4 10.6 3.2-3.6c1.5-1.6 3.2-3.1 5-4.5 1.9-1.4 4-2.6 6.3-3.6 2.5-1 5.3-1.6 8-1.5 3.9-.1 7.8.4 11.6 1.4 2.7.8 5.3 2 7.7 3.4 1.9 1.2 3.5 2.6 4.9 4.3 1.2 1.5 2.2 2.8 2.9 3.9 3.2-3.4 6.9-6.3 10.9-8.7 4.8-2.9 10.3-4.3 15.9-4.2 6.2-.3 12.3 1 17.8 3.8 4.2 2.2 7.8 5.6 10.3 9.6 2.7 4.3 4.5 9 5.3 14 .8 5.4 1.2 10.8 1.2 16.3v25.2h9V242h-46.6v-52.7c0-1.8-.1-3.5-.3-5.3-.1-1.6-.5-3.2-1-4.7-.4-1.2-1.2-2.4-2.1-3.3-1-.9-2.4-1.4-3.8-1.3-3.1-.4-6.1 1.1-7.7 3.8-1.3 3-1.8 6.2-1.6 9.5v29.6h10.6v24.5h-47.1v-46.6c.1-5.3-.2-10.7-1.1-15.9-.6-3.1-3.4-5.2-6.6-4.8-2.4-.2-4.8.8-6.3 2.7-1.5 2.5-2.1 5.4-1.9 8.3v32.5h11v23.8z" class="st0"/><path id="_Compound_Path_4" d="M481.4 242.1v-32.9h24.5c-.1 2.2.7 4.4 2.3 6 1.5 1.6 3.3 2.9 5.3 3.8 2 .9 4.2 1.5 6.4 1.9 1.8.3 3.5.5 5.3.5 1.8 0 3.6-.4 5.3-1.2 1.9-.9 2.9-3 2.7-5 0-1.7-1.3-3.1-3.8-4.1-3.1-1.2-6.3-2.2-9.5-3-3.8-1-7.9-2.1-12.3-3.4-4.3-1.3-8.5-3.2-12.4-5.6-3.8-2.3-7-5.5-9.4-9.2-2.7-4.4-4-9.5-3.8-14.7-.1-4.2 1-8.4 3.2-12 2.1-3.3 4.8-6.1 8.1-8.2 3.3-2.1 6.8-3.8 10.6-4.8 3.4-1 7-1.5 10.6-1.5 5.8-.1 11.5 1.3 16.5 4.1 4.5 2.2 8.2 5.7 10.6 10.1l1.5-12h22.5v32.9h-24c0-1.9-.6-3.7-1.6-5.3-1.2-1.7-2.6-3.2-4.3-4.4-1.8-1.3-3.8-2.3-5.9-3-2.2-.7-4.5-1.1-6.8-1.1-1.8 0-3.6.5-5 1.5-1.5 1.2-2.3 3.1-2.1 5 .1 2.3 1.6 4.3 3.8 4.9 3.1 1.4 6.3 2.6 9.6 3.6l12.5 3.9c4.4 1.3 8.6 3 12.5 5.3 3.8 2.3 7 5.3 9.6 8.9 2.7 4.1 4 8.9 3.8 13.8.1 4-.9 8-2.8 11.5-1.9 3.4-4.4 6.3-7.5 8.7-3.3 2.4-6.9 4.2-10.9 5.3-4.1 1.2-8.5 1.8-12.8 1.8-6 .1-12-1.2-17.3-4-4.3-2.1-7.9-5.4-10.6-9.3l-1.6 11.1-22.8.1z" class="st0"/><path id="_Compound_Path_5" d="M629.1 243.2c1.5 1.3 3.1 2.4 4.8 3.4 2.4 1.4 4.9 2.7 7.4 3.8 3 1.3 6.1 2.4 9.2 3.2 3.4.9 6.9 1.3 10.3 1.3 3.5.1 7-.4 10.2-1.6 2.4-.9 4.6-2.3 6.5-4.1 1.5-1.5 2.7-3.3 3.4-5.3.7-1.9 1-3.9 1-5.9v-6.3c-.8 1.1-1.7 2.1-2.8 3-1.3 1.2-2.8 2.2-4.3 3.1-2 1.1-4 2-6.2 2.7-2.6.8-5.3 1.1-8 1.1-6.9.3-13.9-1-20.2-3.8-5.2-2.4-9.7-5.9-13.3-10.3-3.5-4.3-6.1-9.3-7.7-14.6-1.8-5.4-2.8-11.1-2.9-16.8-.1-6.5.9-13 2.9-19.2 1.8-5.5 4.8-10.6 8.7-14.8 4-4.2 8.9-7.4 14.4-9.5 6.4-2.4 13.1-3.5 19.9-3.4 3.9 0 7.8.8 11.3 2.4 3 1.3 5.7 3.1 8.1 5.3l3.7-5.9H729v23.9h-11v54.6c.1 7-1.1 14-3.4 20.6-2.2 6.1-5.8 11.5-10.6 15.9-5.2 4.6-11.2 8.1-17.8 10.2-8.1 2.6-16.6 3.8-25.1 3.7-4.7 0-9.4-.5-14-1.6-4.1-1-8-2.4-11.9-4.1-3.3-1.5-6.4-3.3-9.4-5.3-2.3-1.6-4.5-3.4-6.6-5.3l9.9-20.4zm26.5-47.7c0 2.8.3 5.5.9 8.2.5 2.5 1.4 4.9 2.7 7.2 1 2 2.4 3.8 4.1 5.3 1.5 1.3 3.4 2 5.3 2 3.8-.2 7.2-2.4 9.1-5.7 2.9-4.7 4.2-10.1 3.9-15.5 0-3.2-.3-6.4-.9-9.5-.5-2.7-1.4-5.3-2.7-7.7-1-2.1-2.4-3.9-4.2-5.3-1.5-1.2-3.4-1.8-5.3-1.9-4.1.1-7.7 2.5-9.4 6.2-2.6 5.2-3.7 10.9-3.4 16.7h-.1z" class="st0"/><path id="_Compound_Path_6" d="M736.5 150.7H781v44c-.3 5.9.4 11.8 2.1 17.4 1.1 3.3 4.3 5.5 7.7 5.3 3.1 0 6.1-1.4 8.1-3.8 2.3-2.8 3.6-6.4 3.4-10v-28.8h-12v-24.1h47.3v67.1h9v24.3h-34.5l-4.9-11.5-3.6 4.1c-3.4 3.8-7.8 6.6-12.7 8.2-3.2 1.1-6.6 1.6-10 1.5-5.9.2-11.8-.8-17.4-2.8-4.5-1.7-8.4-4.5-11.3-8.2-3.1-4.1-5.1-8.9-6.1-13.9-1.3-6.5-1.9-13.1-1.8-19.7v-25h-7.7l-.1-24.1z" class="st0"/><path id="_Compound_Path_7" d="M904.7 242.1h-51.2v-23.9h7.7v-43.7h-7.7v-23.7H896v67.4h8.7v23.9z" class="st0"/><path id="_Compound_Path_8" d="M973.7 128.9h-8.4v-23.7h45.5v113.1h8.7v23.9h-42.7l-3.1-6.8c-.9.8-1.8 1.6-2.8 2.3-1.5 1.1-3.1 2-4.8 2.8-2.2 1-4.5 1.8-6.8 2.4-2.8.7-5.7 1-8.6 1-6.1.1-12.1-1.3-17.5-3.9-5.2-2.5-9.7-6.2-13.4-10.6-3.7-4.6-6.6-9.8-8.5-15.4-2-5.9-3-12.1-3-18.3-.1-6.6 1.1-13.1 3.5-19.2 2.1-5.5 5.3-10.5 9.3-14.7 3.9-4 8.5-7.1 13.6-9.3 5-2.2 10.4-3.3 15.9-3.3 5.2-.2 10.3.7 15.1 2.7 2.7 1.3 5.4 2.7 8 4.3v-27.3zm-26.2 66.6c0 2.8.3 5.5.9 8.2.5 2.5 1.4 4.9 2.7 7.2 1 2 2.4 3.8 4.1 5.3 1.5 1.3 3.4 2 5.3 2 3.8-.2 7.2-2.4 9.1-5.7 2.9-4.7 4.2-10.1 3.9-15.5 0-3.2-.3-6.4-.9-9.5-.5-2.7-1.4-5.3-2.7-7.7-1-2.1-2.4-3.9-4.2-5.3-1.5-1.2-3.4-1.8-5.3-1.9-4.1.1-7.7 2.5-9.4 6.2-2.5 5.2-3.8 11-3.5 16.7z" class="st0"/><path id="_Compound_Path_9" d="M1118.8 229.5c-6.3 5.5-13.6 9.7-21.6 12.4-8.3 2.5-16.9 3.7-25.6 3.6-5.8 0-11.6-1-17.2-2.8-5.7-1.9-10.9-4.8-15.4-8.7-4.8-4.3-8.6-9.5-11.2-15.4-3.1-7.1-4.6-14.8-4.4-22.5-.1-6.9 1.2-13.7 3.8-20 2.5-5.7 6.1-10.8 10.6-15.1 4.5-4.2 9.8-7.4 15.5-9.4 6.2-2.2 12.8-3.2 19.3-3.2 6.8-.1 13.6 1 20 3.3 5.4 2 10.4 5.1 14.5 9.1 3.9 3.9 6.9 8.6 8.7 13.8 2 5.5 3 11.4 2.9 17.3 0 2.4-.2 4.8-.5 7.2-.3 2.3-.9 4.5-1.6 6.7h-57.7c.3 1.5.7 3 1.2 4.4.6 1.8 1.6 3.5 2.8 4.9 1.5 1.7 3.3 3.1 5.3 4 3 1.2 6.1 1.8 9.3 1.6h5.3c2.1-.2 4.1-.5 6.1-1.1 2.4-.7 4.7-1.6 6.9-2.7 2.6-1.3 5.1-2.9 7.3-4.8l15.7 17.4zm-45.1-56.6c-2.4-.1-4.8.5-6.8 1.6-1.7 1-3.1 2.3-4.2 3.9-1 1.5-1.7 3.1-2.2 4.8-.4 1.4-.7 2.8-.8 4.2h27.6c0-1.8-.2-3.6-.5-5.3-.3-1.7-1-3.3-1.9-4.8-1-1.5-2.4-2.7-4-3.4-2.4-.8-4.8-1.1-7.2-1z" class="st0"/></g></g></symbol><symbol id="icon-toms-hardware-logo" viewBox="0 0 806.3 252.7"><style>.st0{fill:#fff}</style><path d="M299.5 79.9V111h-25.7V79.9h-14.9V156h14.9v-31.9h25.7V156h14.8V79.9zm55.4 22.5l9.3 27.7h-18.9l9.6-27.7zm-6.2-22.5l-27.7 76h15.5l4.6-13.5h27l4.5 13.5h15.5l-27.8-76h-11.6zm150.5 18c-2.6-3.1-6-4.7-11.1-4.7h-11.2v49.5h11.2c5.1 0 8.5-1.6 11.1-4.7 2.8-3.4 3.2-8.9 3.2-20.4 0-11.5-.4-16.3-3.2-19.7m10.3 50.8c-5 5-12.2 7.3-20.1 7.3H462V80h27.4c7.9 0 15.1 2.2 20.1 7.3 8.5 8.5 7.7 19 7.7 30.4 0 11.4.9 22.5-7.7 31m88.9-68.8l-11.9 48-13.9-48h-11.1l-13.8 48-11.8-48h-15.5l20.3 76.1h12.4l14-46.2 14 46.2h12.4l20.4-76.1zm46.1 22.5l9.3 27.7h-18.9l9.6-27.7zm-6.2-22.5l-27.7 76h15.5l4.6-13.5h27l4.5 13.5h15.5l-27.8-76h-11.6zm75 13.3h-14v20.1h14c6.5 0 10.8-4.2 10.8-10-.1-5.9-4.3-10.1-10.8-10.1m11.5 62.8L710 125.7h-10.7V156h-14.8V80h29.8c15.5 0 24.7 10.6 24.7 23.3 0 10.7-6.5 17.3-13.9 20l17 32.8h-17.3zm26.8-76.1V156h50.1v-13.3h-35.3v-18.4h30V111h-30V93.2h35.3V79.9zm-316.2 43.3c7.4-2.7 13.9-9.3 13.9-20 0-10.5-6.2-19.4-17.1-22.3v15.9c1.4 1.7 2.2 3.9 2.2 6.4 0 5.9-4.3 10-10.8 10h-10v12.4h6.7l14.8 30.3h17.2l-16.9-32.7z" class="st0"/><path d="M426.9 82.6l-.1 8.6c0 1.7-1.4 3.1-3.2 3.1l-2-.1c-1.3.1-2.8-.8-3-1.8.3-1.2-1.4-2.4-4-2.4-3.9-.2-6.5 2.2-6.4 4.2-.1.7-.1 3.3-.1 3.3l-11.6-.1v-1.9s0-.5-.1-1.5c.1-3.6-3.9-3.9-3.9-3.9-10.2-.1-17.5 7-17.5 7l-1.9-1.8c11.1-18 22.9-16.9 26.8-16.8 3.6.1 7.4.1 8.4.2 2.1.1 3.9 4 7 4.3 1.4 0 2.7-.6 3.4-1.3.1-1.5 1.6-2.5 3-2.4l1.8.1c2 0 3.3 1.4 3.4 3.2m-30.3 19.8l11.5.4 1.7 51.2c0 2.3-2 4.2-4.4 4.2l-6.2-.2c-2.3 0-4.2-2-4.2-4.4l1.6-51.2zM27.7 158.2c-11.3 0-16.1-8-16.1-15.9v-27.6H5.7v-10.6h5.9V87.7h13.9v16.5h9.8v10.6h-9.8v26.7c0 3.2 1.5 5 4.8 5h5v11.8h-7.6zm44.9-41.4c-1.6-1.6-3.7-2.4-6.5-2.4s-4.8.9-6.4 2.4c-2.9 2.9-3.2 7.7-3.2 13.5s.3 10.7 3.2 13.6c1.6 1.6 3.6 2.5 6.4 2.5 2.8 0 4.9-.9 6.5-2.5 2.9-2.9 3.2-7.8 3.2-13.6s-.3-10.6-3.2-13.5M83.4 152c-3.4 3.6-9.1 6.8-17.3 6.8-8.2 0-13.8-3.2-17.2-6.8-5-5.2-6.3-11.5-6.3-21.7 0-10.1 1.3-16.4 6.3-21.6 3.4-3.6 9-6.8 17.2-6.8s13.9 3.2 17.3 6.8c5 5.2 6.3 11.5 6.3 21.6 0 10.2-1.3 16.5-6.3 21.7m79.4 6.2v-33.7c0-7.6-4.8-10.2-9.2-10.2-4.3 0-9.3 2.6-9.3 9.8v34h-13.9v-33.7c0-7.6-4.8-10.2-9.2-10.2-4.4 0-9.3 2.6-9.3 10.2v33.7H98.1v-55.7h13.6v5.1c3.6-3.7 8.8-5.8 13.9-5.8 6.2 0 11.2 2.2 14.7 7.1 4.7-4.9 9.7-7.1 16.7-7.1 5.6 0 10.6 1.8 13.7 4.9 4.5 4.5 6.1 9.7 6.1 15.8V158h-14zm21.4-51.8V82.1h14.5v13.3zm34 52.4c-8.8 0-16.7-1-23.7-8l9.1-9.1c4.6 4.6 10.6 5.2 14.9 5.2 4.8 0 9.8-1.6 9.8-5.8 0-2.8-1.5-4.7-5.9-5.1l-8.8-.9c-10-1-16.2-5.3-16.2-15.6 0-11.5 10.1-17.7 21.5-17.7 8.7 0 15.9 1.5 21.3 6.5l-8.5 8.7c-3.2-2.9-8.1-3.7-12.9-3.7-5.6 0-7.9 2.6-7.9 5.3 0 2 .9 4.4 5.8 4.8l8.8.9c11 1.1 16.6 7 16.6 16.4-.3 12.3-10.8 18.1-23.9 18.1" class="st0"/></symbol><symbol id="icon-twitter" viewBox="0 0 32 32"><path d="M32 7.075a12.941 12.941 0 01-3.769 1.031 6.601 6.601 0 002.887-3.631 13.21 13.21 0 01-4.169 1.594A6.565 6.565 0 0022.155 4a6.563 6.563 0 00-6.563 6.563c0 .512.056 1.012.169 1.494A18.635 18.635 0 012.23 5.195a6.56 6.56 0 00-.887 3.3 6.557 6.557 0 002.919 5.463 6.565 6.565 0 01-2.975-.819v.081a6.565 6.565 0 005.269 6.437 6.574 6.574 0 01-2.968.112 6.588 6.588 0 006.131 4.563 13.17 13.17 0 01-9.725 2.719 18.568 18.568 0 0010.069 2.95c12.075 0 18.681-10.006 18.681-18.681 0-.287-.006-.569-.019-.85A13.216 13.216 0 0032 7.076z"/></symbol><symbol id="icon-user" viewBox="0 0 60 59.2"><path d="M60 54.2c0-10.5-5.5-20-14.1-25.4-3.7 4.7-9.4 7.7-15.9 7.7-6.4 0-12.2-3-15.9-7.7C5.5 34.2 0 43.7 0 54.2c0 2.8 2.2 5 5 5h50c2.8 0 5-2.3 5-5z"/><path d="M13.8 16.2c0 9 7.3 16.2 16.2 16.2s16.2-7.2 16.2-16.2S39 0 30 0 13.8 7.3 13.8 16.2z"/></symbol><symbol id="icon-viadeo" viewBox="0 0 20 28"><path d="M16.406 17.281c0 2.234-.781 4.203-2.297 5.844-1.578 1.719-3.578 2.516-5.906 2.516-2.312 0-4.328-.781-5.906-2.516C.781 21.484 0 19.516 0 17.281c0-4.641 3.5-8.437 8.203-8.437.969 0 1.937.156 2.844.484a5.76 5.76 0 00-.609 1.969 5.751 5.751 0 00-2.234-.438c-3.547 0-6.156 3.031-6.156 6.469 0 3.5 2.594 6.359 6.156 6.359s6.141-2.859 6.141-6.359c0-.891-.156-1.766-.5-2.594a5.89 5.89 0 001.922-.766 8.616 8.616 0 01.641 3.313zm-3.187-2.953c0 3.938-1.594 7.219-4.969 9.344l-.219.016c-.328 0-.656-.031-.969-.078 4.516-1.719 5.344-8.578 5.344-12.766 0-.531 0-1.078-.047-1.609.562 1.641.859 3.359.859 5.094zm-.86-5.125v.031c-.812-2.391-1.937-4.703-3.219-6.875 1.969 1.328 3.047 4.547 3.219 6.844zm3.813 3.172c-.969 0-1.828-.516-2.5-1.172 1.594-.875 3.609-2.234 4.531-3.859.109-.219.297-.625.328-.875-.906 2.031-3.219 3.625-5.375 4.125-.344-.531-.547-1.125-.547-1.766 0-.75.375-1.75.938-2.297.641-.609 1.594-.922 2.453-1.156 1.25-.344 2.266-1.313 2.812-2.484.812 1.156 1.156 2.562 1.156 3.953 0 .703-.109 1.984-.375 2.656-.578 1.406-1.75 2.875-3.422 2.875z"/></symbol><symbol id="icon-youtube-color" viewBox="0 0 600 600"><path fill="#f44336" d="M528.6 0H72.1C32.3 0 .1 32.1.1 71.8v456.4c0 39.6 32.2 71.8 72 71.8h456.5c39.8 0 72-32.1 72-71.8V71.8c0-39.7-32.2-71.8-72-71.8z"/><path fill="#fff" d="M462.7 201.5c-9.6-17.1-20.1-20.3-41.3-21.5-21.3-1.4-74.7-2-121-2-46.4 0-99.8.6-121.1 2-21.2 1.2-31.7 4.3-41.4 21.5-9.9 17.1-15 46.6-15 98.4v.2c0 51.6 5.1 81.3 15 98.2 9.7 17.1 20.2 20.2 41.4 21.7 21.3 1.2 74.7 2 121.1 2 46.3 0 99.7-.7 121-2 21.3-1.4 31.7-4.5 41.3-21.7 10-16.9 15.1-46.6 15.1-98.2v-.2c0-51.8-5-81.3-15.1-98.4zM256 366.6V233.5L366.9 300 256 366.6z"/></symbol><symbol id="icon-youtube" viewBox="0 0 32 32"><path d="M31.681 9.6s-.313-2.206-1.275-3.175C29.187 5.15 27.825 5.144 27.2 5.069c-4.475-.325-11.194-.325-11.194-.325h-.012s-6.719 0-11.194.325c-.625.075-1.987.081-3.206 1.356C.631 7.394.325 9.6.325 9.6s-.319 2.588-.319 5.181v2.425c0 2.587.319 5.181.319 5.181s.313 2.206 1.269 3.175c1.219 1.275 2.819 1.231 3.531 1.369 2.563.244 10.881.319 10.881.319s6.725-.012 11.2-.331c.625-.075 1.988-.081 3.206-1.356.962-.969 1.275-3.175 1.275-3.175s.319-2.587.319-5.181v-2.425c-.006-2.588-.325-5.181-.325-5.181zM12.694 20.15v-8.994l8.644 4.513-8.644 4.481z"/></symbol><symbol id="icon-notification-bell" viewBox="0 0 512 512"><path d="M381.7,225.9c0-97.6-52.5-130.8-101.6-138.2c0-0.5,0.1-1,0.1-1.6c0-12.3-10.9-22.1-24.2-22.1c-13.3,0-23.8,9.8-23.8,22.1   c0,0.6,0,1.1,0.1,1.6c-49.2,7.5-102,40.8-102,138.4c0,113.8-28.3,126-66.3,158h384C410.2,352,381.7,339.7,381.7,225.9z"/><path d="M256.2,448c26.8,0,48.8-19.9,51.7-43H204.5C207.3,428.1,229.4,448,256.2,448z"/></symbol>
+
+    <symbol id="icon-contrast" viewBox="0 0 180 180">
+        <path d="M0,90c0,49.626,40.374,90,90,90s90-40.374,90-90S139.626,0,90,0S0,40.374,0,90z M90,20v140c-38.598,0-70-31.402-70-70 S51.402,20,90,20z"/>
+    </symbol>
+
+    <symbol id="icon-facebook-share" viewBox="0 0 512 512">
+        <path d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"/>
+    </symbol>
+
+    <symbol id="icon-linkedin-share" viewBox="0 0 512 512">
+        <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/>
+    </symbol>
+
+    <symbol id="icon-messenger-share" viewBox="0 0 512 512">
+        <path d="M256.55 8C116.52 8 8 110.34 8 248.57c0 72.3 29.71 134.78 78.07 177.94 8.35 7.51 6.63 11.86 8.05 58.23A19.92 19.92 0 0 0 122 502.31c52.91-23.3 53.59-25.14 62.56-22.7C337.85 521.8 504 423.7 504 248.57 504 110.34 396.59 8 256.55 8zm149.24 185.13l-73 115.57a37.37 37.37 0 0 1-53.91 9.93l-58.08-43.47a15 15 0 0 0-18 0l-78.37 59.44c-10.46 7.93-24.16-4.6-17.11-15.67l73-115.57a37.36 37.36 0 0 1 53.91-9.93l58.06 43.46a15 15 0 0 0 18 0l78.41-59.38c10.44-7.98 24.14 4.54 17.09 15.62z"/>
+    </symbol>
+
+    <symbol id="icon-reddit-share" viewBox="0 0 512 512">
+        <path d="M201.5 305.5c-13.8 0-24.9-11.1-24.9-24.6 0-13.8 11.1-24.9 24.9-24.9 13.6 0 24.6 11.1 24.6 24.9 0 13.6-11.1 24.6-24.6 24.6zM504 256c0 137-111 248-248 248S8 393 8 256 119 8 256 8s248 111 248 248zm-132.3-41.2c-9.4 0-17.7 3.9-23.8 10-22.4-15.5-52.6-25.5-86.1-26.6l17.4-78.3 55.4 12.5c0 13.6 11.1 24.6 24.6 24.6 13.8 0 24.9-11.3 24.9-24.9s-11.1-24.9-24.9-24.9c-9.7 0-18 5.8-22.1 13.8l-61.2-13.6c-3-.8-6.1 1.4-6.9 4.4l-19.1 86.4c-33.2 1.4-63.1 11.3-85.5 26.8-6.1-6.4-14.7-10.2-24.1-10.2-34.9 0-46.3 46.9-14.4 62.8-1.1 5-1.7 10.2-1.7 15.5 0 52.6 59.2 95.2 132 95.2 73.1 0 132.3-42.6 132.3-95.2 0-5.3-.6-10.8-1.9-15.8 31.3-16 19.8-62.5-14.9-62.5zM302.8 331c-18.2 18.2-76.1 17.9-93.6 0-2.2-2.2-6.1-2.2-8.3 0-2.5 2.5-2.5 6.4 0 8.6 22.8 22.8 87.3 22.8 110.2 0 2.5-2.2 2.5-6.1 0-8.6-2.2-2.2-6.1-2.2-8.3 0zm7.7-75c-13.6 0-24.6 11.1-24.6 24.9 0 13.6 11.1 24.6 24.6 24.6 13.8 0 24.9-11.1 24.9-24.6 0-13.8-11-24.9-24.9-24.9z"/>
+    </symbol>
+
+    <symbol id="icon-share" viewBox="0 0 512 512">
+        <path d="M307 34.8c-11.5 5.1-19 16.6-19 29.2v64H176C78.8 128 0 206.8 0 304C0 417.3 81.5 467.9 100.2 478.1c2.5 1.4 5.3 1.9 8.1 1.9c10.9 0 19.7-8.9 19.7-19.7c0-7.5-4.3-14.4-9.8-19.5C108.8 431.9 96 414.4 96 384c0-53 43-96 96-96h96v64c0 12.6 7.4 24.1 19 29.2s25 3 34.4-5.4l160-144c6.7-6.1 10.6-14.7 10.6-23.8s-3.8-17.7-10.6-23.8l-160-144c-9.4-8.5-22.9-10.6-34.4-5.4z"/>
+    </symbol>
+
+    <symbol id="icon-twitter-share" viewBox="0 0 512 512">
+        <path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/>
+    </symbol>
+
+    <symbol id="icon-whatsapp-share" viewBox="0 0 448 512">
+        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+    </symbol>
+
+    <symbol id="icon-twitter-color" viewBox="0 0 512 512" height="100%" width="100%">
+        <path fill="#ffffff" d="M 283.800781 240.398438 L 376.601562 132.601562 L 354.601562 132.601562 L 274 226.199219 L 209.601562 132.601562 L 135.398438 132.601562 L 232.601562 274.199219 L 135.398438 387.199219 L 157.398438 387.199219 L 242.398438 288.398438 L 310.398438 387.199219 L 384.601562 387.199219 Z M 253.601562 275.601562 L 243.800781 261.398438 L 165.199219 149.199219 L 199 149.199219 L 262.398438 239.800781 L 272.199219 254 L 354.398438 371.601562 L 320.601562 371.601562 Z M 253.601562 275.601562 "/>
+        <path fill="#000000" d="M 16 79.800781 C 16 44.601562 44.601562 16 79.800781 16 L 432.398438 16 C 467.398438 16 496 44.601562 496 79.800781 L 496 432.398438 C 496 467.398438 467.398438 496.199219 432.199219 496.199219 L 79.800781 496.199219 C 44.601562 496 16 467.398438 16 432.199219 Z M 16 79.800781 "/>
+        <path fill="#ffffff" d="M 279.800781 236.398438 L 372.601562 128.601562 L 350.601562 128.601562 L 270 222.199219 L 205.601562 128.601562 L 131.398438 128.601562 L 228.601562 270.199219 L 131.398438 383.199219 L 153.398438 383.199219 L 238.398438 284.398438 L 306.398438 383.199219 L 380.601562 383.199219 Z M 249.601562 271.601562 L 239.800781 257.398438 L 161.199219 145.199219 L 195 145.199219 L 258.398438 235.800781 L 268.199219 250 L 350.398438 367.601562 L 316.601562 367.601562 Z M 249.601562 271.601562 "/>
+    </symbol>
+
+    <symbol id="icon-comments" viewBox="0 0 121.86 122.88">>
+        <path d="M30.28,110.09,49.37,91.78A3.84,3.84,0,0,1,52,90.72h60a2.15,2.15,0,0,0,2.16-2.16V9.82a2.16,2.16,0,0,0-.64-1.52A2.19,2.19,0,0,0,112,7.66H9.82A2.24,2.24,0,0,0,7.65,9.82V88.55a2.19,2.19,0,0,0,2.17,2.16H26.46a3.83,3.83,0,0,1,3.82,3.83v15.55ZM28.45,63.56a3.83,3.83,0,1,1,0-7.66h53a3.83,3.83,0,0,1,0,7.66Zm0-24.86a3.83,3.83,0,1,1,0-7.65h65a3.83,3.83,0,0,1,0,7.65ZM53.54,98.36,29.27,121.64a3.82,3.82,0,0,1-6.64-2.59V98.36H9.82A9.87,9.87,0,0,1,0,88.55V9.82A9.9,9.9,0,0,1,9.82,0H112a9.87,9.87,0,0,1,9.82,9.82V88.55A9.85,9.85,0,0,1,112,98.36Z"/>
+    </symbol>
+
+</svg><link data-minify="1" rel='stylesheet' id='mailpoet_public-css' href='https://www.tomshardware.fr/content/cache/min/3/content/plugins/mailpoet/assets/dist/css/mailpoet-public.438bfe36.css?ver=1787214458' type='text/css' media='all' />
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="rocket-browser-checker-js-after">
+/* <![CDATA[ */
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket-preload-links-js-extra">
+/* <![CDATA[ */
+var RocketPreloadLinksConfig = {"excludeUris":"\/ads.txt\/|\/robots.txt\/|\/news-sitemap.xml\/|\/feed\/|\/(?:.+\/)?feed(?:\/(?:.+\/?)?)?$|\/(?:.+\/)?embed\/|http:\/\/(\/%5B\/%5D+)?\/(index.php\/)?(.*)wp-json(\/.*|$)|\/refer\/|\/go\/|\/recommend\/|\/recommends\/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|php|html|htm","siteUrl":"https:\/\/www.tomshardware.fr","onHoverDelay":"100","rateThrottle":"3"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="rocket-preload-links-js-after">
+/* <![CDATA[ */
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.tomshardware.fr/content/themes/toms2/dist/assets/app.min.js?ver=3.05" id="scripts-js" defer></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://www.tomshardware.fr/content/cache/min/3/content/themes/toms2/dist/assets/script.js?ver=1787214458" id="script-custom-js" defer></script>
+<script type="text/javascript" src="https://www.tomshardware.fr/content/themes/toms2/dist/assets/critical.min.js?ver=3.05" id="script-critical-js"></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.tomshardware.fr/content/themes/toms2/dist/assets/event-copy.min.js?ver=3.05" id="event-copy-js" defer></script>
+<script type="text/javascript" src="https://www.tomshardware.fr/content/themes/toms2/dist/assets/dark.min.js?ver=3.05" id="script-dark-js" defer></script>
+<script type="text/javascript" id="mailpoet_public-js-extra">
+/* <![CDATA[ */
+var MailPoetForm = {"ajax_url":"https:\/\/www.tomshardware.fr\/wp-admin\/admin-ajax.php","is_rtl":"","ajax_common_error_message":"Une erreur est survenue lors du traitement de la demande, veuillez r\u00e9essayer plus tard."};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://www.tomshardware.fr/content/cache/min/3/content/plugins/mailpoet/assets/dist/js/public.js?ver=1787214458" id="mailpoet_public-js" defer="defer" data-wp-strategy="defer"></script>
+<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload,iframe[data-lazy-src]",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:300,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://www.tomshardware.fr/content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><script>function lazyLoadThumb(e,alt,l){var t='<img data-lazy-src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"><noscript><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="" width="480" height="360"></noscript>',a='<button class="play" aria-label="play Youtube video"></button>';if(l){t=t.replace('data-lazy-','');t=t.replace('loading="lazy"','');t=t.replace(/<noscript>.*?<\/noscript>/g,'');}t=t.replace('alt=""','alt="'+alt+'"');return t.replace("ID",e)+a}function lazyLoadYoutubeIframe(){var e=document.createElement("iframe"),t="ID?autoplay=1";t+=0===this.parentNode.dataset.query.length?"":"&"+this.parentNode.dataset.query;e.setAttribute("src",t.replace("ID",this.parentNode.dataset.src)),e.setAttribute("frameborder","0"),e.setAttribute("allowfullscreen","1"),e.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"),this.parentNode.parentNode.replaceChild(e,this.parentNode)}document.addEventListener("DOMContentLoaded",function(){var exclusions=[];var e,t,p,u,l,a=document.getElementsByClassName("rll-youtube-player");for(t=0;t<a.length;t++)(e=document.createElement("div")),(u='https://i.ytimg.com/vi/ID/hqdefault.jpg'),(u=u.replace('ID',a[t].dataset.id)),(l=exclusions.some(exclusion=>u.includes(exclusion))),e.setAttribute("data-id",a[t].dataset.id),e.setAttribute("data-query",a[t].dataset.query),e.setAttribute("data-src",a[t].dataset.src),(e.innerHTML=lazyLoadThumb(a[t].dataset.id,a[t].dataset.alt,l)),a[t].appendChild(e),(p=e.querySelector(".play")),(p.onclick=lazyLoadYoutubeIframe)});</script><script>var rocket_lcp_data = {"ajax_url":"https:\/\/www.tomshardware.fr\/wp-admin\/admin-ajax.php","nonce":"179d2bdca4","url":"https:\/\/www.tomshardware.fr\/les-specifications-completes-du-core-i9-12900ks-renseignees-par-newegg","is_mobile":false,"elements":"img, video, picture, p, main, div, li, svg, section, header","width_threshold":1600,"height_threshold":700,"delay":500,"debug":null}</script><script type="rocketlazyloadscript" data-name="wpr-lcp-beacon" data-rocket-src='https://www.tomshardware.fr/content/plugins/wp-rocket/assets/js/lcp-beacon.min.js' async></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a617e48a9c8c8451',t:'MTc5NTg1MzM5MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a617e48a9c8c8451',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html><!--
+Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com
+
+6794 objets récupérés (19 Mo) depuis Redis grâce à PhpRedis (v6.3.0).
+-->
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1795777899 -->

@@ -1,0 +1,33 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch13 (2 files)",
+  "method": "Re-hashed; accepted Codex exclusion reasons (not visually re-reviewed since both are excluded on access/size grounds).",
+  "rows": [
+    {
+      "model": "R5-5500",
+      "appearance": "boxed",
+      "sha256prefix": "9c1aa1ea5b",
+      "shaMatches": true,
+      "verdict": "reject-not-counted",
+      "reason": "Agree with Codex: box label about 230x140 px, SN about 5 px and unreadable; the listing sells only the cooler, so the CPU being in the box cannot be claimed."
+    },
+    {
+      "model": "R5-5500",
+      "appearance": "boxed",
+      "sha256prefix": "3021a470df",
+      "shaMatches": true,
+      "verdict": "reject-not-counted",
+      "reason": "Agree with Codex: although OPN/lot/SN look readable, the source page redirected to a verify/traffic-limit page when checked without login, so it fails the publicly-directly-accessible rule. Keep the downloaded file but do not count or admit it; do not bypass."
+    }
+  ],
+  "summary": {
+    "pass": [],
+    "reject": [
+      "both R5-5500 box candidates"
+    ]
+  },
+  "notes": [
+    "Nothing admitted."
+  ]
+}

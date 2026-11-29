@@ -1,0 +1,785 @@
+<!DOCTYPE HTML>
+<html lang="es">
+<!-- BEGIN Html: 0 -->
+	<!-- BEGIN head -->
+	<head>
+    <meta charset="UTF-8">
+
+<title>El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100</title>
+<!-- Meta Tags -->
+<meta name="description" content="Cuando los fabricantes lanzan nuevos productos los revisores se ocupan de comprobar su rendimiento en completas pruebas que determinan que potencia o que caracter&#237;sticas nos ofrecen. Pero adem&#225;s de probar el m&#225;s potente hardware, a veces prueban dispositivos de gama de entrada y econ&#243;micos. Es " />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=10">
+<link rel="preload" href="https://acf.geeknetic.es/fonts/fontawesome-webfont.woff?v=4.7.0b" as="font" type="font/woff" crossorigin="anonymous">
+<link rel="preload" href="https://acf.geeknetic.es/fonts/icomoon.ttf?unkp1wb" as="font" type="font/ttf" crossorigin="anonymous">
+<!-- Favicon -->
+<link rel="shortcut icon" href="https://acf.geeknetic.es/images/geeknetic-favicon.png" type="image/x-icon">
+<meta name="robots" content="index,follow,max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://www.geeknetic.es/Noticia/30784/El-Intel-300-es-mas-del-doble-de-lento-en-multinucleo-que-el-Core-i3-14100.html">
+
+<link rel="alternate" type="application/rss+xml" title="Geeknetic - Noticias y Reportajes" href="/feeds.asp">
+<link rel="icon" type="image/png" href="https://acf.geeknetic.es/images/favicon-218.png" sizes="218x218">
+<link rel="apple-touch-icon" type="image/png" href="https://acf.geeknetic.es/apple-touch-icon.png" sizes="152x152">
+<link rel="alternate" hreflang="es" href="https://www.geeknetic.es/Noticia/30784/El-Intel-300-es-mas-del-doble-de-lento-en-multinucleo-que-el-Core-i3-14100.html">
+
+<!-- Social -->
+<meta property="og:title" content="El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100">
+<meta property="og:url" content="https://www.geeknetic.es/Noticia/30784/El-Intel-300-es-mas-del-doble-de-lento-en-multinucleo-que-el-Core-i3-14100.html">
+<meta property="og:image" content="https://acf.geeknetic.es/imagenes/auto/24/01/17/xst-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png">
+<meta property="og:image:alt" content="El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100">
+<meta property="og:site_name" content="Geeknetic">
+<meta property="og:description" content="Cuando los fabricantes lanzan nuevos productos los revisores se ocupan de comprobar su rendimiento en completas pruebas que determinan que potencia o que caracter&#237;sticas nos ofrecen. Pero adem&#225;s de probar el m&#225;s potente hardware, a veces prueban dispositivos de gama de entrada y econ&#243;micos. Es ">
+<meta property="og:type" content="article">
+<meta property="fb:app_id" content="156448894779">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://acf.geeknetic.es/imagenes/auto/24/01/17/xst-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png">
+<meta name="twitter:site" content="@Geeknetic">
+<meta name="twitter:title" content="El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100">
+<meta name="twitter:description" content="Cuando los fabricantes lanzan nuevos productos los revisores se ocupan de comprobar su rendimiento en completas pruebas que determinan que potencia o que caracter&#237;sticas nos ofrecen. Pero adem&#225;s de probar el m&#225;s potente hardware, a veces prueban dispositivos de gama de entrada y econ&#243;micos. Es ">
+<meta name="twitter:creator" content="@Geeknetic">
+<meta name="application-name" content="Geeknetic">
+<meta name="msapplication-tooltip" content="Noticias de tecnología, reviews, reportajes y guías de hardware, overclocking, smartphones y portátiles.">
+<meta name="msapplication-starturl" content="https://www.geeknetic.es">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="DC.Source" content="GEEKNETIC">
+<meta name="DC.Creator" content="Juan Antonio Soto">
+<meta name="DC.Date" content="2024-01-17">
+<meta name="DC.date.issued" content="2024-01-17T14:07:35+01:00">
+<meta property="article:published_time" content="2024-01-17T14:07:35+01:00">
+<meta property="article:modified_time" content="2024-06-13T16:04:37+02:00">
+<meta property="article:section" content="Procesadores">
+<meta property="article:tag" content="Intel">
+<meta property="article:tag" content="Intel Core Decimocuarta Generación">
+<meta property="article:tag" content="Intel Raptor Lake Refresh">
+<meta property="article:tag" content="Intel Core i3-14100">
+<meta property="article:tag" content="Intel 300">
+
+<!-- Stylesheets -->
+
+<link type="text/css" rel="stylesheet" href="https://acf.geeknetic.es/css/cssgroup.php?fc=&v=3323" id="maincsslayer">
+
+<!-- Scripts -->
+<script defer id="headjs" src="https://acf.geeknetic.es/jscript/headjs.php?v=701&c=1"></script>
+<!-- Start VWO Async SmartCode -->
+<!--<link rel="preconnect" href="https://dev.visualwebsiteoptimizer.com" />
+<script type='text/javascript' id='vwoCode'>
+window._vwo_code || (function() {
+var account_id=1112069,
+version=2.1,
+settings_tolerance=2000,
+hide_element='body',
+hide_element_style = 'opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;transition:none !important;',
+/* DO NOT EDIT BELOW THIS LINE */
+f=false,w=window,d=document,v=d.querySelector('#vwoCode'),cK='_vwo_'+account_id+'_settings',cc={};try{var c=JSON.parse(localStorage.getItem('_vwo_'+account_id+'_config'));cc=c&&typeof c==='object'?c:{}}catch(e){}var stT=cc.stT==='session'?w.sessionStorage:w.localStorage;code={nonce:v&&v.nonce,library_tolerance:function(){return typeof library_tolerance!=='undefined'?library_tolerance:undefined},settings_tolerance:function(){return cc.sT||settings_tolerance},hide_element_style:function(){return'{'+(cc.hES||hide_element_style)+'}'},hide_element:function(){if(performance.getEntriesByName('first-contentful-paint')[0]){return''}return typeof cc.hE==='string'?cc.hE:hide_element},getVersion:function(){return version},finish:function(e){if(!f){f=true;var t=d.getElementById('_vis_opt_path_hides');if(t)t.parentNode.removeChild(t);if(e)(new Image).src='https://dev.visualwebsiteoptimizer.com/ee.gif?a='+account_id+e}},finished:function(){return f},addScript:function(e){var t=d.createElement('script');t.type='text/javascript';if(e.src){t.src=e.src}else{t.text=e.text}v&&t.setAttribute('nonce',v.nonce);d.getElementsByTagName('head')[0].appendChild(t)},load:function(e,t){var n=this.getSettings(),i=d.createElement('script'),r=this;t=t||{};if(n){i.textContent=n;d.getElementsByTagName('head')[0].appendChild(i);if(!w.VWO||VWO.caE){stT.removeItem(cK);r.load(e)}}else{var o=new XMLHttpRequest;o.open('GET',e,true);o.withCredentials=!t.dSC;o.responseType=t.responseType||'text';o.onload=function(){if(t.onloadCb){return t.onloadCb(o,e)}if(o.status===200||o.status===304){_vwo_code.addScript({text:o.responseText})}else{_vwo_code.finish('&e=loading_failure:'+e)}};o.onerror=function(){if(t.onerrorCb){return t.onerrorCb(e)}_vwo_code.finish('&e=loading_failure:'+e)};o.send()}},getSettings:function(){try{var e=stT.getItem(cK);if(!e){return}e=JSON.parse(e);if(Date.now()>e.e){stT.removeItem(cK);return}return e.s}catch(e){return}},init:function(){if(d.URL.indexOf('__vwo_disable__')>-1)return;var e=this.settings_tolerance();w._vwo_settings_timer=setTimeout(function(){_vwo_code.finish();stT.removeItem(cK)},e);var t;if(this.hide_element()!=='body'){t=d.createElement('style');var n=this.hide_element(),i=n?n+this.hide_element_style():'',r=d.getElementsByTagName('head')[0];t.setAttribute('id','_vis_opt_path_hides');v&&t.setAttribute('nonce',v.nonce);t.setAttribute('type','text/css');if(t.styleSheet)t.styleSheet.cssText=i;else t.appendChild(d.createTextNode(i));r.appendChild(t)}else{t=d.getElementsByTagName('head')[0];var i=d.createElement('div');i.style.cssText='z-index: 2147483647 !important;position: fixed !important;left: 0 !important;top: 0 !important;width: 100% !important;height: 100% !important;background: white !important;display: block !important;';i.setAttribute('id','_vis_opt_path_hides');i.classList.add('_vis_hide_layer');t.parentNode.insertBefore(i,t.nextSibling)}var o=window._vis_opt_url||d.URL,s='https://dev.visualwebsiteoptimizer.com/j.php?a='+account_id+'&u='+encodeURIComponent(o)+'&vn='+version;if(w.location.search.indexOf('_vwo_xhr')!==-1){this.addScript({src:s})}else{this.load(s+'&x=true')}}};w._vwo_code=code;code.init();})();
+</script>-->
+<!-- End VWO Async SmartCode -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "@id":"https://www.geeknetic.es/Noticia/30784/El-Intel-300-es-mas-del-doble-de-lento-en-multinucleo-que-el-Core-i3-14100.html"
+  },
+  "url": "https://www.geeknetic.es/Noticia/30784/El-Intel-300-es-mas-del-doble-de-lento-en-multinucleo-que-el-Core-i3-14100.html",
+  "headline": "El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100",
+"isPartOf": {
+  "@type": "WebSite",
+  "@id": "https://www.geeknetic.es/#website",
+  "name": "Geeknetic",
+  "url": "https://www.geeknetic.es",
+  "issn": "3138-0387"
+},
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://acf.geeknetic.es/imagenes/auto/24/01/17/xst-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png",
+	"width": "829",
+	"height": "553"
+  },
+  "datePublished": "2024-01-17T14:07:35+01:00",
+  "dateModified": "2024-06-13T16:04:37+02:00",
+  "author":{
+    "@type": "Person",
+    "name": "Juan Antonio Soto",
+	"url": "https://www.geeknetic.es/usuario/68777/jas-none/juan-antonio-soto/",
+  "jobTitle": "Redactor",
+  "description": "Soy Ingeniero Informático y mi especialidad es la automatización y la robótica. Mi pasión por el hardware comenzó a los 14 años cuando destripé mi primer ordenador: un 386 DX 40 con 4MB de RAM y 210MB de disco duro. Sigo dando rienda suelta a mi pasión en los artículos técnicos que redacto en Geeknetic. Dedico la mayor parte de mi tiempo libre a los videojuegos, contemporáneos y retro, en las más de 20 consolas que tengo, además del PC.",
+  "sameAs": [
+  "https://www.linkedin.com/in/juan-antonio-soto-gil-636433a4/",
+  "https://twitter.com/nintendnone"
+  ],
+  "image": {
+  "@type": "ImageObject",
+  "url": "https://acf.geeknetic.es/images/autores/juanantonio2.jpg",
+  "caption": "Juan Antonio Soto"
+  }
+  },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Geeknetic",
+    "url": "https://www.geeknetic.es/",
+    "sameAs":[
+            "https://www.facebook.com/Geeknetic",
+            "https://twitter.com/Geeknetic",
+            "https://www.youtube.com/c/Geeknetic",
+            "https://telegram.me/geeknetic"
+         ],
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.geeknetic.es/images/geeknetic-logo.png"
+    }
+  },
+  "description": "Cuando los fabricantes lanzan nuevos productos los revisores se ocupan de comprobar su rendimiento en completas pruebas que determinan que potencia o que características nos ofrecen. Pero además de probar el más potente hardware, a veces prueban dispositivos de gama de entrada y económicos. Es ", 
+  "about": [ { "@type": "Organization", "name": "Intel" },{ "@type": "ProductModel", "name": "Intel Core Decimocuarta Generación" },{ "@type": "ProductModel", "name": "Intel Raptor Lake Refresh" },{ "@type": "ProductModel", "name": "Intel Core i3-14100" },{ "@type": "ProductModel", "name": "Intel 300" },{ "@type": "Intangible", "name": "Procesadores" } ] 
+}
+</script>
+
+<!-- END head -->
+
+</head>
+	<!-- BEGIN body G14-2: 0 -->
+	<body>
+
+		<div id="innerbody">
+<!--<p id="dat-menu-press" class="ot-menu-toggle"><i class="fa fa-bars"></i>Menú</p>-->
+		<!-- BEGIN .boxed -->
+		<div class="boxed active">
+			
+			
+<!-- BEGIN .header -->
+			<header class="header willfix">
+                                
+				<!-- BEGIN .wrapper -->
+				<div class="wrapper">
+
+					<div class="header-left">
+						<div class="header-logo">
+							<a href="/" class="otanimation" data-anim-object=".header-logo a.otanimation img, .header-logo a.otanimation h1" data-anim-in="flipOutX" data-anim-out="bounceIn" title="GEEKNETIC"><img src="https://acf.geeknetic.es/imgp/images/geeknetic-logo.png?f=webp" alt="GEEKNETIC" width="218" height="51" onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgp/images/geeknetic-logo.png';" fetchpriority="high"></a>
+							<strong data-anim-in="fadeOutUpBig" data-anim-out="bounceIn"><i class="fa fa-home"></i> Portada</strong>
+						</div>
+					</div>
+
+					<div class="header-right">
+						<nav class="main-menu">
+							<ul class="load-responsive" rel="Menú Principal">
+								<li><span><span>Artículos <i>sobre tecnología</i></span></span>
+                                	<ul class="sub-menu">	
+                                        <li><a href="/reportajes/">Reportajes</a></li>
+										<li><a href="/reviews/" class="sangria">Reviews</a></li>
+                                        <li><a href="/guias/" class="sangria">Guías</a></li>
+                                        <li><a href="/editoriales/" class="sangria">Editoriales</a></li>
+                                        <li><a href="/noticias/">Noticias</a></li>
+                                        <li><a href="/evento/33/chollos/">Chollos</a></li>
+										<li><a href="/diccionario/">Diccionario<i>De Tecnología</i></a></li>
+									</ul>
+                                </li>
+							  	<li><a href="/comparador-precios/" title="Comparador de Precios">Comparador<i>De Precios</i></a></li>
+								<li><a href="/calculadora-fuente-alimentacion/">Calculadora<i>Fuente de Alimentación</i></a></li>
+								<li><span><span>Utilidades<i>de Internet</i></span></span>
+								<ul class="sub-menu">
+									<li><a href="/test-de-velocidad">Test de Velocidad</a></li>
+									<li><a href="/cual-es-mi-ip">Cuál es mi IP</a></li>
+								</ul>
+								</li>
+                                
+								<li><a href="/mejores-productos/">Top Hardware<i>Los Mejores Productos</i></a></li>
+                                <li><a href="https://foro.geeknetic.es" target="_blank">Foro<i>Informática</i></a></li>                                
+							</ul>
+							<div class="search-header">
+								<form action="/busqueda/" method="post">
+									<input type="search" value="" placeholder="Búsqueda..." autocomplete="off" required name="b" aria-label="texto para la búsqueda" />
+									<input type="submit" value="búsqueda" />
+								</form>
+							</div>
+						</nav>
+						<nav class="under-menu">
+							<ul class="load-responsive" rel="Secciones">	
+                            								
+<li><a href="/procesadores/novedades/" class="navlink" title="Procesadores">Procesadores</a></li>
+							
+<li><a href="/placas-base/novedades/" class="navlink" title="Placas Base">Placas Base</a></li>
+							
+<li><a href="/tarjetas-graficas/novedades/" class="navlink" title="Tarjetas Gráficas">Tarjetas Gráficas</a></li>
+
+<li><a href="/almacenamiento/novedades/" class="navlink" title="Almacenamiento"><span>Almacenamiento</span></a>
+<ul>
+
+<li><a href="/nas/novedades/" class="navlink" title="NAS">NAS</a></li>
+
+<li><a href="/ssd/novedades/" class="navlink" title="SSDs">SSDs</a></li>
+
+<li><a href="/hdd/novedades/" class="navlink" title="HDDs">HDDs</a></li>
+
+<li><a href="/discos-externos/novedades/" class="navlink" title="Discos Externos">Discos Externos</a></li>
+
+</ul>
+</li>
+                                
+<li><a href="/componentes/novedades/" class="navlink" title="Componentes"><span>Componentes</span></a>
+<ul>
+
+<li><a href="/fuentes-alimentacion/novedades/" class="navlink" title="Fuentes de Alimentación">Fuentes de Alimentación</a></li>
+
+<li><a href="/cajas-ordenador/novedades/" class="navlink" title="Cajas de Ordenador">Cajas de Ordenador</a></li>
+
+<li><a href="/refrigeracion/novedades/" class="navlink" title="Refrigeración">Refrigeración</a></li>
+
+<li><a href="/memoria-ram/novedades/" class="navlink" title="Memoria RAM">Memoria RAM</a></li>
+
+</ul>
+</li>
+                                
+<li><a href="/perifericos/novedades/" class="navlink" title="Periféricos"><span>Periféricos</span></a>
+<ul>
+
+<li><a href="/ratones/novedades/" class="navlink" title="Ratones">Ratones</a></li>
+
+<li><a href="/teclados/novedades/" class="navlink" title="Teclados">Teclados</a></li>
+
+<li><a href="/monitores/novedades/" class="navlink" title="Monitores">Monitores</a></li>
+
+<li><a href="/impresoras-3d/novedades/" class="navlink" title="Impresoras 3D">Impresoras 3D</a></li>
+
+<li><a href="/auriculares/novedades/" class="navlink" title="Auriculares">Auriculares</a></li>
+
+<li><a href="/vr/novedades/" class="navlink" title="VR">VR</a></li>
+
+<li><a href="/altavoces/novedades/" class="navlink" title="Altavoces">Altavoces</a></li>
+
+<li><a href="/microfonos/novedades/" class="navlink" title="Micrófonos">Micrófonos</a></li>
+
+</ul>
+</li>
+                                
+<li><a href="/ordenadores/novedades/" class="navlink" title="Ordenadores"><span>Ordenadores</span></a>
+<ul>
+
+<li><a href="/portatiles-gaming/novedades/" class="navlink" title="Portátiles Gaming">Portátiles Gaming</a></li>
+
+<li><a href="/portatiles/novedades/" class="navlink" title="Portátiles">Portátiles</a></li>
+
+<li><a href="/sobremesas/novedades/" class="navlink" title="Sobremesas">Sobremesas</a></li>
+
+<li><a href="/mini-pcs/novedades/" class="navlink" title="Mini PCs">Mini PCs</a></li>
+
+<li><a href="/servidores/novedades/" class="navlink" title="Servidores">Servidores</a></li>
+
+</ul>
+</li>
+                                
+<li><a href="/electronica/novedades/" class="navlink" title="Electrónica"><span>Electrónica</span></a>
+<ul>
+
+<li><a href="/smartphones/novedades/" class="navlink" title="Smartphones">Smartphones</a></li>
+
+<li><a href="/smartwatch/novedades/" class="navlink" title="Smartwatches">Smartwatches</a></li>
+
+<li><a href="/fotografia/novedades/" class="navlink" title="Fotografía">Fotografía</a></li>
+
+<li><a href="/video/novedades/" class="navlink" title="Vídeo">Vídeo</a></li>
+
+<li><a href="/drones/novedades/" class="navlink" title="Drones">Drones</a></li>
+
+<li><a href="/consolas/novedades/" class="navlink" title="Consolas">Consolas</a></li>
+
+<li><a href="/tablets/novedades/" class="navlink" title="Tablets">Tablets</a></li>
+
+<li><a href="/robotica/novedades/" class="navlink" title="Robótica">Robótica</a></li>
+
+</ul>
+</li>
+                                
+<li><a href="/software/novedades/" class="navlink" title="Software"><span>Software</span></a>
+<ul>
+
+<li><a href="/sistemas-operativos/novedades/" class="navlink" title="Sistemas Operativos">Sistemas Operativos</a></li>
+
+<li><a href="/juegos/novedades/" class="navlink" title="Juegos">Juegos</a></li>
+
+<li><a href="/copias-de-seguridad/novedades/" class="navlink" title="Copias de Seguridad">Copias de Seguridad</a></li>
+
+</ul>
+</li>
+                                
+<li><a href="/redes/novedades/" class="navlink" title="Redes"><span>Redes</span></a>
+<ul>
+
+<li><a href="/routers/novedades/" class="navlink" title="Routers">Routers</a></li>
+
+<li><a href="/internet/novedades/" class="navlink" title="Internet">Internet</a></li>
+
+<li><a href="/seguridad-informatica/novedades/" class="navlink" title="Seguridad Informática">Seguridad Informática</a></li>
+
+</ul>
+</li>
+                                
+							</ul>
+						</nav>
+					</div>
+
+					<div class="clear-float"></div>
+					
+				<!-- END .wrapper -->
+				</div>
+			<!-- END .header: 15,625 -->
+			</header>
+<div class="wrapper"><ins class="geekads" style="" data-lugar="LinkBajoMenu"></ins>
+<div class="gerkin" id="headgerkin">
+<ins class="geekads" style="width:728px;opacity:1;margin-right: 1px;" data-lugar="TopLeftHeader"><a href="/clic.asp?id=1461" rel="external nofollow" class="publienlace" target="_blank"><IMG onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgp/imagenes/auto/26/11/12/e9u-ux3607js728x120-4.jpg'" alt="UX3607 ZB A16 Banner" src="https://acf.geeknetic.es/imgp/imagenes/auto/26/11/12/e9u-ux3607js728x120-4.jpg?f=webp" width=728 height=120 loading="lazy"></a></ins><ins class="geekads" style="width:460px;opacity:1;" data-lugar="TopRightHeader"><a href="/clic.asp?id=1487" rel="external nofollow" class="publienlace" target="_blank"><IMG onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgp/imagenes/auto/26/11/02/9lw-460x120-1.jpg'" alt="GEEKNETIC_BF2026 Banner" src="https://acf.geeknetic.es/imgp/imagenes/auto/26/11/02/9lw-460x120-1.jpg?f=webp" width=460 height=120 loading="lazy"></a></ins>
+</div>
+</div>
+<!-- END HeaderAds: 31,25 -->
+<div class="wrapper">
+<!-- BEGIN .breaking-news -->
+					<div class="breaking-news">
+						<div class="breaking-title">
+							Actualidad
+						</div>
+						<div class="breaking-block">
+							<ul>
+                            	
+								<li><a href="/tag/crisis-de-memoria-ram-2025-2026/" title="CRISIS DE MEMORIA RAM">CRISIS DE MEMORIA RAM</a></li>				
+                                
+								<li><a href="/tag/snapdragon-8-elite-gen-6/" title="SNAPDRAGON 8 ELITE GEN 6">SNAPDRAGON 8 ELITE GEN 6</a></li>				
+                                
+								<li><a href="https://www.geeknetic.es/tag/nvidia-dlss-5/" title="NVIDIA DLSS 5">NVIDIA DLSS 5</a></li>				
+                                
+								<li><a href="/tag/intel-nova-lake/" title="INTEL NOVA LAKE">INTEL NOVA LAKE</a></li>				
+                                
+								<li><a href="/tag/windows-12/" title="WINDOWS 12">WINDOWS 12</a></li>				
+                                
+								<li><a href="/tag/wifi-8/" title="WIFI 8">WIFI 8</a></li>				
+                                
+								<li><a href="/tag/nvidia-rtx-spark/" title="NVIDIA RTX SPARK">NVIDIA RTX SPARK</a></li>				
+                                										
+							</ul>
+						</div>
+					<!-- END .breaking-news -->
+					</div>
+</div>
+            
+			<!-- BEGIN .content -->
+			<section class="content">
+				
+				<!-- BEGIN .wrapper -->
+				<div class="wrapper">		
+
+
+					<div class="main-content has-sidebar">
+					<!-- <div class="main-content has-double-sidebar"> -->
+					<!-- <div class="main-content"> -->
+
+						<!-- BEGIN .left-content -->
+						<div class="left-content">
+							<div class="breadcrumbs" id="breadcrumbs"><span><a href="/" class="gicon-geeknetic">Geeknetic</a></span><span><a href="/procesadores/novedades/" title="Procesadores">Procesadores</a></span><span><a href="/procesadores/noticias/" title="Noticias de Procesadores">Noticias de Procesadores</a></span><span>El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100</span>
+</div>
+<script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,        
+        "item": [{
+			"@type": "WebPage",
+			"name": "Geeknetic",
+			"@id": "https://www.geeknetic.es"}]
+      },{
+        "@type": "ListItem",
+        "position": 2,
+		"item": [{
+			"@type": "WebPage",
+			"name": "Procesadores",
+			"@id": "https://www.geeknetic.es/procesadores/novedades/"}]
+      },{
+        "@type": "ListItem",
+        "position": 3,
+		"item": [{
+			"@type": "WebPage",
+			"name": "Noticias de Procesadores",
+			"@id": "https://www.geeknetic.es/procesadores/noticias/"}]
+      },{
+        "@type": "ListItem",
+        "position": 4,
+		"name": "El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100"
+      }]
+	  ,"name":"Navegaci&oacute;n"
+    }
+</script>
+
+<!-- END breadcrumbs: 31,25 -->
+							<article class="article-content" role="main">
+								
+								<div class="article-header headerimg">
+									<img src="https://acf.geeknetic.es/imgri/imagenes/auto/24/01/17/xst-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png?f=webp" alt="El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100" width="829" height="553" onerror="this.onerror=null;this.src=' https://acf.geeknetic.es/imgri/imagenes/auto/24/01/17/xst-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png';" fetchpriority="high">
+									
+									<div id="headerbox">
+										<h1>El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100</h1>
+										<span>por <a href="Javascript: hzscroll('autordesc');">Juan Antonio Soto</a></span>
+										<time datetime="2024-01-17 14:07:35" id="artdate" data-gkiscached="78844">17/01/2024</time><span id="modartdate">Actualizado: 13/06/2024</span>
+										<span> <a href="Javascript: hzscroll('Comentarios');" class="commentCount fewcomms" id="artcoms" title="Ir a Comentarios">1</a></span>
+                                        
+									</div>
+								</div>
+								
+<div class="banner" style="padding: 0px 0px 0px 0px; margin: -10px auto 15px auto; text-align:center">
+<ins class="geekads" style="width:728px;height:90px;opacity:1;" data-lugar="TopNewsReviews"></ins>
+</div>
+<div id="parrafos">
+<!-- Contenido Begin: 31,25 -->
+<P>Cuando los fabricantes lanzan <A href="/Noticia/30680/Las-NVIDIA-GeForce-RTX-4080-SUPER-4070-Ti-SUPER-y-4070-SUPER-ya-son-Oficiales.html"><STRONG>nuevos productos</STRONG></A> los revisores se ocupan de <A href="/Review/2754/NVIDIA-GeForce-RTX-4070-Super-Founders-Edition-Review.html"><STRONG>comprobar su rendimiento en completas pruebas</STRONG></A> que determinan que potencia o que características nos ofrecen. Pero además de probar el más potente hardware, a veces prueban <STRONG>dispositivos de gama de entrada y económicos</STRONG>. Es el caso de PC Watch que ha probado <STRONG>el procesador más lento</STRONG> de los nuevos presentados por Intel, el <STRONG>300</STRONG>.</P>
+<P><I class=lightbox-photo data-src="https://acf.geeknetic.es/imgw/imagenes/auto/2024/1/17/vr4-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png?f=webp&amp;s=b"><IMG onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgw/imagenes/auto/2024/1/17/vr4-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png';this.parentNode.href='https://acf.geeknetic.es/imgw/imagenes/auto/2024/1/17/vr4-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png?s=b'" class=ls0hot alt="Geeknetic El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100 1" src="https://acf.geeknetic.es/imgw/imagenes/auto/2024/1/17/vr4-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png?f=webp" width=3840 height=2160 loading="lazy"></I></P>
+<P>Este Intel 300 de <STRONG>decimocuarta generación</STRONG> es un procesador de <STRONG>2 núcleos</STRONG> de alto rendimiento (sin núcleos de alta eficiencia) y <STRONG>4 hilos,</STRONG> con una velocidad turbo máxima de <STRONG>3,9 GHz</STRONG>. Este procesador, además, tiene un <STRONG>consumo más bajo</STRONG> que el resto de la gama con tan solo <STRONG>46 W</STRONG> frente a los 60 o 65 del resto de la gama.</P>
+<P><I class=lightbox-photo data-src="https://acf.geeknetic.es/imgw/imagenes/auto/2024/1/17/4zn-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png?f=webp&amp;s=b"><IMG onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgw/imagenes/auto/2024/1/17/4zn-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png';this.parentNode.href='https://acf.geeknetic.es/imgw/imagenes/auto/2024/1/17/4zn-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png?s=b'" class=ls0hot alt="Geeknetic El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100 2" src="https://acf.geeknetic.es/imgw/imagenes/auto/2024/1/17/4zn-el-intel-n300-es-mas-del-doble-de-lento-en-multinucleo-que-el-core-i3-14100-w00w.png?f=webp" width=3840 height=2160 loading="lazy"></I></P>
+<P>La puntuación obtenida en Cinebench 2024 ha otorgado <STRONG>88 puntos en el test de un solo núcleo</STRONG>, esto son 14 puntos menos que el siguiente procesador más lento, el <STRONG>Core i3-14100</STRONG> que ha obtenido 102 puntos. En el test multinúcleo es donde mayor diferencia se ha registrado con <STRONG>216 puntos</STRONG> para el Intel 300 frente a los <STRONG>490</STRONG> del Core i3-14100, una diferencia de <STRONG>más del doble</STRONG> respecto al siguiente más lento. Como vemos, este Intel 300 es un procesador <STRONG>destinado a tareas muy sencillas</STRONG> y con un precio asequible para equipos económicos.</P>
+<!-- Contenido Finish: 31,25 -->
+
+<p id="finarticulo">Fin del Art&iacute;culo. &iexcl;Cu&eacute;ntanos algo en los <a href="Javascript: hzscroll('Comentarios');" class="comfinlink" title="Comenta este artículo">Comentarios</a>!</p>
+
+</div>
+							</article>	
+<div class="tag-cloud-tags"><b>Temas Relacionados: </b>
+
+<a href="/procesadores/novedades/" title="">Procesadores</a>
+
+<a href="/tag/intel/" title="">Intel</a>
+
+<a href="/tag/intel-core-decimocuarta-generaci-n/" title="">Intel Core Decimocuarta Generación</a>
+
+<a href="/tag/intel-raptor-lake-refresh/" title="">Intel Raptor Lake Refresh</a>
+
+<a href="/tag/intel-core-i3-14100/" title="">Intel Core i3-14100</a>
+
+<a href="/tag/intel-300/" title="">Intel 300</a>
+
+</div>
+				<div id="autordesc" class="btopdotted"><img src="https://acf.geeknetic.es/imgp/images/autores/juanantonio2.jpg?f=webp" alt="Redactor del Art&iacute;culo: Juan Antonio Soto" width="90" height="90" onerror="this.onerror=null;this.src=' https://acf.geeknetic.es/imgp/images/autores/juanantonio2.jpg';">
+				<h3 class="autor"><a href="/usuario/68777/jas-none/juan-antonio-soto/" title="Autor: Juan Antonio Soto">Juan Antonio Soto</a></h3>
+				
+				<p>Soy Ingeniero Informático y mi especialidad es la automatización y la robótica. Mi pasión por el hardware comenzó a los 14 años cuando destripé mi primer ordenador: un 386 DX 40 con 4MB de RAM y 210MB de disco duro. Sigo dando rienda suelta a mi pasión en los artículos técnicos que redacto en Geeknetic. Dedico la mayor parte de mi tiempo libre a los videojuegos, contemporáneos y retro, en las más de 20 consolas que tengo, además del PC.</p>
+					 
+				</div>
+                
+<div class="banner inn-down-banner"><ins class="geekads" style="width:728px;height:90px;opacity:1;" data-lugar="BelowNewsReviews"><a href="/clic.asp?id=1438" rel="external nofollow" class="publienlace" target="_blank"><IMG onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgp/imagenes/auto/26/01/12/ey0-9pxpo3jy.png'" alt="OptiGuard Banner" src="https://acf.geeknetic.es/imgp/imagenes/auto/26/01/12/ey0-9pxpo3jy.png?f=webp" width=728 height=90 loading="lazy"></a></ins></div>
+<!-- BEGIN .home-block -->
+                    <div class="home-block otras-noticias">
+								<div class="main-title">									
+									<strong class="th3">Tambi&eacute;n te puede interesar</strong>
+                                    <span>Otros art&iacute;culos y noticias sobre tecnolog&iacute;a</span>
+								</div>
+								<div class="article-list-block">
+									<div class="item">
+										<div class="item-header">
+											<a href="/Noticia/40677/Intel-llega-a-caer-cerca-de-un-30-tras-decepcionar-con-sus-previsiones-para-el-cierre-de-2026.html" title="Intel llega a caer cerca de un 30 % tras decepcionar con sus previsiones para el cierre de 2026">
+												<!--<figure>-->
+													<img src="https://acf.geeknetic.es/imgr/imagenes/auto/26/10/30/whx-intel-y-su-caida.jpg?f=webp" alt="Intel llega a caer cerca de un 30 % tras decepcionar con sus previsiones para el cierre de 2026" width="272" height="180" onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgr/imagenes/auto/26/10/30/whx-intel-y-su-caida.jpg'" loading="lazy">
+												<!--</figure>-->												
+											</a>
+										</div>
+										<div class="item-content">
+											<div class="content-category">
+												 <span class="commentCount fewcomms" title="Comentarios">3</span><span class="fecha-global">30/10/2026</span>
+											</div>
+											<p><a href="/Noticia/40677/Intel-llega-a-caer-cerca-de-un-30-tras-decepcionar-con-sus-previsiones-para-el-cierre-de-2026.html" title="Intel llega a caer cerca de un 30 % tras decepcionar con sus previsiones para el cierre de 2026">Intel llega a caer cerca de un 30 % tras decepcionar con sus previsiones para el cierre de 2026</a></p>
+											
+										</div>
+									</div>						
+									<div class="item">
+										<div class="item-header">
+											<a href="/Noticia/40674/Intel-confirma-que-Nova-Lake-utilizara-18A-P-y-promete-mas-detalles-en-el-CES-de-enero.html" title="Intel confirma que Nova Lake utilizará 18A-P y promete más detalles en el CES de enero">
+												<!--<figure>-->
+													<img src="https://acf.geeknetic.es/imgr/imagenes/auto/26/10/30/atv-intel.jpg?f=webp" alt="Intel confirma que Nova Lake utilizará 18A-P y promete más detalles en el CES de enero" width="272" height="180" onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgr/imagenes/auto/26/10/30/atv-intel.jpg'" loading="lazy">
+												<!--</figure>-->												
+											</a>
+										</div>
+										<div class="item-content">
+											<div class="content-category">
+												 <span class="commentCount fewcomms" title="Comentarios">3</span><span class="fecha-global">30/10/2026</span>
+											</div>
+											<p><a href="/Noticia/40674/Intel-confirma-que-Nova-Lake-utilizara-18A-P-y-promete-mas-detalles-en-el-CES-de-enero.html" title="Intel confirma que Nova Lake utilizará 18A-P y promete más detalles en el CES de enero">Intel confirma que Nova Lake utilizará 18A-P y promete más detalles en el CES de enero</a></p>
+											
+										</div>
+									</div>						
+									<div class="item">
+										<div class="item-header">
+											<a href="/Noticia/40276/TSMC-quiere-aumentar-la-produccion-de-2-nm-a-120000-obleas-mensuales-antes-de-acabar-el-2026.html" title="TSMC quiere aumentar la producción de 2 nm a 120.000 obleas mensuales antes de acabar el 2026">
+												<!--<figure>-->
+													<img src="https://acf.geeknetic.es/imgr/imagenes/auto/26/09/28/o9f-tsmc-quiere-aumentar-la-produccion-de-2-nm-a-120.000-obleas-mensuales-antes-de-acabar-el-2026.jpg?f=webp" alt="TSMC quiere aumentar la producción de 2 nm a 120.000 obleas mensuales antes de acabar el 2026" width="272" height="180" onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgr/imagenes/auto/26/09/28/o9f-tsmc-quiere-aumentar-la-produccion-de-2-nm-a-120.000-obleas-mensuales-antes-de-acabar-el-2026.jpg'" loading="lazy">
+												<!--</figure>-->												
+											</a>
+										</div>
+										<div class="item-content">
+											<div class="content-category">
+												 <span class="commentCount fewcomms" title="Comentarios">3</span><span class="fecha-global">28/09/2026</span>
+											</div>
+											<p><a href="/Noticia/40276/TSMC-quiere-aumentar-la-produccion-de-2-nm-a-120000-obleas-mensuales-antes-de-acabar-el-2026.html" title="TSMC quiere aumentar la producción de 2 nm a 120.000 obleas mensuales antes de acabar el 2026">TSMC quiere aumentar la producción de 2 nm a 120.000 obleas mensuales antes de acabar el 2026</a></p>
+											
+										</div>
+									</div>						
+									<div class="item">
+										<div class="item-header">
+											<a href="/Noticia/40339/Se-filtra-una-posible-gama-Intel-Nova-Lake-S-con-un-Core-Ultra-9-4970K-BFC.html" title="Se filtra una posible gama Intel Nova Lake-S con un Core Ultra 9 4970K BFC">
+												<!--<figure>-->
+													<img src="https://acf.geeknetic.es/imgr/imagenes/auto/26/10/02/lzo-intel-nova-lake-s.jpg?f=webp" alt="Se filtra una posible gama Intel Nova Lake-S con un Core Ultra 9 4970K BFC" width="272" height="180" onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgr/imagenes/auto/26/10/02/lzo-intel-nova-lake-s.jpg'" loading="lazy">
+												<!--</figure>-->												
+											</a>
+										</div>
+										<div class="item-content">
+											<div class="content-category">
+												 <span class="commentCount fewcomms" title="Comentarios">3</span><span class="fecha-global">02/10/2026</span>
+											</div>
+											<p><a href="/Noticia/40339/Se-filtra-una-posible-gama-Intel-Nova-Lake-S-con-un-Core-Ultra-9-4970K-BFC.html" title="Se filtra una posible gama Intel Nova Lake-S con un Core Ultra 9 4970K BFC">Se filtra una posible gama Intel Nova Lake-S con un Core Ultra 9 4970K BFC</a></p>
+											
+										</div>
+									</div>						
+									<div class="item">
+										<div class="item-header">
+											<a href="/Noticia/40326/El-AMD-Ryzen-Z3-apunta-a-seis-nucleos-y-graficos-RDNA-4m-para-consolas-portatiles.html" title="El AMD Ryzen Z3 apunta a seis núcleos y gráficos RDNA 4m para consolas portátiles">
+												<!--<figure>-->
+													<img src="https://acf.geeknetic.es/imgr/imagenes/auto/26/10/01/ly1-amd-ryzen-z3.jpg?f=webp" alt="El AMD Ryzen Z3 apunta a seis núcleos y gráficos RDNA 4m para consolas portátiles" width="272" height="180" onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgr/imagenes/auto/26/10/01/ly1-amd-ryzen-z3.jpg'" loading="lazy">
+												<!--</figure>-->												
+											</a>
+										</div>
+										<div class="item-content">
+											<div class="content-category">
+												 <span class="commentCount fewcomms" title="Comentarios">3</span><span class="fecha-global">01/10/2026</span>
+											</div>
+											<p><a href="/Noticia/40326/El-AMD-Ryzen-Z3-apunta-a-seis-nucleos-y-graficos-RDNA-4m-para-consolas-portatiles.html" title="El AMD Ryzen Z3 apunta a seis núcleos y gráficos RDNA 4m para consolas portátiles">El AMD Ryzen Z3 apunta a seis núcleos y gráficos RDNA 4m para consolas portátiles</a></p>
+											
+										</div>
+									</div>						
+									<div class="item">
+										<div class="item-header">
+											<a href="/Noticia/40923/Los-Ryzen-Zen-6-de-sobremesa-pasarian-a-TSMC-N2X-y-llegarian-despues-de-Computex-2027-segun-una-filtracion.html" title="Los Ryzen Zen 6 de sobremesa pasarían a TSMC N2X y llegarían después de Computex 2027, según una filtración">
+												<!--<figure>-->
+													<img src="https://acf.geeknetic.es/imgr/imagenes/auto/26/11/19/fzy-amd-ryzen-olympic-ridge.jpg?f=webp" alt="Los Ryzen Zen 6 de sobremesa pasarían a TSMC N2X y llegarían después de Computex 2027, según una filtración" width="272" height="180" onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgr/imagenes/auto/26/11/19/fzy-amd-ryzen-olympic-ridge.jpg'" loading="lazy">
+												<!--</figure>-->												
+											</a>
+										</div>
+										<div class="item-content">
+											<div class="content-category">
+												 <span class="commentCount fewcomms" title="Comentarios">2</span><span class="fecha-global">19/11/2026</span>
+											</div>
+											<p><a href="/Noticia/40923/Los-Ryzen-Zen-6-de-sobremesa-pasarian-a-TSMC-N2X-y-llegarian-despues-de-Computex-2027-segun-una-filtracion.html" title="Los Ryzen Zen 6 de sobremesa pasarían a TSMC N2X y llegarían después de Computex 2027, según una filtración">Los Ryzen Zen 6 de sobremesa pasarían a TSMC N2X y llegarían después de Computex 2027, según una filtración</a></p>
+											
+										</div>
+									</div>						
+
+								<!-- END .article-list-block -->
+								</div>		
+								
+                                
+						
+							<!-- END .home-block -->
+							</div>
+							<div class="comment-list" id="Comentarios">								
+                                <div id="BComentarios"></div>                                                         
+								<!--<script defer>loadcomments('IdNoticia=30784','BComentarios');</script>-->
+                                <div id="commnormalform" class="writecomment"><div class="main-title">
+								<script>var commentInitiator = "IdNoticia=30784";</script>
+    <strong>Comentarios y opiniones sobre: El Intel 300 es más del doble de lento en multinúcleo que el Core i3-14100</strong>
+    <span>&iquest;Qu&eacute; opinas? &iquest;Alguna pregunta?</span>
+</div></div>
+								<!--<script defer>cargarFormComentarios('IdNoticia=30784','commnormalform');</script>-->	                             
+							</div>
+							
+						
+<!-- 62,5 -->                        
+
+						<div class="gerkin" style="padding: 0px 0px 0px 0px; margin: 15px auto 0px auto; text-align:center">
+<ins class="geekads" style="width:728px;height:90px;opacity:1;" data-lugar="FooterTop"><a href="/clic.asp?id=1483" rel="external nofollow" class="publienlace" target="_blank"><IMG onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgp/imagenes/auto/26/10/15/50q-predatoratlas8f900ptgintel728x90.png'" alt="Atlas 8 Banner" src="https://acf.geeknetic.es/imgp/imagenes/auto/26/10/15/50q-predatoratlas8f900ptgintel728x90.png?f=webp" width=728 height=90 loading="lazy"></a></ins>
+</div>
+						
+                        <!-- END .left-content -->
+						</div>
+
+						
+						<!-- BEGIN #sidebar --><!-- IdCat: 1 -->
+<aside id="sidebar">
+                        	<div class="widget rightbanner">
+										<ins class="geekads" style="width:300px;height:250px;opacity:1;" data-lugar="RightMenuTop1"><a href="/clic.asp?id=1452" rel="external nofollow" class="publienlace" target="_blank"><IMG onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgp/imagenes/auto/26/03/21/cz7-geekneticlc-powerlc-m27ufdmpu300x250-1.png'" alt="LC-M27UFD Banner" src="https://acf.geeknetic.es/imgp/imagenes/auto/26/03/21/cz7-geekneticlc-powerlc-m27ufdmpu300x250-1.png?f=webp" width=300 height=250 loading="lazy"></a></ins><ins class="geekads" style="width:300px;height:250px;opacity:1;" data-lugar="RightMenuTop2"><a href="/clic.asp?id=1479" rel="external nofollow" class="publienlace" target="_blank"><IMG onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgp/imagenes/auto/26/09/15/jid-300x250.jpg'" alt="ADATA Toda Velocidad Banner" src="https://acf.geeknetic.es/imgp/imagenes/auto/26/09/15/jid-300x250.jpg?f=webp" width=300 height=250 loading="lazy"></a></ins><ins class="geekads" style="" data-lugar="RightMenuTop3"></ins>
+							</div>
+							<!-- Sidebar Begin: 78,125 -->
+                     <!-- Cargado en Cache -->
+							<div class="widget">
+								<strong class="th3">Top Reviews</strong>
+								<div class="article-block">
+                                	<div class="item"><div class="item-content"><a href="/Review/2324/AMD-Ryzen-7-5700X.html" title="AMD Ryzen 7 5700X ">AMD Ryzen 7 5700X </a></div></div><div class="item"><div class="item-content"><a href="/Review/2940/Intel-Core-Ultra-9-285K-Review.html" title="Intel Core Ultra 9 285K Review">Intel Core Ultra 9 285K Review</a></div></div><div class="item"><div class="item-content"><a href="/Review/2095/AMD-Ryzen-7-5700G-Review.html" title="AMD Ryzen 7 5700G Review">AMD Ryzen 7 5700G Review</a></div></div><div class="item"><div class="item-content"><a href="/Editorial/3649/Snapdragon-8-Elite-Gen-6-y-Extreme-al-detalle-la-arquitectura-Oryon-alcanza-por-primera-vez-los-5-0-GHz-y-estrena-nucleos-matriciales-para-IA.html" title="Snapdragon 8 Elite Gen 6 y Extreme al detalle: la arquitectura Oryon alcanza por primera vez los 5,0 GHz y estrena núcleos matriciales para IA">Snapdragon 8 Elite Gen 6 y Extreme al detalle: la arquitectura Oryon alcanza por primera vez los 5,0 GHz y estrena núcleos matriciales para IA</a></div></div><div class="item"><div class="item-content"><a href="/Review/2313/AMD-Ryzen-5-5500-Review.html" title="AMD Ryzen 5 5500 Review">AMD Ryzen 5 5500 Review</a></div></div><div class="item"><div class="item-content"><a href="/Review/3192/Intel-Core-i5-14400F-Review.html" title="Intel Core i5-14400F Review">Intel Core i5-14400F Review</a></div></div><div class="item"><div class="item-content"><a href="/Editorial/1615/Procesadores-AMD-Ryzen-de-3a-Generacion-Todos-los-detalles-al-descubierto.html" title="Procesadores AMD Ryzen de 3ª Generación: Todos los detalles al descubierto">Procesadores AMD Ryzen de 3ª Generación: Todos los detalles al descubierto</a></div></div><div class="item"><div class="item-content"><a href="/Review/2325/AMD-Ryzen-5-5600.html" title="AMD Ryzen 5 5600">AMD Ryzen 5 5600</a></div></div><div class="item"><div class="item-content"><a href="/Review/2889/AMD-Ryzen-7-9700X-Review.html" title="AMD Ryzen 7 9700X Review">AMD Ryzen 7 9700X Review</a></div></div><div class="item"><div class="item-content"><a href="/Review/2933/Intel-Core-Ultra-9-288V-Review-en-ASUS-Zenbook-S-14.html" title="Intel Core Ultra 9 288V Review en ASUS Zenbook S 14">Intel Core Ultra 9 288V Review en ASUS Zenbook S 14</a></div></div>
+								</div>
+							</div>
+							
+                           <div class="widget rightbanner">
+							<ins class="geekads" style="width:300px;height:250px;opacity:1;" data-lugar="RightMenuMiddle"></ins>
+							</div>
+                            
+<div class="widget">
+								<strong class="th3">Top Guías</strong>
+								<div class="article-block">
+									<div class="item"><div class="item-content"><a href="/Guia/3325/Las-10-Mejores-CPUs-Calidad-Precio.html" title="Las 10 Mejores CPUs Calidad-Precio">Las 10 Mejores CPUs Calidad-Precio</a></div></div><div class="item"><div class="item-content"><a href="/Guia/2599/Todos-los-Chipsets-de-Intel-Clasificados-por-Socket-Guia-Completa.html" title="Todos los Chipsets de Intel Clasificados por Socket: Guía Completa">Todos los Chipsets de Intel Clasificados por Socket: Guía Completa</a></div></div><div class="item"><div class="item-content"><a href="/Guia/1901/Intel-Celeron-N4000-Vale-la-pena.html" title="Intel Celeron N4000: ¿Vale la pena?">Intel Celeron N4000: ¿Vale la pena?</a></div></div><div class="item"><div class="item-content"><a href="/Guia/2629/Todos-los-Chipsets-de-AMD-Clasificados-por-Socket-Guia-Completa.html" title="Todos los Chipsets de AMD Clasificados por Socket: Guía Completa">Todos los Chipsets de AMD Clasificados por Socket: Guía Completa</a></div></div><div class="item"><div class="item-content"><a href="/Guia/67/Componentes-que-Forman-un-Ordenador.html" title="Componentes que Forman un Ordenador">Componentes que Forman un Ordenador</a></div></div><div class="item"><div class="item-content"><a href="/Guia/2058/Los-10-Mejores-Benchmarks-de-CPU.html" title="Los 10 Mejores Benchmarks de CPU">Los 10 Mejores Benchmarks de CPU</a></div></div><div class="item"><div class="item-content"><a href="/Guia/3163/Las-10-Mejores-CPUs-Para-Jugar.html" title="Las 10 Mejores CPUs Para Jugar">Las 10 Mejores CPUs Para Jugar</a></div></div><div class="item"><div class="item-content"><a href="/Guia/2392/Como-Montar-un-PC-por-Piezas-Guia-Definitiva.html" title="Cómo Montar un PC por Piezas: Guía Definitiva">Cómo Montar un PC por Piezas: Guía Definitiva</a></div></div><div class="item"><div class="item-content"><a href="/Noticia/14913/Como-aumentar-el-rendimiento-de-tu-portatil-eliminando-la-limitacion-de-Throttling-de-potencia-de-su-CPU.html" title="Cómo aumentar el rendimiento de tu portátil eliminando la limitación de Throttling de potencia de su CPU">Cómo aumentar el rendimiento de tu portátil eliminando la limitación de Throttling de potencia de su CPU</a></div></div><div class="item"><div class="item-content"><a href="/Guia/2534/Como-saber-Cuando-Cambiar-la-Pasta-Termica.html" title="Cómo saber Cuándo Cambiar la Pasta Térmica">Cómo saber Cuándo Cambiar la Pasta Térmica</a></div></div>
+								</div>
+							</div>
+							
+							<!-- Sidebar Middle: 78,125 -->
+
+							<div class="sidebar-fixed">
+								<!-- paginacion para articulos largos -->			
+                                         				
+								<div class="widget rightbanner">									
+									<ins class="geekads" style="width:300px;height:250px;opacity:1;" data-lugar="RightMenuFloating"></ins>
+								</div>
+
+							</div>
+
+						<!-- END #sidebar -->
+						</aside>
+<!-- Sidebar End: 78,125 -->
+<!-- 78,125 -->
+
+					</div>
+					
+				<!-- END .wrapper -->
+				</div>
+				
+			<!-- BEGIN .content -->
+			</section>
+			
+			<!-- BEGIN .footer -->
+<footer class="footer">
+				
+				<!-- BEGIN .wrapper -->
+				<div class="wrapper">
+
+					<div class="footer-widgets">
+
+						<!-- BEGIN .widget -->
+						<div class="widget">
+							<strong class="th3">GEEKNETIC</strong>
+							<div class="socialize-widget">								
+								<ul class="list-group">
+								  <li><a href="/sobre-geeknetic/" title="Sobre GEEKNETIC">Sobre GEEKNETIC</a></li>
+									<li><a href="/terminos-legales/" title="Tï¿½rminos y Condiciones">Términos y Condiciones</a></li>
+									<li><a href="/preguntas-frecuentes/" title="Preguntas Frecuentes - F.A.Q">Preguntas Frecuentes - F.A.Q</a></li>
+                                    <li><a href="/sobre-geeknetic/#contacto" title="Contacto">Contacto</a></li>
+                                    <li><img src="https://acf.geeknetic.es/imgp/images/eha-geeknetic.png?f=webp" alt="European Hardware Association" width="236" height="90" onerror="this.onerror=null;this.src='https://acf.geeknetic.es/imgp/images/eha-geeknetic.png';" loading="lazy"> </li>
+                                                 <li>
+                                    <select id="colormodeselector" onchange="Javascript: changeColorMode(this);">
+                                    <option selected disabled hidden>Modo Oscuro</option>
+                                    <option value="3" title="El modo dependerá de tu sistema operativo.">Automático</option>
+                                    <option value="1" title="Permanecerá oscuro para siempre.">Forzar Modo Oscuro</option>
+                                    <option value="2" title="Permancerá claro para siempre.">Forzar Modo Claro</option>
+                                    </select>
+                                    </li>
+      								</ul>
+							</div>
+						<!-- END .widget -->
+						</div>
+						
+
+						<!-- BEGIN .widget -->						
+						<div class="widget">
+							<strong class="th3">Artículos Destacados</strong>
+							<div class="socialize-widget">								
+								<ul class="list-group">								  	
+                                   <!-- 72964,81211,31041,89203,72879,83165,24342,72965,80588,81171,84605,76421,28336,76891,31,30623,82959,73715,22742,75538,0 -->
+									<li><a href="/Guia/1893/Como-hacer-captura-de-pantalla-en-Windows-10.html" title="Cómo hacer captura de pantalla en Windows 10">Cómo hacer captura de pantalla en Windows 10</a></li>
+									
+									<li><a href="/Noticia/12759/Descargar-e-Instalar-Windows-10-gratis.html" title="Descargar e Instalar Windows 10 gratis">Descargar e Instalar Windows 10 gratis</a></li>
+									
+									<li><a href="/Guia/1796/Juegos-Baratos-de-la-Nintendo-Switch-Como-Conseguirlos.html" title="Juegos Baratos de la Nintendo Switch, ¿Cómo Conseguirlos?">Juegos Baratos de la Nintendo Switch, ¿Cómo Conseguirlos?</a></li>
+									
+									<li><a href="/Noticia/17411/Como-usar-VirtualBox-para-crear-una-maquina-virtual.html" title="Cómo usar VirtualBox para crear una máquina virtual">Cómo usar VirtualBox para crear una máquina virtual</a></li>
+									
+									<li><a href="/Guia/2450/QLED-vs-OLED-Cual-es-Mejor-y-en-Que-se-Diferencian.html" title="QLED vs OLED: ¿Cuál es Mejor y en Qué se Diferencian?">QLED vs OLED: ¿Cuál es Mejor y en Qué se Diferencian?</a></li>
+									
+									<li><a href="/Guia/2060/Los-10-Mejores-Benchmarks-para-GPU.html" title="Los 10 Mejores Benchmarks para GPU">Los 10 Mejores Benchmarks para GPU</a></li>
+									                    
+                                    
+								</ul>
+							</div>
+						<!-- END .widget -->
+						</div>
+						<!-- BEGIN .widget -->
+						<div class="widget" style="background: red;">
+							
+								<strong class="th3">Síguenos</strong>
+							
+                            
+                            <div class="socialize-widget">								
+								<ul class="list-group" id="footerfollow">
+                                <!--<li><a href="https://foro.geeknetic.es" target="_blank" title="Foro de GEEKNETIC"><i class="fa fa-comment"></i>Foro</a></li>
+                                		<li><a href="https://feeds.feedburner.com/geeknetic/" target="_blank" title="Suscríbete a las noticias RSS de GEEKNETIC"><i class="fa fa-rss"></i>RSS</a></li>-->
+							<li><a href="https://www.facebook.com/Geeknetic" target="_blank" title="Sigue GEEKNETIC en Facebook"><i class="fa fa-facebook"></i>Facebook</a></li>
+							<li><a href="https://twitter.com/Geeknetic" target="_blank" title="Sigue GEEKNETIC en Twitter"><i class="fa fa-twitter"></i>Twitter</a></li>						
+							<li><a href="https://www.youtube.com/c/Geeknetic" target="_blank" title="Sigue GEEKNETIC en Youtube"><i class="fa fa-youtube"></i>YouTube</a></li>
+							<li><a href="https://telegram.me/geeknetic" target="_blank" title="Sigue GEEKNETIC en Telegram"><i class="fa fa-telegram"></i>Telegram</a></li>
+							<li><i class="fa fa-envelope"></i>Novedades diarias por email
+									
+								<div class="subscribe-feed">
+										<p class="sub-email">
+											<input type="email" value="" placeholder="Escribe aquí tu email." name="email" class="email" id="newsmailform">
+											<a class="button aweber-submit" href="Javascript: newsemail();">SUSCRIBIR</a>
+										</p>
+								</div>								
+							</li>							
+							</ul>
+							</div>
+							
+						<!-- END .widget -->
+						</div>
+					</div>
+					
+				<!-- END .wrapper -->
+				</div>
+
+				<div class="footer-copyright">
+					<!-- BEGIN .wrapper -->
+					<div class="wrapper">
+						<p class="right">Un sitio web de <strong>Parsec Media S.L.</strong></p>
+						<p>&copy; <strong>GEEKNETIC</strong> 2002-2026 Todos los derechos reservados. <span style="margin-left: 100px;">Nuestras Publicaciones: <a href="https://pronetic.geeknetic.es" target="_blank" title="PRONETIC — Tecnología para empresas y profesionales IT">PRONETIC</a> - <a href="https://robonetic.geeknetic.es" target="_blank" title="ROBONETIC - Robótica de consumo">ROBONETIC</a></span></p>
+					<!-- END .wrapper -->
+					</div>
+				</div>
+				
+			<!-- END .footer -->
+            </footer>
+            <div id="gototop" style=""><i class="fa fa-chevron-circle-up"></i></div>
+<!-- Twitter conversion tracking base code -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','oa5kb');
+</script>
+<!-- End Twitter conversion tracking base code -->
+			
+		<!-- END .boxed -->
+		</div>
+
+				<!-- Scripts -->
+		
+        <script defer src="https://acf.geeknetic.es/jscript/auto-tagger.min.js?tag=geeknetic06-21&locale=ES&overwrite=1"></script>   
+
+
+<script>
+
+	var fecharender = '2026-11-28 09:10:59';	
+	var adlugarlive=[];adlugarlive['TopLeftHeader']=1461;adlugarlive['TopRightHeader']=1487;adlugarlive['BelowNewsReviews']=1438;adlugarlive['FooterTop']=1483;adlugarlive['RightMenuTop1']=1452;adlugarlive['RightMenuTop2']=1479;
+</script>
+		<!-- 93,75 -->
+                      
+        <ins class="geekads" style="display:none" data-lugar="WebSkin" id="webskinhelper"><script>var skinImage = "https://acf.geeknetic.es/imgp/imagenes/auto/26/11/24/1l6-skinpcs-bf2026.jpg";var bgColor = "#000";var skinURL = "https://www.geeknetic.es/clic.asp?id=1489";</script></ins><!-- Ha entrado al sharefloat 78844 -->
+
+<!-- Ha entrado al sharefloat 1 -->
+<div class="share-article-float noskinclic">
+<a href="/sharelink/78844/3/" class="share-body ot-twitter" target="_blank" title="Comparte este artículo en Twitter" rel="nofollow"><i class="fa fa-twitter"></i></a>
+<a href="/sharelink/78844/2/" class="share-body ot-meneame" target="_blank" title="Comparte este artículo en Meneame" rel="nofollow"><i class="fa my-meneame"><img src="https://acf.geeknetic.es/imgp/images/meneame.png?f=webp" alt="Compartir en Meneame" onerror="this.onerror=null;this.src='https://acf.geeknetic.es/images/meneame.png'" width="27" height="25"></i></a>
+<a href="/sharelink/78844/1/" class="share-body ot-facebook" target="_blank" title="Comparte este artículo en Facebook" rel="nofollow"><i class="fa fa-facebook"></i></a>
+<a href="/sharelink/78844/4/" class="share-body ot-linkedin" target="_blank" title="Comparte este artículo en LinkedIn" rel="nofollow"><i class="fa fa-linkedin"></i></a>
+</div>
+
+</div>
+
+	<!-- END body -->
+	</body>
+<!-- END html -->
+</html>

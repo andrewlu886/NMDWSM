@@ -1,0 +1,11 @@
+[
+{"id":"h4b08-040","reason":"labelConflict","folderLabel":"i7-13700K","visualLabel":"i7-12700KF","reading":"i7-12700KF / SRL4P / X216N926","note":"商品標題與主圖不一致；不選入測試集"},
+{"id":"h4b03-012","reason":"sameFpoAsExcludedReferenceMatch","reading":"i7-14700K / X334N890","note":"和 h4b03-017 讀到同 FPO；後者已指紋命中正式圖"},
+{"id":"h4b04-4-06","reason":"sameFpoSuspectedFormal","reading":"i7-13700K / X233K566","note":"與正式 13700K_005 底圖已知 FPO 相同；保守排除"},
+{"id":"h4b03-019","reason":"watermark","note":"PCGuide 數位浮水印"},
+{"id":"h4b03-037","reason":"watermark","note":"右下數位品牌浮水印"},
+{"id":"h4b07-4-03","reason":"watermark","note":"底部數位品牌浮水印"},
+{"id":"h4b07-4-04","reason":"watermark","note":"底部數位品牌浮水印"},
+{"id":"h4b07-1-03","reason":"catalogRenderOrComposite","note":"型錄盒裝圖；不能確定為乾淨實物原照"},
+{"id":"h4b07-1-09","reason":"catalogRenderOrComposite","note":"白底多物件組合型錄圖；排除"}
+]

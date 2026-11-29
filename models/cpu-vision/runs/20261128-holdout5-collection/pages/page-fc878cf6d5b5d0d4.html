@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Need mother board suggestion for a VM/NAS server (proxmox) base on ryzen 5 4650G - Build a PC - Level1Techs Forums</title>
+    <meta name="description" content="requirements are basically : 
+1- Linux support. 
+2- support for  LSI card + 10GE card + nvme. As in I would be able to use all of them simultaneously preferably without having to go through the chipset. 8x8x4 or 8x4x4. M…">
+    <meta name="generator" content="Discourse 2026.7.7 - https://github.com/discourse/discourse version efa997f8d70894d016aff5f6383faef215682a81">
+<link rel="icon" type="image/png" href="https://forum.level1techs.com/uploads/default/optimized/4X/d/c/c/dcc30fcd7668c3666508943d587b2a40b729f370_2_32x32.png">
+<link rel="apple-touch-icon" type="image/png" href="https://forum.level1techs.com/uploads/default/optimized/4X/b/0/0/b000c440a9b791d12680d05e49ca5512f72f8fe0_2_180x180.jpeg">
+<meta name="theme-color" media="all" content="#163F59">
+
+<meta name="color-scheme" content="dark">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
+<link rel="canonical" href="https://forum.level1techs.com/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082" />
+
+<meta name="discourse-track-view-session-id" content="gguLZAI924q9yZKL4ZxJmVvtYPAPH6cK"><meta name="discourse-engagement-tracking-enabled" content="true">
+<link rel="search" type="application/opensearchdescription+xml" href="https://forum.level1techs.com/opensearch.xml" title="Level1Techs Forums Search">
+
+    
+    <link href="/stylesheets/color_definitions_level1-colors_24_10_ce30317cc9037d425e77a0b398bb45acaff5a49d.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" class="light-scheme" data-scheme-id="24"/>
+
+<link href="/stylesheets/common_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common"  />
+
+
+
+  <link href="/stylesheets/checklist_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="checklist"  />
+  <link href="/stylesheets/discourse-details_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-details"  />
+  <link href="/stylesheets/discourse-lazy-videos_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-lazy-videos"  />
+  <link href="/stylesheets/discourse-local-dates_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-local-dates"  />
+  <link href="/stylesheets/discourse-math_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-math"  />
+  <link href="/stylesheets/discourse-narrative-bot_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-narrative-bot"  />
+  <link href="/stylesheets/discourse-patreon_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-patreon"  />
+  <link href="/stylesheets/discourse-presence_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-presence"  />
+  <link href="/stylesheets/discourse-reactions_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-reactions"  />
+  <link href="/stylesheets/discourse-solved_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-solved"  />
+  <link href="/stylesheets/discourse-templates_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-templates"  />
+  <link href="/stylesheets/discourse-topic-voting_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-topic-voting"  />
+  <link href="/stylesheets/discourse-user-notes_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-user-notes"  />
+  <link href="/stylesheets/footnote_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="footnote"  />
+  <link href="/stylesheets/poll_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="poll"  />
+  <link href="/stylesheets/spoiler-alert_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="spoiler-alert"  />
+  <link href="/stylesheets/discourse-reactions_mobile_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="(width < 40rem)" rel="stylesheet" data-target="discourse-reactions_mobile"  />
+  <link href="/stylesheets/discourse-reactions_desktop_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-reactions_desktop"  />
+  <link href="/stylesheets/poll_desktop_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="(width >= 40rem)" rel="stylesheet" data-target="poll_desktop"  />
+
+  <link href="/stylesheets/common_theme_25_0d9086e5d6c1238135eb8cd7a4ee6f301983aa0b.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="25" data-theme-name="discotoc"/>
+<link href="/stylesheets/common_theme_17_7a888d41d862b57f28730c587fe516cb0ad6e8bd.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="17" data-theme-name="discourse-category-banners"/>
+<link href="/stylesheets/common_theme_18_476e65616d29c8b9a9e85ccc5f2405af85a2cd54.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="18" data-theme-name="header links theme component"/>
+<link href="/stylesheets/common_theme_24_1f4f911f58fa3d10a4c83e87e8a2304effef1753.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="24" data-theme-name="slick - gallery component"/>
+<link href="/stylesheets/common_theme_23_cd9e7cc760c6484e99936f39bd1f19731fe049ec.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="23" data-theme-name="tiles - gallery component"/>
+<link href="/stylesheets/common_theme_5_55bf293e416f2fe2c681eac14cee0469679bb045.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="5" data-theme-name="l1 navbar and css, dark"/>
+<link href="/stylesheets/common_theme_20_e0b4ac76a8d3ad28dcf08472be4424f4c35a39a3.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="20" data-theme-name="tags-style"/>
+<link href="/stylesheets/common_theme_10_f422fac0d9929902f56dc713d0cbb38ff7c7cac5.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="10" data-theme-name="level1 dark theme (default)"/>
+  <link href="/stylesheets/mobile_theme_10_bec3271a808dab0200a2e3f9c597c97069a03ae6.css?__ws=forum.level1techs.com" media="(width < 40rem)" rel="stylesheet" data-target="mobile_theme" data-theme-id="10" data-theme-name="level1 dark theme (default)"/>
+  <link href="/stylesheets/desktop_theme_10_4ab3f25ec4cfa16da5176b6ee64ae4c348b52d0c.css?__ws=forum.level1techs.com" media="(width >= 40rem)" rel="stylesheet" data-target="desktop_theme" data-theme-id="10" data-theme-name="level1 dark theme (default)"/>
+
+    
+    
+        <link rel="alternate nofollow" type="application/rss+xml" title="RSS feed of &#39;Need mother board suggestion for a VM/NAS server (proxmox) base on ryzen 5 4650G&#39;" href="https://forum.level1techs.com/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082.rss" />
+    <meta property="og:site_name" content="Level1Techs Forums" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://forum.level1techs.com/uploads/default/original/4X/b/0/0/b000c440a9b791d12680d05e49ca5512f72f8fe0.jpeg" />
+<meta property="og:image" content="https://forum.level1techs.com/uploads/default/original/4X/b/0/0/b000c440a9b791d12680d05e49ca5512f72f8fe0.jpeg" />
+<meta property="og:url" content="https://forum.level1techs.com/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082" />
+<meta name="twitter:url" content="https://forum.level1techs.com/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082" />
+<meta property="og:title" content="Need mother board suggestion for a VM/NAS server (proxmox) base on ryzen 5 4650G" />
+<meta name="twitter:title" content="Need mother board suggestion for a VM/NAS server (proxmox) base on ryzen 5 4650G" />
+<meta property="og:description" content="requirements are basically :  1- Linux support.  2- support for  LSI card + 10GE card + nvme. As in I would be able to use all of them simultaneously preferably without having to go through the chipset. 8x8x4 or 8x4x4. Most of the ones with crossfire support apparently only do 8x4.  3- good VRMs for SoC.  ECC would be a plus ( my CPU is pro ).  Thanks," />
+<meta name="twitter:description" content="requirements are basically :  1- Linux support.  2- support for  LSI card + 10GE card + nvme. As in I would be able to use all of them simultaneously preferably without having to go through the chipset. 8x8x4 or 8x4x4. Most of the ones with crossfire support apparently only do 8x4.  3- good VRMs for SoC.  ECC would be a plus ( my CPU is pro ).  Thanks," />
+<meta property="og:article:section" content="Hardware Hub" />
+<meta property="og:article:section:color" content="F1592A" />
+<meta property="og:article:section" content="Build a PC" />
+<meta property="og:article:section:color" content="F1592A" />
+<meta property="og:article:tag" content="recommendations" />
+<meta property="og:article:tag" content="linux" />
+<meta property="og:article:tag" content="motherboard" />
+<meta property="article:published_time" content="2021-01-28T08:54:48+00:00" />
+<meta property="og:ignore_canonical" content="true" />
+
+
+    <script type="application/ld+json">{"@context":"http://schema.org","@type":"QAPage","name":"Need mother board suggestion for a VM/NAS server (proxmox) base on ryzen 5 4650G","datePublished":"2021-01-28T08:54:48.321Z","mainEntity":{"@type":"Question","answerCount":2,"author":{"@type":"Person","name":"kaveh","url":"https://forum.level1techs.com/u/kaveh"},"dateModified":"2021-01-28T23:10:24.506Z","datePublished":"2021-01-28T08:54:48.321Z","name":"Need mother board suggestion for a VM/NAS server (proxmox) base on ryzen 5 4650G","text":"requirements are basically :\n\n1- Linux support.\n\n2- support for  LSI card + 10GE card + nvme. As in I would be able to use all of them simultaneously preferably without having to go through the chipset. 8x8x4 or 8x4x4. Most of the ones with crossfire support apparently only do 8x4.\n\n3- good VRMs for&hellip;","upvoteCount":0,"suggestedAnswer":[{"@type":"Answer","author":{"@type":"Person","name":"kaveh","url":"https://forum.level1techs.com/u/kaveh"},"dateModified":"2021-01-30T06:45:18.571Z","datePublished":"2021-01-30T06:45:18.560Z","text":"Seems to me that <a href=\"https://www.asrock.com/MB/AMD/B450%20Pro4/index.asp\" rel=\"noopener nofollow ugc\">Asrock b450 pro<\/a> and <a href=\"https://asrock.com/MB/AMD/B450M%20Pro4%20R2.0/index.asp\" rel=\"noopener nofollow ugc\">its R2,0<\/a> versions are the most sensible ones, but unfortunately there are not that many reviews about them. I would love to hear from people who have them or used them. How has been your experience?","upvoteCount":0,"url":"https://forum.level1techs.com/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082/2"},{"@type":"Answer","author":{"@type":"Person","name":"kaveh","url":"https://forum.level1techs.com/u/kaveh"},"dateModified":"2021-02-02T22:19:09.668Z","datePublished":"2021-02-02T22:19:09.650Z","text":"just got my 4650G. In case any one was wondering, this is how they look like :\n\n<a class=\"lightbox\" href=\"https://forum.level1techs.com/uploads/default/original/4X/6/e/7/6e7ac9913f3ce851f6475cd3609b3729cde54937.jpeg\" data-download-href=\"https://forum.level1techs.com/uploads/default/6e7ac9913f3ce851f6475cd3609b3729cde54937\" title=\"20210202_140951\">[20210202_140951]<\/a>\n\n<a class=\"lightbox\" href=\"https://forum.level1techs.com/uploads/default/original/4X/9/f/0/9f03351c921e59686cde9f8f25505fbf226aa409.jpeg\" data-download-href=\"https://forum.level1techs.com/uploads/default/9f03351c921e59686cde9f8f25505fbf226aa409\" title=\"20210202_141004\">[20210202_141004]<\/a>\n\ndidn’t know that they come with a fan :slight_smile:","upvoteCount":0,"url":"https://forum.level1techs.com/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082/3"}]}}</script>
+  </head>
+  <body class="crawler ">
+    <div id="top-navbar">
+    <div class="container">
+        <span id="top-navbar-links" style="height:20px;">
+          <a href="http://level1techs.com"><i class="fa fa-arrow-left" aria-hidden="true"></i> Return to Level1Techs.com</a>
+        </span>
+    </div>
+</div>
+
+
+	<!-- COPY THIS TO YOUR WEBSITE -->
+	<div class="snow_wrapper">
+		<div class="snow_front"></div>
+		<div class="snow_front second"></div>
+
+		<div class="snow_mid"></div>
+		<div class="snow_mid second"></div>
+
+		<div class="snow_back"></div>
+		<div class="snow_back second"></div>
+	</div>
+	
+    <header>
+  <a href="/">Level1Techs Forums</a>
+</header>
+
+    <div id="main-outlet" class="wrap" role="main">
+        <div id="topic-title">
+    <h1>
+      <a href="/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082">Need mother board suggestion for a VM/NAS server (proxmox) base on ryzen 5 4650G</a>
+    </h1>
+
+      <div class="topic-category" itemscope itemtype="http://schema.org/BreadcrumbList">
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="/c/hardware-hub/86" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #F1592A'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Hardware Hub</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="1" />
+          </span>
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="/c/hardware-hub/build-a-pc/7" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #F1592A'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Build a PC</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="2" />
+          </span>
+      </div>
+
+      <div class="topic-category">
+        <div class='discourse-tags list-tags'>
+            <a href='https://forum.level1techs.com/tag/recommendations' class='discourse-tag' rel="tag">recommendations</a>, 
+            <a href='https://forum.level1techs.com/tag/linux' class='discourse-tag' rel="tag">linux</a>, 
+            <a href='https://forum.level1techs.com/tag/motherboard' class='discourse-tag' rel="tag">motherboard</a>
+        </div>
+      </div>
+  </div>
+
+  
+
+    <div itemscope="itemscope" itemtype="https://schema.org/QAPage">
+      <meta itemprop='name' content='Need mother board suggestion for a VM/NAS server (proxmox) base on ryzen 5 4650G'>
+      <link itemprop='url' href='https://forum.level1techs.com/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082'>
+      <meta itemprop='datePublished' content='2021-01-28T08:54:48Z'>
+      <meta itemprop='keywords' content='recommendations, linux, motherboard'>
+
+        <div itemprop="mainEntity" itemscope="itemscope" itemtype="https://schema.org/Question">
+          <meta itemprop='answerCount' content='2'><meta itemprop='datePublished' content='2021-01-28T08:54:48Z'><meta itemprop='name' content='Need mother board suggestion for a VM/NAS server (proxmox) base on ryzen 5 4650G'><meta itemprop='upvoteCount' content='0'>
+
+
+          <div id='post_1' data-qa-question="true" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/kaveh'><span itemprop="name">kaveh</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/kaveh'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time  datetime='2021-01-28T08:54:48Z' class='post-time'>
+                    January 28, 2021,  8:54am
+                  </time>
+                  <meta itemprop='dateModified' content='2021-01-28T23:10:24Z'>
+              <span itemprop="position">1</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>requirements are basically :<br>
+1- Linux support.<br>
+2- support for  LSI card + 10GE card + nvme. As in I would be able to use all of them simultaneously preferably without having to go through the chipset. 8x8x4 or 8x4x4. Most of the ones with crossfire support apparently only do 8x4.<br>
+3- good VRMs for SoC.</p>
+<p>ECC would be a plus ( my CPU is pro ).</p>
+<p>Thanks,</p>
+            </div>
+
+
+
+            
+
+
+          </div>
+          <div id='post_2' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/kaveh'><span itemprop="name">kaveh</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/kaveh'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2021-01-30T06:45:18Z' class='post-time'>
+                    January 30, 2021,  6:45am
+                  </time>
+                  <meta itemprop='dateModified' content='2021-01-30T06:45:18Z'>
+              <span itemprop="position">2</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Seems to me that <a href="https://www.asrock.com/MB/AMD/B450%20Pro4/index.asp" rel="noopener nofollow ugc">Asrock b450 pro</a> and <a href="https://asrock.com/MB/AMD/B450M%20Pro4%20R2.0/index.asp" rel="noopener nofollow ugc">its R2,0</a> versions are the most sensible ones, but unfortunately there are not that many reviews about them. I would love to hear from people who have them or used them. How has been your experience?</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://forum.level1techs.com/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082/2'>
+          </div>
+          <div id='post_3' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/kaveh'><span itemprop="name">kaveh</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/kaveh'>
+                
+              </span>
+
+
+                <link itemprop="image" href="https://forum.level1techs.com/uploads/default/original/4X/6/e/7/6e7ac9913f3ce851f6475cd3609b3729cde54937.jpeg">
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2021-02-02T22:19:09Z' class='post-time'>
+                    February 2, 2021, 10:19pm
+                  </time>
+                  <meta itemprop='dateModified' content='2021-02-02T22:19:09Z'>
+              <span itemprop="position">3</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>just got my 4650G. In case any one was wondering, this is how they look like :<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://forum.level1techs.com/uploads/default/original/4X/6/e/7/6e7ac9913f3ce851f6475cd3609b3729cde54937.jpeg" data-download-href="https://forum.level1techs.com/uploads/default/6e7ac9913f3ce851f6475cd3609b3729cde54937" title="20210202_140951"><img src="https://forum.level1techs.com/uploads/default/optimized/4X/6/e/7/6e7ac9913f3ce851f6475cd3609b3729cde54937_2_412x550.jpeg" alt="20210202_140951" data-base62-sha1="fLlAJv0aGDEtwldRkwbEvYcoOd9" width="412" height="550" srcset="https://forum.level1techs.com/uploads/default/optimized/4X/6/e/7/6e7ac9913f3ce851f6475cd3609b3729cde54937_2_412x550.jpeg, https://forum.level1techs.com/uploads/default/optimized/4X/6/e/7/6e7ac9913f3ce851f6475cd3609b3729cde54937_2_618x825.jpeg 1.5x, https://forum.level1techs.com/uploads/default/optimized/4X/6/e/7/6e7ac9913f3ce851f6475cd3609b3729cde54937_2_824x1100.jpeg 2x" data-small-upload="https://forum.level1techs.com/uploads/default/optimized/4X/6/e/7/6e7ac9913f3ce851f6475cd3609b3729cde54937_2_10x10.png"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use xlink:href="#far-image"></use></svg><span class="filename">20210202_140951</span><span class="informations">2448×3264 857 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use xlink:href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://forum.level1techs.com/uploads/default/original/4X/9/f/0/9f03351c921e59686cde9f8f25505fbf226aa409.jpeg" data-download-href="https://forum.level1techs.com/uploads/default/9f03351c921e59686cde9f8f25505fbf226aa409" title="20210202_141004"><img src="https://forum.level1techs.com/uploads/default/optimized/4X/9/f/0/9f03351c921e59686cde9f8f25505fbf226aa409_2_412x550.jpeg" alt="20210202_141004" data-base62-sha1="mGGMXRSc5qCslFjiBctmiRmOdK1" width="412" height="550" srcset="https://forum.level1techs.com/uploads/default/optimized/4X/9/f/0/9f03351c921e59686cde9f8f25505fbf226aa409_2_412x550.jpeg, https://forum.level1techs.com/uploads/default/optimized/4X/9/f/0/9f03351c921e59686cde9f8f25505fbf226aa409_2_618x825.jpeg 1.5x, https://forum.level1techs.com/uploads/default/optimized/4X/9/f/0/9f03351c921e59686cde9f8f25505fbf226aa409_2_824x1100.jpeg 2x" data-small-upload="https://forum.level1techs.com/uploads/default/optimized/4X/9/f/0/9f03351c921e59686cde9f8f25505fbf226aa409_2_10x10.png"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use xlink:href="#far-image"></use></svg><span class="filename">20210202_141004</span><span class="informations">2448×3264 1020 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use xlink:href="#discourse-expand"></use></svg></div></a></div></p>
+<p>didn’t know that they come with a fan <img src="https://forum.level1techs.com/images/emoji/twitter/slight_smile.png?v=9" title=":slight_smile:" class="emoji" alt=":slight_smile:"></p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://forum.level1techs.com/t/need-mother-board-suggestion-for-a-vm-nas-server-proxmox-base-on-ryzen-5-4650g/168082/3'>
+          </div>
+
+        </div>
+    </div>
+
+
+    
+
+
+
+
+    </div>
+    <footer class="container wrap">
+  <nav class='crawler-nav'>
+    <ul>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/' itemprop="url">Home </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/categories' itemprop="url">Categories </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/guidelines' itemprop="url">Guidelines </a>
+        </span>
+      </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='/tos' itemprop="url">Terms of Service </a>
+          </span>
+        </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='/privacy' itemprop="url">Privacy Policy </a>
+          </span>
+        </li>
+    </ul>
+  </nav>
+  <p class='powered-by-link'>Powered by <a href="https://www.discourse.org">Discourse</a>, best viewed with JavaScript enabled</p>
+</footer>
+
+    
+    
+  </body>
+  
+</html>

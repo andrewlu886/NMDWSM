@@ -1,0 +1,42 @@
+{
+  "id": "h5b05-235-i01",
+  "label": "i9-14900K",
+  "stratumHint": "main",
+  "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/intel-core-i9-14900k-sockel-1700/3572279949-225-4906",
+  "sourceDomain": "kleinanzeigen.de",
+  "sourceGroup": "kleinanzeigen.de:public-owner:91abb3e4d2aef35e",
+  "sourceGroupEvidence": "Public profile link plus human environment review required",
+  "publicProfileLinkSha256": "91abb3e4d2aef35e3d1d38df3d7c9e6315631afe093fb43aad84721b2d623b4d",
+  "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0f9393dd-8799-4940-818a-535a91315ef2?rule=$_59.JPG",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable image asset URL/path present in saved public HTML",
+  "pageSha256": "a0879acca712b8c3c8825a1c13393f9e6cf97e8186846e07c1c590e34b8981b3",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pages\\page-5d2969a085e96526.html",
+  "sha256": "90e26152dd24a19257fe67a1a58588410bc86d6d94c7474459aa7945f5ff8c8e",
+  "pixelHash": "822085fc9aee4892e359b40b938438568d96f663f93e4962d69211ac9b1c276e",
+  "dHash": "b62f2b19393b2333",
+  "size": [
+    802,
+    960
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-235-i01_90e26152dd.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0f9393dd-8799-4940-818a-535a91315ef2?rule=$_59.JPG",
+  "dedup": {
+    "referencesCompared": 2599,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900K\\散片\\i9-14900K_散片_007.jpg",
+        "label": "i9-14900K",
+        "sha256": "10790b207db3135d738d69d7fe89df18dba9def5971b8558da55f993a2e2e58d",
+        "dHashDistance": 2,
+        "rgb24Mae": 4.738425925925926,
+        "scopes": [
+          "formal"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

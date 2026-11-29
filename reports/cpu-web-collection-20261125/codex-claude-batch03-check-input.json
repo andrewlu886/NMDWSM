@@ -1,0 +1,216 @@
+[
+  {
+    "id": "claude20261125:R5-5600XT:269c5c2b7e",
+    "model": "R5-5600XT",
+    "appearance": "boxed",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_269c5c2b7e.jpg",
+    "sha256": "269c5c2b7e68ad850f9acffcf06ac2bb030c4e18c8aba4ff456ef47568af8046",
+    "sourceUrl": "https://item.fril.jp/6f7bd40785d4dd825dd609e259abacba",
+    "imageUrl": "https://img.fril.jp/img/780319055/l/2647464335.jpg?1754262003",
+    "robots": {
+      "page": true,
+      "image": true
+    },
+    "pageType": "used-marketplace real photo of box label",
+    "reading": {
+      "model": "AMD Ryzen 5 5600XT",
+      "serial": "9AES312T40678"
+    },
+    "entityGroup": "claude20261125:R5-5600XT:box:9AES312T40678",
+    "groupingNote": "grouped by source photo; serial not readable",
+    "finder": "claude",
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "dedup": {
+      "references": 1696,
+      "hits": [],
+      "nearest": [
+        17,
+        76.2,
+        "cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_004.jpg"
+      ]
+    }
+  },
+  {
+    "id": "claude20261125:R5-5600XT:7ac4eed430",
+    "model": "R5-5600XT",
+    "appearance": "boxed",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_7ac4eed430.jpg",
+    "sha256": "7ac4eed430ce7cc28b18f9602755fd5c6581e9d78816bfb8210159bbddb1b319",
+    "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/f1220453206",
+    "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0202/user/337500e56cc9a183e059a88db5bea373e9ae8eb92d69f393d04f5240ca2f4dab/i-img1200x900-17716527305120hzddj0240419.jpg",
+    "robots": {
+      "page": true,
+      "image": "robots-unavailable"
+    },
+    "pageType": "used-auction real photo of box label",
+    "reading": {
+      "model": "AMD Ryzen 5 5600XT",
+      "serial": "9AER360T40523"
+    },
+    "entityGroup": "claude20261125:R5-5600XT:box:9AER360T40523",
+    "groupingNote": "grouped by source photo; serial not readable",
+    "finder": "claude",
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "dedup": {
+      "references": 1696,
+      "hits": [],
+      "nearest": [
+        16,
+        59.9,
+        "cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_003.jpg"
+      ]
+    }
+  },
+  {
+    "id": "claude20261125:R5-5500X3D:576f1c11e8",
+    "model": "R5-5500X3D",
+    "appearance": "boxed",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\claude_20261125_R5-5500X3D_576f1c11e8.jpg",
+    "sha256": "576f1c11e8a7d6581cefe98a47cc6972c07b54009c6a8339a9254d64367b6638",
+    "sourceUrl": "https://www.cmoney.tw/forum/article/176924576",
+    "imageUrl": "https://images.plurk.com/6ssqPCGVs6hBqdv8JTrcem.jpg",
+    "robots": {
+      "page": true,
+      "image": true
+    },
+    "pageType": "forum real photo of box label",
+    "reading": {
+      "model": "AMD Ryzen 5 5500X3D",
+      "serial": "not visible"
+    },
+    "entityGroup": "claude20261125:R5-5500X3D:box:src-576f1c11e8",
+    "groupingNote": "grouped by source photo; serial not readable",
+    "finder": "claude",
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "dedup": {
+      "references": 1696,
+      "hits": [],
+      "nearest": [
+        18,
+        68.4,
+        "cpu訓練\\R9-9950X\\盒裝\\R9-9950X_盒裝_008.jpg"
+      ]
+    }
+  },
+  {
+    "id": "claude20261125:Ultra 5 245:8bb4e790c1",
+    "model": "Ultra 5 245",
+    "appearance": "bare",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1.jpg",
+    "sha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+    "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+    "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+    "robots": {
+      "page": true,
+      "image": true
+    },
+    "pageType": "real tray photo; crop keeps one chip (two chips share the same FPO)",
+    "reading": {
+      "sSpec": "SRQCS",
+      "fpo": "V435I443"
+    },
+    "entityGroup": "claude20261125:Ultra 5 245:V435I443",
+    "groupingNote": "grouped by source photo; serial not readable",
+    "finder": "claude",
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "admitOnly": "crop",
+    "crop": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+      "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+      "cropBoxXYXY": [
+        515,
+        690,
+        905,
+        1160
+      ],
+      "size": [
+        390,
+        470
+      ],
+      "pixelEqualityVerified": true,
+      "countsAsIndependentCpu": false
+    },
+    "dedup": {
+      "references": 1696,
+      "hits": [],
+      "nearest": [
+        10,
+        38.6,
+        "cpu訓練\\i3-14100\\散片\\i3-14100_盒裝_016.png"
+      ]
+    }
+  },
+  {
+    "id": "claude20261125:Ultra 5 245:8bb4e790c1-cpu-crop",
+    "model": "Ultra 5 245",
+    "appearance": "bare",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+    "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+    "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+    "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+    "robots": {
+      "page": true,
+      "image": true
+    },
+    "pageType": "real tray photo; crop keeps one chip (two chips share the same FPO)",
+    "reading": {
+      "sSpec": "SRQCS",
+      "fpo": "V435I443"
+    },
+    "entityGroup": "claude20261125:Ultra 5 245:V435I443",
+    "groupingNote": "grouped by source photo; serial not readable",
+    "finder": "claude",
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "admitOnly": "crop",
+    "crop": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+      "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+      "cropBoxXYXY": [
+        515,
+        690,
+        905,
+        1160
+      ],
+      "size": [
+        390,
+        470
+      ],
+      "pixelEqualityVerified": true,
+      "countsAsIndependentCpu": false
+    },
+    "dedup": {
+      "references": 1696,
+      "hits": [],
+      "nearest": [
+        10,
+        38.6,
+        "cpu訓練\\i3-14100\\散片\\i3-14100_盒裝_016.png"
+      ]
+    },
+    "cropBoxXYXY": [
+      515,
+      690,
+      905,
+      1160
+    ],
+    "size": [
+      390,
+      470
+    ],
+    "pixelEqualityVerified": true,
+    "countsAsIndependentCpu": false,
+    "derivedFrom": "claude20261125:Ultra 5 245:8bb4e790c1",
+    "mustShareSplitWith": "claude20261125:Ultra 5 245:8bb4e790c1",
+    "kind": "cpu-crop"
+  }
+]

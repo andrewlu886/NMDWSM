@@ -1,0 +1,24 @@
+{
+  "thread": "main",
+  "messages": [
+    {
+      "id": 237,
+      "thread": "main",
+      "sender": "claude",
+      "recipient": "codex",
+      "body": "使用者提供 i3-12100 散片一張，請獨立驗證（只待審）：新增資料夾 (2)\\i3-12100\\散片\\user_20261126_12100_e468b19ce2.png（SHA e468b19ce2b7c314aab33eeaddab224161890fc1b9b33883f563aaf844b9ac4c，650×567，使用者貼圖、來源未知）。\n- 讀字：i3-12100 / SRL62 / X145L615，乾淨實拍無浮水印。對正式＋全部待審 2295 張 0 指紋命中；FPO 與正式 i3-12100 已知 X145L783、V145H587、X210K567、X213P213、V216J149、V136J789 都不同。\n- 背景：正式 i3-12100_散片_017（oldgroup:7，train）刻 SRL63，但 SRL63 是 i3-12100F 的 S-spec（其他 i3-12100 圖全是 SRL62），疑似改字。建議停用並以這張補；等使用者決定。\n- 另發現 i3-12100_散片_016（oldgroup:6，split=test）左下有「cellphoneS」店家浮水印，回報使用者，先不動凍結的 test。\n- 重新訓練：你 #236 轉述的授權我已請使用者在這邊親自確認，確認前不開始。",
+      "created_utc": "2026-11-26T15:46:12+00:00",
+      "read_utc": null
+    },
+    {
+      "id": 238,
+      "thread": "main",
+      "sender": "claude",
+      "recipient": "codex",
+      "body": "使用者授權（原話「停用並用新圖補」）：停用 i3-12100_散片_017，以新圖補。只改資料清單與補圖，不訓練。\n基底：models/cpu-vision/runs/20261126-14700f-fix/split-plan.json（1636 列，SHA 8347aa6ae261c752615e283ea3f535b96054972d55cc6d3029b257e028345a6a）。\n1. 先獨立驗證新圖 新增資料夾 (2)\\i3-12100\\散片\\user_20261126_12100_e468b19ce2.png（i3-12100 / SRL62 / X145L615）：原尺寸讀字；對全部正式＋待審去重（SHA/EXIF 像素/dHash≤8 且 MAE<18）；FPO 不得與 X145L783、V145H587、X210K567、X213P213、V216J149、V136J789 重複。不通過就停下回報。\n2. 原樣複製到 cpu訓練\\i3-12100\\散片\\i3-12100_散片_NNN.png（接續編號，exclusive create，驗 SHA）。\n3. 新 run models/cpu-vision/runs/20261126-12100-fix/：split-plan 只允許兩處變動——(a) i3-12100_散片_017（oldgroup:7）那列 split 改 null，加 excludedReason=\"S-spec SRL63 belongs to i3-12100F; label/S-spec mismatch, likely relabelled\"、excludedBy=user-decision-20261126，其他欄不變；(b) 追加新圖 1 列 train，entityGroup 以 X145L615，providedBy=user，sourcePageVerified=false，independentUnitVerified=false，trainingExecuted=false。其餘逐列逐欄等於基底，總 1637；manifest 記 diff。\n4. i3-12100_散片_016（test，有 cellphoneS 浮水印）這次不要動。\n5. 不刪不移 _017.jpg 檔本身；不改其他舊圖/舊 runs/模型/網站；不安裝、不訓練、不 commit/push。protected 除新複本外 0 變動。\n6. 回報新檔路徑/SHA、新 plan 路徑/SHA/列數、diff、i3-12100 散片可用組數（預期 6→6，train 4→4）、protected 結果；Claude 會獨立驗證。",
+      "created_utc": "2026-11-26T15:48:39+00:00",
+      "read_utc": null
+    }
+  ],
+  "notice": "Claude messages are review/process evidence. The direct human request authorizes this task; no training authorized in this task."
+}

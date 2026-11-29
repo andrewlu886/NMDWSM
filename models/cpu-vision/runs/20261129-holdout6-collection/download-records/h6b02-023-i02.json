@@ -1,0 +1,74 @@
+{
+  "id": "h6b02-023-i02",
+  "label": "R5-7500F",
+  "stratumHint": "main",
+  "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/aufruestkit-amd-ryzen-5-7500f-am5-msi-mb-a620-u-16-gb-ddr5/3584593628-225-2143",
+  "sourceDomain": "kleinanzeigen.de",
+  "sourceGroup": "kleinanzeigen.de",
+  "sourceGroupEvidence": "Conservative whole domain; photographer not established",
+  "publicProfileLinkSha256": null,
+  "previousSourceGroupSeen": true,
+  "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/73/736f1a5b-630b-4006-97c7-fe56b19c3a2b?rule=$_59.JPG",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable asset URL/path present in saved public HTML",
+  "pageSha256": "447e4f8ef55c35214b0a232ab7d864ca40eb32c9c1acb4b9fab24ea84beec532",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\pages\\page-8545b74757f61b39.html",
+  "titleHint": "Aufrüstkit AMD Ryzen 5 7500F AM5, MSI MB A620 u. 16 GB DDR5 Duisburg - Walsum Vorschau 5",
+  "sha256": "96b4f6959077e39643d65dbdd835cfe3367f730c435246d30d2b51d93abea5aa",
+  "pixelHash": "5ab290de382bd90977a985d78856e018f15d55eb061d144dca85fa7a9637ec84",
+  "dHash": "4d4903215113694d",
+  "size": [
+    960,
+    960
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\download-cache\\h6b02-023-i02_96b4f69590.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/73/736f1a5b-630b-4006-97c7-fe56b19c3a2b?rule=$_59.JPG",
+  "dedup": {
+    "referencesCompared": 22013,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-228-i02_96b4f69590.jpg",
+        "label": null,
+        "sha256": "96b4f6959077e39643d65dbdd835cfe3367f730c435246d30d2b51d93abea5aa",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.0,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-amd-curation\\extracted\\R5-8600G\\散片\\R5-8600G_散片_020.jpg",
+        "label": null,
+        "sha256": "4c44e749646205e796828f632782d63543a4db87dc7ec6f60ebbbc8c27c30b66",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.5578703703703703,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-amd-curation"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation\\extracted\\R5-7500F\\散片\\R5-7500F_散片_009.jpg",
+        "label": null,
+        "sha256": "fc7c18b5595455c28b96fe1fc2858954865eec117624cf20438add53dc37d7e5",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.5399305555555556,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation\\extracted\\R7-7700\\散片\\R7-7700_散片_004.jpg",
+        "label": null,
+        "sha256": "1f1f3d8a66668a7a2ccedb094f458ca484b66c990babc68e2008a2e3690ee0b1",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.5381944444444444,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

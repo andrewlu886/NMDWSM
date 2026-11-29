@@ -1,0 +1,53 @@
+[
+  {
+    "id": "claude20261125:R7-8700F:a313d4a299",
+    "sourceUrl": "https://jp.mercari.com/item/m20553748442",
+    "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+    "sourceUrlCheck": {
+      "status": "unavailable",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "imageUrlCheck": {
+      "policy": {
+        "allowed": true,
+        "origin": "https://static.mercdn.net",
+        "robotsStatus": 403,
+        "robotsSha256": null,
+        "error": null,
+        "robotsUnavailable": true,
+        "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+        "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+      },
+      "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+      "contentType": "image/jpeg",
+      "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+      "bytes": 122977,
+      "status": "public-response",
+      "downloadedShaMatchesLocal": true
+    }
+  },
+  {
+    "id": "claude20261125:R5-4600G:cbafb20c5b",
+    "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+    "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+    "sourceUrlCheck": {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "imageUrlCheck": {
+      "policy": {
+        "allowed": true,
+        "origin": "https://www.static-src.com",
+        "robotsStatus": 404,
+        "robotsSha256": null,
+        "error": null
+      },
+      "finalUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "cbafb20c5bf73a9e878e600824b94bb154f9bf5734eb2b2b08b57c030a5a2b33",
+      "bytes": 54179,
+      "status": "public-response",
+      "downloadedShaMatchesLocal": true
+    }
+  }
+]

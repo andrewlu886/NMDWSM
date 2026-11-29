@@ -1,0 +1,359 @@
+{
+  "a001": {
+    "verdict": "reject",
+    "reason": "只有CPU背面，沒有型號字；屬圖片本身不可核實，不歸因於模型缺類。"
+  },
+  "a002": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 4600G; 100-000000147; ED 2230PGS; 9KN2513S20542",
+    "batchFPO": "2230PGS",
+    "serial": "9KN2513S20542"
+  },
+  "b022": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 9500F; 100-000001406; BY 2532PGE; 9MR8614T50020",
+    "batchFPO": "2532PGE",
+    "serial": "9MR8614T50020"
+  },
+  "b024": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 9500F; 100-000001406; BY 2532PGE; 9MR8614T50020",
+    "batchFPO": "2532PGE",
+    "serial": "9MR8614T50020"
+  },
+  "b069": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 7; 270K PLUS; SA4V6; V552G523",
+    "batchFPO": "V552G523"
+  },
+  "b071": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 7; 270K PLUS; SA4V6; V552G523",
+    "batchFPO": "V552G523"
+  },
+  "b116": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i9; i9-14900KS; SRN7R; X352N876",
+    "batchFPO": "X352N876"
+  },
+  "b126": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 3 4100; 100-000000510; ED 2218SUS; 9LJ3197Q20134",
+    "batchFPO": "2218SUS",
+    "serial": "9LJ3197Q20134"
+  },
+  "b162": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5600GT; 100-000001488; EF 2347SUS; 9ABP071X30484",
+    "batchFPO": "2347SUS",
+    "serial": "9ABP071X30484"
+  },
+  "b193": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 7 5800X3D; 100-000000651; BR 2250PGS; 9KQ3680X20391",
+    "batchFPO": "2250PGS",
+    "serial": "9KQ3680X20391"
+  },
+  "b203": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 7 9700X; 100-000001404; BY 2539SUS",
+    "batchFPO": "2539SUS"
+  },
+  "b215": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 7 9850X3D; 100-000001973; CF 2550PGY; 9MW1558X50386",
+    "batchFPO": "2550PGY",
+    "serial": "9MW1558X50386"
+  },
+  "b240": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 5; 235; SRQAS; V449H637",
+    "batchFPO": "V449H637"
+  },
+  "b250": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 5; 245K; SRQCT; L434G499",
+    "batchFPO": "L434G499"
+  },
+  "b262": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 5; 250K PLUS; SA4UZ; V602G036",
+    "batchFPO": "V602G036"
+  },
+  "b276": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 9; 285K; SRQD5; L434G459",
+    "batchFPO": "L434G459"
+  },
+  "b297": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i5; i5-13600KF; SRMBE; X313L534",
+    "batchFPO": "X313L534"
+  },
+  "b309": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i9; i9-12900K; SRL4H; X429N916",
+    "batchFPO": "X429N916"
+  },
+  "a003": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5500; 100-000000457; EF 2245PGS; 9MJ4714W4292",
+    "batchFPO": "2245PGS"
+  },
+  "a004": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5600G; 100-000000252; EF 2238PGS",
+    "batchFPO": "2238PGS"
+  },
+  "a007": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 9 7900X; 100-000000589; BQ 2325PGY; 9AM509RS0389",
+    "batchFPO": "2325PGY"
+  },
+  "a008": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 5; 250KF PLUS; SA4V3; L546G080",
+    "batchFPO": "L546G080"
+  },
+  "a009": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i3; i3-14100; SRMX1; X331M203",
+    "batchFPO": "X331M203",
+    "reason": "Intel 原廠 ordering 頁確認 SRMX1 為 i3-14100，型號無衝突；仍須排除同FPO。",
+    "officialReference": "https://www.intel.com/content/www/us/en/products/sku/236774/intel-core-i3-processor-14100-12m-cache-up-to-4-70-ghz/ordering.html"
+  },
+  "c014": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5500X3D; 100-000001504; BR 2516PGS; 9MX0251M60931",
+    "batchFPO": "2516PGS",
+    "serial": "9MX0251M60931"
+  },
+  "c021": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 9500F; BY 2532PGE; 9MR6854T50206",
+    "batchFPO": "2532PGE",
+    "serial": "9MR6854T50206"
+  },
+  "c077": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 7; 270K PLUS; SA4V6; V552G523",
+    "batchFPO": "V552G523"
+  },
+  "c078": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 7; 270K PLUS; SA4V6; V552G521",
+    "batchFPO": "V552G521"
+  },
+  "c117": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i9; i9-14900KS; SRN7R; L346F489",
+    "batchFPO": "L346F489"
+  },
+  "c127": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 3 4100; 100-000000510; ED 2211SUS; 9LG0651Q20121",
+    "batchFPO": "2211SUS"
+  },
+  "c139": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5500; 100-000000457; EF 2418PGS; 9MC1403040241",
+    "batchFPO": "2418PGS"
+  },
+  "c151": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5600G; 100-000000252; EF 2150PGS; 9KH5721X10355",
+    "batchFPO": "2150PGS",
+    "serial": "9KH5721X10355"
+  },
+  "c188": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 7 5700; EF 2212SUS",
+    "batchFPO": "2212SUS"
+  },
+  "c216": {
+    "verdict": "pending",
+    "readText": "AMD Ryzen 7 9850X3D; CF 2538PGY",
+    "reason": "型號可讀；批號需要再單張放大核對，暫不採用。"
+  },
+  "c264": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 5; 250K PLUS; SA4UZ; V552G541",
+    "batchFPO": "V552G541"
+  },
+  "c278": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 9; 285K; SRQD5; L518F666",
+    "batchFPO": "L518F666"
+  },
+  "c503": {
+    "verdict": "reject",
+    "readText": "intel CORE ULTRA generic graphic",
+    "reason": "通用示意圖，無285型號或實體識別，屬圖片本身有問題。"
+  },
+  "c504": {
+    "verdict": "reject",
+    "readText": "i9-14900F; SRN48; X335J264",
+    "batchFPO": "X335J264",
+    "reason": "SRN48屬14900K，照片卻標14900F；內部型號衝突，疑似改字，不適用浮水印放寬。"
+  },
+  "d028": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 9500F; BY 2532PGE; 9MR8193T50020",
+    "batchFPO": "2532PGE"
+  },
+  "d040": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 9 9950X3D2 Dual Edition; 100-000001978; CF 2602PGY",
+    "batchFPO": "2602PGY"
+  },
+  "d129": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 3 4100; 100-000000510; ED 2220SUS",
+    "batchFPO": "2220SUS"
+  },
+  "d138": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5500; 100-000000457; EF 2245PGS",
+    "batchFPO": "2245PGS"
+  },
+  "d164": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5600GT; 100-000001488; EF 2347SUS; 9ABP071X30484",
+    "batchFPO": "2347SUS",
+    "serial": "9ABP071X30484"
+  },
+  "d207": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 7 9700X; 100-000001404; BY 2545PGE; 9MU8290W50361",
+    "batchFPO": "2545PGE",
+    "serial": "9MU8290W50361"
+  },
+  "d218": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 7 9850X3D; 100-000001973; CF 2541PGY; FE185691W50124",
+    "batchFPO": "2541PGY",
+    "serial": "FE185691W50124"
+  },
+  "d325": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i9; i9-13900KS; SRMBX; X248H970",
+    "batchFPO": "X248H970"
+  },
+  "d337": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i9; i9-14900K; SRN48; X333P762",
+    "batchFPO": "X333P762"
+  },
+  "d501": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 5; 250KF PLUS; SA4V3; V613I504",
+    "batchFPO": "V613I504"
+  },
+  "d502": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i5; i5-13600; SRMBS; X340J206",
+    "batchFPO": "X340J206",
+    "note": "店家少量浮水印/邊框未遮型號，S-spec 與13600一致；仍須網站實際確認。"
+  },
+  "e141": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5500; 100-000000457; EF 2210SUS; 9LC4690Q20283",
+    "batchFPO": "2210SUS",
+    "serial": "9LC4690Q20283"
+  },
+  "e143": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5500; 100-000000457; EF 2410PGS",
+    "batchFPO": "2410PGS"
+  },
+  "e167": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5600GT; 100-000001488; EF 2348SUS; 9ACB407X30470",
+    "batchFPO": "2348SUS",
+    "serial": "9ACB407X30470"
+  },
+  "e169": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 5 5600GT; 100-000001488",
+    "reason": "完整型號可讀，暫無可靠批號讀字，不先採用。"
+  },
+  "e175": {
+    "verdict": "pending",
+    "readText": "AMD Ryzen 5 9600; 100-000000718",
+    "reason": "型號在拼圖可見，批號需要單張放大。"
+  },
+  "e181": {
+    "verdict": "reject",
+    "readText": "AMD Ryzen 5 9600",
+    "reason": "序號與批號區數位模糊，完整SKU雖可辨讀，卻無可核實實體識別碼；無法通過本批獨立實體檢查，不採用。",
+    "issueType": "identity-unverifiable"
+  },
+  "e254": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 5; 245K; SRQCT; X440M117",
+    "batchFPO": "X440M117"
+  },
+  "e266": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 5; 250K PLUS; SA4UZ; V602G036",
+    "batchFPO": "V602G036"
+  },
+  "e268": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 5; 250K PLUS; SA4UZ; V552G541",
+    "batchFPO": "V552G541"
+  },
+  "e279": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 9; 285K; SRQD5; L434G459",
+    "batchFPO": "L434G459"
+  },
+  "e281": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE ULTRA 9; 285K; SRQD5; L433G072",
+    "batchFPO": "L433G072"
+  },
+  "e292": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i3; i3-14100; SRMX1; X331M203",
+    "batchFPO": "X331M203"
+  },
+  "e336": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i9; i9-14900K; SRN48; L336E312",
+    "batchFPO": "L336E312"
+  },
+  "e338": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i9; i9-14900K; SRN48; X334N481",
+    "batchFPO": "X334N481"
+  },
+  "e501": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i9; i9-14900F; SRN3W; X336H771",
+    "reason": "完整SKU及原廠S-spec一致；浮水印跨過批號區，仍可讀X336H771。依網站實際回答判定；若未通過則不收錄。",
+    "batchFPO": "X336H771"
+  },
+  "f194": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 7 5800X3D; 100-000000651; BR 2219PGS",
+    "batchFPO": "2219PGS",
+    "note": "單張原圖細節放大後修正拼圖初讀2249為2219；與既有圖同FPO，排除。"
+  },
+  "f196": {
+    "verdict": "confirmed",
+    "readText": "AMD Ryzen 7 5800X3D; 100-000000651; BR 2218PGS; 9KJ5184G20012",
+    "batchFPO": "2218PGS",
+    "serial": "9KJ5184G20012"
+  },
+  "f502": {
+    "verdict": "confirmed",
+    "readText": "INTEL CORE i9; i9-14900KS; SRN7R; X346P384",
+    "batchFPO": "X346P384"
+  },
+  "f503": {
+    "verdict": "reject",
+    "readText": "intel CORE ULTRA 9 generic graphic",
+    "reason": "通用標誌示意圖，沒有285型號字與實體識別；圖片本身不適用，非單純模型缺類。"
+  }
+}

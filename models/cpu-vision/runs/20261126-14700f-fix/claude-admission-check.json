@@ -1,0 +1,58 @@
+{
+  "reviewer": "claude",
+  "checkedAt": "2026-11-26",
+  "run": "20261126-14700f-fix",
+  "result": "pass",
+  "baselineSha": "6d42cd5c1b57fd5279f744301ecef3a5e7c457521cf5336aa62009e9a844980b",
+  "newPlanSha": "8347aa6ae261c752615e283ea3f535b96054972d55cc6d3029b257e028345a6a",
+  "baseRows": 1635,
+  "newRows": 1636,
+  "changedRowIdx": [
+    442
+  ],
+  "changedRowPath": "i7-14700F_散片_001.jpg",
+  "changedRowGroup": "oldgroup:442",
+  "changedFields": [
+    {
+      "split": [
+        "train",
+        null
+      ],
+      "excludedReason": [
+        null,
+        "watermark on CPU (sahibinden.com + listing id), cannot crop"
+      ],
+      "excludedBy": [
+        null,
+        "user-decision-20261126"
+      ]
+    }
+  ],
+  "addedCount": 1,
+  "added": {
+    "file": "i7-14700F_散片_006.webp",
+    "sha": true,
+    "src": true,
+    "label": "i7-14700F",
+    "split": "train",
+    "group": "user20261126:i7-14700F:X514K594",
+    "indep": false
+  },
+  "file001Exists": true,
+  "file001ShaUnchanged": true,
+  "onDisk": 1636,
+  "shaMismatch": 0,
+  "missing": 0,
+  "extra": [],
+  "protectedChecked": 7040,
+  "protectedChanged": 0,
+  "dedupHits": [],
+  "i7_14700F_bare_usable": 3,
+  "train": 3,
+  "notDone": [
+    "no training",
+    "no install",
+    "no commit/push",
+    "no deletion or moves"
+  ]
+}

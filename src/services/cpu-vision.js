@@ -297,9 +297,15 @@ function buildCpuRecognition(analysis, result = null, review = null) {
   if (!isCpuAnalysis(analysis)) return null;
   const evidence = cpuEvidence(analysis, result);
   const reread = review?.followUp ? cpuEvidence(review.followUp, null).gemma.model : null;
+  // Beside a text-verified model, a weak OCR string naming no real CPU (e.g. "i9-1490KF") is a misread, not a
+  // rival model. A real but different model, or any clear reading, still makes a conflict.
+  const readRows = Array.isArray(result?.readings) ? result.readings.map(reading => ({ model: cpuModel(reading.text), confidence: Number(reading.confidence) })).filter(row => row.model) : [];
+  const misread = row => evidence.cpu.textVerified && row.confidence < .85 && !isKnownCpuModel(row.model);
   const { candidates, anomalies } = reconcileCpuCandidates([...evidence.gemma.models, ...(review?.followUp ? cpuEvidence(review.followUp, null).gemma.models : []), evidence.gemma.model, reread, evidence.cpu.model,
     ...(Array.isArray(result?.ocrModels) ? result.ocrModels.map(cpuModel) : []),
-    ...(Array.isArray(result?.readings) ? result.readings.map(reading=>cpuModel(reading.text)) : [])], evidence.cpu.model, result?.readings || []);
+    ...readRows.filter(row => !misread(row)).map(row => row.model)], evidence.cpu.model, result?.readings || []);
+  anomalies.push(...[...new Set(readRows.filter(misread).map(row => row.model))]
+    .filter(value => !candidates.includes(value)).map(value => ({ value, reason: 'unknown_model_reading' })));
   const status = candidates.length > 1 ? 'conflict' : evidence.cpu.textVerified ? 'verified' : candidates.length ? 'candidate' : 'unreadable';
   const { lookupCpuReferences } = require('./cpu-library');
   const references = candidates.flatMap(model => lookupCpuReferences(model).images);

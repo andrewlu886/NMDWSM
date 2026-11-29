@@ -1,0 +1,211 @@
+{
+  "reviewedRange": "snapshot-all-next12 all five contact pages and retained native views",
+  "eligible": [
+    {
+      "id": "h5b04-456-i01",
+      "label": "i5-12500",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:456",
+      "reading": {
+        "model": "i5-12500"
+      },
+      "environmentNote": "Physical blue package with distributor barcode on white surface"
+    },
+    {
+      "id": "h5b05-005-i02",
+      "label": "i9-14900KS",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:005",
+      "reading": {
+        "model": "i9-14900KS",
+        "sSpec": "SRN7R",
+        "fpo": "L417F203"
+      },
+      "environmentNote": "CPU visible through physical box window, warm reflected light"
+    },
+    {
+      "id": "h5b05-008-i02",
+      "label": "i9-14900KS",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:008",
+      "reading": {
+        "model": "i9-14900KS",
+        "sSpec": "SRN7R",
+        "fpo": "X340M992",
+        "serial": "U3E54F3204874"
+      },
+      "environmentNote": "Physical worn package sticker on dark surface"
+    },
+    {
+      "id": "h5b05-009-i03",
+      "label": "i9-14900KS",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:009",
+      "reading": {
+        "model": "i9-14900KS",
+        "sSpec": "SRN7R",
+        "fpo": "X405Q344",
+        "serial": "U4F955J100905"
+      },
+      "environmentNote": "Physical bottom package sticker over dark striped wood"
+    },
+    {
+      "id": "h5b05-013-i02",
+      "label": "R9-7900X",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:013",
+      "reading": {
+        "model": "R9-7900X",
+        "serial": "9LS8441X20309"
+      },
+      "environmentNote": "Top package sticker on dark desk with yellow physical price sticker"
+    },
+    {
+      "id": "h5b05-014-i03",
+      "label": "R9-7900X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:014",
+      "reading": {
+        "model": "R9-7900X",
+        "opn": "100-000000589",
+        "batch": "2238SUE",
+        "serial": "9LP9707U20008"
+      },
+      "environmentNote": "Loose CPU on gray fabric; actual complete printed model"
+    },
+    {
+      "id": "h5b05-016-i03",
+      "label": "i7-13700K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:016",
+      "reading": {
+        "model": "i7-13700K",
+        "sSpec": "SRMB8",
+        "fpo": "X238L391"
+      },
+      "environmentNote": "Clamshell CPU beside physical booklet on wood; actual K model, search query was non-K"
+    },
+    {
+      "id": "h5b05-016-i01",
+      "label": "i7-13700K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:016",
+      "reading": {
+        "model": "i7-13700K",
+        "fpo": "X238L391"
+      },
+      "environmentNote": "Same CPU retail box on wood, actual K model, search query was non-K"
+    },
+    {
+      "id": "h5b05-018-i03",
+      "label": "R9-7900X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:018",
+      "reading": {
+        "model": "R9-7900X3D",
+        "opn": "100-000000909",
+        "batch": "2312PGY",
+        "serial": "9KS3175Q30074"
+      },
+      "environmentNote": "Clamshell CPU on printed physical world-map desk mat"
+    },
+    {
+      "id": "h5b05-019-i01",
+      "label": "R9-7900X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:019",
+      "reading": {
+        "model": "R9-7900X3D",
+        "opn": "100-000000909",
+        "batch": "2311PGY",
+        "serial": "9KR0199Q30184"
+      },
+      "environmentNote": "Used CPU close-up above physical printed package, no digital overlay"
+    },
+    {
+      "id": "h5b05-006-i03",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page05:006",
+      "reading": {},
+      "environmentNote": "Rear CPU contacts before physical store sign, model invisible"
+    },
+    {
+      "id": "h5b05-007-i02",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:007",
+      "reading": {},
+      "environmentNote": "ASUS motherboard retail box, photographed physically"
+    },
+    {
+      "id": "h5b05-012-i01",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page05:012",
+      "reading": {},
+      "environmentNote": "Box-window CPU full SKU too soft to distinguish; no truth inferred from page title"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b04-459-",
+      "reason": "Reference duplicate; exclude whole unit"
+    },
+    {
+      "idPrefix": "h5b04-460-",
+      "reason": "Same underlying 12500 scene as459, reference leakage and multiple SKUs"
+    },
+    {
+      "idPrefix": "h5b05-001-",
+      "reason": "Catalog renders and computer-screen photographs"
+    },
+    {
+      "idPrefix": "h5b05-002-",
+      "reason": "Digitally smeared identity on package"
+    },
+    {
+      "idPrefix": "h5b05-003-",
+      "reason": "Advertising overlay and gallery reference match; conservative whole-unit exclusion"
+    },
+    {
+      "idPrefix": "h5b05-004-",
+      "reason": "Firmware screen, no physical CPU truth"
+    },
+    {
+      "idPrefix": "h5b05-015-",
+      "reason": "Screens or digitally redacted motherboard package"
+    },
+    {
+      "idPrefix": "h5b05-017-",
+      "reason": "Catalog renders"
+    }
+  ],
+  "otherUnselectedReason": "Auxiliary/soft views, extra unit views, screen/software or candidate-pool redundancy"
+}

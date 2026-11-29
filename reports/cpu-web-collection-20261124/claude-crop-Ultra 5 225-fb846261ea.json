@@ -1,0 +1,35 @@
+{
+  "id": "web20261124:Ultra 5 225:fb846261ea-cpu-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 225\\散片\\codex_20261124_Ultra_5_225_fb846261ea_cpu-crop.png",
+  "sha256": "23fa415bafb0350908ba4f2fbdcd9a1d0fd3bda73b66941bb4e14dee3ecf3ef0",
+  "pixelHashRgbOnly": "88d371ff3b15af0a1a0ba16b085e71ca4206a91d72e5c00bae00c0a0c1bba905",
+  "width": 815,
+  "height": 975,
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    980,
+    60,
+    1795,
+    1035
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 225\\散片\\codex_20261124_Ultra_5_225_fb846261ea.png",
+  "parentSha256": "fb846261ea2eb125593a5c42db7347c4dc4e0cdfbd543aa86a9b089e7a398c5e",
+  "purpose": "Keep only the right-hand CPU of the two same-FPO chips; drop the tray and neighbours.",
+  "reading": {
+    "model": "Ultra 5 225",
+    "sSpec": "SRQCG",
+    "fpo": "V434H707"
+  },
+  "verdict": "pass-derivative",
+  "derivedFrom": "web20261124:Ultra 5 225:fb846261ea",
+  "mustShareSplitWith": "web20261124:Ultra 5 225:fb846261ea",
+  "entityGroup": "web20261124:Ultra 5 225:V434H707",
+  "countsAsIndependentCpu": false,
+  "independentUnitVerified": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "note": "Original shows two chips with the same FPO; counts as 1 group. Admit the crop only.",
+  "trainable": false,
+  "split": null
+}

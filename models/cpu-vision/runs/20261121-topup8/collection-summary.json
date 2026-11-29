@@ -1,0 +1,92 @@
+{
+  "bridgeRequest": 36,
+  "sourceManifest": "C:\\Users\\leo20\\Desktop\\cpu訓練\\圖片來源_2026-11-21_補圖8型號.json",
+  "sourceFormat": "list, compatible with 圖片來源_2026-11-16.json; extended evidence/group/review fields",
+  "newImages": 17,
+  "models": [
+    {
+      "model": "R7-5700",
+      "newImages": 3,
+      "newCandidateSourceGroups": 3,
+      "previousVerifiedTrainImages": 0,
+      "combinedCandidateSourceGroups": 3,
+      "minimumTarget": 3,
+      "targetMetProvisionally": true,
+      "note": "合併既有核實來源計算，尚未分train/validation/test；非保證每類已有3個新train群組。"
+    },
+    {
+      "model": "R5-5600XT",
+      "newImages": 2,
+      "newCandidateSourceGroups": 2,
+      "previousVerifiedTrainImages": 1,
+      "combinedCandidateSourceGroups": 3,
+      "minimumTarget": 3,
+      "targetMetProvisionally": true,
+      "note": "合併既有核實來源計算，尚未分train/validation/test；非保證每類已有3個新train群組。"
+    },
+    {
+      "model": "R7-9850X3D",
+      "newImages": 2,
+      "newCandidateSourceGroups": 2,
+      "previousVerifiedTrainImages": 1,
+      "combinedCandidateSourceGroups": 3,
+      "minimumTarget": 3,
+      "targetMetProvisionally": true,
+      "note": "合併既有核實來源計算，尚未分train/validation/test；非保證每類已有3個新train群組。"
+    },
+    {
+      "model": "Ultra 9 285K",
+      "newImages": 2,
+      "newCandidateSourceGroups": 2,
+      "previousVerifiedTrainImages": 1,
+      "combinedCandidateSourceGroups": 3,
+      "minimumTarget": 3,
+      "targetMetProvisionally": true,
+      "note": "合併既有核實來源計算，尚未分train/validation/test；非保證每類已有3個新train群組。"
+    },
+    {
+      "model": "i9-12900K",
+      "newImages": 2,
+      "newCandidateSourceGroups": 2,
+      "previousVerifiedTrainImages": 1,
+      "combinedCandidateSourceGroups": 3,
+      "minimumTarget": 3,
+      "targetMetProvisionally": true,
+      "note": "合併既有核實來源計算，尚未分train/validation/test；非保證每類已有3個新train群組。"
+    },
+    {
+      "model": "Ultra 5 225",
+      "newImages": 2,
+      "newCandidateSourceGroups": 2,
+      "previousVerifiedTrainImages": 1,
+      "combinedCandidateSourceGroups": 3,
+      "minimumTarget": 3,
+      "targetMetProvisionally": true,
+      "note": "合併既有核實來源計算，尚未分train/validation/test；非保證每類已有3個新train群組。"
+    },
+    {
+      "model": "Ultra 5 235",
+      "newImages": 2,
+      "newCandidateSourceGroups": 2,
+      "previousVerifiedTrainImages": 1,
+      "combinedCandidateSourceGroups": 3,
+      "minimumTarget": 3,
+      "targetMetProvisionally": true,
+      "note": "合併既有核實來源計算，尚未分train/validation/test；非保證每類已有3個新train群組。"
+    },
+    {
+      "model": "Ultra 5 250K Plus",
+      "newImages": 2,
+      "newCandidateSourceGroups": 2,
+      "previousVerifiedTrainImages": 1,
+      "combinedCandidateSourceGroups": 3,
+      "minimumTarget": 3,
+      "targetMetProvisionally": true,
+      "note": "合併既有核實來源計算，尚未分train/validation/test；非保證每類已有3個新train群組。"
+    }
+  ],
+  "rejectedDownloadedCandidates": 6,
+  "failedDownloads": 1,
+  "status": "collection-complete; awaiting-Claude-B-review-and-split; D-training-remains-paused",
+  "important": "每類3群組包含既有核實來源；不同賣家/發表者及可讀序號作為候選實體分組依據，FPO不當序號。仍待Claude逐張複審及新舊聯合分組；不承諾3個訓練群組或效能。"
+}

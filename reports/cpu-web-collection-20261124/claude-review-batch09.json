@@ -1,0 +1,18 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch09 (2 files)",
+  "method": "Re-hashed both (match). Viewed both at native size; compared with all old i5-13600K and i5-14600K bare photos, and side by side with old i5-13600K_散片_003 (X233K714).",
+  "rows": [
+    {"model": "i5-14600K", "sha256prefix": "29818eb5fc", "reading": {"sSpec": "SRN43", "fpo": "X334P426"}, "verdict": "pass",
+     "reason": "Kakaku user's real photo in a tray, 596x596, chip about 450 px; text slightly soft but every line unambiguous. No watermark.",
+     "oldCheck": "Old i5-14600K FPOs X334P191 (three photos), L334E036, one angled photo about L337D922. No match.",
+     "entityGroup": "web20261124:i5-14600K:X334P426"},
+    {"model": "i5-13600KF", "sha256prefix": "5b53f2d0b8", "reading": {"sSpec": "SRMBE", "fpo": "X233K601"}, "verdict": "reject",
+     "reason": "CeX catalogue image, not a photo of the listed unit. Markings are clear, SRMBE is right for the KF, and it is not the old 13600K X233K714 photo with altered text (different shot). But there is a pink circular blotch next to SRMBE that looks like retouching, and two other CeX catalogue images in this collection were relabelled templates. Shown to the user with buttons; the user chose to reject and replace it with a real photo.",
+     "userDecision": "不收，換實拍"}
+  ],
+  "summary": {"pass": ["i5-14600K"], "reject": ["i5-13600KF (user decision)"]},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. No files created except this review."]
+}

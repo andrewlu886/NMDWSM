@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241065/intel-core-ultra-7-processor-265t-30m-cache-up-to-5-30-ghz/ordering.html",
+      "publisher": "Intel",
+      "observed": "2026-11-25",
+      "claim": "Official Core Ultra 7 265T ordering page lists SRQCS / AT807680640E / B0."
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241876/intel-core-ultra-5-processor-245-24m-cache-up-to-5-10-ghz/ordering.html",
+      "publisher": "Intel",
+      "observed": "2026-11-25",
+      "claim": "Official Core Ultra 5 245 ordering page lists SRVFE and Q4YV; SRQCS is not listed."
+    },
+    {
+      "url": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+      "publisher": "Allround-PC",
+      "observed": "2026-11-25",
+      "claim": "Prelaunch news dated 2025-01-05; relays leaked marketplace pictures, does not independently establish sample identity."
+    }
+  ],
+  "observedImageReading": {
+    "model": "Ultra 5 245",
+    "sSpec": "SRQCS",
+    "fpo": "V435I443"
+  },
+  "conclusion": "uncertain-spec-code-conflict; cannot establish legitimate 245 stepping/sample status from this image.",
+  "inferenceLimits": "Does not prove counterfeit or editing; does not authorize relabeling the image as 265T.",
+  "trainable": false,
+  "split": null
+}

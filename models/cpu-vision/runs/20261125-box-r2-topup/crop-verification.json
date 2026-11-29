@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "id": "codex_r2:Ultra 9 285K:ba820a8ae6-box-crop",
+      "sourcePath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_ba820a8ae6_box-crop.png",
+      "sha256": "3f57a87c9c3aeda8cc297a18bb5bc5866feeba3d99313e8ab916ba43dbad81f2",
+      "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_ba820a8ae6.jpg",
+      "parentSha256": "ba820a8ae6efec38630da6a946f476448681ad3a568a704e9e72efce7a61619a",
+      "cropBoxXYXY": [
+        0,
+        0,
+        810,
+        915
+      ],
+      "entityGroup": "round2:Ultra 9 285K:box:src-ba820a8ae6",
+      "derivedFrom": "ba820a8ae6",
+      "mustShareSplitWith": "ba820a8ae6"
+    },
+    {
+      "id": "claude20261125:Ultra 5 250KF Plus:534d26b10a:crop",
+      "sourcePath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\claude_20261125_Ultra 5 250KF Plus_534d26b10a_label-crop.png",
+      "sha256": "3d98288124484789f9868d84c2ef3897b137e0dbfb1daf26f8a184554d44e8af",
+      "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\claude_20261125_Ultra 5 250KF Plus_534d26b10a.jpg",
+      "parentSha256": "534d26b10ac257019e5d0e09d09e78cc0dd6f2a5dd2630aaf4bbb1ae4094845c",
+      "cropBoxXYXY": [
+        0,
+        0,
+        860,
+        539
+      ],
+      "entityGroup": "claude20261125:Ultra 5 250KF Plus:box:src-534d26b10a",
+      "derivedFrom": "claude20261125:Ultra 5 250KF Plus:534d26b10a",
+      "mustShareSplitWith": "claude20261125:Ultra 5 250KF Plus:534d26b10a"
+    }
+  ],
+  "allExactExIfNormalizedPixelRegions": true
+}

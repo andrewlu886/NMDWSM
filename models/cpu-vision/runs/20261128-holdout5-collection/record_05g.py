@@ -1,0 +1,28 @@
+import collect5 as c
+rows=[]
+def add(n,i,label,cat,note,reading=None,stratum='main'):
+ rows.append(dict(id=f'h5b05-{n:03}-i{i:02}',label=label,category=cat,legibility='notLegible' if stratum=='notLegibleSupportedCpu' else 'legible',stratum=stratum,unitGroup=f'h5:page05:{n:03}',reading=reading or ({'model':label} if label else {}),environmentNote=note))
+add(186,2,'R5-4600G','散片','Sideways clamshell photo; complete model readable; serial read from sibling i01',{'model':'R5-4600G','opn':'100-000000147','batch':'2420SUS','serial':'9ADN781Q40014','identityReadFromSibling':'h5b05-186-i01'})
+add(211,1,'Ultra 7 265KF','盒裝','Held physical black package on wood')
+add(212,2,'R7-9800X3D','盒裝','Physical factory package label on wood')
+add(213,2,'R7-9800X3D','盒裝','Physical factory package label, distinct listing/background')
+add(214,1,None,'非CPU','Physical ASRock RX7900XTX graphics card package',stratum='nonCpu')
+add(216,1,'R5-4500','散片','Loose CPU on patterned cloth',{'model':'R5-4500','opn':'100-000000644','batch':'2115SUS','serialTentative':'9LB0764Q20173'})
+add(218,2,'R5-4500','盒裝','Close physical package label; serial outside frame')
+add(220,2,'R5-4500','盒裝','Physical factory package label against dark background',{'model':'R5-4500','serial':'9MJ3635W40276'})
+add(222,1,'R5-5600GT','盒裝','Physical package label on gray box',{'model':'R5-5600GT','serial':'9MN7438P50146'})
+add(224,3,'i9-13900K','散片','Loose CPU on pale blue white background',{'model':'i9-13900K','sSpec':'SRMBH','fpo':'X322K825'})
+add(227,1,'i9-12900K','散片','Installed CPU under directional light; faint but complete K model; independent review priority',{'model':'i9-12900K','sSpec':'SRL4H','fpo':'X135M665'})
+add(230,2,'R5-8500G','散片','Installed CPU on black MSI board',{'model':'R5-8500G','opn':'100-000000931','batch':'2426PGY','serial':'9MT5053V50090'})
+add(231,4,'R5-8500G','散片','Installed CPU on dark AM5 board',{'model':'R5-8500G','opn':'100-000000931','batch':'2407SUY','serial':'9ACL146N40316'})
+add(236,1,'i9-14900K','盒裝','Physical retail package on padded envelope')
+add(241,2,'i9-13900KS','盒裝','Sideways factory label on wooden desk',{'model':'i9-13900KS','sSpec':'SRMBX','fpo':'X247K356','serial':'U24Q22V804793'})
+add(242,1,'i9-13900KS','散片','Loose CPU in clamshell on white cloth',{'model':'i9-13900KS','sSpec':'SRMBX','fpo':'X333P350'})
+add(244,1,'R3-4350G-PRO','散片','Loose CPU on black foam',{'model':'R3-4350G-PRO','opn':'100-000000148','batch':'2021PGT','serial':'4514318R00191'})
+add(247,1,'i7-12700KF','盒裝','Physical blue package on dark desk')
+add(253,1,'i5-12500T','散片','Actual unsupported T suffix, search query12500',{'model':'i5-12500T','sSpec':'SRL5W','fpo':'X234E084'},stratum='unsupportedCpu')
+add(254,1,'i5-12500','散片','Loose CPU on dark blue cloth',{'model':'i5-12500','sSpec':'SRL5V','fpo':'X226M106'})
+reject=[]
+for n,reason in [(210,'Catalog graphics and CPU hidden by cooler'),(215,'Software screens or modified/delidded CPU'),(217,'Advertising overlay'),(219,'Digital identity smear'),(223,'Reference duplicate; FPO X233K604 also excludes alternate view04-099'),(226,'Catalog renders'),(228,'Catalog or auxiliary hardware; no eligible readable CPU view'),(229,'Render'),(235,'Reference duplicate'),(238,'Advertising overlay'),(239,'CPU hidden by cooler'),(240,'Delidded CPU; model not present'),(243,'Special Edition box front does not visibly establish exact SKU'),(248,'Render and advertisement'),(249,'Case/showcase photos with hidden CPU or watermark'),(251,'CPU hidden by cooler')]:reject.append({'idPrefix':f'h5b05-{n:03}-','reason':reason})
+c.save(c.RUN/'human-review-05g.json',{'reviewedRange':'snapshot-all-next18 all ten contact pages plus retained native readings;186i02 from prior snapshot','eligible':rows,'rejectedGroups':reject,'otherUnselectedReason':'Soft or auxiliary views, same-unit/model surplus, generic box without complete SKU'})
+c.save(c.RUN/'human-review-amendments-05.json',{'corrections':[],'rejectedGroups':[{'idPrefix':'h5b04-099-','reason':'FPO X233K604 matches reference-linked h5b05-223-i03; same CPU despite different crop/format'},{'idPrefix':'h5b05-223-','reason':'Reference-linked CPU X233K604, exclude whole unit'}],'referenceIdentityAliases':[{'label':'i9-13900K','fpo':'X233K604','discoveredFrom':'h5b05-223-i03','alsoExclude':'h5b04-099-i01'},{'label':'i5-14600K','fpo':'X334P191','discoveredFrom':'h5b02-012-i01'},{'label':'i7-13700K','fpo':'L230E344','discoveredFrom':'h5b01-12-i01'}]})

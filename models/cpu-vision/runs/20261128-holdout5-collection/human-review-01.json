@@ -1,0 +1,33 @@
+{
+  "method": "Human visual review; contact sheets followed by original-size views for eligible model readings; no OCR or model calls",
+  "eligible": [
+    {"id":"h5b01-04-i01","label":"i7-12700K","category":"散片","legibility":"legible","stratum":"main","unitGroup":"h5:pcmasters:V149I617","reading":{"model":"i7-12700K","sSpec":"SRL4N","fpo":"V149I617"},"environmentNote":"Publisher photograph, white table/background, blue box behind CPU; same CPU as box view i04"},
+    {"id":"h5b01-04-i04","label":"i7-12700K","category":"盒裝","legibility":"legible","stratum":"main","unitGroup":"h5:pcmasters:V149I617","reading":{"model":"i7-12700K"},"environmentNote":"Same white publisher setup and same review unit as i01; full exact model printed on front bottom"},
+    {"id":"h5b01-05-i02","label":"R5-5600X","category":"散片","legibility":"legible","stratum":"main","unitGroup":"h5:willhaben:1596456986","reading":{"model":"AMD Ryzen 5 5600X","serial":null},"environmentNote":"Clamshell on oak floor; full etched model visible, serial too small to establish reliably","identityNote":"Unit provisionally grouped by source gallery; independent unit not proven"},
+    {"id":"h5b01-05-i01","label":null,"category":"盒裝","legibility":"notLegible","stratum":"notLegibleSupportedCpu","unitGroup":"h5:willhaben:1596456986","reading":{"model":null},"environmentNote":"Same oak floor/source unit as i02; dark distant box, exact suffix cannot be independently read from this photo"},
+    {"id":"h5b01-15-i06","label":"i5-12400F","category":"盒裝","legibility":"legible","stratum":"main","unitGroup":"h5:techenclave:419575-cpu","reading":{"model":"i5-12400F"},"environmentNote":"Box/cooler on light marble with physical handwritten timestamp; full model visible, no digital overlay"},
+    {"id":"h5b01-15-i07","label":null,"category":null,"legibility":"notLegible","stratum":"nonCpu","unitGroup":"h5:techenclave:419575-case","reading":{},"environmentNote":"Photograph of PC chassis/illuminated AIO, CPU itself not visible; handwritten paper is physical"},
+    {"id":"h5b01-15-i11","label":null,"category":null,"legibility":"notLegible","stratum":"nonCpu","unitGroup":"h5:techenclave:419575-ram","reading":{"object":"Two Corsair Vengeance LPX DDR4 memory boxes"},"environmentNote":"Real RAM retail boxes on marble; not a CPU photograph"}
+  ],
+  "rejectedGroups": [
+    {"idPrefix":"h5b01-12-","reason":"One gallery photo is near-identical to formal i7-13700K_盒裝_001.jpg; entire page and all other angles excluded for same CPU/source leakage; FPO L230E344, box serial M2425V8X00460"},
+    {"idPrefix":"h5b01-16-","reason":"Visible digital phone camera watermark at lower-left, including CPU/box/back views; no watermark removal permitted"}
+  ],
+  "otherExcluded": [
+    {"id":"h5b01-04-i02","reason":"Extra view of the same i7-12700K review unit; retain at most two across strata"},
+    {"id":"h5b01-04-i03","reason":"CPU back, same unit already has two main views"},
+    {"id":"h5b01-04-i05","reason":"Extra packaging view of same unit, at most two"},
+    {"id":"h5b01-04-i06","reason":"Extra view of same unit, at most two"},
+    {"id":"h5b01-05-i03","reason":"Cooler only, same gallery already has two selected CPU-related views; not needed"},
+    {"id":"h5b01-05-i04","reason":"Documentation only, not selected"},
+    {"id":"h5b01-15-i01","reason":"Photograph of benchmark screen, excluded"},
+    {"id":"h5b01-15-i02","reason":"Photograph of benchmark screen, excluded"},
+    {"id":"h5b01-15-i03","reason":"Photograph of benchmark screen, excluded"},
+    {"id":"h5b01-15-i04","reason":"Photograph of benchmark screen, excluded"},
+    {"id":"h5b01-15-i05","reason":"Mixed other component packaging; not selected"},
+    {"id":"h5b01-15-i08","reason":"Additional nearly identical PC-chassis view, keep i07 only"},
+    {"id":"h5b01-15-i09","reason":"Invoice document photograph, not a CPU/test object; do not send to reviewer"},
+    {"id":"h5b01-15-i10","reason":"Software screenshot, excluded"}
+  ],
+  "status":"Candidate eligibility only; requires identity comparison, source cap/quota sampling and Claude review before freeze"
+}

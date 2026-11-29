@@ -1,0 +1,47 @@
+{
+  "utc": "2026-11-26T15:19:04.798924+00:00",
+  "verdict": "pass",
+  "rows": [
+    {
+      "id": "user20261126:i9-13900KS:27dc6ac454",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\user_20261126_13900KS_27dc6ac454.webp",
+      "sha256": "27dc6ac4546933fea9bbc6659802fa4c570cc033b03eca011157be7bc657ac5a",
+      "reading": {
+        "model": "i9-13900KS",
+        "productCode": "BX8071513900KS",
+        "sSpec": "SRMBX",
+        "serialNumber": "U2FG358703605",
+        "fpo": "X247K745"
+      },
+      "originalResolutionViewed": true,
+      "cleanPhysicalPhoto": true,
+      "watermarkOrDigitalRedactionDetected": false,
+      "verdict": "pass",
+      "userDecision": null,
+      "entityGroup": "user20261126:i9-13900KS:sn:U2FG358703605"
+    },
+    {
+      "id": "user20261126:i9-13900KS:club386-60e4a8a762",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_60e4a8a762.jpg",
+      "sha256": "60e4a8a762ed712f428720411c325778a35c3b83d5ad1aa069cdab51fca12a7b",
+      "reading": {
+        "visibleText": "Intel Core i9 / 13TH GEN / SPECIAL EDITION",
+        "modelAssignedByUser": "i9-13900KS",
+        "fullModelSkuVisible": false,
+        "serialNumber": null,
+        "fpo": null
+      },
+      "originalResolutionViewed": true,
+      "cleanPhysicalPhoto": true,
+      "watermarkOrDigitalRedactionDetected": false,
+      "verdict": "pass",
+      "userDecision": "也收",
+      "entityGroup": "user20261126:i9-13900KS:photo:club386-13900KS-Title"
+    }
+  ],
+  "formalFingerprintMatches": 0,
+  "expectedPendingSamePhotoMatches": 6,
+  "unexpectedMatches": 0,
+  "identityAudit": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261126-13900ks-topup\\identity-audit.json",
+  "independentUnitVerified": false
+}

@@ -1,0 +1,19 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "codex-batch03 (4 files)",
+  "method": "Re-hashed all 4 (match). Viewed each image; compared the 12900KS label against all 7 old i9-12900KS bare photos.",
+  "rows": [
+    {"model": "i9-12900KS", "sha256prefix": "8998236c45", "reading": {"productCode": "BX8071512900KS", "sSpec": "SRLDD", "sn": "U234E0X401084", "batch": "X204P096"}, "verdict": "pass",
+     "reason": "Real photo of the box label; every field sharp. Batch X204P096 is not among old bare FPOs (X207N484, V204I694, X208M159, V204H487, V204F559 x2, X208M?73), so it is a new group, unlike e7a81a54be (X208M159).",
+     "entityGroup": "codex20261125:i9-12900KS:box:U234E0X401084"},
+    {"model": "i9-13900KS", "sha256prefix": "9358f8b0ad", "reading": {"model": "i9-13900KS", "productCode": "BX8071513900KS", "sSpec": "SRMBX", "sn": "U37L1R1404026 (small, likely)", "batch": "about X338P477, not certain"}, "verdict": "pass",
+     "reason": "Real photo, box side label in a shipping carton; model, product code and S-spec clear. Batch/SN small; group by source photo as Codex proposed."},
+    {"model": "i9-12900", "sha256prefix": "5fe3fba4c0", "reading": {"model": "i9-12900 / LGA1700 on box front"}, "verdict": "pass",
+     "reason": "Real studio photo of the retail box; model sticker clear. The two price stickers are physical, not digital watermarks. Group by source photo."},
+    {"model": "Ultra 5 250KF Plus", "sha256prefix": "2263f995f4", "reading": {"model": "250KF Plus / LGA1851 on box"}, "verdict": "uncertain-ask-user",
+     "reason": "Clean white-background product image; looks like Intel's official box render rather than a photo of a real box. Model text clear and no watermark, but a render is shared by many shops and is not a real-world photo. Asked the user."}
+  ],
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted."]
+}

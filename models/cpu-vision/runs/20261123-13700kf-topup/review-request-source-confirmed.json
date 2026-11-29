@@ -1,0 +1,765 @@
+{
+  "batch": "20261123-user-i7-13700KF",
+  "utc": "2026-11-22T20:31:27.164270+00:00",
+  "attachments": 7,
+  "uniqueInputSha256": 6,
+  "registeredBaselineCount": 1517,
+  "rootImagesCompared": 1523,
+  "unregisteredRootImages": [
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\MIsUh76.jpg",
+      "sha256": "134705d9787606db532f8c128ff2271be1700569c45dcfb9466cfdb3f4968006",
+      "admissionStatus": "not-in-current-split-plan; left untouched"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1600.webp",
+      "sha256": "e468834c1c0debe342927f62d7964bac0efb743daf2d4a5fe2d0c5cacae462a1",
+      "admissionStatus": "not-in-current-split-plan; left untouched"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1601.webp",
+      "sha256": "e0251e2018343812c8be1ae6eb1ba4ecbedc77339251a5bdebd4dbebce4a71f7",
+      "admissionStatus": "not-in-current-split-plan; left untouched"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1602.webp",
+      "sha256": "7bb568b67fb852f2ce425e901a5cbee14cc498ed12cbb1917621a25d42f3f4c0",
+      "admissionStatus": "not-in-current-split-plan; left untouched"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1603.webp",
+      "sha256": "afc79fbf340b478f88a3e5e2b5c8a60c55684e062b563f8cc54e6fcf403b3c27",
+      "admissionStatus": "not-in-current-split-plan; left untouched"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1604.webp",
+      "sha256": "a403f7a1a0d028b016556ec7f06201a77cbef90ceb674033594e76676e5888b0",
+      "admissionStatus": "not-in-current-split-plan; left untouched"
+    }
+  ],
+  "baselineSplit": {
+    "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261123-5500gt-topup\\split-plan.json",
+    "sha256": "2212d7d55865d120dfef8cfee3b29375e49b82eced0915020c9477735dfd3bc6"
+  },
+  "claudeReviewStatus": "reviewed; crop5 pass-derivative per bridge95",
+  "sourceConfirmationStatus": "confirmed-by-user",
+  "rows": [
+    {
+      "id": "user13700kf-01",
+      "attachmentNumber": 1,
+      "fileName": "1.jpg",
+      "targetModel": "i7-13700KF",
+      "kind": "散片實拍",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\1.jpg",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\1.jpg",
+      "stagedPath": null,
+      "sha256": "1c0d22855a7439fb9345bc058d1a48371d8f749942faf7c6a6660f0403f208af",
+      "pixelHash": "b1b24b4caaa3abbee2560aebb45cede08fa3e8f45428d574604b15f83c8a6371",
+      "dhash": "15338377272005809364",
+      "dhashHex": "d4dcdcdcd8d4d4d4",
+      "width": 959,
+      "height": 720,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X233K566"
+      },
+      "readingStatus": "preliminary; independent Claude original-image review required",
+      "officialSspec": "SRMB9",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/230489/intel-core-i713700kf-processor-30m-cache-up-to-5-40-ghz/ordering.html",
+      "labelEvidence": "Visible complete SKU and S-spec, plus Intel official ordering page; not filename-only.",
+      "entityGroup": null,
+      "identityLimit": "Intel FPO is not a unique serial. Same full SKU+FPO conservatively grouped; no new independent CPU claim from different FPO or missing historical matches.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\圖片來源.txt",
+      "sourceFileSha256": "54aae447e18c9403b3fda3a592f1e3084b666c5c69cf318a8d65a75dd2de81fd",
+      "sourceLineNumber": 1,
+      "postUrl": "https://www.techpowerup.com/cpu-specs/core-i7-13700kf.c2853",
+      "sourceUrls": [
+        "https://www.techpowerup.com/cpu-specs/core-i7-13700kf.c2853"
+      ],
+      "postDate": null,
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceStatus": "user-confirmed source order and downloaded original; page match not verified",
+      "imageToPageMatchVerified": false,
+      "sourceMappingBasis": "current direct user confirmation; source TXT lines 1-6 in order",
+      "privacyStatus": "website branding; not an account; rejected for stock-template evidence",
+      "watermarkReviewNote": "Check whether a publisher/shop logo or account name; do not transcribe watermark text, crop, or retouch.",
+      "existingImageMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\散片\\i5-12600K_散片_021.jpg",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 5,
+          "mae24": 12.661458333333334,
+          "matchesThreshold": true
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\散片\\i7-13700K_散片_005.jpg",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 1,
+          "mae24": 0.33275462962962965,
+          "matchesThreshold": true
+        }
+      ],
+      "withinBatchImageMatches": [],
+      "duplicateOfAttachment": null,
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "reject",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": false,
+      "codexInitialAssessment": "uncertain: shared-stock-template suspicion and old-image near-match; not counted as a new CPU",
+      "crossImageVisualFindings": [
+        {
+          "attachmentNumber": 1,
+          "otherPath": "C:/Users/leo20/Desktop/cpu訓練/i7-13700K/散片/i7-13700K_散片_005.jpg",
+          "dhashDistance": 1,
+          "mae24": 0.33275462962962965,
+          "newImageReading": "i7-13700KF / SRMB9 / X233K566",
+          "oldImageVisibleReading": "i7-13700K / SRMB8 / X233K566",
+          "oldSplit": null,
+          "oldStatus": "quarantined",
+          "codexAssessment": "Nearly identical visual template/background and same FPO, with different model/S-spec text. Suspected shared stock-photo template or edited marking; inference requiring independent review, not proof of new real CPU.",
+          "changeToOldData": false
+        },
+        {
+          "attachmentNumber": 1,
+          "otherPath": "C:/Users/leo20/Desktop/cpu訓練/i5-12600K/散片/i5-12600K_散片_021.jpg",
+          "dhashDistance": 5,
+          "mae24": 12.661458333333334,
+          "oldImageVisibleReading": "i5-12600K / SRL4T / V134J088",
+          "oldSplit": null,
+          "oldStatus": "quarantined",
+          "codexAssessment": "Visual threshold hit across visibly different chips; possible false-positive similarity. Preserve numeric flag and request independent review.",
+          "changeToOldData": false
+        }
+      ],
+      "claudeReading": {
+        "model": "i7-13700KF",
+        "sspec": "SRMB9",
+        "fpo": "X233K566"
+      },
+      "reviewedReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X233K566"
+      },
+      "claudeReason": "Review-site spec image, not a seller photo of a real unit. Same base photo as old i7-13700K_散片_005 (identical heat-spreader texture, PCB numbering, background, scratch pattern, same FPO X233K566), with only line 2/3 changed (13700K/SRMB8 vs 13700KF/SRMB9). One real chip cannot carry two SKUs, so at least one is digitally altered. It also has a faint site logo in the centre and site text bottom-right.",
+      "claudeRealPhoto": false,
+      "claudeWatermarkAssessment": "website branding (review site), not an account name",
+      "codexFinalVerdict": "reject",
+      "imageQualityPass": false,
+      "previousProposedEntityGroup": "user13700kf:X233K566",
+      "physicalEntityStatus": "not accepted as a real independent-unit photograph",
+      "crossImageVisualAssessment": {
+        "old13700K005": "shared photo template with different SKU/S-spec text; rejected; old quarantine unchanged",
+        "old12600K021": "visibly different CPU; visual threshold false positive retained numerically"
+      },
+      "sourceConfirmationEvidence": "Current direct user task, with bridge96 as corroborating data"
+    },
+    {
+      "id": "user13700kf-02",
+      "attachmentNumber": 2,
+      "fileName": "2.jpg",
+      "targetModel": "i7-13700KF",
+      "kind": "散片實拍",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\2.jpg",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_02_cf8e55c2c9.jpg",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_02_cf8e55c2c9.jpg",
+      "sha256": "cf8e55c2c9ec0c98434319b57367831de0771f16cbd8fbe26734075a799f9dd7",
+      "pixelHash": "866623268625615f52b434f7fd7f42f165c9f282d9f09e5d39942dc128b36571",
+      "dhash": "9404222701686668990",
+      "dhashHex": "828282b8b2b2bebe",
+      "width": 350,
+      "height": 350,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X235K465"
+      },
+      "readingStatus": "preliminary; independent Claude original-image review required",
+      "officialSspec": "SRMB9",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/230489/intel-core-i713700kf-processor-30m-cache-up-to-5-40-ghz/ordering.html",
+      "labelEvidence": "Visible complete SKU and S-spec, plus Intel official ordering page; not filename-only.",
+      "entityGroup": "user13700kf:X235K465",
+      "identityLimit": "Intel FPO is not a unique serial. Same full SKU+FPO conservatively grouped; no new independent CPU claim from different FPO or missing historical matches.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\圖片來源.txt",
+      "sourceFileSha256": "54aae447e18c9403b3fda3a592f1e3084b666c5c69cf318a8d65a75dd2de81fd",
+      "sourceLineNumber": 2,
+      "postUrl": "https://shopee.tw/%E3%80%90%E5%85%A8%E6%96%B0%E6%AD%A3%E5%93%81%E4%BF%9D%E5%9B%BA3%E5%B9%B4%E3%80%91Intel-Core-i7-13700KF-%E5%8D%81%E5%85%AD%E6%A0%B8%E5%BF%83%288P-8E%29-%E7%9B%92%E8%A3%9D-%E8%85%B3%E4%BD%8DFCLGA1700-i.16806448.42504839209",
+      "sourceUrls": [
+        "https://shopee.tw/%E3%80%90%E5%85%A8%E6%96%B0%E6%AD%A3%E5%93%81%E4%BF%9D%E5%9B%BA3%E5%B9%B4%E3%80%91Intel-Core-i7-13700KF-%E5%8D%81%E5%85%AD%E6%A0%B8%E5%BF%83%288P-8E%29-%E7%9B%92%E8%A3%9D-%E8%85%B3%E4%BD%8DFCLGA1700-i.16806448.42504839209"
+      ],
+      "postDate": null,
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceStatus": "user-confirmed source order and downloaded original; page match not verified",
+      "imageToPageMatchVerified": false,
+      "sourceMappingBasis": "current direct user confirmation; source TXT lines 1-6 in order",
+      "privacyStatus": "no-obvious-face-name-phone-address-account-in-image",
+      "watermarkReviewNote": null,
+      "existingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "duplicateOfAttachment": null,
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "pass",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "claudeReading": {
+        "model": "i7-13700KF",
+        "sspec": "SRMB9",
+        "fpo": "X235K465"
+      },
+      "reviewedReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X235K465"
+      },
+      "claudeReason": "350x350 but every marking line is fully legible when zoomed. Clean product-style photo on white; natural texture, no sign of editing. Small size limits training value.",
+      "claudeRealPhoto": true,
+      "claudeWatermarkAssessment": "none seen",
+      "codexFinalVerdict": "pass",
+      "imageQualityPass": true,
+      "sourceConfirmationEvidence": "Current direct user task, with bridge96 as corroborating data"
+    },
+    {
+      "id": "user13700kf-03",
+      "attachmentNumber": 3,
+      "fileName": "3.webp",
+      "targetModel": "i7-13700KF",
+      "kind": "散片實拍",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\3.webp",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_03_94b6b28132.webp",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_03_94b6b28132.webp",
+      "sha256": "94b6b281323b8e61af8024e5b15c74278336407007a9b42a05cc8f2879cdc5c3",
+      "pixelHash": "414f7aecae2602ae82fe2c30639a3ef147d6ede17c0bfaaeaebeffec9a815bcd",
+      "dhash": "3612787655570570162",
+      "dhashHex": "3223333b3b333bb2",
+      "width": 1417,
+      "height": 1600,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X322M042"
+      },
+      "readingStatus": "preliminary; independent Claude original-image review required",
+      "officialSspec": "SRMB9",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/230489/intel-core-i713700kf-processor-30m-cache-up-to-5-40-ghz/ordering.html",
+      "labelEvidence": "Visible complete SKU and S-spec, plus Intel official ordering page; not filename-only.",
+      "entityGroup": "user13700kf:X322M042",
+      "identityLimit": "Intel FPO is not a unique serial. Same full SKU+FPO conservatively grouped; no new independent CPU claim from different FPO or missing historical matches.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\圖片來源.txt",
+      "sourceFileSha256": "54aae447e18c9403b3fda3a592f1e3084b666c5c69cf318a8d65a75dd2de81fd",
+      "sourceLineNumber": 3,
+      "postUrl": "https://www.ebay.com/itm/395542058913",
+      "sourceUrls": [
+        "https://www.ebay.com/itm/395542058913"
+      ],
+      "postDate": null,
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceStatus": "user-confirmed source order and downloaded original; page match not verified",
+      "imageToPageMatchVerified": false,
+      "sourceMappingBasis": "current direct user confirmation; source TXT lines 1-6 in order",
+      "privacyStatus": "no-obvious-face-name-phone-address-account-in-image",
+      "watermarkReviewNote": null,
+      "existingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "duplicateOfAttachment": null,
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "pass",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "claudeReading": {
+        "model": "i7-13700KF",
+        "sspec": "SRMB9",
+        "fpo": "X322M042"
+      },
+      "reviewedReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X322M042"
+      },
+      "claudeReason": "Sharp real photo on carpet; all lines clear (the 'i7' after CORE is faint but model line is clear).",
+      "claudeRealPhoto": true,
+      "claudeWatermarkAssessment": "none seen",
+      "codexFinalVerdict": "pass",
+      "imageQualityPass": true,
+      "sourceConfirmationEvidence": "Current direct user task, with bridge96 as corroborating data"
+    },
+    {
+      "id": "user13700kf-04",
+      "attachmentNumber": 4,
+      "fileName": "4.webp",
+      "targetModel": "i7-13700KF",
+      "kind": "裝機狀態散片實拍",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\4.webp",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_04_6115607310.webp",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_04_6115607310.webp",
+      "sha256": "6115607310bc517cd3c5ccbbbf88ea6a6f248f85d0d6dd33e2882b99444126a0",
+      "pixelHash": "429801b8c2c02a871234fdaff60582ef5f8bcbea4642f1568d9d142398a1b5b7",
+      "dhash": "2378761551038579491",
+      "dhashHex": "21030f0707030323",
+      "width": 1200,
+      "height": 1600,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X320M088"
+      },
+      "readingStatus": "preliminary; independent Claude original-image review required",
+      "officialSspec": "SRMB9",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/230489/intel-core-i713700kf-processor-30m-cache-up-to-5-40-ghz/ordering.html",
+      "labelEvidence": "Visible complete SKU and S-spec, plus Intel official ordering page; not filename-only.",
+      "entityGroup": "user13700kf:X320M088",
+      "identityLimit": "Intel FPO is not a unique serial. Same full SKU+FPO conservatively grouped; no new independent CPU claim from different FPO or missing historical matches.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\圖片來源.txt",
+      "sourceFileSha256": "54aae447e18c9403b3fda3a592f1e3084b666c5c69cf318a8d65a75dd2de81fd",
+      "sourceLineNumber": 4,
+      "postUrl": "https://www.ebay.com/itm/960047219456",
+      "sourceUrls": [
+        "https://www.ebay.com/itm/960047219456"
+      ],
+      "postDate": null,
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceStatus": "user-confirmed source order and downloaded original; page match not verified",
+      "imageToPageMatchVerified": false,
+      "sourceMappingBasis": "current direct user confirmation; source TXT lines 1-6 in order",
+      "privacyStatus": "no-obvious-face-name-phone-address-account-in-image",
+      "watermarkReviewNote": null,
+      "existingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "duplicateOfAttachment": null,
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "pass",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "claudeReading": {
+        "model": "i7-13700KF",
+        "sspec": "SRMB9",
+        "fpo": "X320M088"
+      },
+      "reviewedReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X320M088"
+      },
+      "claudeReason": "Installed in LGA1700 socket with glare on the left edge, but zoomed markings read cleanly; glare only touches the first letter of INTEL. Thermal paste residue on edges, consistent with a used unit.",
+      "claudeRealPhoto": true,
+      "claudeWatermarkAssessment": "none seen",
+      "codexFinalVerdict": "pass",
+      "imageQualityPass": true,
+      "sourceConfirmationEvidence": "Current direct user task, with bridge96 as corroborating data"
+    },
+    {
+      "id": "user13700kf-05",
+      "attachmentNumber": 5,
+      "fileName": "5.webp",
+      "targetModel": "i7-13700KF",
+      "kind": "散片實拍",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\5.webp",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\5.webp",
+      "stagedPath": null,
+      "sha256": "bae6b5d4ac61d2cbd464932d59dcf7f212157378c6e8083457dee5033a14e54c",
+      "pixelHash": "0cb97353063e9737c8153b27a7d415b3f44701ba8715ee1066c8d582fb56c16a",
+      "dhash": "14769793518680203366",
+      "dhashHex": "ccf8d8f396cce066",
+      "width": 1440,
+      "height": 1260,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X250L121"
+      },
+      "readingStatus": "preliminary; independent Claude original-image review required",
+      "officialSspec": "SRMB9",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/230489/intel-core-i713700kf-processor-30m-cache-up-to-5-40-ghz/ordering.html",
+      "labelEvidence": "Visible complete SKU and S-spec, plus Intel official ordering page; not filename-only.",
+      "entityGroup": "user13700kf:X250L121",
+      "identityLimit": "Intel FPO is not a unique serial. Same full SKU+FPO conservatively grouped; no new independent CPU claim from different FPO or missing historical matches.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\圖片來源.txt",
+      "sourceFileSha256": "54aae447e18c9403b3fda3a592f1e3084b666c5c69cf318a8d65a75dd2de81fd",
+      "sourceLineNumber": 5,
+      "postUrl": "https://www.ebay.com/itm/287468402840",
+      "sourceUrls": [
+        "https://www.ebay.com/itm/287468402840"
+      ],
+      "postDate": null,
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceStatus": "user-confirmed source order and downloaded original; page match not verified",
+      "imageToPageMatchVerified": false,
+      "sourceMappingBasis": "current direct user confirmation; source TXT lines 1-6 in order",
+      "privacyStatus": "pending-user-decision: shop-brand versus account-name overlay unresolved; source-only",
+      "watermarkReviewNote": "Check whether a publisher/shop logo or account name; do not transcribe watermark text, crop, or retouch.",
+      "existingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "duplicateOfAttachment": null,
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "uncertain",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "claudeReading": {
+        "model": "i7-13700KF",
+        "sspec": "SRMB9",
+        "fpo": "X250L121"
+      },
+      "reviewedReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X250L121"
+      },
+      "claudeReason": "Hand-held real photo, markings fully legible. Large coloured text overlay in the top-left corner, well away from the chip. It reads as a seller/shop tag; I cannot tell whether it is a shop brand or an account name, so it needs a user decision (accept as with R5 #4, or exclude). A crop excluding the mark would be clean but no crop was authorised this round.",
+      "claudeRealPhoto": true,
+      "claudeWatermarkAssessment": "seller/shop-style overlay, not transcribed; brand vs account undetermined",
+      "codexFinalVerdict": "uncertain",
+      "imageQualityPass": false,
+      "sourceConfirmationEvidence": "Current direct user task, with bridge96 as corroborating data",
+      "derivedImages": [
+        {
+          "id": "user13700kf-05-cpu-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_05_bae6b5d4ac_cpu-crop.png",
+          "sha256": "1b7aeb9a6f71901ac446218afbd6e7c6dc8a7b60026c3c56f8cef81fa0a48acd",
+          "pixelHashRgbOnly": "b3cb0b13572b6721d41d9114a071931d078aedcb85e5f5bbfd429fbeaa239097",
+          "width": 715,
+          "height": 840,
+          "operation": "lossless rectangular crop only",
+          "cropBoxXYXY": [
+            365,
+            275,
+            1080,
+            1115
+          ],
+          "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+          "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\5.webp",
+          "parentSha256": "bae6b5d4ac61d2cbd464932d59dcf7f212157378c6e8083457dee5033a14e54c",
+          "purpose": "使用者授權：裁掉第 5 張左上角商家式標記，只留 CPU。裁切範圍不含該標記。",
+          "userInstruction": "裁掉標記再收",
+          "reading": {
+            "model": "i7-13700KF",
+            "sspec": "SRMB9",
+            "fpo": "X250L121"
+          },
+          "entityGroup": "user13700kf:X250L121",
+          "countsAsIndependentCpu": false,
+          "madeBy": "claude",
+          "pixelEqualityVerified": true,
+          "trainable": false,
+          "split": null,
+          "sourceConfirmation": "confirmed-by-user",
+          "pixelHash": "99fd7d467d3524d49314a05b095c782b58937c6649feb60925929c239118778c",
+          "dhash": "11835032084540498751",
+          "dhashHex": "a43e7af9e863233f",
+          "verdict": "pass-derivative",
+          "claudeVerdict": "pass-derivative",
+          "claudeReviewStatus": "reviewed",
+          "sourceDownloadedOriginalConfirmedByUser": true,
+          "imageToPageMatchVerified": false,
+          "derivedFrom": "user13700kf-05",
+          "mustShareSplitWith": "user13700kf-05",
+          "independentUnitVerified": false,
+          "admissionStatus": "awaiting-current-full-dedup-and-copy"
+        }
+      ],
+      "originalAdmissionDecision": "excluded; reviewed crop only is authorized"
+    },
+    {
+      "id": "user13700kf-06",
+      "attachmentNumber": 6,
+      "fileName": "6.webp",
+      "targetModel": "i7-13700KF",
+      "kind": "散片實拍",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\6.webp",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_06_6eae200051.webp",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_06_6eae200051.webp",
+      "sha256": "6eae2000518a42d1276ec0ded02dff1c6acbe453b333b0719dad3f95a361e756",
+      "pixelHash": "905053c471a960ad360402edd36dabab210e67a0f6c5d61a0d4b3d1361252e22",
+      "dhash": "6958791068676419987",
+      "dhashHex": "6092979b929e7193",
+      "width": 632,
+      "height": 753,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X235H281"
+      },
+      "readingStatus": "preliminary; independent Claude original-image review required",
+      "officialSspec": "SRMB9",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/230489/intel-core-i713700kf-processor-30m-cache-up-to-5-40-ghz/ordering.html",
+      "labelEvidence": "Visible complete SKU and S-spec, plus Intel official ordering page; not filename-only.",
+      "entityGroup": "user13700kf:X235H281",
+      "identityLimit": "Intel FPO is not a unique serial. Same full SKU+FPO conservatively grouped; no new independent CPU claim from different FPO or missing historical matches.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\圖片來源.txt",
+      "sourceFileSha256": "54aae447e18c9403b3fda3a592f1e3084b666c5c69cf318a8d65a75dd2de81fd",
+      "sourceLineNumber": 6,
+      "postUrl": "https://www.ebay.com/itm/406061961891",
+      "sourceUrls": [
+        "https://www.ebay.com/itm/406061961891"
+      ],
+      "postDate": null,
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceStatus": "user-confirmed source order and downloaded original; page match not verified",
+      "imageToPageMatchVerified": false,
+      "sourceMappingBasis": "current direct user confirmation; source TXT lines 1-6 in order",
+      "privacyStatus": "no-obvious-face-name-phone-address-account-in-image",
+      "watermarkReviewNote": null,
+      "existingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "duplicateOfAttachment": null,
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "pass",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "claudeReading": {
+        "model": "i7-13700KF",
+        "sspec": "SRMB9",
+        "fpo": "X235H281"
+      },
+      "reviewedReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X235H281"
+      },
+      "claudeReason": "Real photo on a printed mat; all lines clear.",
+      "claudeRealPhoto": true,
+      "claudeWatermarkAssessment": "none seen",
+      "codexFinalVerdict": "pass",
+      "imageQualityPass": true,
+      "sourceConfirmationEvidence": "Current direct user task, with bridge96 as corroborating data"
+    },
+    {
+      "id": "user13700kf-07",
+      "attachmentNumber": 7,
+      "fileName": "codex-clipboard-f1054525-9a24-43aa-a2f8-189a72a94e52.webp",
+      "targetModel": "i7-13700KF",
+      "kind": "散片實拍",
+      "originalPath": "C:\\Users\\leo20\\AppData\\Local\\Temp\\codex-clipboard-f1054525-9a24-43aa-a2f8-189a72a94e52.webp",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_06_6eae200051.webp",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_06_6eae200051.webp",
+      "sha256": "6eae2000518a42d1276ec0ded02dff1c6acbe453b333b0719dad3f95a361e756",
+      "pixelHash": "905053c471a960ad360402edd36dabab210e67a0f6c5d61a0d4b3d1361252e22",
+      "dhash": "6958791068676419987",
+      "dhashHex": "6092979b929e7193",
+      "width": 632,
+      "height": 753,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X235H281"
+      },
+      "readingStatus": "preliminary; independent Claude original-image review required",
+      "officialSspec": "SRMB9",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/230489/intel-core-i713700kf-processor-30m-cache-up-to-5-40-ghz/ordering.html",
+      "labelEvidence": "Visible complete SKU and S-spec, plus Intel official ordering page; not filename-only.",
+      "entityGroup": "user13700kf:X235H281",
+      "identityLimit": "Intel FPO is not a unique serial. Same full SKU+FPO conservatively grouped; no new independent CPU claim from different FPO or missing historical matches.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\圖片來源.txt",
+      "sourceFileSha256": "54aae447e18c9403b3fda3a592f1e3084b666c5c69cf318a8d65a75dd2de81fd",
+      "sourceLineNumber": 6,
+      "postUrl": "https://www.ebay.com/itm/406061961891",
+      "sourceUrls": [
+        "https://www.ebay.com/itm/406061961891"
+      ],
+      "postDate": null,
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceStatus": "user-confirmed source order and downloaded original; page match not verified",
+      "imageToPageMatchVerified": false,
+      "sourceMappingBasis": "Exact SHA duplicate of attachment6; no independent source7 assertion",
+      "privacyStatus": "no-obvious-face-name-phone-address-account-in-image",
+      "watermarkReviewNote": null,
+      "existingImageMatches": [],
+      "withinBatchImageMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\6.webp",
+          "shaMatch": true,
+          "pixelMatch": true,
+          "dhashDistance": 0,
+          "mae24": 0.0,
+          "matchesThreshold": true
+        }
+      ],
+      "duplicateOfAttachment": 6,
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "reject",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": false,
+      "claudeReading": {
+        "model": "i7-13700KF",
+        "sspec": "SRMB9",
+        "fpo": "X235H281"
+      },
+      "reviewedReading": {
+        "sku": "i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X235H281"
+      },
+      "claudeReason": "Exact duplicate of #6 (same SHA256).",
+      "claudeRealPhoto": true,
+      "claudeWatermarkAssessment": null,
+      "codexFinalVerdict": "reject",
+      "imageQualityPass": false,
+      "mustShareSplitWith": "user13700kf-06",
+      "countsAsIndependentCpu": false,
+      "sourceConfirmationEvidence": "Current direct user task, with bridge96 as corroborating data",
+      "sourceConfirmationInheritedFrom": "user13700kf-06"
+    }
+  ],
+  "oldSameLabelImagesForIdentityReview": [
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\散片\\i7-13700KF_散片_001.jpg",
+      "sha256": "7e08c63bf00b18dd542bd5db7b7020d2c429b785468502dd382db61408a3d62a",
+      "split": null,
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\散片\\i7-13700KF_散片_002.jpg",
+      "sha256": "169f6fcb0367671c34f88f82ae0a359849956da0e8f9a8eed04c9d2c0762f7bc",
+      "split": null,
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\散片\\i7-13700KF_散片_003.jpg",
+      "sha256": "485599d9384de5cf9e41ffec2da31d3504b0fde8de788613cf9f921d07acfc7b",
+      "split": null,
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\散片\\i7-13700KF_散片_004.jpg",
+      "sha256": "82301de34a0be1a5614cb97f2b652723c168879e81c290563e6846e1be75053f",
+      "split": "train",
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\散片\\i7-13700KF_散片_005.jpg",
+      "sha256": "d55fde71722ce5f3edd80f44b0fcbd4ce60dfbd4d6c0c28cd7c488e746fbf42e",
+      "split": null,
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_001.jpg",
+      "sha256": "c97f89cdaa0fe531233dee9b688a04849bc6a747ffcf26ee2fed2bb306d7bcd4",
+      "split": "test",
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_002.jpg",
+      "sha256": "163e6a25e4129cf8d95dc7e049b4eb8f16fbc5692119c730f089bfb87eb6b76d",
+      "split": "validation",
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_003.jpg",
+      "sha256": "26c30d640bb0a004421abbc8ff3efbc52949f3c595383ab079fa74541f034a09",
+      "split": "validation",
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_004.jpg",
+      "sha256": "64386dd9ccb06c18b20c84b72932dc7870d57e0e059045ac6edcab5821a2abfc",
+      "split": "train",
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_005.jpg",
+      "sha256": "71c9a63633be25e083514f14e0e9883fb5a229d99026e118b790decb462b0d84",
+      "split": "train",
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_006.jpg",
+      "sha256": "0cfcf3e5bbe163fa79325b1e974705e28cf76b9fc1f718877b1a1fb1821a8726",
+      "split": "train",
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_007.jpg",
+      "sha256": "21a86a8de4d3ddc10bf3342fe2da129c686362e09c5f3c8a8ebc032f225c4571",
+      "split": "test",
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_008.jpg",
+      "sha256": "5564bcda036040c4d087224239da4f81b97e178a54cb9d68b1f5cba0dcf4568f",
+      "split": "train",
+      "label": "i7-13700KF"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_009.jpg",
+      "sha256": "786fb44fde52a89243d0804b32af54408785c2082457716d25ed2d02ddd42080",
+      "split": "train",
+      "label": "i7-13700KF"
+    }
+  ],
+  "oldIdentityInstruction": "Compare readable full FPOs as needed; do not change old image labels, grouping, split or files.",
+  "rootInventoryNote": "1517 registered split rows plus 6 unregistered images in R5 5500GT folder (space instead of hyphen); all1523 compared and left unchanged.",
+  "claudeReplyMessageId": 93,
+  "reconciledUtc": "2026-11-22T20:36:39.830528+00:00",
+  "reviewOutcome": {
+    "qualityPassOriginals": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "qualityPassDerivatives": [
+      "user13700kf-05-cpu-crop"
+    ],
+    "excludedOriginals": [
+      1,
+      5,
+      7
+    ],
+    "formalAdmissions": 0,
+    "status": "source-confirmed; awaiting-fresh-dedup",
+    "trainingStarted": false
+  },
+  "pendingUserDecisions": [],
+  "versionUtc": "2026-11-22T20:48:58.278687+00:00",
+  "supersedes": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-13700kf-review-20261123\\review-request.json"
+}

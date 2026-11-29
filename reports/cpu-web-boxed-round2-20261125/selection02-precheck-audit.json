@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "model": "R5-5600XT",
+      "sourceUrl": "https://jp.mercari.com/item/m35005842568",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35005842568_4.jpg?1761713758",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "method": "public-browser rendered DOM",
+        "imageUrlObservedInDom": true
+      },
+      "id": "codexr2:R5-5600XT:4ccbda45fc",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\codex_r2_20261125_R5-5600XT_4ccbda45fc.jpg",
+      "sha256": "4ccbda45fcb473788a673ee7cde6807cbfc288218102de59e2e5539559cf37fa",
+      "size": [
+        1080,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 113340,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35005842568_4.jpg?1761713758",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\codex_r2_20261125_R5-5600XT_4ccbda45fc.jpg",
+        "sha256": "4ccbda45fcb473788a673ee7cde6807cbfc288218102de59e2e5539559cf37fa",
+        "pixelHash": "1aa57a7b0fb61ca50379ee46ea07253cf12ae260ee550c620aa5f7706f7b6adc",
+        "dhash": "17941492639528875787",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1855,
+        "matches": []
+      }
+    },
+    {
+      "model": "R5-8500G",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z385118862",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0512/users/7c381e4b734c4b01cc36be3c7f631e049b1c6447/i-img1080x1080-1733629626320mruqys.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "reports\\cpu-web-boxed-round2-20261125\\discovery05.json",
+        "sha256": "d167f68f2889253505279f328f395375ae91be01246400915e59c0bfd983c95d",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:R5-8500G:3e60801ccb",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-8500G\\盒裝\\codex_r2_20261125_R5-8500G_3e60801ccb.jpg",
+      "sha256": "3e60801ccbdbb3fe0d18c2419cf4919f11d70da59d2c4377d022567c06e12e0a",
+      "size": [
+        1080,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 166569,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0512/users/7c381e4b734c4b01cc36be3c7f631e049b1c6447/i-img1080x1080-1733629626320mruqys.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-8500G\\盒裝\\codex_r2_20261125_R5-8500G_3e60801ccb.jpg",
+        "sha256": "3e60801ccbdbb3fe0d18c2419cf4919f11d70da59d2c4377d022567c06e12e0a",
+        "pixelHash": "55ddb69c31d4e3387aa31fd79cacc8220294fb545cedd243a64d975ad72b3b50",
+        "dhash": "3492656761430420480",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1855,
+        "matches": []
+      }
+    },
+    {
+      "model": "R7-9850X3D",
+      "sourceUrl": "https://www.itmedia.co.jp/pcuser/articles/2601/28/news153.html",
+      "imageUrl": "https://image.itmedia.co.jp/pcuser/articles/2601/28/l_si7101-Ryzen-01.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "reports\\cpu-web-boxed-round2-20261125\\discovery04.json",
+        "sha256": "579ce0ddeb59a516d7685669f93b993d273a3123f40cdb704ed8fea260ed3753",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:R7-9850X3D:c907b02c2f",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-9850X3D\\盒裝\\codex_r2_20261125_R7-9850X3D_c907b02c2f.jpg",
+      "sha256": "c907b02c2f41c2003be9c937a5220d884e840d6c4d9b0ca97cf763cbb00fa256",
+      "size": [
+        1920,
+        1280
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 105534,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://image.itmedia.co.jp/pcuser/articles/2601/28/l_si7101-Ryzen-01.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-9850X3D\\盒裝\\codex_r2_20261125_R7-9850X3D_c907b02c2f.jpg",
+        "sha256": "c907b02c2f41c2003be9c937a5220d884e840d6c4d9b0ca97cf763cbb00fa256",
+        "pixelHash": "93beb56dba896d11a8e98573b3b7e745385a41dbe3c88ccd1e915fc1efaaea0d",
+        "dhash": "29388195214948352",
+        "width": 1920,
+        "height": 1280
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1855,
+        "matches": []
+      }
+    },
+    {
+      "model": "R9-9950X3D2",
+      "sourceUrl": "https://ameblo.jp/dataassist/entry-12964107590.html",
+      "imageUrl": "https://stat.ameba.jp/user_images/20260425/13/dataassist/b0/89/j/o1024076815775069221.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "reports\\cpu-web-boxed-round2-20261125\\discovery04.json",
+        "sha256": "0ce6ea9829471d56eab33102d3d0a95f4bbd6fd0c7626ea2a70691a90909f6a2",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:R9-9950X3D2:d7ccba010c",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R9-9950X3D2\\盒裝\\codex_r2_20261125_R9-9950X3D2_d7ccba010c.jpg",
+      "sha256": "d7ccba010c9186dcc7a49e4cc34d4a82f0326511cdf89b7a3527da39615ddcb1",
+      "size": [
+        1024,
+        768
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 174018,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://stat.ameba.jp/user_images/20260425/13/dataassist/b0/89/j/o1024076815775069221.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R9-9950X3D2\\盒裝\\codex_r2_20261125_R9-9950X3D2_d7ccba010c.jpg",
+        "sha256": "d7ccba010c9186dcc7a49e4cc34d4a82f0326511cdf89b7a3527da39615ddcb1",
+        "pixelHash": "df481f865e738561ed034b8ffdab39bfc8881ca5a50c44eaa36452ac4028967b",
+        "dhash": "4078252235037074369",
+        "width": 1024,
+        "height": 768
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1855,
+        "matches": []
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

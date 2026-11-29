@@ -1,0 +1,304 @@
+{
+  "reviewedRange": "snapshot-all-next07, remaining inspected h5b03-147 through 219",
+  "eligible": [
+    {
+      "id": "h5b03-150-i02",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:150-monitor",
+      "reading": {
+        "object": "MSI monitor viewed from rear"
+      },
+      "environmentNote": "Physical monitor stand and back against white wall"
+    },
+    {
+      "id": "h5b03-151-i01",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:151-aio",
+      "reading": {
+        "object": "be quiet liquid CPU cooler"
+      },
+      "environmentNote": "Dual fan radiator and pump laid on red towel over wood, no CPU"
+    },
+    {
+      "id": "h5b03-152-i02",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:152-cat",
+      "reading": {
+        "object": "Ginger cat indoors"
+      },
+      "environmentNote": "Real pet photo in gallery, no CPU"
+    },
+    {
+      "id": "h5b03-154-i01",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:154-wheels",
+      "reading": {
+        "object": "Two car alloy wheels"
+      },
+      "environmentNote": "Actual wheel photos on rough brick/stone display, original catalog photograph, no CPU"
+    },
+    {
+      "id": "h5b03-156-i01",
+      "label": "i3-2100",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page03:156",
+      "reading": {
+        "model": "Intel Core i3-2100"
+      },
+      "environmentNote": "Physical old CPU box with handwritten physical price, adjacent RAM; unsupported metadata"
+    },
+    {
+      "id": "h5b03-162-i01",
+      "label": "Ultra 9 285K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X433N158",
+      "reading": {
+        "model": "Intel Core Ultra 9 285K",
+        "sSpec": "SRQD5",
+        "fpo": "X433N158"
+      },
+      "environmentNote": "CPU clamshell held in both hands, soft gray ground"
+    },
+    {
+      "id": "h5b03-163-i01",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:163",
+      "reading": {},
+      "environmentNote": "Real Ultra 9 box held in shop, front does not show exact 285/285K"
+    },
+    {
+      "id": "h5b03-164-i01",
+      "label": "Ultra 9 285K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:L433G229",
+      "reading": {
+        "model": "Intel Core Ultra 9 285K",
+        "sSpec": "SRQD5",
+        "fpo": "L433G229"
+      },
+      "environmentNote": "CPU on Intel press box under warm spotlight, native photo"
+    },
+    {
+      "id": "h5b03-173-i02",
+      "label": "R5-5600G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9JQ9288R10432",
+      "reading": {
+        "model": "AMD Ryzen 5 5600G",
+        "opn": "100-000000252",
+        "batch": "2127SUS",
+        "serial": "9JQ9288R10432"
+      },
+      "environmentNote": "Clamshell on warm light wood"
+    },
+    {
+      "id": "h5b03-173-i03",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9JQ9288R10432",
+      "reading": {},
+      "environmentNote": "Pin side of same CPU"
+    },
+    {
+      "id": "h5b03-174-i01",
+      "label": "R5-5600G",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:174",
+      "reading": {
+        "model": "AMD Ryzen 5 5600G",
+        "serialTentative": "9LGJ272U20210"
+      },
+      "environmentNote": "Box side label centered on pale wood, large original photo"
+    },
+    {
+      "id": "h5b03-176-i04",
+      "label": "R5-5600G",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9LS5684W20483",
+      "reading": {
+        "model": "AMD Ryzen 5 5600G",
+        "serial": "9LS5684W20483"
+      },
+      "environmentNote": "Box side sticker with Japanese distributor physical label on wood"
+    },
+    {
+      "id": "h5b03-184-i01",
+      "label": "R7-9850X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:FE18569V50040",
+      "reading": {
+        "model": "AMD Ryzen 7 9850X3D",
+        "opn": "100-000001973",
+        "batch": "2541PGY",
+        "serial": "FE18569V50040"
+      },
+      "environmentNote": "Diagonal physical box on cyan studio table, complete model visible through window"
+    },
+    {
+      "id": "h5b03-190-i01",
+      "label": "R7-9850X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:FE18569V50096",
+      "reading": {
+        "model": "AMD Ryzen 7 9850X3D",
+        "opn": "100-000001973",
+        "batch": "2541PGY",
+        "serial": "FE18569V50096"
+      },
+      "environmentNote": "Physical box on equipment with bright window and wall graphic behind"
+    },
+    {
+      "id": "h5b03-198-i01",
+      "label": "i3-13100F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X242K273",
+      "reading": {
+        "model": "Intel Core i3-13100F",
+        "sSpec": "SRMBV",
+        "fpo": "X242K273"
+      },
+      "environmentNote": "CPU on blue box on textured brown carpet; full F on box and CPU"
+    },
+    {
+      "id": "h5b03-202-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:202",
+      "reading": {},
+      "environmentNote": "CPU in internal retail tray, full model too soft at native resolution"
+    },
+    {
+      "id": "h5b03-206-i01",
+      "label": "R9-7950X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:206",
+      "reading": {
+        "model": "AMD Ryzen 9 7950X3D",
+        "opn": "100-000000908",
+        "serialTentative": "9KT7144R30113"
+      },
+      "environmentNote": "Physical box window on pink gridded cutting mat"
+    },
+    {
+      "id": "h5b03-209-i01",
+      "label": "R5-7600X",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9ALJ790D50034",
+      "reading": {
+        "model": "AMD Ryzen 5 7600X",
+        "opn": "100-000000593",
+        "batch": "2509SUK",
+        "serial": "9ALJ790D50034"
+      },
+      "environmentNote": "Box on colorful printed desk mat; full CPU model through window"
+    },
+    {
+      "id": "h5b03-219-i01",
+      "label": "i7-14700K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:219",
+      "reading": {
+        "model": "Intel Core i7-14700K"
+      },
+      "environmentNote": "Blue physical retail box held above pale diagonal wooden surface"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b03-148-",
+      "reason": "Same gallery as147; dog photo duplicate and built PCs"
+    },
+    {
+      "idPrefix": "h5b03-153-",
+      "reason": "Car wheel stock renders, uncertain physical origin"
+    },
+    {
+      "idPrefix": "h5b03-166-",
+      "reason": "Multiple-photo webpage screenshot"
+    },
+    {
+      "idPrefix": "h5b03-170-",
+      "reason": "Box photo matches formal R7-7700 boxed_001; whole unit excluded"
+    },
+    {
+      "idPrefix": "h5b03-179-",
+      "reason": "CPU identity area appears digitally blanked/redacted; uncertain unmodified photograph"
+    },
+    {
+      "idPrefix": "h5b03-180-",
+      "reason": "Black scribble redacts serial/OPN"
+    },
+    {
+      "idPrefix": "h5b03-181-",
+      "reason": "News re-publication of third-party photo; original source/owner unresolved"
+    },
+    {
+      "idPrefix": "h5b03-183-",
+      "reason": "News aggregator republishes third-party photo, original source/owner unresolved"
+    },
+    {
+      "idPrefix": "h5b03-191-",
+      "reason": "Matches existing reference photo"
+    },
+    {
+      "idPrefix": "h5b03-199-",
+      "reason": "Generic stock box render"
+    },
+    {
+      "idPrefix": "h5b03-201-",
+      "reason": "Matches existing reference photo"
+    },
+    {
+      "idPrefix": "h5b03-204-",
+      "reason": "Matches existing reference photo"
+    },
+    {
+      "idPrefix": "h5b03-218-",
+      "reason": "Gallery includes red digital circles annotating CPU, support web screenshot; do not retain same-unit views"
+    }
+  ],
+  "notRetainedReason": "Other inspected files are extra same-unit angles, software/catalog screenshots, hidden-CPU PCs, or unusable labels. No image not explicitly marked eligible is selected."
+}

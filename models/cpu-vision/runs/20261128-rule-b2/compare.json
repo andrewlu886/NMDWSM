@@ -1,0 +1,90 @@
+{
+ "summary": {
+  "holdout4": {
+   "n": 101,
+   "before": {
+    "correct": 46,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 47,
+    "wrong": 0
+   }
+  },
+  "holdout4-borderline": {
+   "n": 1,
+   "before": {
+    "correct": 0,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 0,
+    "wrong": 0
+   }
+  },
+  "distractor": {
+   "n": 231,
+   "before": {
+    "correct": 2,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 3,
+    "wrong": 0
+   }
+  },
+  "fixedTest": {
+   "n": 138,
+   "before": {
+    "correct": 68,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 68,
+    "wrong": 0
+   }
+  },
+  "blind-legible": {
+   "n": 56,
+   "before": {
+    "correct": 31,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 31,
+    "wrong": 0
+   }
+  },
+  "blind-notLegible": {
+   "n": 138,
+   "before": {
+    "correct": 6,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 6,
+    "wrong": 0
+   }
+  }
+ },
+ "changes": [
+  {
+   "set": "holdout4",
+   "id": "h4b04-1-10",
+   "truth": "i5-13400F",
+   "before": null,
+   "after": "i5-13400F",
+   "reasonBefore": "low_confidence_suffix",
+   "reasonAfter": "accepted"
+  },
+  {
+   "set": "distractor",
+   "id": "unreadable:80c56c25d2",
+   "truth": "Ryzen 9 5900X",
+   "before": null,
+   "after": "Ryzen 9 5900X",
+   "reasonBefore": "no_readable_sku",
+   "reasonAfter": "accepted"
+  }
+ ]
+}

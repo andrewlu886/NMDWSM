@@ -1,0 +1,855 @@
+{
+ "schemaVersion": 1,
+ "reviewer": "claude",
+ "reviewedUtc": "2026-11-28",
+ "selectionFile": "selection.json",
+ "selectionSha256": "b1044f48d74c91fafdb21d66cf96a5dacc3cc9f8b908778270b00ca6ba7013b1",
+ "method": [
+  "sha256 of all 102 files re-hashed: all match selection.json",
+  "every image viewed in 4-up sheets (each tile ~780px); small-text items zoomed at native pixels (h4b08-028, -035, -047, -055, -074, -017, -022, h4b02-007, h4b07-4-06, h4b07-1-02, h4b09-p01-i07, h4b08-012, -050)",
+  "every recorded S-spec/OPN checked against models/cpu-vision/official-sku-codes.json: all match the label",
+  "independent near-duplicate screen (256-bit dHash <=48 or 32x32 grey MAE <12) against 1637 formal rows, blind set, holdout3 and all 628 files under 新增資料夾 (2)\\cpu (covers the auto pool): 0 genuine hits; 2 weak cross-label threshold hits and 3 cross-label PayMore stand look-alikes inside the set, all different CPUs",
+  "identity fields (FPO/serial) compared across unit groups inside the set: no collisions; the 7 multi-image groups are each one CPU",
+  "PayMore green logo is printed on the physical acrylic stand (follows perspective, reflections and stand edges), not a digital overlay"
+ ],
+ "items": [
+  {
+   "id": "h4b01-p03-i01",
+   "label": "i5-12400",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:b722370ad15a4485",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-012",
+   "label": "i7-13700K",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-13700K:X427J762",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-050",
+   "label": "i9-14900KF",
+   "decision": "pass",
+   "unitGroup": "holdout4:i9-14900KF:X333P790",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-015",
+   "label": "R5-5500",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5500:9LT9518M30093",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b02-001",
+   "label": "i5-12400",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-12400:X230J651",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-006",
+   "label": "i7-13700F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-13700F:X247J722",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b03-011",
+   "label": "i7-14700K",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-14700K:L334D689",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b10-p01-i06",
+   "label": "Ultra 7 265K",
+   "decision": "pass",
+   "unitGroup": "holdout4:Ultra 7 265K:L601K840",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-007",
+   "label": "R5-5600G",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5600G:9J03229U10375",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-059",
+   "label": "R7-7800X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:b8636119770868ff",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b05-p01-i01",
+   "label": "i7-13700KF",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-13700KF:X328J857",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b02-008",
+   "label": "i5-12400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:fe420aa321135823",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-055",
+   "label": "R7-7700X",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:03c714fec491f6ee",
+   "source": "paymore",
+   "note": "Claude additionally reads serial 9KD7764W20628 (unverified, small text)"
+  },
+  {
+   "id": "h4b08-026",
+   "label": "R7-5800XT",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-5800XT:9MF5124Q40208",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-019",
+   "label": "R7-5700",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-5700:9MY4792060180",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-054",
+   "label": "i7-13700KF",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-13700KF:X411M406",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b02-007",
+   "label": "i5-12400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-12400F:X228K335",
+   "source": "other",
+   "note": "installed in socket; data-matrix area is overexposed glare consistent with the light laser text, not an edit"
+  },
+  {
+   "id": "h4b01-p08-i01",
+   "label": "R7-5800X",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:6286d2242870bb11",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b09-p03-i01",
+   "label": "R5-9600X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-9600X:9MW2286M60043",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b09-p03-i07",
+   "label": "R5-9600X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-9600X:9MW2286M60043",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b03-035",
+   "label": "R7-7800X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-7800X3D:9LX3271R30437",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-045",
+   "label": "i3-13100F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i3-13100F:X249L669",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-014",
+   "label": "R7-7700",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-7700:9KP9213W20483",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-044",
+   "label": "R9-7900X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R9-7900X:9KT2831S30282",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-074",
+   "label": "i7-13700",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-13700:X309H657",
+   "source": "paymore",
+   "note": "FPO correction: IHS reads X309H667, not X309H657; X309H667 is not in documentary-identities.json"
+  },
+  {
+   "id": "h4b08-013",
+   "label": "i5-12400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-12400F:X425M056",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b02-005",
+   "label": "R5-3600",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-3600:9JC5943S00188",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b09-p01-i07",
+   "label": "R7-5700X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-5700X3D:9KY9451X30448",
+   "source": "paymore",
+   "note": "window text AMD Ryzen 7 5700X3D legible on zoom"
+  },
+  {
+   "id": "h4b06-p03-i03",
+   "label": "R7-9800X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-9800X3D:9MT9519V50096",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b02-004",
+   "label": "R5-3600",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-3600:9HW3330X90294",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-018",
+   "label": "i5-14400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-14400F:X348P215",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-048",
+   "label": "R9-9950X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:R9-9950X3D:9MN8623Q50301",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-028",
+   "label": "R7-9850X3D",
+   "decision": "borderline",
+   "unitGroup": "holdout4:source-unit:62d8242eb4a13815",
+   "source": "paymore",
+   "note": "window text ~17px high and soft; reads AMD Ryzen 7 9850X3D only on zoom, the third digit 5 vs 0 is marginal; keep but report separately from the primary metric"
+  },
+  {
+   "id": "h4b08-022",
+   "label": "R9-9950X",
+   "decision": "pass",
+   "unitGroup": "holdout4:product:15533084705044",
+   "source": "paymore",
+   "note": "Claude additionally reads serial 9MM2327050190 through the window"
+  },
+  {
+   "id": "h4b10-p02-i01",
+   "label": "R9-9950X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:R9-9950X3D:9ML2295M50104",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-004",
+   "label": "R7-9800X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:67ea43362ebe50dc",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-064",
+   "label": "R9-9950X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:R9-9950X3D:9MR8168T50046",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b03-029",
+   "label": "R7-7800X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-7800X3D:9ALQ252050500",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-041",
+   "label": "i7-13700K",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-13700K:X250M374",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b05-p05-i03",
+   "label": "R5-5600X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5600X:9LY8440T30395",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-032",
+   "label": "Ultra 5 225F",
+   "decision": "pass",
+   "unitGroup": "holdout4:Ultra 5 225F:L531F500",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-001",
+   "label": "R5-8400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:fb55cafad2ee1bd7",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-047",
+   "label": "R7-7800X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:d00d52b5631a1d5e",
+   "source": "paymore",
+   "note": "Claude additionally reads serial 9MD3775R50236 (soft, unverified)"
+  },
+  {
+   "id": "h4b08-058",
+   "label": "i7-12700KF",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-12700KF:X214P789",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-035",
+   "label": "R7-5800XT",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:231588658797137a",
+   "source": "paymore",
+   "note": "chip is small in frame; model text AMD Ryzen 7 5800XT is human-legible only when zoomed; expect low OCR coverage"
+  },
+  {
+   "id": "h4b08-008",
+   "label": "R7-5800X",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:46049cda650263b7",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-009",
+   "label": "R7-9800X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:cf6f9c4360644959",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b03-010",
+   "label": "i7-14700K",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-14700K:L334D874",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b07-1-11",
+   "label": "i5-14500",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-14500:V426I075",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-037",
+   "label": "R9-7900X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R9-7900X:9KW3643S30018",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-046",
+   "label": "R9-7950X",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:50abdc3f1390ef1b",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-071",
+   "label": "i5-13400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-13400F:X332L931",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b01-p02-i01",
+   "label": "i3-12100",
+   "decision": "pass",
+   "unitGroup": "holdout4:i3-12100:X312L289",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b09-p04-i04",
+   "label": "i7-12700KF",
+   "decision": "pass",
+   "unitGroup": "holdout4:product:15667415777504",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-042",
+   "label": "R7-7700X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-7700X:9KP0276V20483",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b04-3-03",
+   "label": "R5-5600G",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5600G:9LX3643G30047",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-011",
+   "label": "R5-5600X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5600X:9KI7355020399",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b03-039",
+   "label": "R5-7600",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-7600:9NA6388N40129",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-033",
+   "label": "R7-5800X",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:2674ca76b930af18",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-052",
+   "label": "R5-5600XT",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:66bb9a587bb1da31",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-003",
+   "label": "R3-3200G",
+   "decision": "pass",
+   "unitGroup": "holdout4:R3-3200G:9JA8352000189",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b04-1-10",
+   "label": "i5-13400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-13400F:X238L871",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-049",
+   "label": "Ultra 5 245K",
+   "decision": "pass",
+   "unitGroup": "holdout4:Ultra 5 245K:X444N480",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-051",
+   "label": "i5-12400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-12400F:X503K087",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-056",
+   "label": "R7-8700F",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-8700F:9MC4507P40057",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-020",
+   "label": "R7-7700",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:b0935a80bcebb45d",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-070",
+   "label": "R5-7600X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-7600X:9MF0273P40089",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-067",
+   "label": "i9-14900KF",
+   "decision": "pass",
+   "unitGroup": "holdout4:i9-14900KF:X429N418",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b01-p04-i01",
+   "label": "i5-12400",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-12400:X212L689",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-016",
+   "label": "i7-12700KF",
+   "decision": "pass",
+   "unitGroup": "holdout4:product:15667415777504",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-073",
+   "label": "i5-13600KF",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-13600KF:X341J785",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-005",
+   "label": "i7-14700KF",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-14700KF:X416L900",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b04-1-08",
+   "label": "i5-13400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:2744f6b2ebbfda6b",
+   "source": "other",
+   "note": "box face i5-13400F legible; the CPU on the box shows FPO roughly L233E385 (uncertain, not used for identity)"
+  },
+  {
+   "id": "h4b02-002",
+   "label": "i7-12700K",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:8f0fdf9985ea1c07",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b07-1-06",
+   "label": "i5-14500",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-14500:V426I075",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b03-007",
+   "label": "R5-5600",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5600:4603218020025",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b04-1-09",
+   "label": "i5-13400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-13400F:X242L650",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-010",
+   "label": "R7-5700G",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-5700G:9KN0271S20211",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b02-003",
+   "label": "i7-12700K",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-12700K:V245G094",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b09-p01-i05",
+   "label": "R7-5700X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-5700X3D:9KY9451X30448",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b06-p03-i07",
+   "label": "R7-9800X3D",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-9800X3D:9MT9519V50096",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b09-p02-i03",
+   "label": "R9-9950X",
+   "decision": "pass",
+   "unitGroup": "holdout4:product:15533084705044",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-066",
+   "label": "R7-8700F",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:c649378c07ea690c",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-002",
+   "label": "i7-14700F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-14700F:L431F830",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-027",
+   "label": "i5-14400F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-14400F:X632L177",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b05-p03-i03",
+   "label": "R5-7600",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-7600:9KZ0108X30050",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-031",
+   "label": "i7-12700K",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-12700K:X206D703",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-024",
+   "label": "R5-5500",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5500:9AFR151W40093",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b01-p07-i03",
+   "label": "R7-5800X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-5800X:9JZ3212X10448",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-072",
+   "label": "R7-5700G",
+   "decision": "pass",
+   "unitGroup": "holdout4:R7-5700G:9KF5341S10050",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-021",
+   "label": "i7-13700F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-13700F:X313L337",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b07-4-06",
+   "label": "Ultra 7 265K",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:81d6945fd97f546c",
+   "source": "other",
+   "note": "box face 265K / LGA1851 and side label 265K legible at native size"
+  },
+  {
+   "id": "h4b08-025",
+   "label": "i5-12600K",
+   "decision": "pass",
+   "unitGroup": "holdout4:i5-12600K:X212M012",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b04-3-08",
+   "label": "R5-5600G",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5600G:9KJ5242Q20439",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-057",
+   "label": "R5-5600G",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5600G:9KN2127S20332",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b03-009",
+   "label": "R5-5600",
+   "decision": "pass",
+   "unitGroup": "holdout4:R5-5600:9LC5992Q20381",
+   "source": "other",
+   "note": ""
+  },
+  {
+   "id": "h4b08-069",
+   "label": "i7-14700F",
+   "decision": "pass",
+   "unitGroup": "holdout4:i7-14700F:X416L962",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b07-1-02",
+   "label": "i5-14500",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:e876f9a8b427f408",
+   "source": "other",
+   "note": "box face i5-14500 legible; IHS i5-14500 / SRN3T also readable, FPO too faint"
+  },
+  {
+   "id": "h4b10-p01-i02",
+   "label": "Ultra 7 265K",
+   "decision": "pass",
+   "unitGroup": "holdout4:Ultra 7 265K:L601K840",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b10-p03-i01",
+   "label": "Ultra 7 265F",
+   "decision": "pass",
+   "unitGroup": "holdout4:Ultra 7 265F:L512G211",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-061",
+   "label": "R9-9900X",
+   "decision": "pass",
+   "unitGroup": "holdout4:R9-9900X:9MM3776050246",
+   "source": "paymore",
+   "note": ""
+  },
+  {
+   "id": "h4b08-017",
+   "label": "R5-5600X",
+   "decision": "pass",
+   "unitGroup": "holdout4:source-unit:607e10467fee357c",
+   "source": "paymore",
+   "note": "chip small in frame but model text legible on zoom; Claude additionally reads serial 9LU7085030412"
+  }
+ ],
+ "summary": {
+  "pass": 101,
+  "borderline": 1,
+  "reject": 0,
+  "images": 102,
+  "unitGroups": 95,
+  "paymoreImages": 75,
+  "otherSourceImages": 27
+ },
+ "findings": [
+  "No P-image, overlay watermark, mosaic, logo-only or render found; every suffix (F/K/KF/X/XT/X3D/G) matches the visible text.",
+  "Source concentration: 75 of 102 images come from PayMore (paymore.com and store subdomains). The formal set already holds at least 14 URL-traceable PayMore rows (13 train, 1 holdout2), including R7-5700, i5-13600KF, R5-5600XT, R7-9850X3D and i7-14700F; the 1403 URL-less formal rows may hold more. They are different pages and units, but the same studio, stand and lighting, so this is not a domain-independent test.",
+  "public\\nmdwsm.db: current sha256 matches Codex after-hash 3c3d49a6...; mtime 2026-11-28 02:17 +0800 during the collection window; node processes are running locally, so a local server write is the likely cause but is not proven. Not touched."
+ ],
+ "limitations": [
+  "24 groups are provisional by source page only; independence of those units rests on different listings",
+  "the same-unit check against formal rows relies on readable identities and hashes; URL-less formal rows with unreadable identities cannot be excluded",
+  "per-unit accuracy should count 95 unit groups, not 102 images"
+ ],
+ "recommendation": "eligible to freeze; report the primary metric on pass items, list h4b08-028 separately, and report PayMore and non-PayMore subsets apart. Freezing and any model run remain the user's decision.",
+ "frozen": false,
+ "eligibleForModelRun": false
+}

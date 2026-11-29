@@ -1,0 +1,517 @@
+{
+  "reviewedRange": "snapshot-all-next19 ten pages and snapshot-all-next20 six pages; retained CPU readings viewed at original size",
+  "eligible": [
+    {
+      "id": "h5b05-256-i03",
+      "label": "i9-14900F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:256",
+      "reading": {
+        "model": "i9-14900F"
+      },
+      "environmentNote": "Physical full-model box on dark sofa with CPU back in front"
+    },
+    {
+      "id": "h5b05-260-i01",
+      "label": "i7-8700K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:260",
+      "reading": {
+        "model": "i7-8700K",
+        "sSpec": "SR3QR",
+        "fpo": "L837E095"
+      },
+      "environmentNote": "Loose CPU on white paper"
+    },
+    {
+      "id": "h5b05-261-i02",
+      "label": "i7-8700K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:261",
+      "reading": {
+        "model": "i7-8700K",
+        "sSpec": "SR3QR",
+        "fpo": "V832B863"
+      },
+      "environmentNote": "Installed CPU under magenta RGB light"
+    },
+    {
+      "id": "h5b05-263-i02",
+      "label": "i7-9700K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:263",
+      "reading": {
+        "model": "i7-9700K",
+        "sSpec": "SRELT",
+        "fpo": "L836E525"
+      },
+      "environmentNote": "Upside-down installed CPU in socket; complete K model"
+    },
+    {
+      "id": "h5b05-268-i02",
+      "label": "i5-10400F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:268",
+      "reading": {
+        "model": "i5-10400F",
+        "sSpec": "SRH3D",
+        "fpo": "X044C237",
+        "serial": "U0C39P4803111"
+      },
+      "environmentNote": "Factory label on physical box on gray carpet"
+    },
+    {
+      "id": "h5b05-270-i01",
+      "label": "i5-11400F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:270",
+      "reading": {
+        "model": "i5-11400F",
+        "sSpec": "SRKP1",
+        "fpo": "V144G136"
+      },
+      "environmentNote": "Loose CPU on wood"
+    },
+    {
+      "id": "h5b05-271-i01",
+      "label": "i5-11400F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:271",
+      "reading": {
+        "model": "i5-11400F",
+        "sSpec": "SRKP1",
+        "fpo": "X144L564"
+      },
+      "environmentNote": "Close physical CPU on white background"
+    },
+    {
+      "id": "h5b05-279-i01",
+      "label": "i7-11700K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:279",
+      "reading": {
+        "model": "i7-11700K",
+        "sSpec": "SRKNL",
+        "fpo": "X101J372"
+      },
+      "environmentNote": "Installed CPU on black board"
+    },
+    {
+      "id": "h5b05-280-i01",
+      "label": "R7-3700X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:280",
+      "reading": {
+        "model": "R7-3700X",
+        "opn": "100-000000071",
+        "batch": "1943PGT",
+        "serial": "9HT1016V0475"
+      },
+      "environmentNote": "CPU in clear holder on white paper"
+    },
+    {
+      "id": "h5b05-286-i01",
+      "label": "R9-5950X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:286",
+      "reading": {
+        "model": "R9-5950X",
+        "opn": "100-000000059",
+        "batch": "2038SUS",
+        "serial": "9JF2571U00018"
+      },
+      "environmentNote": "CPU on black molded tray"
+    },
+    {
+      "id": "h5b05-292-i03",
+      "label": "R5-2600X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:292",
+      "reading": {
+        "model": "R5-2600X",
+        "opn": "YD260XBCM6IAF",
+        "batch": "1846SUS",
+        "serial": "9HG0685W80188"
+      },
+      "environmentNote": "Actual X suffix, search query2600; loose CPU on warm paper"
+    },
+    {
+      "id": "h5b05-294-i03",
+      "label": "R5-2600",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:294",
+      "reading": {
+        "model": "R5-2600"
+      },
+      "environmentNote": "Installed CPU, lower identity obscured by glare; model complete"
+    },
+    {
+      "id": "h5b05-296-i01",
+      "label": "R5-2600X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:296",
+      "reading": {
+        "model": "R5-2600X",
+        "opn": "YD260XBCM6IAF",
+        "batch": "1902SUS",
+        "serial": "9HK7829M90253"
+      },
+      "environmentNote": "CPU on blue-black foam; actual X suffix search query2600"
+    },
+    {
+      "id": "h5b05-298-i01",
+      "label": "i3-12100F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:298",
+      "reading": {
+        "model": "i3-12100F",
+        "sSpec": "SRL63",
+        "fpo": "X209M507"
+      },
+      "environmentNote": "CPU in clamshell on stone"
+    },
+    {
+      "id": "h5b05-299-i01",
+      "label": "i3-12100F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:299",
+      "reading": {
+        "model": "i3-12100F"
+      },
+      "environmentNote": "Physical box on brown desk"
+    },
+    {
+      "id": "h5b05-306-i03",
+      "label": "Athlon 200GE",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:306",
+      "reading": {
+        "model": "Athlon 200GE",
+        "opn": "YD200GC6M2OFB",
+        "batch": "1908SUS",
+        "serial": "9HK1448N90278"
+      },
+      "environmentNote": "Physical box window outdoors on tree stump"
+    },
+    {
+      "id": "h5b05-308-i04",
+      "label": "R7-1700X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:308",
+      "reading": {
+        "model": "R7-1700X",
+        "opn": "YD170XBCM88AE",
+        "batch": "1714SUS",
+        "serial": "9GZ7914W70240"
+      },
+      "environmentNote": "CPU in clamshell on dark desk"
+    },
+    {
+      "id": "h5b05-304-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:304",
+      "reading": {},
+      "environmentNote": "Physical red CPU cooler on speckled desk"
+    },
+    {
+      "id": "h5b05-305-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:305",
+      "reading": {},
+      "environmentNote": "Physical Arctic Alpine11 cooler"
+    },
+    {
+      "id": "h5b05-307-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:307",
+      "reading": {},
+      "environmentNote": "Physical AMD cooler on wood"
+    },
+    {
+      "id": "h5b05-310-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:310",
+      "reading": {},
+      "environmentNote": "Physical AMD cooler on orange wood"
+    },
+    {
+      "id": "h5b05-312-i02",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:312",
+      "reading": {},
+      "environmentNote": "Physical laptop RAM on desk"
+    },
+    {
+      "id": "h5b05-313-i02",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:313",
+      "reading": {},
+      "environmentNote": "Physical Crucial SODIMM"
+    },
+    {
+      "id": "h5b05-314-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:314",
+      "reading": {},
+      "environmentNote": "Physical pair of desktop DIMMs"
+    },
+    {
+      "id": "h5b05-315-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:315",
+      "reading": {},
+      "environmentNote": "Four physical Samsung DIMMs"
+    },
+    {
+      "id": "h5b05-316-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:316",
+      "reading": {},
+      "environmentNote": "Physical Micron DIMMs"
+    },
+    {
+      "id": "h5b05-319-i02",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:319",
+      "reading": {},
+      "environmentNote": "Physical graphics cards in foam box"
+    },
+    {
+      "id": "h5b05-320-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:320",
+      "reading": {},
+      "environmentNote": "Physical GTX1070Ti retail package held in hand"
+    },
+    {
+      "id": "h5b05-321-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:321",
+      "reading": {},
+      "environmentNote": "Physical triple-fan graphics card on dark desk"
+    },
+    {
+      "id": "h5b05-322-i02",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:322",
+      "reading": {},
+      "environmentNote": "Physical EVGA graphics card on wood"
+    },
+    {
+      "id": "h5b05-323-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:323",
+      "reading": {},
+      "environmentNote": "Physical MSI graphics card on wood"
+    },
+    {
+      "id": "h5b05-324-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:324",
+      "reading": {},
+      "environmentNote": "Physical M2 SSD modules on wood"
+    },
+    {
+      "id": "h5b05-325-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:325",
+      "reading": {},
+      "environmentNote": "Physical SATA SSD on wood"
+    },
+    {
+      "id": "h5b05-326-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:326",
+      "reading": {},
+      "environmentNote": "Physical Samsung SATA SSD on gray fabric"
+    },
+    {
+      "id": "h5b05-327-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:327",
+      "reading": {},
+      "environmentNote": "Physical HPE SATA SSD"
+    },
+    {
+      "id": "h5b05-328-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:328",
+      "reading": {},
+      "environmentNote": "Physical Intenso SSD package on wood"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b05-255-",
+      "reason": "Tiny dim complete model not reliably readable"
+    },
+    {
+      "idPrefix": "h5b05-257-",
+      "reason": "CPU hidden by cooler"
+    },
+    {
+      "idPrefix": "h5b05-258-",
+      "reason": "CPU identity covered by paper"
+    },
+    {
+      "idPrefix": "h5b05-259-",
+      "reason": "CPU hidden by cooler"
+    },
+    {
+      "idPrefix": "h5b05-262-",
+      "reason": "CPU hidden by cooler"
+    },
+    {
+      "idPrefix": "h5b05-266-",
+      "reason": "Unusual nonstandard S-spec typography; authenticity uncertain"
+    },
+    {
+      "idPrefix": "h5b05-269-",
+      "reason": "Catalog render"
+    },
+    {
+      "idPrefix": "h5b05-273-",
+      "reason": "CPU hidden by cooler"
+    },
+    {
+      "idPrefix": "h5b05-275-",
+      "reason": "Mixed components and box too small"
+    },
+    {
+      "idPrefix": "h5b05-276-",
+      "reason": "CPU back only, monitor/screen photographs"
+    },
+    {
+      "idPrefix": "h5b05-277-",
+      "reason": "CPU hidden by cooler; unrelated hardware packaging"
+    },
+    {
+      "idPrefix": "h5b05-278-",
+      "reason": "Logo sticker only"
+    },
+    {
+      "idPrefix": "h5b05-285-",
+      "reason": "Advertisement; other view has glare"
+    },
+    {
+      "idPrefix": "h5b05-289-",
+      "reason": "Mixed advertisement and hardware; CPU hidden"
+    },
+    {
+      "idPrefix": "h5b05-290-",
+      "reason": "Same PC as289 plus ad"
+    },
+    {
+      "idPrefix": "h5b05-291-",
+      "reason": "Software screens and hidden CPU"
+    },
+    {
+      "idPrefix": "h5b05-297-",
+      "reason": "Phone camera watermark"
+    },
+    {
+      "idPrefix": "h5b05-303-",
+      "reason": "Phone advertisement screenshot"
+    },
+    {
+      "idPrefix": "h5b05-318-",
+      "reason": "Catalog/render"
+    },
+    {
+      "idPrefix": "h5b05-329-",
+      "reason": "Software screenshot"
+    }
+  ],
+  "otherUnselectedReason": "Same-unit surplus, soft complete model, auxiliary packaging, hardware-hidden CPU or screenshots"
+}

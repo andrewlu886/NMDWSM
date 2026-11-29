@@ -1,0 +1,23 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch08 (3 files)",
+  "method": "Re-hashed all 3 (match). Viewed each original and each proposed crop at native resolution; made and pixel-verified two lossless crops.",
+  "rows": [
+    {"model": "i7-14700", "sha256prefix": "2f51d11552", "reading": {"sSpec": "SRN40", "fpo": "L432G103"}, "verdict": "pass-with-crop",
+     "reason": "Forum user's photo of a CPU installed in a motherboard. In the original the chip is about 400 px and every line is sharp. Crop [1380,795,1870,1335] (490x540) keeps the CPU and drops the board and the papers in the background, which carry printed text; pixel-verified. Admit the crop only.",
+     "crop": "claude-crop-i7-14700-2f51d11552.json, SHA 9c77a8ce5585fda4e6958b50c3c2fd998af3aae48ac6a6bff113cf323125e66f",
+     "oldCheck": "Old i7-14700 FPOs L345E932, X338Q965, L347E937; earlier web pass X450G735. No match.",
+     "entityGroup": "web20261124:i7-14700:L432G103"},
+    {"model": "i9-14900KS", "appearance": "boxed", "sha256prefix": "b8f08781fe", "reading": {"productCode": "BX8071514900KS", "sSpec": "SRN7R", "batch": "L350E654", "sn": "M3KN425401020"}, "verdict": "pass-with-crop",
+     "reason": "Marketplace real photo of the box label. Label crop is 620x275, short side under 400, but every field including Batch# and S/N is sharp and unambiguous, so I accept it under the 'readable when zoomed' exception. Crop [60,355,680,630], pixel-verified.",
+     "crop": "claude-crop-i9-14900KS-b8f08781fe.json, SHA c6e3a0ed0a250ba87dde93454b268faed2d4e0bfec178a8985898bf24327a7bb",
+     "oldCheck": "All old i9-14900KS box photos are split=null (legacy unreadable); no visual cross-check possible; fingerprint 0 hits.",
+     "entityGroup": "web20261124:i9-14900KS:box:M3KN425401020"},
+    {"model": "i5-13600KF", "sha256prefix": "ec9c4c1f73", "reading": {"sSpec": "SRMBE", "fpo": "X309F870 (last digit weak)"}, "verdict": "uncertain-replace",
+     "reason": "Chip about 300 px, text about 10 px and soft; the last FPO digit is not unambiguous. Below the bar; agree with Codex to keep looking."}
+  ],
+  "summary": {"pass": ["i7-14700 (crop)", "i9-14900KS box (crop)"], "uncertainReplace": ["i5-13600KF"]},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. Two crop PNGs created next to their originals (exclusive create)."]
+}

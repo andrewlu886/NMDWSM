@@ -1,0 +1,48 @@
+{
+ "reviewer": "claude",
+ "date": "2026-11-29",
+ "selection": "selection-v2.json",
+ "selectionSha256": "3ba47a16bdcd1d9b2099e2ca0e4de383d6b92396b38d7a83c1c3b3f52abad30f",
+ "method": "Every one of 199 items viewed on contact sheets (main 2x2 at 780px, challenge 3x2 at 600px); small-text items zoomed at native resolution (h6b04-423 8500G window, h6b04-114/113 7950X windows, h6b02-058 9900X box sticker, h5b04-231 14700KF box, h5b03-047-i02 notLegible side label). No OCR, classifier, Gemma or recognition was run on any holdout6 image.",
+ "buckets": {
+  "main-core": 100,
+  "challenge-nonCpu": 30,
+  "challenge-notLegibleSupportedCpu": 30,
+  "challenge-unsupportedCpu": 30,
+  "main-borderline": 7,
+  "challenge-borderline": 2
+ },
+ "verdict": {
+  "main-core": "pass: all 100 labels match the visible printed model with complete suffix; no item should be moved",
+  "main-borderline": "pass: 7 items correctly separated (dim/glare/soft focus/faint laser text)",
+  "challenge-nonCpu": "pass: 30 items, no CPU model text visible (CPU covered by cooler or absent)",
+  "challenge-notLegibleSupportedCpu": "pass: 30 items, no complete model line visible; h5b03-047-i02 side label shows specs only, no model line (zoom checked)",
+  "challenge-unsupportedCpu": "pass: 30 items, all labels outside metadata.json labels, complete model visible",
+  "challenge-borderline": "pass: h6b02-232-i03 (i3-12100T soft focus) and h6b02-047-i01 (5500 under glare) correctly kept out of core scoring"
+ },
+ "checks": {
+  "sha256AllMatch": true,
+  "mainLabelsAllSupported": true,
+  "unsupportedLabelsNoneSupported": true,
+  "maxPerLabelMainCore": 2,
+  "maxPerSourceGroup": 2,
+  "maxPerUnitGroup": 2,
+  "mainCoreUnitPairs": 2,
+  "challengeImagesSharingMainUnit": 16,
+  "independentDedup": {
+   "referencesCompared": 2834,
+   "unreadable": 0,
+   "weakHits": 16,
+   "genuineHits": 0,
+   "mutualWithinSelection": 0,
+   "note": "refs = formal split, blind set+pool, holdout3, holdout4, holdout5 selection-v2, all 938 dev rows (b4-raw), cpu folder; all weak hits are different labels at dHash>=31/256 and MAE>=19 (generic AM5/LGA layouts), none a duplicate"
+  }
+ },
+ "notes": [
+  "main-core is 86/100 Kleinanzeigen (willhaben 6, other 8): report Kleinanzeigen/other separately; the other-domain stratum (14) is too small for its own rate.",
+  "h6b02-054-i01 (i5-12600KF) reads from a third-party reseller label on tray packaging, not an Intel label; the printed model is genuinely visible, keep in core but note it.",
+  "Two main-core unit pairs (h6b02-054-i01/i03 i5-12600KF, h6b02-069-i01/i02 i5-13400F): per-unit report needed alongside per-image.",
+  "Ultra 7 265 (non-K) in unsupportedCpu is a useful suffix trap for the Ultra bare-number rule."
+ ],
+ "recommendation": "Ready to freeze as-is. Freezing and the single B4b/t50g run remain the user's decision."
+}

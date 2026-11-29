@@ -1,0 +1,18 @@
+{
+  "authority": "Direct user authorization in current conversation",
+  "origin": "holdout5-unselected-pool",
+  "authorizedType": "eligible-pool-not-selected",
+  "authorizedRows": 151,
+  "neverExecutedRecognitionOrUsedForRuleTuning": "User-confirmed",
+  "excludedTypes": [
+    "reviewed-not-retained",
+    "human-group-exclusion"
+  ],
+  "mustExclude": "Same H5 selection-v2 main/challenge unitGroup, sourceGroup or listing; other prior-set duplicates remain excluded",
+  "referencePolicy": "Keep all 22013 reference rows. Report known H5 unselected self/copy matches explicitly as provenance, never mistake those for unseen sources. No exemption for formal, H5 selection, or any other prior set. Recompute fingerprints and human readings before selection.",
+  "seed": 2026112906,
+  "sourceGroupMaximum": 2,
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "recognitionExecuted": false
+}

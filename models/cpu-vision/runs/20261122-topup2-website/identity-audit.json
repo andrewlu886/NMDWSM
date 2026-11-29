@@ -1,0 +1,662 @@
+[
+  {
+    "id": "a001",
+    "model": "i5-14600",
+    "matches": [],
+    "hasReadableIdentifier": false
+  },
+  {
+    "id": "a002",
+    "model": "R5-4600G",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b022",
+    "model": "R5-9500F",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "path": "R5-9500F/散片/R5-9500F_散片_004.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b024",
+    "model": "R5-9500F",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "path": "R5-9500F/散片/R5-9500F_散片_004.jpg",
+        "origin": "existing1486"
+      },
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "id": "b022",
+        "origin": "current-batch"
+      },
+      {
+        "field": "serial",
+        "code": "9MR8614T50020",
+        "id": "b022",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b069",
+    "model": "Ultra 7 270K Plus",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b071",
+    "model": "Ultra 7 270K Plus",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "V552G523",
+        "id": "b069",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b116",
+    "model": "i9-14900KS",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b126",
+    "model": "R3-4100",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b162",
+    "model": "R5-5600GT",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b193",
+    "model": "R7-5800X3D",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2250PGS",
+        "path": "R7-5800X3D/散片/R7-5800X3D_散片_006.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b203",
+    "model": "R7-9700X",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b215",
+    "model": "R7-9850X3D",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b240",
+    "model": "Ultra 5 235",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "V449H637",
+        "path": "Ultra 5 235/散片/Ultra 5 235_散片_003.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b250",
+    "model": "Ultra 5 245K",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "L434G499",
+        "path": "Ultra 5 245K/散片/Ultra 5 245K_散片_003.jpg",
+        "origin": "existing1486"
+      },
+      {
+        "field": "batchFPO",
+        "code": "L434G499",
+        "path": "Ultra 5 245K/散片/Ultra 5 245K_散片_004.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b262",
+    "model": "Ultra 5 250K Plus",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "V602G036",
+        "path": "Ultra 5 250K Plus/散片/web_20261121_topup8_u250c.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b276",
+    "model": "Ultra 9 285K",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b297",
+    "model": "i5-13600KF",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "b309",
+    "model": "i9-12900K",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "a003",
+    "model": "R5-5500",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "a004",
+    "model": "R5-5600G",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "a007",
+    "model": "R9-7900X",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "a008",
+    "model": "Ultra 5 250KF Plus",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "a009",
+    "model": "i3-14100",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "X331M203",
+        "path": "i3-14100/散片/i3-14100_散片_025.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c014",
+    "model": "R5-5500X3D",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c021",
+    "model": "R5-9500F",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "path": "R5-9500F/散片/R5-9500F_散片_004.jpg",
+        "origin": "existing1486"
+      },
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "id": "b022",
+        "origin": "current-batch"
+      },
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "id": "b024",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c077",
+    "model": "Ultra 7 270K Plus",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "V552G523",
+        "id": "b069",
+        "origin": "current-batch"
+      },
+      {
+        "field": "batchFPO",
+        "code": "V552G523",
+        "id": "b071",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c078",
+    "model": "Ultra 7 270K Plus",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c117",
+    "model": "i9-14900KS",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "L346F489",
+        "path": "i9-14900KS/散片/i9-14900KS_散片_001.jpg",
+        "origin": "existing1486"
+      },
+      {
+        "field": "batchFPO",
+        "code": "L346F489",
+        "path": "i9-14900KS/散片/i9-14900KS_散片_003.jpg",
+        "origin": "existing1486"
+      },
+      {
+        "field": "batchFPO",
+        "code": "L346F489",
+        "path": "i9-14900KS/散片/i9-14900KS_散片_005.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c127",
+    "model": "R3-4100",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c139",
+    "model": "R5-5500",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c151",
+    "model": "R5-5600G",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c188",
+    "model": "R7-5700",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2212SUS",
+        "path": "R7-5700/散片/R7-5700_散片_001.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c216",
+    "model": "R7-9850X3D",
+    "matches": [],
+    "hasReadableIdentifier": false
+  },
+  {
+    "id": "c264",
+    "model": "Ultra 5 250K Plus",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "V552G541",
+        "path": "Ultra 5 250K Plus/散片/Ultra 5 250K Plus_散片_004.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c278",
+    "model": "Ultra 9 285K",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "c503",
+    "model": "Ultra 9 285",
+    "matches": [],
+    "hasReadableIdentifier": false
+  },
+  {
+    "id": "c504",
+    "model": "i9-14900F",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d028",
+    "model": "R5-9500F",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "path": "R5-9500F/散片/R5-9500F_散片_004.jpg",
+        "origin": "existing1486"
+      },
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "id": "b022",
+        "origin": "current-batch"
+      },
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "id": "b024",
+        "origin": "current-batch"
+      },
+      {
+        "field": "batchFPO",
+        "code": "2532PGE",
+        "id": "c021",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d040",
+    "model": "R9-9950X3D2",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d129",
+    "model": "R3-4100",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d138",
+    "model": "R5-5500",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2245PGS",
+        "id": "a003",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d164",
+    "model": "R5-5600GT",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2347SUS",
+        "id": "b162",
+        "origin": "current-batch"
+      },
+      {
+        "field": "serial",
+        "code": "9ABP071X30484",
+        "id": "b162",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d207",
+    "model": "R7-9700X",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d218",
+    "model": "R7-9850X3D",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d325",
+    "model": "i9-13900KS",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d337",
+    "model": "i9-14900K",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d501",
+    "model": "Ultra 5 250KF Plus",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "d502",
+    "model": "i5-13600",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e141",
+    "model": "R5-5500",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2210SUS",
+        "path": "R5-5500/散片/R5-5500_散片_007.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e143",
+    "model": "R5-5500",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e167",
+    "model": "R5-5600GT",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e169",
+    "model": "R5-5600GT",
+    "matches": [],
+    "hasReadableIdentifier": false
+  },
+  {
+    "id": "e175",
+    "model": "R5-9600",
+    "matches": [],
+    "hasReadableIdentifier": false
+  },
+  {
+    "id": "e181",
+    "model": "R5-9600",
+    "matches": [],
+    "hasReadableIdentifier": false
+  },
+  {
+    "id": "e254",
+    "model": "Ultra 5 245K",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e266",
+    "model": "Ultra 5 250K Plus",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "V602G036",
+        "path": "Ultra 5 250K Plus/散片/web_20261121_topup8_u250c.jpg",
+        "origin": "existing1486"
+      },
+      {
+        "field": "batchFPO",
+        "code": "V602G036",
+        "id": "b262",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e268",
+    "model": "Ultra 5 250K Plus",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "V552G541",
+        "path": "Ultra 5 250K Plus/散片/Ultra 5 250K Plus_散片_004.jpg",
+        "origin": "existing1486"
+      },
+      {
+        "field": "batchFPO",
+        "code": "V552G541",
+        "id": "c264",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e279",
+    "model": "Ultra 9 285K",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "L434G459",
+        "id": "b276",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e281",
+    "model": "Ultra 9 285K",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "L433G072",
+        "path": "Ultra 9 285K/散片/Ultra 9 285K_散片_004.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e292",
+    "model": "i3-14100",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "X331M203",
+        "path": "i3-14100/散片/i3-14100_散片_025.jpg",
+        "origin": "existing1486"
+      },
+      {
+        "field": "batchFPO",
+        "code": "X331M203",
+        "id": "a009",
+        "origin": "current-batch"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e336",
+    "model": "i9-14900K",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "L336E312",
+        "path": "i9-14900K/散片/i9-14900K_散片_004.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e338",
+    "model": "i9-14900K",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "e501",
+    "model": "i9-14900F",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "f194",
+    "model": "R7-5800X3D",
+    "matches": [
+      {
+        "field": "batchFPO",
+        "code": "2219PGS",
+        "path": "R7-5800X3D/散片/R7-5800X3D_散片_002.jpg",
+        "origin": "existing1486"
+      }
+    ],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "f196",
+    "model": "R7-5800X3D",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "f502",
+    "model": "i9-14900KS",
+    "matches": [],
+    "hasReadableIdentifier": true
+  },
+  {
+    "id": "f503",
+    "model": "Ultra 9 285",
+    "matches": [],
+    "hasReadableIdentifier": false
+  }
+]

@@ -1,0 +1,483 @@
+{
+  "batch": "20261123-user-i5-14600",
+  "utc": "2026-11-23T15:31:57.122271+00:00",
+  "attachments": 5,
+  "registeredBaselineCount": 1522,
+  "rootImagesCompared": 1534,
+  "priorPendingImagesCompared": 23,
+  "uniqueInputSha256": 5,
+  "unregisteredRootImages": [
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\1.jpg",
+      "sha256": "1c0d22855a7439fb9345bc058d1a48371d8f749942faf7c6a6660f0403f208af"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\2.jpg",
+      "sha256": "cf8e55c2c9ec0c98434319b57367831de0771f16cbd8fbe26734075a799f9dd7"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\3.webp",
+      "sha256": "94b6b281323b8e61af8024e5b15c74278336407007a9b42a05cc8f2879cdc5c3"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\4.webp",
+      "sha256": "6115607310bc517cd3c5ccbbbf88ea6a6f248f85d0d6dd33e2882b99444126a0"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\5.webp",
+      "sha256": "bae6b5d4ac61d2cbd464932d59dcf7f212157378c6e8083457dee5033a14e54c"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\6.webp",
+      "sha256": "6eae2000518a42d1276ec0ded02dff1c6acbe453b333b0719dad3f95a361e756"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\MIsUh76.jpg",
+      "sha256": "134705d9787606db532f8c128ff2271be1700569c45dcfb9466cfdb3f4968006"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1600.webp",
+      "sha256": "e468834c1c0debe342927f62d7964bac0efb743daf2d4a5fe2d0c5cacae462a1"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1601.webp",
+      "sha256": "e0251e2018343812c8be1ae6eb1ba4ecbedc77339251a5bdebd4dbebce4a71f7"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1602.webp",
+      "sha256": "7bb568b67fb852f2ce425e901a5cbee14cc498ed12cbb1917621a25d42f3f4c0"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1603.webp",
+      "sha256": "afc79fbf340b478f88a3e5e2b5c8a60c55684e062b563f8cc54e6fcf403b3c27"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5 5500GT\\s-l1604.webp",
+      "sha256": "a403f7a1a0d028b016556ec7f06201a77cbef90ceb674033594e76676e5888b0"
+    }
+  ],
+  "baselineSplit": {
+    "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261123-13700kf-topup\\split-plan.json",
+    "sha256": "f79bf9c8e5c16393e7eee9ecfea1be9ac699fe0ce4d159a5306071323a9e63d8"
+  },
+  "sourceConfirmationStatus": "confirmed-by-user",
+  "claudeReviewStatus": "reviewed",
+  "formalAdmissionAuthorized": false,
+  "trainingStarted": false,
+  "rows": [
+    {
+      "id": "user14600-01",
+      "attachmentNumber": 1,
+      "fileName": "1.webp",
+      "targetModel": "i5-14600",
+      "kind": "散片",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\1.webp",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_01_c260234392.webp",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_01_c260234392.webp",
+      "sha256": "c260234392ae9a0bf42ad43392f214b07dbc89c298daa46809657bd8aa88d1f2",
+      "pixelHash": "c3d5f230275de7d5083a1af0c62c03de70544427d1a8daf0f32bfc478d56d84b",
+      "dhash": "1659298394041682739",
+      "dhashHex": "17070319193b0b33",
+      "width": 1000,
+      "height": 1181,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "L544F676"
+      },
+      "readingStatus": "Codex and Claude independently read original images; agreement",
+      "officialSspec": "SRN44",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/236845/intel-core-i5-processor-14600-24m-cache-up-to-5-20-ghz/ordering.html",
+      "labelEvidence": "Visible complete model and S-spec; retained official Intel ordering evidence; not filename only.",
+      "entityGroup": "user14600:L544F676",
+      "identityLimit": "Intel FPO is a batch identifier, not a unique unit serial; independent CPU count unverified.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\圖片來源.txt",
+      "sourceFileSha256": "fdbf780f7d16baf3b1aad50b36a1cd561b35f4b99cc37c04bacc6111545b6c01",
+      "sourceLineNumber": 1,
+      "sourceUrl": "https://shop.by/protsessory/intel_core_i5_14600/",
+      "postUrl": "https://shop.by/protsessory/intel_core_i5_14600/",
+      "sourceUrls": [
+        "https://shop.by/protsessory/intel_core_i5_14600/"
+      ],
+      "postDate": null,
+      "platform": "shop.by",
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceConfirmation": "User explicitly answered: 是，依順序且都是下載原檔",
+      "sourceStatus": "user confirmed mapping and downloaded original; image-to-page match unverified",
+      "imageToPageMatchVerified": false,
+      "sourcePagesOpened": false,
+      "authorNamesRecorded": false,
+      "privacyStatus": "no obvious personal information; independent Claude check pending",
+      "visualReviewNotes": "Clean product-style background; source is a retailer/aggregator. Check real-photo versus template illustration.",
+      "existingImageMatches": [],
+      "previousPendingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "pass",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "internalProjectUseOnly": true,
+      "claudeReading": {
+        "model": "i5-14600",
+        "sspec": "SRN44",
+        "fpo": "L544F676"
+      },
+      "reviewedReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "L544F676"
+      },
+      "claudeReason": "Clean studio product shot, but natural heat-spreader texture, PCB print and contacts look like a real unit; no signs of a shared template or altered text (unlike the 13700KF #1 case). Stock photos can be reused across shops; the dedupe found no hit.",
+      "claudeFraming": "full chip in frame",
+      "claudePrivacyAssessment": "none",
+      "codexFinalVerdict": "pass",
+      "imageQualityPass": true
+    },
+    {
+      "id": "user14600-02",
+      "attachmentNumber": 2,
+      "fileName": "2.jpg",
+      "targetModel": "i5-14600",
+      "kind": "散片",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\2.jpg",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_02_19f83b4556.jpg",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_02_19f83b4556.jpg",
+      "sha256": "19f83b4556e12f14071c7b017237ef525b254cc64832208cdb2ca138d712e2ee",
+      "pixelHash": "9ac53bf5b242608e35cdb94ff78847bb4dda5bd5c641e9f022495c6af8b4acb7",
+      "dhash": "17914930703881918068",
+      "dhashHex": "f89e9e8ecc9ed674",
+      "width": 1107,
+      "height": 1200,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "L341E237"
+      },
+      "readingStatus": "Codex and Claude independently read original images; agreement",
+      "officialSspec": "SRN44",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/236845/intel-core-i5-processor-14600-24m-cache-up-to-5-20-ghz/ordering.html",
+      "labelEvidence": "Visible complete model and S-spec; retained official Intel ordering evidence; not filename only.",
+      "entityGroup": "user14600:L341E237",
+      "identityLimit": "Intel FPO is a batch identifier, not a unique unit serial; independent CPU count unverified.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\圖片來源.txt",
+      "sourceFileSha256": "fdbf780f7d16baf3b1aad50b36a1cd561b35f4b99cc37c04bacc6111545b6c01",
+      "sourceLineNumber": 2,
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z576270852",
+      "postUrl": "https://paypayfleamarket.yahoo.co.jp/item/z576270852",
+      "sourceUrls": [
+        "https://paypayfleamarket.yahoo.co.jp/item/z576270852"
+      ],
+      "postDate": null,
+      "platform": "yahoo-fleamarket",
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceConfirmation": "User explicitly answered: 是，依順序且都是下載原檔",
+      "sourceStatus": "user confirmed mapping and downloaded original; image-to-page match unverified",
+      "imageToPageMatchVerified": false,
+      "sourcePagesOpened": false,
+      "authorNamesRecorded": false,
+      "privacyStatus": "no obvious personal information; independent Claude check pending",
+      "visualReviewNotes": "Model and S-spec are readable; inspect complete FPO and image authenticity.",
+      "existingImageMatches": [],
+      "previousPendingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "pass",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "internalProjectUseOnly": true,
+      "claudeReading": {
+        "model": "i5-14600",
+        "sspec": "SRN44",
+        "fpo": "L341E237"
+      },
+      "reviewedReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "L341E237"
+      },
+      "claudeReason": "All lines clear; small surface marks consistent with a used unit.",
+      "claudeFraming": "full chip in frame",
+      "claudePrivacyAssessment": "none",
+      "codexFinalVerdict": "pass",
+      "imageQualityPass": true
+    },
+    {
+      "id": "user14600-03",
+      "attachmentNumber": 3,
+      "fileName": "3.jpg",
+      "targetModel": "i5-14600",
+      "kind": "散片",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\3.jpg",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_03_d54684c813.jpg",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_03_d54684c813.jpg",
+      "sha256": "d54684c813315204c61a78a2ff655798a19e124db6b1e248c679f0495446c464",
+      "pixelHash": "8757f13a2a2797175c8ec2906c7ce9afd24d60d3b8143d3d4390b0ba3a879217",
+      "dhash": "11435262031872081598",
+      "dhashHex": "9eb2363b3b3f3ebe",
+      "width": 1049,
+      "height": 1200,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "L339E634"
+      },
+      "readingStatus": "Codex and Claude independently read original images; agreement",
+      "officialSspec": "SRN44",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/236845/intel-core-i5-processor-14600-24m-cache-up-to-5-20-ghz/ordering.html",
+      "labelEvidence": "Visible complete model and S-spec; retained official Intel ordering evidence; not filename only.",
+      "entityGroup": "user14600:L339E634",
+      "identityLimit": "Intel FPO is a batch identifier, not a unique unit serial; independent CPU count unverified.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\圖片來源.txt",
+      "sourceFileSha256": "fdbf780f7d16baf3b1aad50b36a1cd561b35f4b99cc37c04bacc6111545b6c01",
+      "sourceLineNumber": 3,
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z467080634",
+      "postUrl": "https://paypayfleamarket.yahoo.co.jp/item/z467080634",
+      "sourceUrls": [
+        "https://paypayfleamarket.yahoo.co.jp/item/z467080634"
+      ],
+      "postDate": null,
+      "platform": "yahoo-fleamarket",
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceConfirmation": "User explicitly answered: 是，依順序且都是下載原檔",
+      "sourceStatus": "user confirmed mapping and downloaded original; image-to-page match unverified",
+      "imageToPageMatchVerified": false,
+      "sourcePagesOpened": false,
+      "authorNamesRecorded": false,
+      "privacyStatus": "no obvious personal information; independent Claude check pending",
+      "visualReviewNotes": "Used chip with lower heat-spreader scratches; markings appear readable.",
+      "existingImageMatches": [],
+      "previousPendingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "pass",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "internalProjectUseOnly": true,
+      "claudeReading": {
+        "model": "i5-14600",
+        "sspec": "SRN44",
+        "fpo": "L339E634"
+      },
+      "reviewedReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "L339E634"
+      },
+      "claudeReason": "All lines clear. Heavy scuffing on the lower heat spreader (wear), does not touch the markings.",
+      "claudeFraming": "full chip in frame",
+      "claudePrivacyAssessment": "none",
+      "codexFinalVerdict": "pass",
+      "imageQualityPass": true
+    },
+    {
+      "id": "user14600-04",
+      "attachmentNumber": 4,
+      "fileName": "4.jpg",
+      "targetModel": "i5-14600",
+      "kind": "散片",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\4.jpg",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_04_a3e3de6d73.jpg",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_04_a3e3de6d73.jpg",
+      "sha256": "a3e3de6d7396a47bd957c3c852365933ff71890cff3557d625e619c64f5126eb",
+      "pixelHash": "01700fc5c3741ae80bb63078f15a5c8fd1a497c46a31f8973aead37fd5a8acb5",
+      "dhash": "14251014049235321825",
+      "dhashHex": "c5c5c5c5cdc5c3e1",
+      "width": 919,
+      "height": 518,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "X405Q336"
+      },
+      "readingStatus": "Codex and Claude independently read original images; agreement",
+      "officialSspec": "SRN44",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/236845/intel-core-i5-processor-14600-24m-cache-up-to-5-20-ghz/ordering.html",
+      "labelEvidence": "Visible complete model and S-spec; retained official Intel ordering evidence; not filename only.",
+      "entityGroup": "user14600:X405Q336",
+      "identityLimit": "Intel FPO is a batch identifier, not a unique unit serial; independent CPU count unverified.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\圖片來源.txt",
+      "sourceFileSha256": "fdbf780f7d16baf3b1aad50b36a1cd561b35f4b99cc37c04bacc6111545b6c01",
+      "sourceLineNumber": 4,
+      "sourceUrl": "https://www.njuskalo.hr/procesori/procesor-intel-i5-14600-nov-nekoristen-oglas-49301262",
+      "postUrl": "https://www.njuskalo.hr/procesori/procesor-intel-i5-14600-nov-nekoristen-oglas-49301262",
+      "sourceUrls": [
+        "https://www.njuskalo.hr/procesori/procesor-intel-i5-14600-nov-nekoristen-oglas-49301262"
+      ],
+      "postDate": null,
+      "platform": "njuskalo",
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceConfirmation": "User explicitly answered: 是，依順序且都是下載原檔",
+      "sourceStatus": "user confirmed mapping and downloaded original; image-to-page match unverified",
+      "imageToPageMatchVerified": false,
+      "sourcePagesOpened": false,
+      "authorNamesRecorded": false,
+      "privacyStatus": "no obvious personal information; independent Claude check pending",
+      "visualReviewNotes": "Smaller chip within tray, reflections and lower PCB edge partly out of frame; zoom original. FPO preliminary X405Q336 (Q needs confirmation).",
+      "existingImageMatches": [],
+      "previousPendingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "pass",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "internalProjectUseOnly": true,
+      "claudeReading": {
+        "model": "i5-14600",
+        "sspec": "SRN44",
+        "fpo": "X405Q336"
+      },
+      "reviewedReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "X405Q336"
+      },
+      "claudeReason": "919x518 and the chip is small, but zoomed markings are clear. The 5th character is Q: it has a tail at lower right, while the zero in '405' is a slashed zero in the same font. Glare only on the top-right corner of the heat spreader. The whole chip is inside the frame; only the tray extends past the edges.",
+      "claudeFraming": "full chip in frame",
+      "claudePrivacyAssessment": "none",
+      "codexFinalVerdict": "pass",
+      "imageQualityPass": true,
+      "codexFramingRecheck": "Re-viewed original after Claude review: CPU inside frame, tray extends beyond frame; initial PCB-edge caution corrected."
+    },
+    {
+      "id": "user14600-05",
+      "attachmentNumber": 5,
+      "fileName": "5.jpg",
+      "targetModel": "i5-14600",
+      "kind": "散片",
+      "originalPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\5.jpg",
+      "reviewPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_05_ec43b65806.jpg",
+      "stagedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i5-14600\\散片\\user_20261123_14600_05_ec43b65806.jpg",
+      "sha256": "ec43b6580655499fe58726450819bbc3496ad65f0ac980206d0a5ff3c06ee62c",
+      "pixelHash": "3a3b0d35ceeaa30b4463f6a7c4dad4e392ba423826cff791bf97e0deeb49c10e",
+      "dhash": "17396981477228295932",
+      "dhashHex": "f16e7e7afa3e36fc",
+      "width": 415,
+      "height": 739,
+      "originalBytesUnmodified": true,
+      "sourceFolderUnmodified": true,
+      "codexPreliminaryReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "X530F152"
+      },
+      "readingStatus": "Codex and Claude independently read original images; agreement",
+      "officialSspec": "SRN44",
+      "officialSspecUrl": "https://www.intel.com/content/www/us/en/products/sku/236845/intel-core-i5-processor-14600-24m-cache-up-to-5-20-ghz/ordering.html",
+      "labelEvidence": "Visible complete model and S-spec; retained official Intel ordering evidence; not filename only.",
+      "entityGroup": "user14600:X530F152",
+      "identityLimit": "Intel FPO is a batch identifier, not a unique unit serial; independent CPU count unverified.",
+      "sourceFile": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600\\圖片來源.txt",
+      "sourceFileSha256": "fdbf780f7d16baf3b1aad50b36a1cd561b35f4b99cc37c04bacc6111545b6c01",
+      "sourceLineNumber": 5,
+      "sourceUrl": "https://www.facebook.com/groups/2371881352829083/posts/29735691149354734/",
+      "postUrl": "https://www.facebook.com/groups/2371881352829083/posts/29735691149354734/",
+      "sourceUrls": [
+        "https://www.facebook.com/groups/2371881352829083/posts/29735691149354734/"
+      ],
+      "postDate": null,
+      "platform": "facebook",
+      "sourceDownloadedOriginalConfirmedByUser": true,
+      "mappingExplicitlyConfirmedByUser": true,
+      "sourceConfirmation": "User explicitly answered: 是，依順序且都是下載原檔",
+      "sourceStatus": "user confirmed mapping and downloaded original; image-to-page match unverified",
+      "imageToPageMatchVerified": false,
+      "sourcePagesOpened": false,
+      "authorNamesRecorded": false,
+      "privacyStatus": "no obvious personal information; independent Claude check pending",
+      "visualReviewNotes": "Right PCB edge partly out of frame; inspect background text for personal information without transcribing it. No Facebook access needed.",
+      "existingImageMatches": [],
+      "previousPendingImageMatches": [],
+      "withinBatchImageMatches": [],
+      "historicalIdentityMatches": [],
+      "claudeReviewStatus": "reviewed",
+      "claudeVerdict": "pass",
+      "formallyIncludable": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "countsAsNewIndependentCpu": null,
+      "internalProjectUseOnly": true,
+      "claudeReading": {
+        "model": "i5-14600",
+        "sspec": "SRN44",
+        "fpo": "X530F152"
+      },
+      "reviewedReading": {
+        "sku": "i5-14600",
+        "sSpec": "SRN44",
+        "fpo": "X530F152"
+      },
+      "claudeReason": "415x739, low resolution, but zoomed markings are fully legible. Background text is printed packaging/label text; I see no personal name, phone, address or account name (not transcribed). The right PCB edge is slightly cut but the heat spreader and all markings are complete. A fingertip at the bottom edge does not cover the chip.",
+      "claudeFraming": "right PCB edge slightly cut; markings complete",
+      "claudePrivacyAssessment": "no personal data seen",
+      "codexFinalVerdict": "pass",
+      "imageQualityPass": true
+    }
+  ],
+  "oldSameLabelImagesForIdentityReview": [
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600\\散片\\web_20261116_eb14600_0.webp",
+      "sha256": "332e67e6dfdd6ec401c1b226f32a1b7c1a798fb2cf62fec0b559d03460ef4cff",
+      "entityGroup": "14600-X423P616",
+      "split": "train"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600\\散片\\web_20261116_eb14600_1.webp",
+      "sha256": "9f87577dba98e7e006cea83d328b04a2254640fc437d85f8904afaa04df76b10",
+      "entityGroup": "14600-X423P616",
+      "split": "train"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600\\散片\\web_20261116_i5_14600bare_2.jpg",
+      "sha256": "77847047c9df05600eabaa6cc946fc5d1752d1bffeb0045e4283be31edfc89a0",
+      "entityGroup": "14600-X423P616",
+      "split": "train"
+    }
+  ],
+  "claudeReplyMessageId": 100,
+  "reconciledUtc": "2026-11-23T15:35:35.612376+00:00",
+  "reviewOutcome": {
+    "qualityPass": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "uncertain": [],
+    "reject": [],
+    "readingDisagreements": [],
+    "distinctFpoGroups": 5,
+    "verifiedNewIndependentCpus": null,
+    "formalAdmissions": 0
+  },
+  "nextStep": "Await separate direct user authorization before any formal admission or split assignment."
+}

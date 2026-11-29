@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-25",
+  "status": "55 groups both-reviewed; final four delegated with documented failed searches",
+  "targetModels": 45,
+  "targetGroups": 59,
+  "approvedGroups": 55,
+  "approvedIndex": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-boxed-round2-20261125\\approved-pending-v002.json",
+  "coverageBySourceHost": {
+    "jp.mercari.com": 16,
+    "paypayfleamarket.yahoo.co.jp": 9,
+    "www.itmedia.co.jp": 1,
+    "ameblo.jp": 1,
+    "store.shopping.yahoo.co.jp": 1,
+    "www.njuskalo.hr": 1,
+    "www.bolha.com": 1,
+    "www.ebay.com": 8,
+    "diit.cz": 2,
+    "www.ricardo.ch": 2,
+    "www.subito.it": 1,
+    "computify.in": 1,
+    "www.ubuy.com.lk": 1,
+    "999.md": 1,
+    "www.pc-koubou.jp": 1,
+    "elmir.ua": 1,
+    "www.tradera.com": 1,
+    "www.mercadolibre.com.ec": 1,
+    "auctions.yahoo.co.jp": 3,
+    "www.noteforum.co.kr": 1,
+    "www.gdm.or.jp": 1
+  },
+  "sourceHostCount": 21,
+  "remaining": [
+    {
+      "model": "i9-12900K",
+      "appearance": "boxed",
+      "requestedAdditionalGroups": 2,
+      "bothReviewedGroups": 1,
+      "remainingGroups": 1
+    },
+    {
+      "model": "i9-13900K",
+      "appearance": "boxed",
+      "requestedAdditionalGroups": 2,
+      "bothReviewedGroups": 1,
+      "remainingGroups": 1
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "requestedAdditionalGroups": 2,
+      "bothReviewedGroups": 1,
+      "remainingGroups": 1
+    },
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "requestedAdditionalGroups": 1,
+      "bothReviewedGroups": 0,
+      "remainingGroups": 1
+    }
+  ],
+  "fallbackRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-boxed-round2-20261125\\codex-fallback-03.json",
+  "formalRowsUnchanged": 1573,
+  "protected": {
+    "filesChecked": 6049,
+    "changed": [],
+    "missing": [],
+    "planSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+    "allUnchanged": true,
+    "trainingExecuted": false,
+    "admissionExecuted": false
+  },
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

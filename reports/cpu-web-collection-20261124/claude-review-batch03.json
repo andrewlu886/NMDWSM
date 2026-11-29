@@ -1,0 +1,30 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch03 (5 files)",
+  "method": "Re-hashed all 5 (match). Viewed each image; zoomed the Ultra 9 285K label batch line; visually read old i3-14100 bare FPOs; made and pixel-verified two lossless label crops.",
+  "rows": [
+    {"model": "i5-14400F", "appearance": "bare", "sha256prefix": "293febe405", "reading": {"sSpec": "SRN47", "fpo": "X334P634"}, "verdict": "pass",
+     "reason": "Full-size 1920x1412 version of the Phoronix photo; chip about 520 px wide, every line sharp. Replaces the small 6a3da9d067 version (which stays uncertain/not admitted). FPO differs from old groups (checked in batch01).",
+     "entityGroup": "web20261124:i5-14400F:X334P634"},
+    {"model": "i3-14100", "appearance": "bare", "sha256prefix": "b62a630ef8", "reading": {"sSpec": "SRMX1", "fpo": "X341N944"}, "verdict": "pass",
+     "reason": "Review photo on the retail box, 1920x1298, chip about 590 px wide, all lines sharp. The box print around it is Intel packaging, not a watermark.",
+     "oldCheck": "Old i3-14100 bare FPOs: X348P706, X327F365 (two photos), X331M203 (two photos), X339N874, V421J607; three old photos show no FPO. No match.",
+     "entityGroup": "web20261124:i3-14100:X341N944"},
+    {"model": "i7-14700", "appearance": "bare", "sha256prefix": "0cd15467f6", "reading": {"sSpec": "SRN40", "fpo": "X450G735"}, "verdict": "pass-replaces-b6351d903b",
+     "reason": "1500x1500 original of the PayMore photo already passed at 520 px. Same photo, same group: admit only this larger version and not b6351d903b. Still counts as 1 group; i7-14700 still needs 1 more group.",
+     "entityGroup": "web20261124:i7-14700:X450G735"},
+    {"model": "Ultra 9 285K", "appearance": "boxed", "sha256prefix": "52f761b058", "reading": {"productCode": "BX80768285K", "sSpec": "SRQD5", "batch": "X517J390", "sn": "U56N8R6202440"}, "verdict": "pass-with-crop",
+     "reason": "Forum real photo of the bottom box label. Model, product code, S-spec and S/N are clear. The Batch# line is the smallest and soft at zoom; X517J390 is my reading and matches Codex, but it is the weakest field. Use the label crop [240,1515,1220,1940] (980x425), pixel-verified; group by S/N.",
+     "crop": "claude-crop-Ultra-9-285K-52f761b058.json, SHA 22286503b86d2526d9828ac3296bdfa03350d03ddef7cac3b41d26ec3e55c657",
+     "entityGroup": "web20261124:Ultra 9 285K:box:U56N8R6202440"},
+    {"model": "i9-13900K", "appearance": "boxed", "sha256prefix": "9a2a20f377", "reading": {"productCode": "BX8071513900K", "sSpec": "SRMBH", "batch": "X233K597", "sn": "U2X581V800409"}, "verdict": "pass-with-crop",
+     "reason": "Marketplace real photo of the box side label, every field sharp. Codex's crop [15,320,1065,820] still included part of another box's barcode label at the left edge, so Claude used [35,328,1062,775] (1027x447), pixel-verified. A thin sliver of a neighbouring box remains at the right edge, no text from it.",
+     "crop": "claude-crop-i9-13900K-9a2a20f377.json, SHA 973cad5fa4c0019e49b222d704ec501d4af80c16ad378a7a100dd74ce2bc4d09",
+     "entityGroup": "web20261124:i9-13900K:box:U2X581V800409"}
+  ],
+  "oldBoxNote": "All old i9-13900K and Ultra 9 285K box images are split=null (legacy unreadable), so a visual FPO/S-N cross-check against them is not possible; fingerprint dedupe from Codex found 0 hits.",
+  "summary": {"pass": ["i5-14400F full", "i3-14100", "i7-14700 full (replaces 520 version)", "Ultra 9 285K box (crop)", "i9-13900K box (crop)"]},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. Two crop PNGs created next to their originals (exclusive create)."]
+}

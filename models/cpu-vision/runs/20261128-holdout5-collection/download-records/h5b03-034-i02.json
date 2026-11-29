@@ -1,0 +1,52 @@
+{
+  "id": "h5b03-034-i02",
+  "label": "R9-7950X3D",
+  "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/amd-ryzen-9-7950x3d-16c-32t-4-20-5-70ghz-100-ok/3581149475-225-9096",
+  "sourceDomain": "kleinanzeigen.de",
+  "sourceGroup": "kleinanzeigen.de:public-owner:0fdc346c6bcd9874",
+  "sourceGroupEvidence": "Public profile link plus human environment review required",
+  "publicProfileLinkSha256": "0fdc346c6bcd9874f2d4a588c5f6b68972feb700278facb67c7c2c398496c3ba",
+  "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d5b80123-a3c0-4de7-b863-bd8e497f85d2?rule=$_59.JPG",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact image URL/immutable asset path present in saved public HTML",
+  "pageSha256": "5507204a40ca67c92c0686b51f82bdbda58f2efcc7e670e657e11b4d1cd98fa1",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pages\\page-da5ad3dd350cd3f3.html",
+  "sha256": "e60ad2b98badc585ce5cc4a466a2329f0abbb3d6484136cb18e269aef3981a7b",
+  "pixelHash": "2ca26394edca76420f0e6a27ba2b4d928c1e480ed28d8edcf9f787f4285b1374",
+  "dHash": "54464e74d2929a67",
+  "size": [
+    960,
+    950
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-034-i02_e60ad2b98b.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d5/d5b80123-a3c0-4de7-b863-bd8e497f85d2?rule=$_59.JPG",
+  "dedup": {
+    "referencesCompared": 2599,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\R7-7700\\盒裝\\codex_r2_20261125_R7-7700_1d726fdfab.jpg",
+        "label": "R7-7700",
+        "sha256": "1d726fdfab0d7069915d60717ee87dd286d919cc38f3e675257cb5b89f56b52a",
+        "dHashDistance": 6,
+        "rgb24Mae": 5.542824074074074,
+        "scopes": [
+          "auto",
+          "cpu-all"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_152a462dac.jpg",
+        "label": "i9-13900K",
+        "sha256": "152a462dac43a83ac135ec447e002ae0550a6e8969b86bd98ae7d2e113b57827",
+        "dHashDistance": 7,
+        "rgb24Mae": 6.5561342592592595,
+        "scopes": [
+          "cpu-all"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

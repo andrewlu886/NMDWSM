@@ -1,0 +1,35 @@
+{
+  "id": "web20261124:i9-14900KS:b8f08781fe-label-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_20261124_i9-14900KS_b8f08781fe_label-crop.png",
+  "sha256": "c6e3a0ed0a250ba87dde93454b268faed2d4e0bfec178a8985898bf24327a7bb",
+  "width": 620,
+  "height": 275,
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    60,
+    355,
+    680,
+    630
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_20261124_i9-14900KS_b8f08781fe.jpg",
+  "parentSha256": "b8f08781fe20b570fa890b1379581ccaa06f82bfa43de7e2774457b4e6022313",
+  "purpose": "Keep the box label; drop floor and the rest of the box.",
+  "reading": {
+    "productCode": "BX8071514900KS",
+    "sSpec": "SRN7R",
+    "batch": "L350E654",
+    "sn": "M3KN425401020"
+  },
+  "verdict": "pass-derivative",
+  "derivedFrom": "web20261124:i9-14900KS:b8f08781fe",
+  "mustShareSplitWith": "web20261124:i9-14900KS:b8f08781fe",
+  "entityGroup": "web20261124:i9-14900KS:box:M3KN425401020",
+  "countsAsIndependentCpu": false,
+  "independentUnitVerified": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "note": "Admit the crop only.",
+  "trainable": false,
+  "split": null
+}

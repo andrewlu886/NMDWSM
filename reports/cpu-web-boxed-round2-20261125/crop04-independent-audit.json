@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "id": "codex_r2:Ultra 9 285K:ba820a8ae6-box-crop",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_ba820a8ae6_box-crop.png",
+      "sha256": "3f57a87c9c3aeda8cc297a18bb5bc5866feeba3d99313e8ab916ba43dbad81f2",
+      "width": 810,
+      "height": 915,
+      "operation": "lossless rectangular crop only",
+      "cropBoxXYXY": [
+        0,
+        0,
+        810,
+        915
+      ],
+      "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+      "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_ba820a8ae6.jpg",
+      "parentSha256": "ba820a8ae6efec38630da6a946f476448681ad3a568a704e9e72efce7a61619a",
+      "purpose": "Remove the Subito site watermark at the bottom (logo starts about y=940); Codex suggested bottom 940, Claude used 915 for margin.",
+      "reading": {
+        "model": "Intel Core Ultra 9 285K (physical shop price label + box front)"
+      },
+      "verdict": "pass-derivative",
+      "admitOnly": "crop",
+      "derivedFrom": "ba820a8ae6",
+      "mustShareSplitWith": "ba820a8ae6",
+      "entityGroup": "box:src-ba820a8ae6",
+      "countsAsIndependentCpu": false,
+      "independentUnitVerified": false,
+      "madeBy": "claude",
+      "pixelEqualityVerified": true,
+      "trainable": false,
+      "split": null,
+      "model": "Ultra 9 285K",
+      "appearance": "boxed",
+      "sourceUrl": "https://www.subito.it/informatica/cpu-intel-core-ultra-9-285k-nuovo-sigillato-torino-635284330.htm",
+      "imageToPageMatchVerified": false,
+      "sourcePageVerified": false,
+      "codexPixelEqualityVerified": true,
+      "codexVerdict": "pass-derivative",
+      "countsTowardQuota": true,
+      "countsAsNewGroup": true,
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_ba820a8ae6_box-crop.png",
+        "sha256": "3f57a87c9c3aeda8cc297a18bb5bc5866feeba3d99313e8ab916ba43dbad81f2",
+        "pixelHash": "092099d7f10070749a15373546c1c49347d1bf7ee9669691ef4cd141491efa41",
+        "dhash": "8963514450452417807",
+        "width": 810,
+        "height": 915
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1980,
+        "matches": []
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

@@ -1,0 +1,426 @@
+{
+  "date": "2026-11-25",
+  "checker": "codex",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261124-web-topup\\split-plan.json",
+  "baselineSha256": "94844730d8c43d2da6058a1d93532aa71d423fb8a50465ca51230feea2bcb49a",
+  "rows": [
+    {
+      "id": "codex20261125:i9-12900KS:8998236c45",
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-17922421862658pksed.jpg",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+      "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 104622,
+      "reencoded": false,
+      "sourcePageAccessVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "file": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-discovery08.json",
+        "pageSha256": "f0f525fba5a4ca17cbd3cf2e9c1d9ee3367c0ffc7298cf525869db3b1f34f267",
+        "status": "public-page-200-before-rate-limit",
+        "imageUrlSeenInHtml": true,
+        "laterSourcePageStatus": 429,
+        "note": "No page retry, login, proxy, or challenge workaround; ordinary public image GET"
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-17922421862658pksed.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-17922421862658pksed.jpg",
+          "contentType": "image/jpg",
+          "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+          "bytes": 104622,
+          "status": "public-response"
+        }
+      },
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "claudeVerdict": "pending",
+      "codexVerdict": "pass-pending-claude",
+      "fetchStatus": "saved-original",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+        "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+        "pixelHash": "02f4090c9ca470964845fc4bc16df71bb9f033b4034e3eab1064f02a1f5ff1b6",
+        "dhash": "18013517891697160368",
+        "dhashHex": "f9fcdf1531c0b0b0",
+        "width": 900,
+        "height": 1200
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+        "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+        "pixelHash": "02f4090c9ca470964845fc4bc16df71bb9f033b4034e3eab1064f02a1f5ff1b6",
+        "dhash": "18013517891697160368",
+        "dhashHex": "f9fcdf1531c0b0b0",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "claudeReviewStatus": "pending",
+      "countsAsNewGroup": false,
+      "admissionExecuted": false,
+      "entityGroup": "codex20261125:i9-12900KS:U234E0X401084",
+      "groupingBasis": "box serial and FPO; distinct from the accepted X208M159 / oldgroup:533 extra view",
+      "readings": {
+        "model": "i9-12900KS",
+        "sSpec": "SRLDD",
+        "fpo": "X204P096",
+        "serialNumber": "U234E0X401084",
+        "productCode": "BX8071512900KS"
+      },
+      "qualityNotes": [
+        "Clean genuine outer-box label photo; exact model visible.",
+        "Same gallery includes bare CPU X204P096 and partial serial 01084, retained only as identity evidence.",
+        "Not the earlier accepted X208M159 box. No formal fingerprint or text-index hit; independentUnitVerified remains false pending cross-review."
+      ],
+      "proposedNewGroup": true
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490913bdn.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490913bdn.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "b06270f3dc422a5f6f610c06a37ba3fb99d2c15136db40fe64cb86e36d41cbe8",
+          "bytes": 394771,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490913bdn.jpg",
+          "contentType": "image/jpg",
+          "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+          "bytes": 95155,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:9358f8b0ad",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+      "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 95155,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass-pending-claude",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+        "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+        "pixelHash": "565067b41e3a04f2763ba1c09c3b2352527bfc60a04ad16c5246abf75e8fcf41",
+        "dhash": "9442750212273294512",
+        "dhashHex": "830b6349c94b4cb0",
+        "width": 900,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+        "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+        "pixelHash": "565067b41e3a04f2763ba1c09c3b2352527bfc60a04ad16c5246abf75e8fcf41",
+        "dhash": "9442750212273294512",
+        "dhashHex": "830b6349c94b4cb0",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "claudeReviewStatus": "pending",
+      "countsAsNewGroup": false,
+      "admissionExecuted": false,
+      "entityGroup": "codex20261125:i9-13900KS:box:src-z722417586",
+      "groupingBasis": "source-photo group; serial/FPO not used until independently read",
+      "readings": {
+        "model": "i9-13900KS",
+        "sSpec": "SRMBX",
+        "productCode": "BX8071513900KS",
+        "fpo": null,
+        "serialNumber": null
+      },
+      "qualityNotes": [
+        "Clean genuine outer-box bottom label; exact model visible.",
+        "Another front image in this gallery has promotional overlay and is excluded; this selected label image has none.",
+        "Please independently read the small batch/serial; no unconfirmed serial is used as an entity key."
+      ],
+      "proposedNewGroup": true
+    },
+    {
+      "model": "i9-12900",
+      "appearance": "boxed",
+      "sourceUrl": "https://dgc.com.vn/cpu-intel-core-i9-12900-2-4ghz-turbo-up-to-5-1ghz-16-nhan-24-luong-30mb-cache-65w-socket-intel-lga-1700-alder-lake/",
+      "imageUrl": "https://dgc.com.vn/wp-content/uploads/2024/07/65691-cpu-intel-core-i9-12900-at-2.jpg",
+      "publicImageSearchEvidence": {
+        "method": "Exact image/source pair observed in public image search",
+        "date": "2026-11-25",
+        "sourcePageMatchVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://dgc.com.vn/cpu-intel-core-i9-12900-2-4ghz-turbo-up-to-5-1ghz-16-nhan-24-luong-30mb-cache-65w-socket-intel-lga-1700-alder-lake/",
+        "imageUrl": "https://dgc.com.vn/wp-content/uploads/2024/07/65691-cpu-intel-core-i9-12900-at-2.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://dgc.com.vn",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://dgc.com.vn/cpu-intel-core-i9-12900-2-4ghz-turbo-up-to-5-1ghz-16-nhan-24-luong-30mb-cache-65w-socket-intel-lga-1700-alder-lake/",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "4c20706ef4a284b7871f4d4f756f7fcc84c955a6c2e30ff7ebfe808542770c00",
+          "bytes": 238634,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://dgc.com.vn",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://dgc.com.vn/wp-content/uploads/2024/07/65691-cpu-intel-core-i9-12900-at-2.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+          "bytes": 348884,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900:5fe3fba4c0",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+      "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+      "size": [
+        2080,
+        2080
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 348884,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass-pending-claude",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+        "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+        "pixelHash": "182a7b41d87e9bb4ed31a3bf300b9a3bf62bfd8c6179df6594c5dc30bb464352",
+        "dhash": "7023769860403960583",
+        "dhashHex": "6179717979791b07",
+        "width": 2080,
+        "height": 2080
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+        "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+        "pixelHash": "182a7b41d87e9bb4ed31a3bf300b9a3bf62bfd8c6179df6594c5dc30bb464352",
+        "dhash": "7023769860403960583",
+        "dhashHex": "6179717979791b07",
+        "width": 2080,
+        "height": 2080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "claudeReviewStatus": "pending",
+      "countsAsNewGroup": false,
+      "admissionExecuted": false,
+      "entityGroup": "codex20261125:i9-12900:box:src-5fe3fba4c0",
+      "groupingBasis": "source-photo group; no readable serial",
+      "readings": {
+        "model": "i9-12900",
+        "socket": "LGA1700",
+        "fpo": null,
+        "serialNumber": null
+      },
+      "qualityNotes": [
+        "Genuine box photo with scuffs and physical shop price stickers.",
+        "Printed i9-12900 / LGA1700 is clear. No digital seller watermark or overlay."
+      ],
+      "proposedNewGroup": true
+    },
+    {
+      "model": "Ultra 5 250KF Plus",
+      "appearance": "boxed",
+      "sourceUrl": "https://www.ple.com.au/products/682751/intel-core-ultra-5-250kf-plus-arrow-lake-refresh-18-core-18-thread-up-to-53ghz-lga1851-cpu-no-hsfno-igpu-retail-box",
+      "imageUrl": "https://plecom.imgix.net/iil-464471-682751.jpg?auto=format&fill=solid&fill-color=ffffff&fit=fillmax&h=1000&w=1000",
+      "publicImageSearchEvidence": {
+        "method": "Public image search matched source URL and exact image URL; no seller identity retained",
+        "date": "2026-11-25",
+        "sourcePageVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://www.ple.com.au/products/682751/intel-core-ultra-5-250kf-plus-arrow-lake-refresh-18-core-18-thread-up-to-53ghz-lga1851-cpu-no-hsfno-igpu-retail-box",
+        "imageUrl": "https://plecom.imgix.net/iil-464471-682751.jpg?auto=format&fill=solid&fill-color=ffffff&fit=fillmax&h=1000&w=1000",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.ple.com.au",
+            "robotsStatus": 200,
+            "robotsSha256": "eaeaa8d3511d1622227d89707d995b8b1f0902f5b86fdbe58882d1cef260d4d7",
+            "error": null
+          },
+          "finalUrl": "https://www.ple.com.au/products/682751/intel-core-ultra-5-250kf-plus-arrow-lake-refresh-18-core-18-thread-up-to-53ghz-lga1851-cpu-no-hsfno-igpu-retail-box",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "c5a62598efda22ddab9d00bec6fa9ce7b7214397b973dd8f853917bdd18a5a1b",
+          "bytes": 296962,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://plecom.imgix.net",
+            "robotsStatus": 200,
+            "robotsSha256": "41dea18baf0c8bff07d96b8e8293ec5705882a9d5ee40cb96a3e44d63fddf9b9",
+            "error": null
+          },
+          "finalUrl": "https://plecom.imgix.net/iil-464471-682751.jpg?auto=format&fill=solid&fill-color=ffffff&fit=fillmax&h=1000&w=1000",
+          "contentType": "image/jpeg",
+          "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+          "bytes": 73552,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:Ultra 5 250KF Plus:2263f995f4",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+      "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+      "size": [
+        1000,
+        1000
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 73552,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "uncertain-catalog-photo-versus-render",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+        "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+        "pixelHash": "09b9e31350e43954fd7cc7213e8fc94d3377dc248d0c3ce5e29f0fd8a4f08e40",
+        "dhash": "18222941285664088316",
+        "dhashHex": "fce4e48ccecee0fc",
+        "width": 1000,
+        "height": 1000
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+        "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+        "pixelHash": "09b9e31350e43954fd7cc7213e8fc94d3377dc248d0c3ce5e29f0fd8a4f08e40",
+        "dhash": "18222941285664088316",
+        "dhashHex": "fce4e48ccecee0fc",
+        "width": 1000,
+        "height": 1000
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "claudeReviewStatus": "pending",
+      "countsAsNewGroup": false,
+      "admissionExecuted": false,
+      "entityGroup": "codex20261125:Ultra 5 250KF Plus:box:src-2263f995f4",
+      "groupingBasis": "source artwork group; no serial and physical unit unverified",
+      "readings": {
+        "model": "Ultra 5 250KF Plus",
+        "socket": "LGA1851",
+        "fpo": null,
+        "serialNumber": null
+      },
+      "qualityNotes": [
+        "Clean white-background catalog box image with CORE ULTRA 5 and 250KF Plus / LGA1851 visible.",
+        "Photograph-versus-render unresolved; do not describe as verified physical-box photograph.",
+        "ead95bea19 is the same underlying product artwork with different white margins; manually excluded despite no threshold hit.",
+        "Please decide whether this meets the updated outer-box rule; not counted as approved."
+      ],
+      "proposedNewGroup": true
+    }
+  ],
+  "fingerprintImplementation": "Pillow default RGB resize; gray after 9x8 resize; strict MAE<18 at 24x24 RGB"
+}

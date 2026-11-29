@@ -1,0 +1,476 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "model": "Ultra 5 245K",
+      "sourceUrl": "https://jp.mercari.com/item/m44420255469",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m44420255469_1.jpg?1785224805",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery19.json",
+        "pageSha256": "eada15e6c5a0fe92675f29db9eebe481638be1b2f8f719b9b5c6b0366fe7f6e0",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:Ultra 5 245K:7bf11c8679",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245K\\盒裝\\codex_r2_20261125_Ultra_5_245K_7bf11c8679.jpg",
+      "sha256": "7bf11c8679a93b8dac72890c60d834e84c7ed954f7826546ede0f875d7024d8c",
+      "size": [
+        1080,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 181220,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m44420255469_1.jpg?1785224805",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 5 245K"
+      },
+      "entityGroup": "codexr2:Ultra 5 245K:source:7bf11c8679",
+      "codexVerdict": "pass-pending-claude",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified. Please scrutinize 285 image physical photo vs render/cutout and 285K angled small box label.",
+      "sameSourceSupportingViews": [],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245K\\盒裝\\codex_r2_20261125_Ultra_5_245K_7bf11c8679.jpg",
+        "sha256": "7bf11c8679a93b8dac72890c60d834e84c7ed954f7826546ede0f875d7024d8c",
+        "pixelHash": "772f609294f618b85959fea22645b0703162b3b3226034f61554512168c0bb03",
+        "dhash": "1402981528830504969",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2128,
+        "matches": []
+      }
+    },
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z639717080",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0207/users/be350a5e1500b2736e38d7234768cd3138bd0fdf/i-img1200x900-1783290104067g62615.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery19.json",
+        "pageSha256": "407dc068262ad2162cf25507a4743d764e2a0d2db0615b8ce991995f884cb900",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:Ultra 5 235:3c681939f0",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_r2_20261125_Ultra_5_235_3c681939f0.jpg",
+      "sha256": "3c681939f06501070f44ea8e7caf62a79c8a966f55c25587ed6b967c98dd01c0",
+      "size": [
+        1200,
+        900
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 140085,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0207/users/be350a5e1500b2736e38d7234768cd3138bd0fdf/i-img1200x900-1783290104067g62615.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 5 235",
+        "sSpec": "SRQA5",
+        "fpo": "V448G866"
+      },
+      "entityGroup": "codexr2:Ultra 5 235:V448G866",
+      "codexVerdict": "pass-pending-claude",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified. Please scrutinize 285 image physical photo vs render/cutout and 285K angled small box label.",
+      "sameSourceSupportingViews": [
+        {
+          "model": "Ultra 5 235",
+          "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z639717080",
+          "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0207/users/be350a5e1500b2736e38d7234768cd3138bd0fdf/i-img719x669-1783290124165d48wg5.jpg",
+          "sourcePageVerified": true,
+          "imageToPageMatchVerified": true,
+          "sourcePageEvidence": {
+            "record": "discovery19.json",
+            "pageSha256": "407dc068262ad2162cf25507a4743d764e2a0d2db0615b8ce991995f884cb900",
+            "imageUrlSeenInHtml": true
+          },
+          "id": "codexr2:Ultra 5 235:1f48cdaa4b",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_r2_20261125_Ultra_5_235_1f48cdaa4b.jpg",
+          "sha256": "1f48cdaa4b118f8739eeaf166e97a6c551f87fbb10b95e32a6b1311e5891a4d6",
+          "size": [
+            719,
+            669
+          ],
+          "appearance": "boxed",
+          "providedBy": "codex-web-research",
+          "reencoded": false,
+          "fetchStatus": "saved-original",
+          "downloadedBytes": 134119,
+          "imageResponseStatus": 200,
+          "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0207/users/be350a5e1500b2736e38d7234768cd3138bd0fdf/i-img719x669-1783290124165d48wg5.jpg",
+          "trainable": false,
+          "split": null,
+          "claudeReviewStatus": "pending",
+          "claudeVerdict": "pending",
+          "independentUnitVerified": false,
+          "sourceDownloadedOriginalConfirmedByUser": false,
+          "countsAdditionalGroup": false
+        }
+      ],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_r2_20261125_Ultra_5_235_3c681939f0.jpg",
+        "sha256": "3c681939f06501070f44ea8e7caf62a79c8a966f55c25587ed6b967c98dd01c0",
+        "pixelHash": "c26d2912739d0d99628fa91315fa101eff167bfa2c2c311222ab5cd8b33b8271",
+        "dhash": "1261926279181130844",
+        "width": 1200,
+        "height": 900
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2128,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283225w3nkny.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery19.json",
+        "pageSha256": "92a9f6272e26ba639211feb36bcca9f1cb95d55536a65640c694b9aa9d21885d",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:i9-13900KS:1f3422dd58",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_1f3422dd58.jpg",
+      "sha256": "1f3422dd58174feebaa4e877847aa00051426e22d25c084edb256a9b17585587",
+      "size": [
+        1200,
+        1200
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 182140,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283225w3nkny.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-13900KS",
+        "sSpec": "SRMBX",
+        "fpo": "X322M165"
+      },
+      "entityGroup": "codexr2:i9-13900KS:source:1f3422dd58",
+      "codexVerdict": "hold-existing-pending-reevaluation",
+      "countsAsNewGroup": false,
+      "countsTowardQuota": false,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified. Please scrutinize 285 image physical photo vs render/cutout and 285K angled small box label.",
+      "sameSourceSupportingViews": [],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_1f3422dd58.jpg",
+        "sha256": "1f3422dd58174feebaa4e877847aa00051426e22d25c084edb256a9b17585587",
+        "pixelHash": "3d833bdfbb804ac4b266d2c001dec0a1ceed7df905257bee5cf16d6edcc44ecd",
+        "dhash": "73497221127816519",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2128,
+        "matches": [
+          {
+            "scope": "pending",
+            "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_1f3422dd58.jpg",
+            "sha256": "1f3422dd58174feebaa4e877847aa00051426e22d25c084edb256a9b17585587",
+            "shaMatch": true,
+            "pixelMatch": true,
+            "dhashDistance": 0,
+            "mae24Rgb": 0.0
+          }
+        ]
+      },
+      "existingPendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_1f3422dd58.jpg",
+      "reason": "Same original already pending in first round as alternative-not-counted because model only in window. No formal fingerprint match. Request reviewer to decide eligibility under main188 window rule; do not count or treat duplicate file as a new group until reconciled."
+    },
+    {
+      "model": "Ultra 9 285",
+      "title": "Процесор Intel Core Ultra 9 285 s-1851 5.6GHz/36MB BOX (BX80768285) купити | ELMIR - ціна, відгуки, характеристики",
+      "sourceUrl": "https://elmir.ua/ua/processors/processor-intel-core-ultra-9-285-s-1851-5-6ghz-36mb-box-bx80768285.html",
+      "imageUrl": "https://d.428.ua/img/4782549/3000/2000/protsessor_intel_core_ultra_9_285_s-1851_5_6ghz_36mb_box_bx80768285~1084~967.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:Ultra 9 285:1fd5b1a6ca",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285\\盒裝\\codex_r2_20261125_Ultra_9_285_1fd5b1a6ca.jpg",
+      "sha256": "1fd5b1a6ca4ddd37ceac14a5f29fe1655966e808003797a57f3f93e6feb02eea",
+      "size": [
+        1084,
+        967
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 135017,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://d.428.ua/img/4782549/3000/2000/protsessor_intel_core_ultra_9_285_s-1851_5_6ghz_36mb_box_bx80768285~1084~967.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 9 285"
+      },
+      "entityGroup": "codexr2:Ultra 9 285:source:1fd5b1a6ca",
+      "codexVerdict": "uncertain-physical-cutout",
+      "countsAsNewGroup": false,
+      "countsTowardQuota": false,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified. Please scrutinize 285 image physical photo vs render/cutout and 285K angled small box label.",
+      "sameSourceSupportingViews": [],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285\\盒裝\\codex_r2_20261125_Ultra_9_285_1fd5b1a6ca.jpg",
+        "sha256": "1fd5b1a6ca4ddd37ceac14a5f29fe1655966e808003797a57f3f93e6feb02eea",
+        "pixelHash": "daf9e9960c84408242628ffec60bc8f2b99303eb0993e5b91703f593bc4fb611",
+        "dhash": "18356318650694942205",
+        "width": 1084,
+        "height": 967
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2128,
+        "matches": []
+      },
+      "reason": "Image looks like physical retail-box photograph with a cutout white background and complete 285 in window. Need reviewer to assess physical/cutout quality; no serial read. Source page HTML has no matching image, preserve false."
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false,
+  "excluded": [
+    {
+      "model": "Ultra 7 265F",
+      "title": "Processor Intel Core Ultra 7 265F CPU - Auktioner online - Nätauktioner & Konkursauktioner | PS Auction",
+      "sourceUrl": "https://psauction.se/item/view/1429420/processor-intel-core-ultra-7-265f-cpu",
+      "imageUrl": "https://d2q01ftr6ua4w.cloudfront.net/assets/images/29acfce96724050824a04737f8f332368e39b6c6.jpg?t=1759917012",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:Ultra 7 265F:0f8480db77",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 265F\\盒裝\\codex_r2_20261125_Ultra_7_265F_0f8480db77.jpg",
+      "sha256": "0f8480db7707077a6faafe018f5e109c3dad842ef2e031ef19ce2492ceeb519c",
+      "size": [
+        4032,
+        3024
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 3476747,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://d2q01ftr6ua4w.cloudfront.net/assets/images/29acfce96724050824a04737f8f332368e39b6c6.jpg?t=1759917012",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 7 265F"
+      },
+      "entityGroup": "codexr2:Ultra 7 265F:source:0f8480db77",
+      "codexVerdict": "reject-formal-duplicate",
+      "countsAsNewGroup": false,
+      "countsTowardQuota": false,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified. Please scrutinize 285 image physical photo vs render/cutout and 285K angled small box label.",
+      "sameSourceSupportingViews": [],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 265F\\盒裝\\codex_r2_20261125_Ultra_7_265F_0f8480db77.jpg",
+        "sha256": "0f8480db7707077a6faafe018f5e109c3dad842ef2e031ef19ce2492ceeb519c",
+        "pixelHash": "ce1b21b0149c02a1d472569f4d1782e9f1fddc62c616735bea5a4ad8932a8f43",
+        "dhash": "4650161161984635012",
+        "width": 4032,
+        "height": 3024
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2128,
+        "matches": [
+          {
+            "scope": "formal",
+            "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265F\\盒裝\\web_20261116_ultra265f_7.jpg",
+            "sha256": "0f8480db7707077a6faafe018f5e109c3dad842ef2e031ef19ce2492ceeb519c",
+            "shaMatch": true,
+            "pixelMatch": true,
+            "dhashDistance": 0,
+            "mae24Rgb": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "model": "Ultra 9 285K",
+      "title": "Yahoo!オークション - インテル Core Ultra 9 285K BOX おまけ付き",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/o1209517916",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0111/user/61545ff38a27cf85bec24b60f8f3b7ea07caca5c5bea021807116d2adf47bef4/i-img1200x1200-17642907734963qarlkc722.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:Ultra 9 285K:e9fec94629",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_e9fec94629.jpg",
+      "sha256": "e9fec94629073e61ec4d8b43381aad2966000535524fbfa458c6a1820c186eef",
+      "size": [
+        1200,
+        1200
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 222797,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0111/user/61545ff38a27cf85bec24b60f8f3b7ea07caca5c5bea021807116d2adf47bef4/i-img1200x1200-17642907734963qarlkc722.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 9 285K"
+      },
+      "entityGroup": "codexr2:Ultra 9 285K:source:e9fec94629",
+      "codexVerdict": "reject-formal-duplicate",
+      "countsAsNewGroup": false,
+      "countsTowardQuota": false,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified. Please scrutinize 285 image physical photo vs render/cutout and 285K angled small box label.",
+      "sameSourceSupportingViews": [],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_e9fec94629.jpg",
+        "sha256": "e9fec94629073e61ec4d8b43381aad2966000535524fbfa458c6a1820c186eef",
+        "pixelHash": "589c247eba7211ad0d5c4b63077274e4907200fbc82ba9742bf28f779a504d75",
+        "dhash": "1098149647616576526",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2128,
+        "matches": [
+          {
+            "scope": "formal",
+            "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285K\\盒裝\\Ultra 9 285K_盒裝_001.jpg",
+            "sha256": "cd82227090dcb7a35c54914fe7e66c3482a35efe52e0ba7f89625079bdf24b3e",
+            "shaMatch": false,
+            "pixelMatch": false,
+            "dhashDistance": 0,
+            "mae24Rgb": 0.030671296296296297
+          }
+        ]
+      }
+    }
+  ],
+  "sameModelIdentityReview": {
+    "legacyIndex": "legacy-b08-index.json",
+    "rowsViewed": 86,
+    "physicalIndependenceVerified": false
+  },
+  "note": "3 clean new box candidates plus 2 explicit non-counted questions. Two formal duplicates excluded, including exact formal 265F and recompressed 285K."
+}

@@ -1,0 +1,44 @@
+0	R5-7600	AMD Ryzen 5 7600, 100-000001015	clear	IHS studio shot
+1	i5-12400	i5-12400 SRL5Y X216P628	clear	IHS
+2	R5-8400F	AMD Ryzen 5 8400F, 100-000001591	clear	IHS studio shot
+3	i3-12100	i3-12100 SRL62 X238J634	clear	hand-held IHS
+4	R5-5600	AMD Ryzen 5 5600	clear	CPU in tray
+5	Ultra 5 235	INTEL CORE ULTRA 5 235 SRQAS V449H637	clear	hand-held
+6	R9-7950X	AMD Ryzen 9 7950X, 100-000000514	clear	IHS
+7	R5-3600	AMD Ryzen 5 3600	clear	hand-held IHS
+8	Ultra 9 285K	INTEL CORE ULTRA 9 285K SRQD5 X433N158	clear	IHS
+9	i5-13600K	i5-13600K LGA1700 box sticker	clear	box hand-held
+10	unknown	IHS 'AMD Ryzen 7 5700' but OPN 100-000000926 (5700X OPN; R7-5700 reads 100-000000743)	conflict-sspec	model text vs OPN conflict
+11	i9-14900K	i9-14900K SRN48 L336E312	clear	IHS
+12	R5-3400G	AMD Ryzen 5 3400G, YD3400C5M4MFH	clear	IHS
+13	i5-13600KF	i5-13600KF SRMBE X413H335	clear	CPU in tray
+14	R7-7800X3D	AMD Ryzen 7 7800X3D, 100-000000910	clear	IHS
+15	unknown	IHS 'AMD Ryzen 5 5600GT' but OPN 100-000000457 (R5-5500 OPN; 5600GT reads 100-000001488)	conflict-sspec	model text vs OPN conflict
+16	i9-13900KS	i9-13900KS SRMBX L306E034	clear	IHS
+17	i7-12700KF	i7-12700KF SRL4P X223P117	clear	hand-held
+18	R7-9800X3D	AMD Ryzen 7 9800X3D, 100-000001084	clear	IHS
+19	i5-12600KF	i5-12600KF SRL4U X203N686	clear	CPU in tray
+20	i5-13500	i5-13500 SRMBM V432H499	clear	hand-held; seller stamp on IHS (physical)
+21	i3-13100F	i3-13100F SRMBV X309K328	clear	CPU in tray
+22	R7-5700X3D	AMD Ryzen 7 5700X3D, 100-000001503	clear	CPU in tray
+23	unknown	i7-12700F with S-spec/FPO lines absent	conflict-edited	rendered/edited IHS
+24	i9-12900F	i9-12900F LGA1700 box sticker	clear	box
+25	unknown	CPU 'AMD Ryzen 5 5500' with Ryzen 7 5000 sticker in box	conflict-multi	CPU vs case badge conflict
+26	i9-12900K	i9-12900K SRL4H V135I198	clear	IHS
+27	R9-7900X	AMD Ryzen 9 7900X	clear	CPU in tray
+28	i7-14700KF	i7-14700KF SRN3Y X338Q431	clear	IHS
+29	i9-12900KF	i9-12900KF SRL4J X140K883	clear	CPU in tray; SAME FPO X140K883 as legacy-train #577 -> possible same unit
+30	R9-5900X	AMD Ryzen 9 5900X, 100-000000061	clear	IHS
+31	R7-7700X	AMD Ryzen 7 7700X, 100-000000591	clear	installed in socket
+32	R3-4100	AMD Ryzen 3 4100, 100-000000510	clear	CPU in tray
+33	i7-14700K	i7-14700K SRN3X L333E316	clear	CPU in tray
+34	i9-14900KF	i9-14900KF SRN49 X338Q171	clear	hand-held
+35	R7-9850X3D	AMD Ryzen 7 9850X3D, 100-000001973	clear	IHS
+36	unknown	box i5-13400 but CPU IHS reads S-spec SRMBF (not readable model line)	unreadable	CPU text too small to confirm; box sticker i5-13400 conflicts only if SRMBF != 13400; isolate conservatively
+37	i9-12900KS	i9-12900KS SRLDD V204F559	clear	IHS; SAME FPO V204F559 as legacy-train #568 -> possible same unit
+38	Ultra 5 250K Plus	INTEL CORE ULTRA 5 250K PLUS SA4UZ L547G159	clear	IHS
+39	R5-4500	AMD Ryzen 5 4500, 100-000000644	clear	IHS
+40	unknown	CPU 'AMD Ryzen 5 9?00F' too small	unreadable	model digits not legible
+41	R9-9900X	AMD Ryzen 9 9900X, 100-000000662	clear	IHS
+42	R7-9700X	AMD Ryzen 7 9700X, 100-000001404	clear	IHS
+43	R5-9600X	AMD Ryzen 5 9600X, 100-000001405	clear	IHS

@@ -1,0 +1,635 @@
+{
+ "summary": {
+  "validation|散片": {
+   "n": 96,
+   "A": [
+    30,
+    30,
+    3.5
+   ],
+   "B": [
+    54,
+    54,
+    3.1
+   ]
+  },
+  "validation|盒裝": {
+   "n": 97,
+   "A": [
+    21,
+    21,
+    3.5
+   ],
+   "B": [
+    37,
+    37,
+    3.4
+   ]
+  },
+  "validation|ALL": {
+   "n": 193,
+   "A": [
+    51,
+    51,
+    3.5
+   ],
+   "B": [
+    91,
+    91,
+    3.3
+   ]
+  },
+  "fixedComparisonTest|散片": {
+   "n": 62,
+   "A": [
+    14,
+    14,
+    3.8
+   ],
+   "B": [
+    27,
+    27,
+    2.8
+   ]
+  },
+  "fixedComparisonTest|盒裝": {
+   "n": 76,
+   "A": [
+    17,
+    17,
+    4.8
+   ],
+   "B": [
+    38,
+    38,
+    3.4
+   ]
+  },
+  "fixedComparisonTest|ALL": {
+   "n": 138,
+   "A": [
+    31,
+    31,
+    4.3
+   ],
+   "B": [
+    65,
+    65,
+    3.1
+   ]
+  },
+  "approvedReferenceDiagnostic|散片": {
+   "n": 40,
+   "A": [
+    12,
+    12,
+    4.3
+   ],
+   "B": [
+    30,
+    30,
+    3.0
+   ]
+  },
+  "approvedReferenceDiagnostic|盒裝": {
+   "n": 4,
+   "A": [
+    3,
+    3,
+    4.3
+   ],
+   "B": [
+    4,
+    4,
+    3.7
+   ]
+  },
+  "approvedReferenceDiagnostic|ALL": {
+   "n": 44,
+   "A": [
+    15,
+    15,
+    4.3
+   ],
+   "B": [
+    34,
+    34,
+    3.0
+   ]
+  },
+  "newClassTest|散片": {
+   "n": 7,
+   "A": [
+    3,
+    3,
+    4.1
+   ],
+   "B": [
+    4,
+    4,
+    2.5
+   ]
+  },
+  "newClassTest|盒裝": {
+   "n": 2,
+   "A": [
+    0,
+    0,
+    1.4
+   ],
+   "B": [
+    0,
+    0,
+    1.0
+   ]
+  },
+  "newClassTest|ALL": {
+   "n": 9,
+   "A": [
+    3,
+    3,
+    3.5
+   ],
+   "B": [
+    4,
+    4,
+    2.2
+   ]
+  },
+  "holdout2|散片": {
+   "n": 11,
+   "A": [
+    5,
+    5,
+    4.2
+   ],
+   "B": [
+    11,
+    11,
+    2.3
+   ]
+  },
+  "holdout2|ALL": {
+   "n": 11,
+   "A": [
+    5,
+    5,
+    4.2
+   ],
+   "B": [
+    11,
+    11,
+    2.3
+   ]
+  }
+ },
+ "wrongAcceptedB": [],
+ "regressionsVsA": [
+  [
+   "validation",
+   "i7-14700"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R7-5700"
+  ]
+ ],
+ "improvementsVsA": [
+  [
+   "approvedReferenceDiagnostic",
+   "i3-12100"
+  ],
+  [
+   "validation",
+   "i3-12100"
+  ],
+  [
+   "validation",
+   "i3-13100"
+  ],
+  [
+   "fixedComparisonTest",
+   "i3-13100"
+  ],
+  [
+   "fixedComparisonTest",
+   "i3-13100"
+  ],
+  [
+   "validation",
+   "i3-13100"
+  ],
+  [
+   "validation",
+   "i3-13100F"
+  ],
+  [
+   "validation",
+   "i3-13100F"
+  ],
+  [
+   "validation",
+   "i3-14100"
+  ],
+  [
+   "fixedComparisonTest",
+   "i3-14100"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "i5-12400"
+  ],
+  [
+   "fixedComparisonTest",
+   "i5-12400F"
+  ],
+  [
+   "fixedComparisonTest",
+   "i5-12400F"
+  ],
+  [
+   "fixedComparisonTest",
+   "i5-12400F"
+  ],
+  [
+   "validation",
+   "i5-12400F"
+  ],
+  [
+   "fixedComparisonTest",
+   "i5-12500"
+  ],
+  [
+   "fixedComparisonTest",
+   "i5-12500"
+  ],
+  [
+   "validation",
+   "i5-12600K"
+  ],
+  [
+   "validation",
+   "i5-12600KF"
+  ],
+  [
+   "fixedComparisonTest",
+   "i5-12600KF"
+  ],
+  [
+   "validation",
+   "i5-13400F"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "i5-13500"
+  ],
+  [
+   "fixedComparisonTest",
+   "i5-13500"
+  ],
+  [
+   "validation",
+   "i5-13600K"
+  ],
+  [
+   "validation",
+   "i5-13600K"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "i5-13600K"
+  ],
+  [
+   "validation",
+   "i5-13600KF"
+  ],
+  [
+   "validation",
+   "i5-13600KF"
+  ],
+  [
+   "fixedComparisonTest",
+   "i5-14400F"
+  ],
+  [
+   "fixedComparisonTest",
+   "i5-14600K"
+  ],
+  [
+   "validation",
+   "i5-14600KF"
+  ],
+  [
+   "fixedComparisonTest",
+   "i7-12700"
+  ],
+  [
+   "validation",
+   "i7-12700K"
+  ],
+  [
+   "fixedComparisonTest",
+   "i7-12700K"
+  ],
+  [
+   "validation",
+   "i7-12700KF"
+  ],
+  [
+   "validation",
+   "i7-13700"
+  ],
+  [
+   "validation",
+   "i7-13700F"
+  ],
+  [
+   "validation",
+   "i7-13700K"
+  ],
+  [
+   "fixedComparisonTest",
+   "i7-13700K"
+  ],
+  [
+   "fixedComparisonTest",
+   "i7-13700KF"
+  ],
+  [
+   "fixedComparisonTest",
+   "i7-14700"
+  ],
+  [
+   "validation",
+   "i7-14700F"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "i7-14700K"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "i7-14700KF"
+  ],
+  [
+   "fixedComparisonTest",
+   "i9-12900"
+  ],
+  [
+   "validation",
+   "i9-12900KF"
+  ],
+  [
+   "fixedComparisonTest",
+   "i9-12900KF"
+  ],
+  [
+   "fixedComparisonTest",
+   "i9-12900KF"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "i9-12900KS"
+  ],
+  [
+   "validation",
+   "i9-13900"
+  ],
+  [
+   "validation",
+   "i9-13900K"
+  ],
+  [
+   "fixedComparisonTest",
+   "i9-13900KF"
+  ],
+  [
+   "validation",
+   "i9-13900KF"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "i9-13900KS"
+  ],
+  [
+   "validation",
+   "i9-13900KS"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "i9-14900K"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "i9-14900KF"
+  ],
+  [
+   "fixedComparisonTest",
+   "i9-14900KF"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R3-4100"
+  ],
+  [
+   "validation",
+   "R3-4350G-PRO"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R5-3400G"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R5-4500"
+  ],
+  [
+   "validation",
+   "R5-4500"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R5-5600"
+  ],
+  [
+   "validation",
+   "R5-5600G"
+  ],
+  [
+   "validation",
+   "R5-5600X"
+  ],
+  [
+   "fixedComparisonTest",
+   "R5-7500F"
+  ],
+  [
+   "fixedComparisonTest",
+   "R5-7600"
+  ],
+  [
+   "validation",
+   "R5-7600X"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R5-8400F"
+  ],
+  [
+   "fixedComparisonTest",
+   "R5-8400F"
+  ],
+  [
+   "validation",
+   "R5-8500G"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R5-9500F"
+  ],
+  [
+   "validation",
+   "R5-9600X"
+  ],
+  [
+   "validation",
+   "R7-4750G-PRO"
+  ],
+  [
+   "fixedComparisonTest",
+   "R7-5700G"
+  ],
+  [
+   "validation",
+   "R7-5700X"
+  ],
+  [
+   "validation",
+   "R7-5700X3D"
+  ],
+  [
+   "fixedComparisonTest",
+   "R7-7700"
+  ],
+  [
+   "validation",
+   "R7-8700F"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R7-9700X"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R7-9800X3D"
+  ],
+  [
+   "validation",
+   "R9-5900X"
+  ],
+  [
+   "validation",
+   "R9-7900X"
+  ],
+  [
+   "fixedComparisonTest",
+   "R9-7900X3D"
+  ],
+  [
+   "validation",
+   "R9-7950X"
+  ],
+  [
+   "fixedComparisonTest",
+   "R9-7950X"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "R9-9900X"
+  ],
+  [
+   "validation",
+   "R9-9900X3D"
+  ],
+  [
+   "fixedComparisonTest",
+   "R9-9950X"
+  ],
+  [
+   "fixedComparisonTest",
+   "R9-9950X"
+  ],
+  [
+   "fixedComparisonTest",
+   "R9-9950X3D"
+  ],
+  [
+   "fixedComparisonTest",
+   "R9-9950X3D"
+  ],
+  [
+   "fixedComparisonTest",
+   "Ultra 5 225"
+  ],
+  [
+   "approvedReferenceDiagnostic",
+   "Ultra 9 285K"
+  ],
+  [
+   "newClassTest",
+   "R9-9950X3D2"
+  ],
+  [
+   "holdout2",
+   "i9-12900K"
+  ],
+  [
+   "holdout2",
+   "R5-5600G"
+  ],
+  [
+   "holdout2",
+   "R7-9850X3D"
+  ],
+  [
+   "holdout2",
+   "i9-13900KS"
+  ],
+  [
+   "holdout2",
+   "i9-14900K"
+  ],
+  [
+   "holdout2",
+   "R7-5800X3D"
+  ]
+ ],
+ "BreasonsFixed": {
+  "no_complete_label_region": 1,
+  "accepted": 65,
+  "low_confidence_suffix": 22,
+  "no_readable_sku": 47,
+  "visual_disagrees": 3
+ },
+ "gainBreakdown": {
+  "improvementsTotal": 102,
+  "withOfficialCode": 30,
+  "withoutCode_fromLowerClearTextThreshold": 72,
+  "note": "B (decide_v3) also requires OCR confidence >=0.6 instead of A's all-matches-at->=0.85 rule; 72 of 102 gains come from that relaxation, not from the code table."
+ },
+ "regressionsInterpretation": [
+  {
+   "image": "i7-14700_散片_004 (validation)",
+   "printed": "i7-14700 / SRN3Z",
+   "official": "SRN3Z = i7-14700F (i7-14700 is SRN40)",
+   "verdict": "label/S-spec mismatch, likely relabelled; B correctly refused"
+  },
+  {
+   "image": "R7-5700_散片_001 (approvedReference test)",
+   "printed": "AMD Ryzen 7 5700 / 100-000000926",
+   "official": "100-000000926 = R7-5700X (R7-5700 is 100-000000743)",
+   "verdict": "label/OPN mismatch, likely relabelled; B correctly refused"
+  }
+ ],
+ "protocol": "Same live model (20261127 candidate), full website Recognizer; B swaps common.decide for text_v3.decide_v3 with official-sku-codes.json (202 codes, no multi-SKU codes). No thresholds tuned on test. A on test reused from compare-live-pipeline.json (same model, same pipeline)."
+}

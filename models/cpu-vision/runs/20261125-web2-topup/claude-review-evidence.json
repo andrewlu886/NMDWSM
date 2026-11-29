@@ -1,0 +1,161 @@
+{
+  "recordedBy": "codex",
+  "evidenceType": "Claude bridge messages and original finder/review JSON; not a newly authored Claude review",
+  "directHumanAuthorization": "Current user message authorizes precisely these 17 files, train-only.",
+  "bridgeTranscript": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-web2-topup\\bridge-evidence.json",
+  "rows": [
+    {
+      "id": "claude20261125:i3-14100F:4656bf5438",
+      "sha256": "4656bf5438b29af405e1a09b8d644c4f39e6cd7de51782ae07f5104ea9c9cdb1",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch01.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": "收兩張",
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "claude20261125:i3-14100F:c52f3f977f",
+      "sha256": "c52f3f977f00b12324e6160c2348eba3136b5e28320e32cb68d18e28b4ab1015",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch01.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": "收兩張",
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "claude20261125:R5-5500:6f37210268",
+      "sha256": "6f3721026874641bdf124293261b6d12deffe6708edd613adb4812610b75daab",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch01.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": null,
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "claude20261125:R5-5500:e3523d81c0",
+      "sha256": "e3523d81c061f72685d663765189eaa34c1d8a31cdd13d7a7debfd2ceada1fbe",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch01.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": null,
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "claude20261125:R7-5700:1132dc91e5",
+      "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch01.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": "三張都收",
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "claude20261125:R7-8700F:a313d4a299",
+      "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch02.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": "三張都收",
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "claude20261125:R5-4600G:cbafb20c5b-label-crop",
+      "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+      "verdict": "pass-derivative",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch02.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": "三張都收",
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "codex20261125:i9-12900K:b4e3ad5ffe",
+      "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+      "verdict": "pass",
+      "sourceRecord": null,
+      "claudeConfirmationBridge": 179,
+      "userDecision": "收",
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "codex20261125:Ultra 5 235:da4b85945b",
+      "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+      "verdict": "pass",
+      "sourceRecord": null,
+      "claudeConfirmationBridge": 179,
+      "userDecision": null,
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "codex20261125:i9-12900KS:8998236c45",
+      "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-review-codex-batch03.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": null,
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "codex20261125:i9-13900KS:9358f8b0ad",
+      "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-review-codex-batch03.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": null,
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "codex20261125:i9-12900:5fe3fba4c0",
+      "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-review-codex-batch03.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": null,
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "codex20261125:Ultra 5 250KF Plus:2263f995f4",
+      "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-review-codex-batch03.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": "收",
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "claude20261125:R5-5600XT:269c5c2b7e",
+      "sha256": "269c5c2b7e68ad850f9acffcf06ac2bb030c4e18c8aba4ff456ef47568af8046",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch03.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": null,
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "claude20261125:R5-5600XT:7ac4eed430",
+      "sha256": "7ac4eed430ce7cc28b18f9602755fd5c6581e9d78816bfb8210159bbddb1b319",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch03.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": null,
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "claude20261125:R5-5500X3D:576f1c11e8",
+      "sha256": "576f1c11e8a7d6581cefe98a47cc6972c07b54009c6a8339a9254d64367b6638",
+      "verdict": "pass",
+      "sourceRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch03.json",
+      "claudeConfirmationBridge": 179,
+      "userDecision": null,
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    },
+    {
+      "id": "codex20261125:i9-12900KS:e7a81a54be",
+      "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+      "verdict": "pass-same-entity-extra-view",
+      "sourceRecord": null,
+      "claudeConfirmationBridge": 179,
+      "userDecision": "收，能用",
+      "note": "Current human authorization and Claude confirmation resolve historical pending/uncertain statuses only for this allowlist."
+    }
+  ]
+}

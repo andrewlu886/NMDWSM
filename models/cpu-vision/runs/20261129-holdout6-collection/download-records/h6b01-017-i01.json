@@ -1,0 +1,54 @@
+{
+  "id": "h6b01-017-i01",
+  "label": "unknown",
+  "stratumHint": null,
+  "sourceUrl": "https://gitec.ge/en/cpu-intel-core-i9-12900f-30mb-cache-510ghz-tray",
+  "sourceDomain": "gitec.ge",
+  "sourceGroup": "gitec.ge",
+  "sourceGroupEvidence": "Conservative whole domain; photographer not established",
+  "publicProfileLinkSha256": null,
+  "previousSourceGroupSeen": false,
+  "imageUrl": "https://gitec.ge/images/thumbs/0064540_i9-12900f.jpeg",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable asset URL/path present in saved public HTML",
+  "pageSha256": "a7ee3af10cd28105402184cbfd8c613615a70c5893f6fa797f10a108d071b7ad",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\pages\\page-1404733f6b18fabe.html",
+  "titleHint": "gITec Online Shop -INTEL CORE i9-12900F",
+  "sha256": "e397804a000c503fbd41f37b5ea9cacca4e454fbed5ec4229cfed442a1da2797",
+  "pixelHash": "e18fd464b2dfd6bcabe04e13bd1359539803338a51efdde776895c676bd75611",
+  "dHash": "e0e8ccf8f8ccd4a6",
+  "size": [
+    1200,
+    1200
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\download-cache\\h6b01-017-i01_e397804a00.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://gitec.ge/images/thumbs/0064540_i9-12900f.jpeg",
+  "dedup": {
+    "referencesCompared": 22013,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation\\extracted\\i7-13700\\散片\\i7-13700_散片_031.jpg",
+        "label": null,
+        "sha256": "dab493c5e11b040630863b7744377abaf1dee82009a055d69b2f0f8dd63ec697",
+        "dHashDistance": 2,
+        "rgb24Mae": 2.2297453703703702,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation\\extracted\\i9-12900F\\散片\\i9-12900F_散片_001.jpg",
+        "label": null,
+        "sha256": "e397804a000c503fbd41f37b5ea9cacca4e454fbed5ec4229cfed442a1da2797",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.0,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

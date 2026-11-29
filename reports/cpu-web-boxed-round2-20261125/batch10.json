@@ -1,0 +1,247 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "model": "i9-12900K",
+      "title": "Intel Core i9-12900K Alder Lake 3.2GHz Sixteen-Core LGA 1700 Boxed Processor - Heatsink Not Included - Micro Center",
+      "sourceUrl": "https://www.microcenter.com/product/641915/intel-core-i9-12900k-alder-lake-32ghz-sixteen-core-lga-1700-boxed-processor-heatsink-not-included",
+      "imageUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86bWljcm9jZW50ZXI/abf98a54-6b15-5c4d-99a4-1ba92231dfbb",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:i9-12900K:de0a856c77",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_de0a856c77.jpg",
+      "sha256": "de0a856c77fe04d7699b47f4f553bcbdf12945f527e34e198ecfd730e31f9d0a",
+      "size": [
+        600,
+        800
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 47112,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86bWljcm9jZW50ZXI/abf98a54-6b15-5c4d-99a4-1ba92231dfbb",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-12900K / LGA1700 on box front"
+      },
+      "entityGroup": "round2:i9-12900K:source:de0a856c77",
+      "codexVerdict": "pass-pending-claude",
+      "countsAsNewGroup": false,
+      "countsTowardQuota": false,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source-photo grouping, no serial. Only one of these two sources is needed for the one remaining 12900K group; reserve does not count twice.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_de0a856c77.jpg",
+        "sha256": "de0a856c77fe04d7699b47f4f553bcbdf12945f527e34e198ecfd730e31f9d0a",
+        "pixelHash": "cdc5baacb1e9e6b91afee870b884e94efab1ae9067e7c59de249dba0efad9ea3",
+        "dhash": "16486657891387427643",
+        "width": 600,
+        "height": 800
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2193,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-12900K",
+      "title": "蝦皮購物 | \t花得更少買得更好",
+      "sourceUrl": "https://shopee.tw/%E5%85%A8%E6%96%B0-%E6%9C%AA%E6%8B%86%E5%B0%81-%E8%AD%B0%E5%83%B9%E4%B8%8D%E5%9B%9E-intel-i9-12900K-CPU-i.8507192.20576362434",
+      "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-81ztj-mf9p0py2lmoc59",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:i9-12900K:0b4d77bc29",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_0b4d77bc29.jpg",
+      "sha256": "0b4d77bc294e2c5ad318fd7557b71d212ca9b844cb10186ea1d27450e931bc69",
+      "size": [
+        930,
+        930
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 469590,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-81ztj-mf9p0py2lmoc59",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-12900K / LGA1700 on box front"
+      },
+      "entityGroup": "round2:i9-12900K:source:0b4d77bc29",
+      "codexVerdict": "pass-pending-claude",
+      "countsAsNewGroup": false,
+      "countsTowardQuota": false,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source-photo grouping, no serial. Only one of these two sources is needed for the one remaining 12900K group; reserve does not count twice.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_0b4d77bc29.jpg",
+        "sha256": "0b4d77bc294e2c5ad318fd7557b71d212ca9b844cb10186ea1d27450e931bc69",
+        "pixelHash": "349e8bf5a6e4ce254a4e77a92775fe1167cba8d767e7faf600cc1fc250aaacc1",
+        "dhash": "37847884580226816",
+        "width": 930,
+        "height": 930
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2193,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://shopee.tw/list/Intel/Core/i9",
+      "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m4b9ez5v7w74e4",
+      "publicImageSearchEvidence": {
+        "method": "Public image search matched source URL and exact image URL; no seller identity retained",
+        "date": "2026-11-25",
+        "sourcePageVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://shopee.tw/list/Intel/Core/i9",
+        "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m4b9ez5v7w74e4",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://shopee.tw",
+            "robotsStatus": 200,
+            "robotsSha256": "563f781b8f42efe4897ae044b55d047f55492e9e035e217ae50790a71534ca48",
+            "error": null
+          },
+          "finalUrl": "https://shopee.tw/list/Intel/Core/i9",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "b4a4773553c0864172155e24f85542e861c4054c019384c5fa791f13892ac6de",
+          "bytes": 225841,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": false
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://down-tw.img.susercontent.com",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m4b9ez5v7w74e4",
+          "contentType": "image/jpeg",
+          "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+          "bytes": 134403,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900KS:94fe86a0eb",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+      "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+      "size": [
+        543,
+        543
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 134403,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass-pending-claude-source-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+        "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+        "pixelHash": "a1d8d53e665497cf13926df88ccbc029c85c3b94ab880779eda63f82c107d626",
+        "dhash": "15905795356170432198",
+        "dhashHex": "dcbcbc9a9a98aec6",
+        "width": 543,
+        "height": 543
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+        "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+        "pixelHash": "a1d8d53e665497cf13926df88ccbc029c85c3b94ab880779eda63f82c107d626",
+        "dhash": "15905795356170432198",
+        "width": 543,
+        "height": 543
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2190,
+        "matches": []
+      },
+      "claudeReviewStatus": "pending",
+      "countsAsNewGroup": false,
+      "admissionExecuted": false,
+      "qualityNotes": [
+        "Clean exact-model front, but source is a general Shopee category, not the exact listing. Prefer the verified serial-bearing box."
+      ],
+      "countsTowardQuota": false,
+      "sourcePageVerified": false,
+      "sourceUrlSpecificity": "category-only",
+      "reusedExistingPending": true,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false
+      },
+      "reconciliationNote": "Existing clean photo not counted in round1 because source is category, not exact listing. Main188 only requires complete visible model and clean real box; requesting new review with source matching explicitly false, existing file untouched."
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false,
+  "note": "Last-gap batch: choose one 12900K photo; other is reserve. Re-review existing pending 12900KS 94fe with category-only source unverified. Nothing counted until cross-review.",
+  "sameModelIdentityReview": {
+    "i9-12900K": "legacy-b07-index.json and legacy-b09-index.json already viewed",
+    "i9-12900KS": "legacy-reuse-12900ks-index.json, all17 originals viewed as contact sheets, no matching base image; serial unavailable so physical independence unverified"
+  }
+}

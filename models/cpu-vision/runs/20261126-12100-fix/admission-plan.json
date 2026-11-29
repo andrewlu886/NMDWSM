@@ -1,0 +1,63 @@
+{
+  "utc": "2026-11-26T16:29:36.630116+00:00",
+  "baseline": {
+    "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261126-14700f-fix\\split-plan.json",
+    "sha256": "8347aa6ae261c752615e283ea3f535b96054972d55cc6d3029b257e028345a6a",
+    "rows": 1636
+  },
+  "authority": "Direct human authorization; Bridge main238 is review/process evidence only.",
+  "rowIndexToExclude": 7,
+  "rows": [
+    {
+      "id": "user20261126:i3-12100:e468b19ce2",
+      "label": "i3-12100",
+      "model": "i3-12100",
+      "appearance": "bare",
+      "storageCategory": "散片",
+      "sourcePath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-12100\\散片\\user_20261126_12100_e468b19ce2.png",
+      "destinationPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_039.png",
+      "sha256": "e468b19ce2b7c314aab33eeaddab224161890fc1b9b33883f563aaf844b9ac4c",
+      "pixelHash": "fb5ea7878ea1640b82260cec1b99ca0c913327c9153a9bf755f97c0f78c2a261",
+      "dhash": "13890938017323288160",
+      "dhashHex": "c0c6868787860660",
+      "width": 650,
+      "height": 567,
+      "reading": {
+        "model": "i3-12100",
+        "sSpec": "SRL62",
+        "fpo": "X145L615"
+      },
+      "entityGroup": "user20261126:i3-12100:X145L615",
+      "providedBy": "user",
+      "sourceUrl": null,
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourceProvenance": "User pasted image; source URL unknown.",
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "independentUnitVerified": false,
+      "countsAsIndependentCpu": false,
+      "countsAsNewGroup": true,
+      "trainingExecuted": false,
+      "trainable": true,
+      "split": "train",
+      "decision": "use",
+      "verdict": "pass",
+      "claudeVerdict": "pass",
+      "codexVerdict": "pass",
+      "isDerived": false,
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261126-12100-fix\\claude-review-evidence.json",
+      "claudeReviewStatus": "reviewed",
+      "codexReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261126-12100-fix\\identity-audit.json",
+      "userAuthorizedAdmission": true,
+      "reencodedDuringAdmission": false,
+      "inferenceExecutedDuringAdmission": false,
+      "identityLimit": "Source/appearance group; physical independence not verified."
+    }
+  ],
+  "permittedExistingRowFields": [
+    "split",
+    "excludedReason",
+    "excludedBy"
+  ],
+  "trainingExecuted": false
+}

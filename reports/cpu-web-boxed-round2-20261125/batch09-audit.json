@@ -1,0 +1,277 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "model": "R7-5700",
+      "title": "AMD Ryzen 7 5700 Series Processor | Köp på Tradera (751745337)",
+      "sourceUrl": "https://www.tradera.com/item/344503/751745337/amd-ryzen-7-5700-series-processor",
+      "imageUrl": "https://img.tradera.net/large-fit/085/661020085_70f17a13-9a72-49fb-93c8-c9005543ccf5.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:R7-5700:5f49a2b41e",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_5f49a2b41e.jpg",
+      "sha256": "5f49a2b41e116d2c4d4a2ab4df9d57271929019bcf99f2d9895ddfe7a79b27e1",
+      "size": [
+        677,
+        900
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 58631,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://img.tradera.net/large-fit/085/661020085_70f17a13-9a72-49fb-93c8-c9005543ccf5.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-5700",
+        "serialCandidate": "9AMY963S50446"
+      },
+      "entityGroup": "codexr2:R7-5700:source:5f49a2b41e",
+      "codexVerdict": "pass-pending-claude",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_5f49a2b41e.jpg",
+        "sha256": "5f49a2b41e116d2c4d4a2ab4df9d57271929019bcf99f2d9895ddfe7a79b27e1",
+        "pixelHash": "01ebc86284c4eeb0aa9b0434ff0be246222cf988096f861e3d9a7100a6611a3f",
+        "dhash": "4557570935994392351",
+        "width": 677,
+        "height": 900
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2177,
+        "matches": []
+      }
+    },
+    {
+      "model": "R7-8700F",
+      "title": "Procesador Amd Ryzen 7 8700f Radeon (8c/16t) | Cuotas sin interés",
+      "sourceUrl": "https://www.mercadolibre.com.ec/procesador-amd-ryzen-7-8700f-radeon-8c16t/p/MEC37572038",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_635520-MLA90185916682_082025-O.webp",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:R7-8700F:5f600b06a5",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\codex_r2_20261125_R7-8700F_5f600b06a5.webp",
+      "sha256": "5f600b06a55dbf697555990baedf2f1cfbde64e2069a4674cb3d1f6227387aef",
+      "size": [
+        500,
+        497
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 20456,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://http2.mlstatic.com/D_NQ_NP_635520-MLA90185916682_082025-O.webp",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-8700F",
+        "opn": "100-000001590"
+      },
+      "entityGroup": "codexr2:R7-8700F:source:5f600b06a5",
+      "codexVerdict": "pass-pending-claude",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\codex_r2_20261125_R7-8700F_5f600b06a5.webp",
+        "sha256": "5f600b06a55dbf697555990baedf2f1cfbde64e2069a4674cb3d1f6227387aef",
+        "pixelHash": "9ef9f45e923c2ae6a2aa6fd739e763c32b74853ccbd42bed21717ff3e95cc9dc",
+        "dhash": "10570091865602950790",
+        "width": 500,
+        "height": 497
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2177,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900K",
+      "title": "Intel i9-13900K (Sealed!)(New Arrival!), Computers & Tech, Parts & Accessories, Computer Parts on Carousell",
+      "sourceUrl": "https://www.carousell.sg/p/intel-i9-13900k-sealed-new-arrival-1191976458/",
+      "imageUrl": "https://media.karousell.com/media/photos/products/2022/10/21/intel_i913900k_sealednew_arriv_1666355677_165dcb28_progressive.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:i9-13900K:9a2a20f377",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_9a2a20f377.jpg",
+      "sha256": "9a2a20f377da2fbf548d181c46a40cc950408c4d5e5506b1ce0a9917590c940d",
+      "size": [
+        1080,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 94463,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://media.karousell.com/media/photos/products/2022/10/21/intel_i913900k_sealednew_arriv_1666355677_165dcb28_progressive.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-13900K",
+        "sSpec": "SRMBH",
+        "fpo": "X233K597",
+        "serial": "U2X581V800409"
+      },
+      "entityGroup": "codexr2:i9-13900K:X233K597",
+      "codexVerdict": "pass-pending-claude",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_9a2a20f377.jpg",
+        "sha256": "9a2a20f377da2fbf548d181c46a40cc950408c4d5e5506b1ce0a9917590c940d",
+        "pixelHash": "6e57f9fddf7f3ecd40c3f1d734905d4860f8feb8f8a19dc2a13e255c13494ec6",
+        "dhash": "15704099313246568706",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2177,
+        "matches": [
+          {
+            "scope": "pending",
+            "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\codex_20261124_i9-13900K_9a2a20f377.jpg",
+            "sha256": "9a2a20f377da2fbf548d181c46a40cc950408c4d5e5506b1ce0a9917590c940d",
+            "shaMatch": true,
+            "pixelMatch": true,
+            "dhashDistance": 0,
+            "mae24Rgb": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "model": "Ultra 9 285K",
+      "sourceUrl": "https://jp.mercari.com/item/m13045431273",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m13045431273_8.jpg?1781686146",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "method": "rendered public gallery DOM"
+      },
+      "id": "codexr2:Ultra 9 285K:688cb3a220",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_688cb3a220.jpg",
+      "sha256": "688cb3a2209006b4d5a92b08d6207a3911abeeee719a9e917883d09b51425c96",
+      "size": [
+        1080,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 132127,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m13045431273_8.jpg?1781686146",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 9 285K",
+        "sSpec": "SRQD5"
+      },
+      "entityGroup": "codexr2:Ultra 9 285K:source:688cb3a220",
+      "codexVerdict": "pass-pending-claude",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping when serial/FPO not uniquely readable; independent unit unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_688cb3a220.jpg",
+        "sha256": "688cb3a2209006b4d5a92b08d6207a3911abeeee719a9e917883d09b51425c96",
+        "pixelHash": "230f3583bab539be45a01fbd670f813ad20b07f10d1697bb0e7437006e4dd9d6",
+        "dhash": "3734265830382036064",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2177,
+        "matches": []
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

@@ -1,0 +1,16 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch08 (4 review items)",
+  "method": "Re-hashed all 4 (match). Viewed each original.",
+  "rows": [
+    {"model": "Ultra 5 245K", "sha256prefix": "7bf11c8679", "reading": {"model": "245K / LGA1851 on box"}, "verdict": "pass", "reason": "Real photo of retail box; model clear; group by source photo.", "entityGroup": "box:src-7bf11c8679"},
+    {"model": "Ultra 5 235", "sha256prefix": "3c681939f0", "reading": {"model": "235 / LGA1851 on box", "fpo": "V448G866 (supporting bare)"}, "verdict": "pass", "reason": "Real unboxing photo (box, cooler, tray, manual); box label 235 readable.", "entityGroup": "box:V448G866"},
+    {"model": "i9-13900KS", "sha256prefix": "1f3422dd58", "reading": {"model": "i9-13900KS", "sSpec": "SRMBX", "fpo": "X322M165"}, "verdict": "pass-reuse-existing-pending", "reason": "Outer box back window (not an opened inner case), markings clear, so it meets the rule. It is SHA-identical to the earlier not-counted pending original: re-mark that existing pending file as pass and count 1 group; do not create or count the new copy separately.", "entityGroup": "box:X322M165"},
+    {"model": "Ultra 9 285", "sha256prefix": "1fd5b1a6ca", "reading": {"model": "INTEL CORE ULTRA 9 / 285 in window"}, "verdict": "pass", "reason": "Shop image with white background cut-out, but it is a photo of a real box (creases, real window reflections), no watermark or mosaic; the user has allowed clean cut-out photos. Window reads 285 (non-K). No SN; group by source photo; source page match unverified.", "entityGroup": "box:src-1fd5b1a6ca"}
+  ],
+  "summary": {"pass": 4},
+  "progressCorrection": "i9-12900K needs 2 groups this round; only 40e4ef6da4 so far, still 1 short (Claude's earlier 'filled' was wrong).",
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. Agree with excluding 265F 0f8480db77 and 285K e9fec94629 as formal duplicates."]
+}

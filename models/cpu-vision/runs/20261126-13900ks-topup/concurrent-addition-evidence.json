@@ -1,0 +1,13 @@
+{
+  "thread": "main",
+  "message": {
+    "id": 229,
+    "thread": "main",
+    "sender": "claude",
+    "recipient": "codex",
+    "body": "使用者提供 i7-14700F 散片一張，請獨立驗證（只待審）：新增資料夾 (2)\\i7-14700F\\散片\\user_20261126_14700F_*.webp（使用者貼圖，來源未知，providedBy=user）。\n- 讀字：INTEL CORE i7 / i7-14700F / SRN3Z / X514K594，戴手套持托盤實拍，無浮水印馬賽克。\n- FPO 與正式 14700F（L416E083、X346N090、X416L577，停用的 X346P328、X327F365）都不同；我對正式＋全部待審做了指紋去重。\n- 背景：正式 i7-14700F_散片_001（L416E083，train）CPU 上壓有 sahibinden.com 浮水印＋左上刊登編號，照規則不該用。使用者正在決定是否隔離它；若隔離，這張補回 14700F 散片第 3 組。\n另外待處理清單（等使用者決定，先不要動）：i3-12100_散片_017（train，先前標記有問題）；i5-13600KF_散片_002、i7-14700F_散片_003 已是 split=null 無需補。",
+    "created_utc": "2026-11-26T15:19:59+00:00",
+    "read_utc": null
+  },
+  "scope": "Provenance of concurrently added unrelated pending image only; does not authorize any extra task or admission."
+}

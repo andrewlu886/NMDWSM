@@ -41,7 +41,11 @@ def canonical(model):
 
 
 def text_matches(lines, labels, min_confidence=0.6):
-    """No fuzzy digit matching. Match complete suffixes, including F/KF/X3D/PRO."""
+    """No fuzzy digit matching. Match complete suffixes, including F/KF/X3D/PRO.
+
+    Only fixed, label-specific OCR confusions are accepted, never inside the model digits: the Intel family
+    letter i, X3D read as X30/XJD/XZD/XAD, a G suffix read as 6, and an Ultra model printed without its
+    'Ultra n' series line. Each one still has to spell a complete real model with its full suffix."""
     kept = [str(text).upper() for text, score in lines if score >= min_confidence]
     text = ' '.join(kept)
     # OCR commonly separates a suffix with spaces. Never remove arbitrary letters.
@@ -49,24 +53,38 @@ def text_matches(lines, labels, min_confidence=0.6):
     sep = r'[\s_\-]*'
     # A base model must not accidentally match a visibly printed variant suffix.
     end = r'(?![A-Z0-9]|\s*(?:KF|KS|K|F|G|GT|X|XT|X3D|PRO|PLUS)\b)'
+    # A corrected or series-less reading must be followed by a space or the end of the text.
+    strict_end = end + r'(?!\S)'
+    intel_context = re.search(r'INTEL|CORE|LGA\s*1[78]\d\d|(?<![A-Z0-9])[XLVU]\d{3}[A-Z0-9]\d{3}(?![A-Z0-9])', text)
+    ultra_context = re.search(r'ULTRA|LGA\s*1851|(?<![A-Z0-9])[XLVU]\d{3}[A-Z0-9]\d{3}(?![A-Z0-9])', text)
     matches = []
     for label in labels:
         if label.startswith('i'):
             prefix, digits, suffix = re.fullmatch(r'(i[3579])-(\d+)([A-Z]*)', label, re.I).groups()
             key = sep.join(prefix.upper()) + sep + digits + sep + sep.join(suffix.upper())
             found = re.search(r'(?<![A-Z0-9])' + key + end, text) is not None
-            if not found and re.search(r'INTEL|CORE', text):
-                # On etched labels, OCR often reads the letter i as 1/l/0/[.
+            if not found and intel_context:
+                # On etched labels and box faces, OCR often reads the letter i as 1/l/0/[/{/|.
                 # Only normalize that family prefix; SKU digits and suffix stay exact.
-                alternate = r'[I1L0O\[]' + sep + prefix[-1] + sep + digits + sep + sep.join(suffix.upper())
+                alternate = r'[I1L0O\[\{\|!]' + sep + prefix[-1] + sep + digits + sep + sep.join(suffix.upper())
                 found = re.search(r'(?<![A-Z0-9])' + alternate + end, text) is not None
         elif label.startswith('R'):
             parts = label.upper().split('-')
             digits, suffix = re.fullmatch(r'(\d+)([A-Z0-9]*)', parts[1]).groups()
             key = digits + sep + sep.join(suffix)
+            # A misread suffix must touch the digits ('5600 6-Core' is an R5-5600 box line, not 5600G) and must
+            # end the reading: in '9950XJD?' the '?' is an unread character (9950X3D2), not the end of the model.
+            confused = None
+            if suffix.startswith('X3D'):
+                confused = digits + sep + r'X(?:30|3O|JD|ZD|Z0|AD)' + ''.join(sep + c for c in suffix[3:])
+            elif suffix.startswith('G'):
+                confused = digits + '6' + ''.join(sep + c for c in suffix[1:])
             if len(parts) > 2:
-                key = '(?:' + key + sep + re.escape(parts[2]) + '|' + re.escape(parts[2]) + sep + key + ')'
+                pro = lambda value: '(?:' + value + sep + re.escape(parts[2]) + '|' + re.escape(parts[2]) + sep + value + ')'
+                key, confused = pro(key), confused and pro(confused)
             found = re.search(r'(?<![A-Z0-9])' + key + end, text) is not None
+            if not found and confused:
+                found = re.search(r'(?<![A-Z0-9])' + confused + strict_end, text) is not None
             found = found and bool(re.search(r'AMD|RYZEN', text))
             found = found and not re.search(r'\bRX[\s-]*' + re.escape(digits), text)
             if len(parts) == 2 and re.search(r'\bPRO' + sep + re.escape(digits), text):
@@ -74,6 +92,13 @@ def text_matches(lines, labels, min_confidence=0.6):
         else:
             key = sep.join(re.escape(part) for part in label.upper().split())
             found = re.search(r'(?<![A-Z0-9])' + key + end, text) is not None
+            series = re.fullmatch(r'ULTRA \d (\d{3})([A-Z]*)((?: PLUS)?)', label.upper())
+            if not found and series:
+                # Box faces and some IHS reads carry only '265KF' / '270K Plus'. A bare number with a suffix
+                # needs Intel Ultra context; a bare suffix-less number needs the word ULTRA itself.
+                bare = series.group(1) + sep + sep.join(series.group(2)) + (sep + 'PLUS' if series.group(3) else '')
+                if (ultra_context if series.group(2) else re.search(r'ULTRA', text)):
+                    found = re.search(r'(?<![A-Z0-9])' + bare + strict_end, text) is not None
         if found:
             matches.append(label)
     if min_confidence > 0:
@@ -184,6 +209,43 @@ class Recognizer:
         self.reader = easyocr.Reader(['en'], gpu=False,
                                      model_storage_directory=str(self.directory / 'ocr'),
                                      download_enabled=False, verbose=False)
+        # Official S-spec/OPN table switches to rule B (text_v3); without it the older text rule applies.
+        table = self.directory / 'official-sku-codes.json'
+        self.official = None
+        if table.exists():
+            import text_v3
+            self.official = text_v3.load_official(table)
+
+    def decide(self, probabilities, labels, lines, policy, family_probabilities=None, brand_probabilities=None, gemma_model=None):
+        if getattr(self, 'official', None) is None:
+            return decide(probabilities, labels, lines, policy, family_probabilities, brand_probabilities)
+        import text_v3
+        result = text_v3.decide_v3(probabilities, labels, lines, policy, self.official, family_probabilities, brand_probabilities, gemma_model)
+        # Rule B needs one readable SKU (printed model or official code, never conflicting) plus visual agreement;
+        # an official code is optional. Gemma fusion adds nothing beyond an accepted result.
+        result.update(textVerified=result['accepted'], fusionEligible=result['accepted'],
+                      families=family_probabilities or {}, brands=brand_probabilities or {})
+        return result
+
+    def code_region(self, records, label, original_size, resized_size):
+        import text_v3
+        threshold = text_v3.rule_b_minimum(self.metadata['policy'])
+        sx, sy = original_size[0] / resized_size[0], original_size[1] / resized_size[1]
+        best = None
+        for record in records:
+            if label not in text_v3.read_codes([(record['text'], record['confidence'])], self.official, threshold).values():
+                continue
+            xs = [p[0] for p in record['box']]; ys = [p[1] for p in record['box']]
+            if record['stage'] == 'resized-upload':
+                box = [int(min(xs) * sx), int(min(ys) * sy), round(max(xs) * sx), round(max(ys) * sy)]
+                height = (max(ys) - min(ys)) * sy
+            else:
+                box, height = list(record['cropInOriginalUpload']), (max(ys) - min(ys)) / record['resizeScale']
+            if not best or height > best['nativeTextHeight']:
+                best = {'id': 'code-0', 'boxInOriginalUpload': box, 'model': canonical(label), 'ocrModels': [],
+                        'accepted': True, 'fusionEligible': True, 'nativeTextHeight': round(float(height), 2),
+                        'contextReadingIndexes': [], 'evidence': 'official_code'}
+        return best
 
     @torch.inference_mode()
     def recognize(self, image, gemma_observation=''):
@@ -206,12 +268,12 @@ class Recognizer:
                     for box, text, score in items]
         physical_readings = record_readings(readings, image.size, 'resized-upload')
         lines = [(text, float(score)) for _, text, score in readings]
-        result = decide(probabilities, self.metadata['labels'], lines, self.metadata['policy'], family_probabilities, brand_probabilities)
         # Gemma supplies a hypothesis, never OCR truth or a replacement label.
         observed = re.search(r'(?:^|\n)\s*Model\s*:\s*([^\n]+)', gemma_observation, re.I)
         compact = lambda value: re.sub(r'[^A-Z0-9]', '', re.sub(r'INTEL|AMD|CORE|RYZEN', '', value.upper()))
         target = next((label for label in self.metadata['labels']
                        if observed and compact(canonical(label)) == compact(observed[1])), None)
+        result = self.decide(probabilities, self.metadata['labels'], lines, self.metadata['policy'], family_probabilities, brand_probabilities, target)
         guided = {'receivedGemma': bool(gemma_observation), 'hypothesis': target, 'focusedOcr': False}
         regions = label_regions(readings, self.metadata['labels'], image.size)
         if not regions and not result['accepted'] and readings and target:
@@ -227,7 +289,7 @@ class Recognizer:
             x0,y0,x1,y1=region['rect'];group=region['readings']
             region_lines=[(text,float(score)) for _,text,score in group]
             region_lines.extend((text,score) for _,text,score in brand_context)
-            decision=decide(probabilities,self.metadata['labels'],region_lines,self.metadata['policy'],family_probabilities,brand_probabilities)
+            decision=self.decide(probabilities,self.metadata['labels'],region_lines,self.metadata['policy'],family_probabilities,brand_probabilities,target)
             sx,sy=original_image.width/image.width,original_image.height/image.height
             original_box=(int(x0*sx),int(y0*sy),min(original_image.width,round(x1*sx)),min(original_image.height,round(y1*sy)))
             region_id=f'label-{region_index}'
@@ -249,16 +311,21 @@ class Recognizer:
                     record.update(cropInResizedUpload=[x0,y0,x1,y1],cropInOriginalUpload=list(original_box),rotationDegrees=angle,resizeScale=scale,preprocessing='grayscale_contrast_2',regionId=region_id)
                 physical_readings.extend(crop_records)
                 lines.extend(extra);region_lines.extend(extra)
-                decision=decide(probabilities,self.metadata['labels'],region_lines,self.metadata['policy'],family_probabilities,brand_probabilities)
+                decision=self.decide(probabilities,self.metadata['labels'],region_lines,self.metadata['policy'],family_probabilities,brand_probabilities,target)
                 guided['focusedOcr']=True
             region_results.append({'id':region_id,'boxInOriginalUpload':list(original_box),'model':decision['model'],
                 'ocrModels':[canonical(label) for label in decision['ocrModels']],'accepted':decision['accepted'],
                 'fusionEligible':decision['fusionEligible'],'nativeTextHeight':round(region['textHeight']*sy,2),
                 'contextReadingIndexes':[i for i,_,_ in brand_context]})
-        result=decide(probabilities,self.metadata['labels'],lines,self.metadata['policy'],family_probabilities,brand_probabilities)
+        result=self.decide(probabilities,self.metadata['labels'],lines,self.metadata['policy'],family_probabilities,brand_probabilities,target)
         # Clear text on either the CPU or the box suffices. A different complete
         # SKU in another region remains a conflict in the combined raw OCR.
         accepted_region=max((region for region in region_results if region['accepted'] and region['model']==result['model']),key=lambda region:region['nativeTextHeight'],default=None)
+        if result['accepted'] and not accepted_region and result.get('codes') and set(result['ocrModels'])<=set(result['codes'].values()):
+            # Rule B accepted on an official code (any model read agrees with it): the confident code line itself
+            # is the label region.
+            accepted_region=self.code_region(physical_readings,result['label'],original_image.size,image.size)
+            if accepted_region: region_results.append(accepted_region)
         if result['accepted'] and not accepted_region:
             result.update(accepted=False,textVerified=False,model=None,label=None,reason='no_complete_label_region')
         fusion=[]

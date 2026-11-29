@@ -1,0 +1,18 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch03 (7 files)",
+  "method": "Re-hashed all 7 (match). Viewed each original and zoomed every SN line at native resolution.",
+  "rows": [
+    {"model": "R7-5800XT", "sha256prefix": "f3aa8d9d9f", "reading": {"model": "AMD Ryzen 7 5800XT", "sn": "about 9AD1052Q40027, too small to be certain"}, "verdict": "pass", "reason": "Real photo of box label; model clear. SN text is about 6 px and not unambiguous, so group by source photo.", "entityGroup": "box:src-f3aa8d9d9f"},
+    {"model": "R7-5800X", "sha256prefix": "22ecddc096", "reading": {"model": "AMD Ryzen 7 5800X", "sn": "9JK5720010050 (9th char 0 or O)"}, "verdict": "pass", "reason": "Real photo of box label; model and SN clear. Source page 404 (sourcePageVerified=false), same handling as the user's earlier decisions on removed listings.", "entityGroup": "box:9JK5720010050"},
+    {"model": "R5-3400G", "sha256prefix": "bead202733", "reading": {"model": "AMD Ryzen 5 3400G", "sn": "9HM0237Q90470"}, "verdict": "pass", "reason": "Real photo of box label. Zoomed SN reads 9HM0237Q90470 (character after Q looks like 9, not 0 as Codex read); grouping unaffected.", "entityGroup": "box:9HM0237Q90470"},
+    {"model": "R5-3600", "sha256prefix": "9b548a1521", "reading": {"model": "AMD Ryzen 5 3600", "sn": "9JB4461Q00629"}, "verdict": "pass", "reason": "Real photo of box label; agrees with Codex.", "entityGroup": "box:9JB4461Q00629"},
+    {"model": "R5-5600", "sha256prefix": "29faf7b946", "reading": {"model": "AMD Ryzen 5 5600", "sn": "9AAK954T30030"}, "verdict": "pass", "reason": "Real photo of box label. Zoomed SN reads 9AAK954T30030 (954, not 964 as Codex read).", "entityGroup": "box:9AAK954T30030"},
+    {"model": "R5-7500F", "sha256prefix": "12f2d68394", "reading": {"model": "AMD Ryzen 5 7500F", "sn": "9AD1355S40018", "opn": "100-000000597"}, "verdict": "pass", "reason": "Real photo of a Korean distributor (DWcts) retail box; the printed distributor band shows the full model and serial. Physical label, not a watermark. Source page 403 (sourcePageVerified=false).", "entityGroup": "box:9AD1355S40018"},
+    {"model": "R5-5600G", "sha256prefix": "0ed992ed89", "reading": {"model": "AMD Ryzen 5 5600G (NOT FOR RESALE label)"}, "verdict": "pass", "reason": "Real photo of a retail box with a physical not-for-resale sample label; model clear; no serial; group by source photo.", "entityGroup": "box:src-0ed992ed89"}
+  ],
+  "summary": {"pass": 7, "readingCorrections": ["R5-5600 9AAK954T30030", "R5-3400G 9HM0237Q90470"]},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted."]
+}

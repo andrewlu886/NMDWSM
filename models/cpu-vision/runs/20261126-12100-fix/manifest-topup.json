@@ -1,0 +1,127 @@
+{
+  "rows": [
+    {
+      "id": "user20261126:i3-12100:e468b19ce2",
+      "label": "i3-12100",
+      "model": "i3-12100",
+      "appearance": "bare",
+      "storageCategory": "散片",
+      "sourcePath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-12100\\散片\\user_20261126_12100_e468b19ce2.png",
+      "destinationPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_039.png",
+      "sha256": "e468b19ce2b7c314aab33eeaddab224161890fc1b9b33883f563aaf844b9ac4c",
+      "pixelHash": "fb5ea7878ea1640b82260cec1b99ca0c913327c9153a9bf755f97c0f78c2a261",
+      "dhash": "13890938017323288160",
+      "dhashHex": "c0c6868787860660",
+      "width": 650,
+      "height": 567,
+      "reading": {
+        "model": "i3-12100",
+        "sSpec": "SRL62",
+        "fpo": "X145L615"
+      },
+      "entityGroup": "user20261126:i3-12100:X145L615",
+      "providedBy": "user",
+      "sourceUrl": null,
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourceProvenance": "User pasted image; source URL unknown.",
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "independentUnitVerified": false,
+      "countsAsIndependentCpu": false,
+      "countsAsNewGroup": true,
+      "trainingExecuted": false,
+      "trainable": true,
+      "split": "train",
+      "decision": "use",
+      "verdict": "pass",
+      "claudeVerdict": "pass",
+      "codexVerdict": "pass",
+      "isDerived": false,
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261126-12100-fix\\claude-review-evidence.json",
+      "claudeReviewStatus": "reviewed",
+      "codexReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261126-12100-fix\\identity-audit.json",
+      "userAuthorizedAdmission": true,
+      "reencodedDuringAdmission": false,
+      "inferenceExecutedDuringAdmission": false,
+      "identityLimit": "Source/appearance group; physical independence not verified.",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_039.png",
+      "file": "i3-12100/散片/i3-12100_散片_039.png",
+      "relative": "i3-12100/散片/i3-12100_散片_039.png",
+      "origin": "new",
+      "key": "new:e468b19ce2b7c314aab33eeaddab224161890fc1b9b33883f563aaf844b9ac4c",
+      "jointGroup": "entity:user20261126:i3-12100:X145L615",
+      "admissionStatus": "admitted-user-authorized",
+      "reason": "Train replacement for label/S-spec-mismatched oldgroup:7; other baseline rows frozen."
+    }
+  ],
+  "excludedExistingRow": {
+    "before": {
+      "origin": "old",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_017.jpg",
+      "relative": "i3-12100\\散片\\i3-12100_散片_017.jpg",
+      "label": "i3-12100",
+      "sha256": "94409e9f83cfc564f2cb16389537472a91f0bd7d8284aa71a57c7a9b6672c21b",
+      "pixelHash": "257debb25ccafde23b6b46f1e14f34b98bf291d4450465e33d4f4ffe3e53d0da",
+      "oldGroup": 7,
+      "oldSplit": "train",
+      "legacyStatus": "pending",
+      "labelTrust": "claude-visual-confirmed",
+      "libraryReference": false,
+      "split": "train",
+      "reason": "frozen 2026-10-05 split",
+      "jointGroup": "oldgroup:7"
+    },
+    "after": {
+      "origin": "old",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_017.jpg",
+      "relative": "i3-12100\\散片\\i3-12100_散片_017.jpg",
+      "label": "i3-12100",
+      "sha256": "94409e9f83cfc564f2cb16389537472a91f0bd7d8284aa71a57c7a9b6672c21b",
+      "pixelHash": "257debb25ccafde23b6b46f1e14f34b98bf291d4450465e33d4f4ffe3e53d0da",
+      "oldGroup": 7,
+      "oldSplit": "train",
+      "legacyStatus": "pending",
+      "labelTrust": "claude-visual-confirmed",
+      "libraryReference": false,
+      "split": null,
+      "reason": "frozen 2026-10-05 split",
+      "jointGroup": "oldgroup:7",
+      "excludedReason": "S-spec SRL63 belongs to i3-12100F; label/S-spec mismatch, likely relabelled",
+      "excludedBy": "user-decision-20261126"
+    }
+  },
+  "diff": {
+    "baselinePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261126-14700f-fix\\split-plan.json",
+    "baselineSha256": "8347aa6ae261c752615e283ea3f535b96054972d55cc6d3029b257e028345a6a",
+    "oldRows": 1636,
+    "newRows": 1637,
+    "modifiedExistingRows": 1,
+    "addedRows": 1,
+    "unchangedExistingRows": 1635,
+    "changedRowIndexZeroBased": 7,
+    "changedRowPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_017.jpg",
+    "changedFields": {
+      "split": {
+        "before": "train",
+        "after": null
+      },
+      "excludedReason": {
+        "beforeFieldPresent": false,
+        "after": "S-spec SRL63 belongs to i3-12100F; label/S-spec mismatch, likely relabelled"
+      },
+      "excludedBy": {
+        "beforeFieldPresent": false,
+        "after": "user-decision-20261126"
+      }
+    },
+    "unchangedOtherFieldsInChangedRow": true,
+    "allOtherRowsExactlyEqual": true,
+    "appendedRowIndexZeroBased": 1636,
+    "appendedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_039.png",
+    "appendedSplit": "train",
+    "excludedImageFileUnchanged": true,
+    "frozen016RowAndFileUnchanged": true
+  },
+  "trainingExecuted": false,
+  "physicalFilesDeletedOrMoved": false
+}

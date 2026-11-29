@@ -1,0 +1,522 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "model": "R7-5700G",
+      "title": "AMD Ryzen 7 5700G Processor (4.6 GHz, 8 Cores, Socket AM4) Box - 100-100000263BOX for sale online | eBay",
+      "sourceUrl": "https://www.ebay.com/p/7047406087",
+      "imageUrl": "https://i.ebayimg.com/images/g/k~cAAeSwPw9p6qMA/s-l1200.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result; page match not independently verified"
+      },
+      "id": "codexr2:R7-5700G:85a27ea02a",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700G\\盒裝\\codex_r2_20261125_R7-5700G_85a27ea02a.jpg",
+      "sha256": "85a27ea02a7f500e9ef84cff3fbc87a089c83f417cc86421de051c704bce4207",
+      "size": [
+        1200,
+        751
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 199968,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.ebayimg.com/images/g/k~cAAeSwPw9p6qMA/s-l1200.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-5700G",
+        "serial": "9KI9615P20478"
+      },
+      "entityGroup": "codexr2:R7-5700G:9KI9615P20478",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Tiny ambiguous serials supplied as candidates only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700G\\盒裝\\codex_r2_20261125_R7-5700G_85a27ea02a.jpg",
+        "sha256": "85a27ea02a7f500e9ef84cff3fbc87a089c83f417cc86421de051c704bce4207",
+        "pixelHash": "805dfb03ee0eaa7dee88140c2f3a5e87d84da5d66242046073fbfbff38724da0",
+        "dhash": "2819576170545583766",
+        "width": 1200,
+        "height": 751
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1957,
+        "matches": []
+      }
+    },
+    {
+      "model": "R7-5700X",
+      "title": "RECENZE: AMD Ryzen 7 5700X - důstojný nástupce Ryzenu 7 3700X? | Diit.cz",
+      "sourceUrl": "https://diit.cz/clanek/recenze-amd-ryzen-7-5700x-dustojny-nastupce-ryzenu-7-3700x",
+      "imageUrl": "https://cdr.cz/sites/default/files/r75700x-2.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery11.json",
+        "pageSha256": "cdd0ed6765cf2d98ae75b17e2c45a6b96ac49ff3cd06de58d3046ea58d0f0c7e",
+        "matchingPageImageUrl": "https://diit.cz/sites/default/files/r75700x-2.jpg"
+      },
+      "id": "codexr2:R7-5700X:f5b8ca6a7c",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_f5b8ca6a7c.jpg",
+      "sha256": "f5b8ca6a7c205712160e297f9eef0fe8f7fd03811e0367f912fa1b32414555e1",
+      "size": [
+        1200,
+        1044
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 701305,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://cdr.cz/sites/default/files/r75700x-2.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-5700X",
+        "serialCandidate": "9LC4524U20731"
+      },
+      "entityGroup": "codexr2:R7-5700X:source:f5b8ca6a7c",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Tiny ambiguous serials supplied as candidates only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_f5b8ca6a7c.jpg",
+        "sha256": "f5b8ca6a7c205712160e297f9eef0fe8f7fd03811e0367f912fa1b32414555e1",
+        "pixelHash": "cfcf75761413110b308e654e46b9a3cefc3aced8514a2590f2fc084983737fdf",
+        "dhash": "8128045762544045196",
+        "width": 1200,
+        "height": 1044
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1957,
+        "matches": []
+      }
+    },
+    {
+      "model": "R7-5700X3D",
+      "title": "Ryzen 7 5700X3D (Gebraucht) in Hochdorf für CHF 161 – mit Lieferung auf Ricardo kaufen",
+      "sourceUrl": "https://www.ricardo.ch/de/a/ryzen-7-5700x3d-1327148852/",
+      "imageUrl": "https://img.ricardostatic.ch/images/e98cde4c-f528-4509-af76-7df251dbf789/t_1000x750/ryzen-7-5700x3d",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result; page match not independently verified"
+      },
+      "id": "codexr2:R7-5700X3D:a67072d8dc",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700X3D\\盒裝\\codex_r2_20261125_R7-5700X3D_a67072d8dc.jpg",
+      "sha256": "a67072d8dcf7dd9e99673440d415cd53a07e7b4ff17cbacbea9cfc5ce257844f",
+      "size": [
+        563,
+        750
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 45647,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://img.ricardostatic.ch/images/e98cde4c-f528-4509-af76-7df251dbf789/t_1000x750/ryzen-7-5700x3d",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-5700X3D",
+        "serialCandidate": "9MA9864O40035"
+      },
+      "entityGroup": "codexr2:R7-5700X3D:source:a67072d8dc",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Tiny ambiguous serials supplied as candidates only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700X3D\\盒裝\\codex_r2_20261125_R7-5700X3D_a67072d8dc.jpg",
+        "sha256": "a67072d8dcf7dd9e99673440d415cd53a07e7b4ff17cbacbea9cfc5ce257844f",
+        "pixelHash": "d18399437fae6da007fe16d78dd9f02817338095c5cbc11c7907f894010a312e",
+        "dhash": "14085040845789077514",
+        "width": 563,
+        "height": 750
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1957,
+        "matches": []
+      }
+    },
+    {
+      "model": "R7-5800X3D",
+      "title": "AMD Ryzen 7 5800X3D Processor (3.4GHz, 8 Cores, AM4) 730143313797| eBay",
+      "sourceUrl": "https://www.ebay.com/itm/116390779443",
+      "imageUrl": "https://i.ebayimg.com/images/g/gjgAAeSw95loi3af/s-l1200.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result; page match not independently verified"
+      },
+      "id": "codexr2:R7-5800X3D:55ebee6382",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_r2_20261125_R7-5800X3D_55ebee6382.jpg",
+      "sha256": "55ebee6382d1df41b76adf2973e31ab8882bb354ba59ef599f769083caaa1758",
+      "size": [
+        900,
+        1200
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 216167,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.ebayimg.com/images/g/gjgAAeSw95loi3af/s-l1200.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-5800X3D",
+        "serial": "9KR8328M30513"
+      },
+      "entityGroup": "codexr2:R7-5800X3D:9KR8328M30513",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Tiny ambiguous serials supplied as candidates only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_r2_20261125_R7-5800X3D_55ebee6382.jpg",
+        "sha256": "55ebee6382d1df41b76adf2973e31ab8882bb354ba59ef599f769083caaa1758",
+        "pixelHash": "8c2c8deae4c46ce60f397c8fbb8ca97b29ad6d1bb0d8450d56448b279a8d4117",
+        "dhash": "288082488534959903",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1957,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-14900K",
+      "title": "Intel Core i9-14900KF Processor (5.6 GHz, 24 Cores, LGA 1700) - RETAIL BOX ONLY | eBay",
+      "sourceUrl": "https://www.ebay.com/itm/366112568637",
+      "imageUrl": "https://i.ebayimg.com/images/g/V88AAeSw3mZpW9E1/s-l960.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:i9-14900K:5a67c82821",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_5a67c82821.jpg",
+      "sha256": "5a67c82821b8117d44435a1814e8502dac84ccafbc3a343191c8d51ff9081cd5",
+      "size": [
+        960,
+        720
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 83594,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.ebayimg.com/images/g/V88AAeSw3mZpW9E1/s-l960.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-14900K",
+        "sSpec": "SRN48",
+        "fpo": "X408M704"
+      },
+      "entityGroup": "codexr2:i9-14900K:X408M704",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Tiny ambiguous serials supplied as candidates only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_5a67c82821.jpg",
+        "sha256": "5a67c82821b8117d44435a1814e8502dac84ccafbc3a343191c8d51ff9081cd5",
+        "pixelHash": "b987b7a82d369e2879d6d20af26071cf17c9e6de9311bb7724cad6cb33bd03b6",
+        "dhash": "153992139126924",
+        "width": 960,
+        "height": 720
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1957,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-14900K",
+      "title": "Intel Core i9 14900K Original Verpackt Garantie (Neu und originalverpackt) in Wald ZH für CHF 360 – nur Abholung auf Ricardo kaufen",
+      "sourceUrl": "https://www.ricardo.ch/de/a/intel-core-i9-14900k-original-verpackt-garantie-1311806590/",
+      "imageUrl": "https://img.ricardostatic.ch/images/44713992-2e62-4d78-874f-21e0d3f9f83a/t_1800x1350/intel-core-i9-14900k-original-verpackt-garantie",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:i9-14900K:bad0962dd4",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_bad0962dd4.jpg",
+      "sha256": "bad0962dd40f75d870316520466f8412861d76188afdac3c2fb4260c15dcc813",
+      "size": [
+        1539,
+        1350
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 244238,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://img.ricardostatic.ch/images/44713992-2e62-4d78-874f-21e0d3f9f83a/t_1800x1350/intel-core-i9-14900k-original-verpackt-garantie",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-14900K"
+      },
+      "entityGroup": "codexr2:i9-14900K:source:bad0962dd4",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Tiny ambiguous serials supplied as candidates only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_bad0962dd4.jpg",
+        "sha256": "bad0962dd40f75d870316520466f8412861d76188afdac3c2fb4260c15dcc813",
+        "pixelHash": "69d3915d54f22311c8a8a063bb5b7ca912797d39b366f2e583e2d31885d5a971",
+        "dhash": "15336107785317527600",
+        "width": 1539,
+        "height": 1350
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1957,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-12900",
+      "title": "NEW Intel Original i9 Laminar RH1 RGB LGA1700 for 12, 13, 14 GEN MPN: M23815-001 | eBay",
+      "sourceUrl": "https://www.ebay.com/itm/266774918038",
+      "imageUrl": "https://i.ebayimg.com/images/g/RPUAAOSwLShmIVMO/s-l1200.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:i9-12900:2f6dba6458",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_r2_20261125_i9-12900_2f6dba6458.jpg",
+      "sha256": "2f6dba64586bb17bc86e69f8462d805b8807bbd882bd18708715f4daf9c429ac",
+      "size": [
+        900,
+        1200
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 213381,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.ebayimg.com/images/g/RPUAAOSwLShmIVMO/s-l1200.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-12900"
+      },
+      "entityGroup": "codexr2:i9-12900:source:2f6dba6458",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Tiny ambiguous serials supplied as candidates only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_r2_20261125_i9-12900_2f6dba6458.jpg",
+        "sha256": "2f6dba64586bb17bc86e69f8462d805b8807bbd882bd18708715f4daf9c429ac",
+        "pixelHash": "3f33a6e3baf23e4f6b7f3651002efa2c82d710764000a51692b276e3961d5b07",
+        "dhash": "18186908486439453412",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1957,
+        "matches": []
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false,
+  "identityAudit": {
+    "legacyIndex": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-boxed-round2-20261125\\legacy-b04-index.json",
+    "sameModelLegacyRows": 90,
+    "independentUnitVerified": false,
+    "allLegacyContactSheetsViewed": true,
+    "limitations": "Some tiny/blurred legacy serials are unreadable; no proof of independent physical units is claimed. Intel X408M704 differs from readable legacy FPOs."
+  },
+  "requestedAction": "Original-resolution physical box and reading review; independently check hashes, identity, and source limitations. Pending only.",
+  "exclusions": [
+    {
+      "sha256prefix": "52f761b058",
+      "reason": "Exact parent already in prior pending collection, and label derivative admitted with same X517J390. Not a new group."
+    }
+  ],
+  "additionalCropReviewRequests": [
+    {
+      "model": "Ultra 9 285K",
+      "title": "Subito - TORINO HI-TECH - CPU INTEL CORE ULTRA 9 285K - NUOVO SIGILLATO - Informatica In vendita a Torino",
+      "sourceUrl": "https://www.subito.it/informatica/cpu-intel-core-ultra-9-285k-nuovo-sigillato-torino-635284330.htm",
+      "imageUrl": "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/0d/0dd0c452-859c-431f-939c-70ae52dc0159?rule=fullscreen-1x-auto",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:Ultra 9 285K:ba820a8ae6",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_ba820a8ae6.jpg",
+      "sha256": "ba820a8ae6efec38630da6a946f476448681ad3a568a704e9e72efce7a61619a",
+      "size": [
+        810,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 79235,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/0d/0dd0c452-859c-431f-939c-70ae52dc0159?rule=fullscreen-1x-auto",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending-crop",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "countsTowardQuota": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnPhysicalPriceSticker": true,
+        "physicalPriceStickerAllowed": true,
+        "watermarkDetected": true,
+        "watermarkLocation": "bottom-right, below retail box"
+      },
+      "proposedCropBoxXYXY": [
+        0,
+        0,
+        810,
+        940
+      ],
+      "proposedGrouping": "codexr2:Ultra 9 285K:source:ba820a8ae6",
+      "requestedAction": "If acceptable, create lossless crop excluding entire bottom watermark, preserve parent, write crop metadata with SHA and box. Codex will independently verify pixels and deduplicate before counting."
+    }
+  ]
+}

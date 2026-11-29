@@ -77,6 +77,17 @@ test('reference metadata cannot establish a model and lookup never substitutes a
   assert.equal(unsupported.requiresConfirmation,true);
 });
 
+test('weak misreads naming no real CPU do not contest a text-verified model; real rivals and clear reads still do', () => {
+  const verified={accepted:true,textVerified:true,model:'i9-14900KF',evidence:['SRN49']};
+  const misread=buildCpuRecognition('Category: CPU\nModel: i9-14900KF',{...verified,readings:[{text:'i9-1490kF',confidence:.3}]});
+  assert.equal(misread.status,'verified');assert.deepEqual(misread.candidates,['i9-14900KF']);
+  assert.deepEqual(misread.evidence.anomalies,[{value:'i9-1490KF',reason:'unknown_model_reading'}]);
+  const rival=buildCpuRecognition('Category: CPU\nModel: i9-14900KF',{...verified,readings:[{text:'i9-14900K',confidence:.3}]});
+  assert.equal(rival.status,'conflict');
+  const clear=buildCpuRecognition('Category: CPU\nModel: i9-14900KF',{...verified,readings:[{text:'i9-1490kF',confidence:.95}]});
+  assert.equal(clear.status,'conflict');
+});
+
 test('private reference routes reject external hosts, tunnel headers and arbitrary paths', () => {
   for(const pathname of ['/api/cpu/references/../../secret/reference','/api/cpu/references/00000000000000000000/reference']) {
     let status; const res={writeHead:code=>{status=code;},end:()=>{}};

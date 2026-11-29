@@ -1,0 +1,1679 @@
+{
+ "report": {
+  "images": {
+   "main:core": {
+    "n": 100,
+    "answered": 56,
+    "correct": 56,
+    "wrong": 0
+   },
+   "main:core:kleinanzeigen": {
+    "n": 86,
+    "answered": 49,
+    "correct": 49,
+    "wrong": 0
+   },
+   "main:core:盒裝": {
+    "n": 49,
+    "answered": 25,
+    "correct": 25,
+    "wrong": 0
+   },
+   "challenge-nonCpu": {
+    "n": 30,
+    "answered": 0,
+    "correct": 0,
+    "wrong": 0
+   },
+   "challenge-notLegibleSupportedCpu": {
+    "n": 30,
+    "answered": 0,
+    "correct": 0,
+    "wrong": 0
+   },
+   "main:core:散片": {
+    "n": 51,
+    "answered": 31,
+    "correct": 31,
+    "wrong": 0
+   },
+   "main:core:other": {
+    "n": 14,
+    "answered": 7,
+    "correct": 7,
+    "wrong": 0
+   },
+   "challenge-unsupportedCpu": {
+    "n": 30,
+    "answered": 0,
+    "correct": 0,
+    "wrong": 0
+   },
+   "main:borderline": {
+    "n": 7,
+    "answered": 0,
+    "correct": 0,
+    "wrong": 0
+   },
+   "challenge-borderline": {
+    "n": 2,
+    "answered": 0,
+    "correct": 0,
+    "wrong": 0
+   }
+  },
+  "coreHitRate": 0.56,
+  "coreHitRate95": [
+   0.462,
+   0.653
+  ],
+  "coreAnsweredPrecision": 1,
+  "units": {
+   "units": 98,
+   "answered": 55,
+   "correct": 55,
+   "wrong": 0
+  },
+  "skuMacro": {
+   "skus": 66,
+   "macroCoverage": 0.553,
+   "skusWithAnyCorrect": 43
+  },
+  "wrong": [],
+  "answeredChallenge": []
+ },
+ "perImage": [
+  {
+   "id": "h6reuse-h5b05-178-i01",
+   "bucket": "main-core",
+   "truth": "i9-13900KF",
+   "answer": "i9-13900KF",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-033-i02",
+   "bucket": "main-core",
+   "truth": "i7-13700K",
+   "answer": "i7-13700K",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-214-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-137-i01",
+   "bucket": "main-core",
+   "truth": "i5-13600K",
+   "answer": "i5-13600K",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-147-i02",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-015-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-053-i02",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-118-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9900X3D",
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-005-i02",
+   "bucket": "main-core",
+   "truth": "i9-14900KS",
+   "answer": null,
+   "status": "conflict",
+   "reason": "conflicting_text"
+  },
+  {
+   "id": "h6reuse-h5b05-316-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-110-i04",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7950X3D",
+   "answer": "Ryzen 9 7950X3D",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-326-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-150-i02",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-098-i04",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-322-i02",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-007-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-054-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5800X",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-128-i01",
+   "bucket": "main-core",
+   "truth": "Ultra 5 250K Plus",
+   "answer": "Ultra 5 250K Plus",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b04-016-i01",
+   "bucket": "main-core",
+   "truth": "i5-13500",
+   "answer": "i5-13500",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-009-i03",
+   "bucket": "main-core",
+   "truth": "i9-14900KS",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6reuse-h5b03-136-i01",
+   "bucket": "main-core",
+   "truth": "i5-13600K",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6reuse-h5b03-031-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-008-i03",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-307-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-038-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5800XT",
+   "answer": "Ryzen 7 5800XT",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-030-i03",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-119-i03",
+   "bucket": "main-core",
+   "truth": "i9-14900KF",
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-022-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7600",
+   "answer": "Ryzen 5 7600",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-055-i04",
+   "bucket": "main-core",
+   "truth": "Ryzen 3 3200G",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_complete_label_region"
+  },
+  {
+   "id": "h6reuse-h5b03-031-i01",
+   "bucket": "main-core",
+   "truth": "i3-13100F",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-053-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5700G",
+   "answer": "Ryzen 7 5700G",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-043-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 8700F",
+   "answer": "Ryzen 7 8700F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-026-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600G",
+   "answer": "Ryzen 5 5600G",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b04-028-i01",
+   "bucket": "main-core",
+   "truth": "i7-13700KF",
+   "answer": "i7-13700KF",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-019-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7900X3D",
+   "answer": "Ryzen 9 7900X3D",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b04-423-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8500G",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-040-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-313-i02",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-220-i01",
+   "bucket": "main-core",
+   "truth": "i7-14700K",
+   "answer": "i7-14700K",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-090-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-004-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b04-177-i01",
+   "bucket": "main-core",
+   "truth": "i3-13100F",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-162-i01",
+   "bucket": "main-core",
+   "truth": "Ultra 9 285K",
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-312-i02",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-008-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600X",
+   "answer": "Ryzen 5 5600X",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-032-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7950X3D",
+   "answer": "Ryzen 9 7950X3D",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-017-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 7700X",
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-018-i03",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7900X3D",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6reuse-h5b04-231-i01",
+   "bucket": "main-core",
+   "truth": "i7-14700KF",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-091-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8600G",
+   "answer": "Ryzen 5 8600G",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-092-i03",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-040-i01",
+   "bucket": "main-core",
+   "truth": "i7-12700K",
+   "answer": "i7-12700K",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-076-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-327-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-049-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7600X",
+   "answer": "Ryzen 5 7600X",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-203-i01",
+   "bucket": "main-core",
+   "truth": "Ultra 7 270K Plus",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_complete_label_region"
+  },
+  {
+   "id": "h6reuse-h5b03-136-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-014-i03",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7900X",
+   "answer": "Ryzen 9 7900X",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-049-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-050-i01",
+   "bucket": "main-core",
+   "truth": "i7-14700K",
+   "answer": "i7-14700K",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-104-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-126-i01",
+   "bucket": "main-core",
+   "truth": "i5-13600KF",
+   "answer": "i5-13600KF",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-131-i04",
+   "bucket": "main-core",
+   "truth": "i5-13600KF",
+   "answer": "i5-13600KF",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-314-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-032-i03",
+   "bucket": "main-core",
+   "truth": "i7-13700K",
+   "answer": "i7-13700K",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b03-042-i01",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-091-i03",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-310-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-211-i01",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265KF",
+   "answer": "Ultra 7 265KF",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6reuse-h5b05-204-i04",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-141-i03",
+   "bucket": "main-core",
+   "truth": "i5-12600K",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-047-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-120-i01",
+   "bucket": "main-core",
+   "truth": "i9-14900KF",
+   "answer": "i9-14900KF",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b03-010-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-019-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-114-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7950X",
+   "answer": null,
+   "status": "unreadable",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b02-129-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-161-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-053-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5700G",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b01-012-i01",
+   "bucket": "main-core",
+   "truth": "i9-13900F",
+   "answer": "i9-13900F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-054-i01",
+   "bucket": "main-core",
+   "truth": "i5-12600KF",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-004-i03",
+   "bucket": "main-core",
+   "truth": "i5-12400F",
+   "answer": "i5-12400F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-061-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-008-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9850X3D",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-047-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-033-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-012-i01",
+   "bucket": "main-core",
+   "truth": "i5-12400F",
+   "answer": "i5-12400F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-042-i03",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9950X3D",
+   "answer": "Ryzen 9 9950X3D",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-041-i02",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-060-i01",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-021-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7500F",
+   "answer": "Ryzen 5 7500F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b04-003-i01",
+   "bucket": "main-core",
+   "truth": "i9-13900K",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-002-i02",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-140-i03",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-041-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 8700F",
+   "answer": "Ryzen 7 8700F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-118-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 5900X",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-216-i01",
+   "bucket": "main-core",
+   "truth": "Ultra 7 270K Plus",
+   "answer": null,
+   "status": "unreadable",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b02-084-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 3400G",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-014-i03",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 7700",
+   "answer": "Ryzen 7 7700",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-174-i04",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-016-i01",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-214-i02",
+   "bucket": "main-core",
+   "truth": "i5-14500",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-019-i01",
+   "bucket": "main-core",
+   "truth": "i9-13900KF",
+   "answer": "i9-13900KF",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-011-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-025-i01",
+   "bucket": "main-core",
+   "truth": "i9-12900KF",
+   "answer": "i9-12900KF",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-053-i01",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-167-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-157-i02",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-091-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9800X3D",
+   "answer": "Ryzen 7 9800X3D",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-076-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 7800X3D",
+   "answer": null,
+   "status": "conflict",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b02-218-i01",
+   "bucket": "main-core",
+   "truth": "i9-13900KS",
+   "answer": "i9-13900KS",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-166-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-005-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-082-i03",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-071-i04",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7600",
+   "answer": "Ryzen 5 7600",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b04-022-i03",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5700",
+   "answer": "Ryzen 7 5700",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b04-032-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b02-148-i04",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-049-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-069-i01",
+   "bucket": "main-core",
+   "truth": "i5-13400F",
+   "answer": "i5-13400F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-061-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 3600",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-076-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-173-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-152-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-040-i02",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-239-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9900X3D",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b02-003-i03",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-011-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 7700",
+   "answer": "Ryzen 7 7700",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b04-009-i01",
+   "bucket": "main-core",
+   "truth": "i7-13700",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-008-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-150-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-176-i02",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-029-i01",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-008-i02",
+   "bucket": "main-core",
+   "truth": "i9-12900K",
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-073-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7600X",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-029-i03",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600",
+   "answer": "Ryzen 5 5600",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-031-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 4750G PRO",
+   "answer": "Ryzen 7 4750G PRO",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b03-031-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 3 3200G",
+   "answer": "Ryzen 3 3200G",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-145-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-117-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9950X",
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-073-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7900X",
+   "answer": "Ryzen 9 7900X",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-064-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8400F",
+   "answer": null,
+   "status": "conflict",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-090-i01",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-036-i01",
+   "bucket": "main-core",
+   "truth": "i9-14900K",
+   "answer": "i9-14900K",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-014-i04",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-175-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-045-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9950X3D",
+   "answer": "Ryzen 9 9950X3D",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-038-i02",
+   "bucket": "main-core",
+   "truth": "i7-13700KF",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b04-031-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-169-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-107-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-050-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5500",
+   "answer": "Ryzen 5 5500",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-054-i03",
+   "bucket": "main-core",
+   "truth": "i5-12600KF",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b02-022-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7500F",
+   "answer": "Ryzen 5 7500F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b03-035-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-009-i01",
+   "bucket": "main-core",
+   "truth": "i5-12400",
+   "answer": "i5-12400",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-057-i01",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-097-i01",
+   "bucket": "main-core",
+   "truth": "i9-13900K",
+   "answer": "i9-13900K",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-087-i02",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9700X",
+   "answer": null,
+   "status": null,
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-030-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-056-i01",
+   "bucket": "main-core",
+   "truth": "Ultra 9 285K",
+   "answer": null,
+   "status": "candidate",
+   "reason": "visual_disagrees"
+  },
+  {
+   "id": "h6b02-138-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-013-i01",
+   "bucket": "main-core",
+   "truth": "i5-14600KF",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_complete_label_region"
+  },
+  {
+   "id": "h6b02-127-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-058-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9900X",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-137-i03",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-059-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-171-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-157-i03",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-027-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-098-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-047-i03",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5500",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b03-032-i01",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-064-i01",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-069-i02",
+   "bucket": "main-core",
+   "truth": "i5-13400F",
+   "answer": "i5-13400F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b04-014-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 3400G",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b02-102-i04",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-148-i02",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-018-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5700X",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-240-i01",
+   "bucket": "challenge-unsupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-022-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-237-i01",
+   "bucket": "main-core",
+   "truth": "i5-12600K",
+   "answer": "i5-12600K",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b04-105-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5800X3D",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b04-113-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7950X",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-001-i01",
+   "bucket": "main-core",
+   "truth": "i7-14700KF",
+   "answer": "i7-14700KF",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-229-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8400F",
+   "answer": "Ryzen 5 8400F",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b02-012-i01",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 7700X",
+   "answer": "Ryzen 7 7700X",
+   "status": "verified",
+   "reason": "accepted"
+  },
+  {
+   "id": "h6b04-054-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b03-028-i02",
+   "bucket": "challenge-nonCpu",
+   "truth": null,
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b04-050-i02",
+   "bucket": "challenge-notLegibleSupportedCpu",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b04-043-i01",
+   "bucket": "main-borderline",
+   "truth": "i5-14600K",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b05-064-i01",
+   "bucket": "main-borderline",
+   "truth": "Ultra 5 225F",
+   "answer": null,
+   "status": "unreadable",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6reuse-h5b03-090-i02",
+   "bucket": "main-borderline",
+   "truth": "Ryzen 5 8600G",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-232-i03",
+   "bucket": "challenge-borderline",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-060-i02",
+   "bucket": "main-borderline",
+   "truth": "Ryzen 5 3600",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-030-i01",
+   "bucket": "main-borderline",
+   "truth": "Ryzen 7 4750G PRO",
+   "answer": null,
+   "status": "conflict",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-047-i01",
+   "bucket": "challenge-borderline",
+   "truth": null,
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  },
+  {
+   "id": "h6b02-017-i01",
+   "bucket": "main-borderline",
+   "truth": "i5-14400F",
+   "answer": null,
+   "status": "candidate",
+   "reason": "low_confidence_suffix"
+  },
+  {
+   "id": "h6b02-080-i01",
+   "bucket": "main-borderline",
+   "truth": "Ryzen 7 5800X",
+   "answer": null,
+   "status": "candidate",
+   "reason": "no_readable_sku"
+  }
+ ]
+}

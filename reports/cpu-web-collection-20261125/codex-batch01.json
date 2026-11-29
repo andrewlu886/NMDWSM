@@ -1,0 +1,195 @@
+{
+  "date": "2026-11-25",
+  "finder": "codex",
+  "purpose": "Independent review only; uncertain candidates do not count as approved groups.",
+  "baselineRows": 1555,
+  "rows": [
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+      "imageUrl": "https://storage.googleapis.com/stateless-www-realhardwarerevi/rhr-storage/images/images/CPU/Intel_12900KS/box4.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+        "imageUrl": "https://storage.googleapis.com/stateless-www-realhardwarerevi/rhr-storage/images/images/CPU/Intel_12900KS/box4.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://realhardwarereviews.com",
+            "robotsStatus": 200,
+            "robotsSha256": "b1b4151d924450a02277b6ce8b9ede15f44be9e641e2dd83d57501150380b900",
+            "error": null
+          },
+          "finalUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "705e4636d5b74a3a96e16ca06777cc87ea68e9e8a563d7cae441ac7c1f713c36",
+          "bytes": 247644,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://storage.googleapis.com",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://storage.googleapis.com/stateless-www-realhardwarerevi/rhr-storage/images/images/CPU/Intel_12900KS/box4.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "65a3c4fc96bbb80941dda3a1d7f7b1f4573ed9f77fb5623a589cfc1d0aec2c1e",
+          "bytes": 345562,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900KS:65a3c4fc96",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_65a3c4fc96.jpg",
+      "sha256": "65a3c4fc96bbb80941dda3a1d7f7b1f4573ed9f77fb5623a589cfc1d0aec2c1e",
+      "size": [
+        730,
+        412
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 345562,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "uncertain-appearance-quality",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_65a3c4fc96.jpg",
+        "sha256": "65a3c4fc96bbb80941dda3a1d7f7b1f4573ed9f77fb5623a589cfc1d0aec2c1e",
+        "pixelHash": "a5e72eec8fdaf552b71dce2f5c7f6ed240586eb2b83368c5b4f914f4edc6e30f",
+        "dhash": "17425769242091640032",
+        "dhashHex": "f1d4c4ccccccd4e0",
+        "width": 730,
+        "height": 412
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_65a3c4fc96.jpg",
+        "sha256": "65a3c4fc96bbb80941dda3a1d7f7b1f4573ed9f77fb5623a589cfc1d0aec2c1e",
+        "pixelHash": "a5e72eec8fdaf552b71dce2f5c7f6ed240586eb2b83368c5b4f914f4edc6e30f",
+        "dhash": "17425769242091640032",
+        "dhashHex": "f1d4c4ccccccd4e0",
+        "width": 730,
+        "height": 412
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 111,
+        "matches": []
+      },
+      "selectionReason": "Original wafer inner container with readable i9-12900KS/SRLDD/V150J381, but CPU is approximately 150px across. Ask Claude whether this qualifies as boxed-window and provides sufficient detail.",
+      "kind": "boxed-inner-container-window",
+      "reading": {
+        "model": "i9-12900KS",
+        "sSpec": "SRLDD",
+        "fpo": "V150J381",
+        "serial": null
+      },
+      "entityGroup": "codex20261125:i9-12900KS:V150J381",
+      "sameModelFormalImagesVisuallyCompared": 15,
+      "identityNotes": "No readable FPO match observed. Some old box identifiers unreadable; independentUnitVerified remains false.",
+      "officialModelSpecSource": "https://www.intel.co.id/content/www/id/id/products/sku/225916/intel-core-i912900ks-processor-30m-cache-up-to-5-50-ghz/ordering.html"
+    },
+    {
+      "model": "i9-12900K",
+      "appearance": "boxed",
+      "sourceUrl": "https://www.ebay.com/p/12051106709",
+      "imageUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+      "publicImageSearchEvidence": {
+        "query": "i9 12900K box bottom label batch serial number",
+        "observedImageUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+        "sourcePageFetch": "403; page access NOT verified",
+        "collectionStatus": "pending-source-review; do not count as approved"
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://www.ebay.com/p/12051106709",
+        "imageUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "reason": "User excludes Facebook; eBay robots preamble prohibits non-search-engine automated access.",
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public requests despite robots restrictions",
+            "accessMethod": "ordinary GET only; stop at actual403/login/challenge; no evasion, cookies, proxy, or auth bypass"
+          },
+          "finalUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+          "bytes": 278887,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900K:b4e3ad5ffe",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_b4e3ad5ffe.jpg",
+      "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+      "size": [
+        1200,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 278887,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageAccessVerified": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "uncertain-source-page",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_b4e3ad5ffe.jpg",
+        "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+        "pixelHash": "1fc3c544ef590d7c0224376709e405897b63641b647c549f1ef26d6f2cb057c3",
+        "dhash": "3636930136296928007",
+        "dhashHex": "3278f8b08ee43307",
+        "width": 1200,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_b4e3ad5ffe.jpg",
+        "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+        "pixelHash": "1fc3c544ef590d7c0224376709e405897b63641b647c549f1ef26d6f2cb057c3",
+        "dhash": "3636930136296928007",
+        "dhashHex": "3278f8b08ee43307",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 111,
+        "matches": []
+      },
+      "selectionReason": "Readable retail label i9-12900K/SRL4H/SN U55T8R6303375. Right-side FPO is out of focus. Public image CDN GET200; live product page403, so source association remains unverified.",
+      "kind": "boxed-label",
+      "reading": {
+        "model": "i9-12900K",
+        "sSpec": "SRL4H",
+        "fpo": null,
+        "serial": "U55T8R6303375",
+        "fpoReadStatus": "unreadable-do-not-infer"
+      },
+      "entityGroup": "codex20261125:i9-12900K:ATPO-U55T8R6303375",
+      "sameModelFormalImagesVisuallyCompared": 19,
+      "identityNotes": "Old box fronts lack readable identifiers; no same-serial match observed, not proof of physical independence. Provisional entity based on readable ATPO, pending FPO review.",
+      "officialModelSpecSource": "https://www.intel.com/content/www/us/en/products/sku/134599/intel-core-i912900k-processor-30m-cache-up-to-5-20-ghz/ordering.html"
+    }
+  ],
+  "approvedByBothCount": 0,
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

@@ -1,0 +1,789 @@
+{
+  "date": "2026-11-25",
+  "scope": [
+    "i9-12900K",
+    "i9-12900KS",
+    "i9-13900KS",
+    "i9-12900",
+    "Ultra 5 235",
+    "Ultra 5 250KF Plus"
+  ],
+  "methods": [
+    "public text search",
+    "public image search",
+    "ordinary unauthenticated page/CDN GET",
+    "raw-byte exclusive create",
+    "Pillow EXIF-normalized RGB fingerprints",
+    "same-model formal-image visual comparison"
+  ],
+  "directUserClarification": "User directly allows bypassing prior relayed robots restriction; ordinary public collection retried. No authentication/captcha workaround executed.",
+  "checks": [
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z715312748",
+      "status": "not-collected",
+      "reason": "HTTP Error 404: Not Found",
+      "finalUrl": null,
+      "pageSha256": null,
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://paypayfleamarket.yahoo.co.jp",
+        "robotsStatus": 200,
+        "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://jp.mercari.com/item/m37142309071",
+      "pageSha256": "4e33cdf53077aaaffc8fa3ce464056f379ebef99b6f73feecc62cb3b073b1518",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://jp.mercari.com",
+        "robotsStatus": 200,
+        "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z266320088",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z266320088",
+      "pageSha256": "280589bb596525783988fc0c7fa74880bcefc60d8f2187d652dc7f712ef20aec",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://paypayfleamarket.yahoo.co.jp",
+        "robotsStatus": 200,
+        "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+        "error": null
+      }
+    },
+    {
+      "model": "Ultra 5 250KF Plus",
+      "sourceUrl": "https://www.janpara.co.jp/sale/search/detail/?ITMCODE=385604&OUTCLSCODE=7",
+      "status": "not-collected",
+      "reason": "Policy unavailable or disallowed",
+      "finalUrl": null,
+      "pageSha256": null,
+      "pagePolicy": {
+        "allowed": false,
+        "origin": "https://www.janpara.co.jp",
+        "robotsStatus": 500,
+        "robotsSha256": null,
+        "error": null
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+      "pageSha256": "705e4636d5b74a3a96e16ca06777cc87ea68e9e8a563d7cae441ac7c1f713c36",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://realhardwarereviews.com",
+        "robotsStatus": 200,
+        "robotsSha256": "b1b4151d924450a02277b6ce8b9ede15f44be9e641e2dd83d57501150380b900",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://hothardware.com/reviews/intel-core-i9-12900ks-cpu-review-and-benchmarks",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://hothardware.com/reviews/intel-core-i9-12900ks-cpu-review-and-benchmarks",
+      "pageSha256": "59420a7f33accba150639d656a3f444d544d458779218a774c05f1c4fdaafd34",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://hothardware.com",
+        "robotsStatus": 200,
+        "robotsSha256": "2528b915f72d36970583947bfd2e566a97ff30505980abb8445ec22cd48622a1",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://www.mobile01.com/topicdetail.php?f=296&t=6576877",
+      "status": "not-collected",
+      "reason": "Policy unavailable or disallowed",
+      "finalUrl": null,
+      "pageSha256": null,
+      "pagePolicy": {
+        "allowed": false,
+        "origin": "https://www.mobile01.com",
+        "robotsStatus": 403,
+        "robotsSha256": null,
+        "error": null
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://www.carousell.sg/p/intel-core-i9-13900ks-i9-13900ks-i9-13900-ks-2-40ghz-sktlga1700-36-00mb-3-years-warranty-by-intel-international-1214091407/",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://www.carousell.sg/p/intel-core-i9-13900ks-i9-13900ks-i9-13900-ks-2-40ghz-sktlga1700-36-00mb-3-years-warranty-by-intel-international-1214091407/",
+      "pageSha256": "7b370f3f9c607570f4706286bba8d3cc1041f308d2f1c5874c997f50b9588d04",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://www.carousell.sg",
+        "robotsStatus": 200,
+        "robotsSha256": "0ebb98ceab2fed2f93f104203024d3289a29277213e3b93df1430609c0993750",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://www.carousell.sg/p/ready-stock-intel-core-i9-13900ks-13900k-13900kf-core-i9-13th-gen-raptor-lake-24-core-2-0-ghz-lga-1700-13-gen-desktop-processor-1207261555/",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://www.carousell.sg/p/ready-stock-intel-core-i9-13900ks-13900k-13900kf-core-i9-13th-gen-raptor-lake-24-core-2-0-ghz-lga-1700-13-gen-desktop-processor-1207261555/",
+      "pageSha256": "ca9d6bad3c0540ec9c6c6440bd91f37ca180501b71fe3b3c8ece44cd64a7dbee",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://www.carousell.sg",
+        "robotsStatus": 200,
+        "robotsSha256": "0ebb98ceab2fed2f93f104203024d3289a29277213e3b93df1430609c0993750",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://hothardware.com/reviews/intel-core-i9-13900ks-6ghz-cpu-review",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://hothardware.com/reviews/intel-core-i9-13900ks-6ghz-cpu-review",
+      "pageSha256": "01746ec264efe689f1072243ad2b78546858a6ee3ac14748ef64cfed72652579",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://hothardware.com",
+        "robotsStatus": 200,
+        "robotsSha256": "2528b915f72d36970583947bfd2e566a97ff30505980abb8445ec22cd48622a1",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://jp.mercari.com/item/m21352605642",
+      "pageSha256": "53446eb44f931218d40f9b0b00869fb1e9285b5986296e50bdb44d30f6c030d8",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://jp.mercari.com",
+        "robotsStatus": 200,
+        "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m13800784366",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://jp.mercari.com/item/m13800784366",
+      "pageSha256": "4bcd391ed8cbf834c00a6d884a4cdd72da1bd51996ea0d61a74efcbbabcd45ac",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://jp.mercari.com",
+        "robotsStatus": 200,
+        "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://jp.mercari.com/item/m37142309071",
+      "pageSha256": "055d5a7e19ea44ab4645c38b0ebc16c5fb8b5d125ef1edac713049fdeb6d721e",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://jp.mercari.com",
+        "robotsStatus": 200,
+        "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://www.carousell.sg/p/ready-stock-intel-core-i9-13900ks-13900k-13900kf-core-i9-13th-gen-raptor-lake-24-core-2-0-ghz-lga-1700-13-gen-desktop-processor-1207261555/",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://www.carousell.sg/p/ready-stock-intel-core-i9-13900ks-13900k-13900kf-core-i9-13th-gen-raptor-lake-24-core-2-0-ghz-lga-1700-13-gen-desktop-processor-1207261555/",
+      "pageSha256": "f3973ed11768522c68032d351fda61e8ba253e4dbde658bfa439dd575e4dbef0",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://www.carousell.sg",
+        "robotsStatus": 200,
+        "robotsSha256": "0ebb98ceab2fed2f93f104203024d3289a29277213e3b93df1430609c0993750",
+        "error": null
+      }
+    },
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://jp.mercari.com/item/m35758921428",
+      "pageSha256": "13246da74f2024050590a58b7d8b12ee237f80b5040563b831a9d8b82e25ab44",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://jp.mercari.com",
+        "robotsStatus": 200,
+        "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+        "error": null
+      }
+    },
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://jp.mercari.com/item/m91968692242",
+      "status": "not-collected",
+      "reason": "HTTP Error 404: Not Found",
+      "finalUrl": null,
+      "pageSha256": null,
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://jp.mercari.com",
+        "robotsStatus": 200,
+        "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m13800784366",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://jp.mercari.com/item/m13800784366",
+      "pageSha256": "8506ce5b8c172e6420e744d24ac935e6f4f1ea18d04e1ac36616d3d30e00c6e3",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://jp.mercari.com",
+        "robotsStatus": 200,
+        "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+        "error": null
+      }
+    },
+    {
+      "model": "Ultra 5 250KF Plus",
+      "sourceUrl": "https://www.janpara.co.jp/sale/search/detail/?SHPCODE=67&SRCODE=67706263&TYPE=",
+      "status": "not-collected",
+      "reason": "HTTP Error 500: Internal Server Error",
+      "finalUrl": null,
+      "pageSha256": null,
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://www.janpara.co.jp",
+        "robotsStatus": 500,
+        "robotsSha256": null,
+        "error": null,
+        "authority": "Direct user clarification 2026-11-25 authorizes collection despite robots restrictions",
+        "accessMethod": "ordinary public GET only; no authentication, captcha, or identity workarounds"
+      }
+    },
+    {
+      "model": "i9-12900",
+      "sourceUrl": "https://fril.jp/category/1351/page/58?color_id=557",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://fril.jp/category/1351/page/58?color_id=557",
+      "pageSha256": "e381992136bfa09659bd889a0e93ff90ad3bd0d68210eac8d3caf5453bfa1854",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://fril.jp",
+        "robotsStatus": 200,
+        "robotsSha256": "9f715d0a66c0ef67fd155c097d2a236ff635e900b3edaf55122fe3f0bfa77f63",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://www.carousell.com.hk/12900/q/",
+      "status": "public-page",
+      "reason": null,
+      "finalUrl": "https://www.carousell.com.hk/12900/q/",
+      "pageSha256": "7cbb997838abeb60a41e2e821b32cc526ff6d01449a71aeb884d4a28b3ed24b3",
+      "pagePolicy": {
+        "allowed": true,
+        "origin": "https://www.carousell.com.hk",
+        "robotsStatus": 200,
+        "robotsSha256": "8ebc346bb60d12436ad3a3462c8fdef9811503ce63a6e2064eedbfe13060c65a",
+        "error": null
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+      "imageUrl": "https://storage.googleapis.com/stateless-www-realhardwarerevi/rhr-storage/images/images/CPU/Intel_12900KS/box1.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_d488c9f673.jpg",
+      "sha256": "d488c9f673181a306e8992ced9017cc6d08fff4eb742d48194c9720931bc3257",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch01.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+      "imageUrl": "https://storage.googleapis.com/stateless-www-realhardwarerevi/rhr-storage/images/images/CPU/Intel_12900KS/box2.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_a5b16c57bf.jpg",
+      "sha256": "a5b16c57bf78c16afeacbd0648b7b161e6c7340ca8c06e288a96509cb7d4e035",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch01.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+      "imageUrl": "https://storage.googleapis.com/stateless-www-realhardwarerevi/rhr-storage/images/images/CPU/Intel_12900KS/box3.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_c2e33eb001.jpg",
+      "sha256": "c2e33eb001dfb3d64426f24851d3063d7e9fa4585e7ebfd75c266802a0821173",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch01.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+      "imageUrl": "https://storage.googleapis.com/stateless-www-realhardwarerevi/rhr-storage/images/images/CPU/Intel_12900KS/box5.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_1937d99ba9.jpg",
+      "sha256": "1937d99ba99c20810ffb1b8b4e5f38435201926d682c7cc61d7a8c52876afad9",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch01.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://realhardwarereviews.com/intel-core-i9-12900ks-review/4/",
+      "imageUrl": "https://storage.googleapis.com/stateless-www-realhardwarerevi/rhr-storage/images/images/CPU/Intel_12900KS/box4.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_65a3c4fc96.jpg",
+      "sha256": "65a3c4fc96bbb80941dda3a1d7f7b1f4573ed9f77fb5623a589cfc1d0aec2c1e",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch01.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://hothardware.com/reviews/intel-core-i9-12900ks-cpu-review-and-benchmarks",
+      "imageUrl": "https://images.hothardware.com/contentimages/article/3205/content/small_intel-12900ks-box.JPG",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch01.json"
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://hothardware.com/reviews/intel-core-i9-13900ks-6ghz-cpu-review",
+      "imageUrl": "https://images.hothardware.com/contentimages/article/3274/content/small_core-i9-13900ks-wafer.JPG",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch01.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_1.jpg?1767858216=",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_2.jpg?1767858216=",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_3.jpg?1767858216=",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_4.jpg?1767858216=",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216=",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_1.jpg?1700808115=",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_2.jpg?1700808115=",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z266320088",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/8912cbba30dd311132eef4d1cbea9643fd21ba72/i-img1194x1200-1698236337533as7iih.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_c90092cc62.jpg",
+      "sha256": "c90092cc622180094b0337b8507acaed4b8d0bad9c07a070f78d8721c3ba9db5",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z266320088",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/8912cbba30dd311132eef4d1cbea9643fd21ba72/i-img1088x1200-1698236337533ziy190.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_aa97ae03a8.jpg",
+      "sha256": "aa97ae03a8975c0c9edde90c4f990d9458c1fae1fb5a5fa886848e73a1f5c963",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z266320088",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/8912cbba30dd311132eef4d1cbea9643fd21ba72/i-img1200x872-1698236337533dmm7i0.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_10b7b49c58.jpg",
+      "sha256": "10b7b49c5842810c3432a90fc954fc74cbbd4e47a6f87f7d254d4adf2fe15866",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z266320088",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/8912cbba30dd311132eef4d1cbea9643fd21ba72/i-img1200x900-1698236337533r5r4sy.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_1508e89fac.jpg",
+      "sha256": "1508e89fac61c2f0bdf66d9cd37566dfcf81acbd7e9533b9c0046a7a398bd9a0",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z266320088",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0410/users/8912cbba30dd311132eef4d1cbea9643fd21ba72/i-img1009x1200-1698236337533q3lfzt.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_c367f203c6.jpg",
+      "sha256": "c367f203c627d065cce254aa0136c1610b39c9ed8b60c0921595dfa6daf6a08a",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch02.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_1.jpg?1767858216",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_4d6cba047b.jpg",
+      "sha256": "4d6cba047b8a52a95d9ce663cf4187dbd7469b00539f469b9ceabf32201a4005",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch03.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_2.jpg?1767858216",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_6ce8ad00f7.jpg",
+      "sha256": "6ce8ad00f7371943868bc0ed6e13d6d7047257f125cadea6fb7ae84828c04904",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch03.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_3.jpg?1767858216",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_1b6bf0c492.jpg",
+      "sha256": "1b6bf0c4925e2e8c3b60fa2bc83a2860a447005bb0fbb3d9b38453c7ad038cec",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch03.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_4.jpg?1767858216",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_cec6412785.jpg",
+      "sha256": "cec6412785291560a903eae1326822b44522fd542ffe5bf7473f949dc4a388a4",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch03.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e7a81a54be.jpg",
+      "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch03.json"
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_1.jpg?1700808115",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_675f52703d.jpg",
+      "sha256": "675f52703da2ca9f8b4fcd6572df23ebc02e78d82ad5e1edcde2a8c08849f780",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch03.json"
+    },
+    {
+      "model": "i9-13900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_2.jpg?1700808115",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_55d6810b9e.jpg",
+      "sha256": "55d6810b9e81d13927a5cec5d11cabff041036d3fb2333b9ee07a7c50591c2c2",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch03.json"
+    },
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_1.jpg?1739867032",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_20261125_Ultra_5_235_da4b85945b.jpg",
+      "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch04.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m13800784366",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m13800784366_1.jpg?1765750916",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_5f83a5e6cc.jpg",
+      "sha256": "5f83a5e6cc0ce9a9b9719bfe0a880552dbfcd17fa4cbd27ba70723041295eb5b",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch04.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://item.fril.jp/660870e76d01e0b8a78eacea1a619945",
+      "imageUrl": "https://img.fril.jp/img/619757072/l/1974439059.jpg?1689658403",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_31bb32ae5c.jpg",
+      "sha256": "31bb32ae5ca56e586a6b0332eebc0e1ea1c3b8062ef2c1a646cce6de289217c1",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch05.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://item.fril.jp/660870e76d01e0b8a78eacea1a619945",
+      "imageUrl": "https://img.fril.jp/img/619757072/l/1974439064.jpg?1689658403",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_866273cd88.jpg",
+      "sha256": "866273cd8838013c9ead2c79f3dc66d133069efa3f15fa70371f2f9156c777da",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch05.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://item.fril.jp/3a7480072f5cd39392af58bea87a02b0",
+      "imageUrl": "https://img.fril.jp/img/564540909/l/1737389197.jpg?1668844266",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_85e751fe86.jpg",
+      "sha256": "85e751fe865b0727c9d6b6d4dc9d239d72c7d29cd463595e0562591f41af333d",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch05.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://item.fril.jp/3a7480072f5cd39392af58bea87a02b0",
+      "imageUrl": "https://img.fril.jp/img/564540909/l/1737389201.jpg?1668844266",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_7e301e3e66.jpg",
+      "sha256": "7e301e3e66dce537d83406cca7f1d892cd31afda84b033ed41784019c9f7e51d",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch05.json"
+    },
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://www.ebay.com/p/12051106709",
+      "imageUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_b4e3ad5ffe.jpg",
+      "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch06.json"
+    },
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_2.jpg?1739867032",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch07.json"
+    },
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_3.jpg?1739867032",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch07.json"
+    },
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_4.jpg?1739867032",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch07.json"
+    },
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_5.jpg?1739867032",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch07.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m13800784366",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m13800784366_2.jpg?1765750916",
+      "status": "saved-original",
+      "reason": null,
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e54b745cd4.jpg",
+      "sha256": "e54b745cd4c8a0dbb834bd4ac14d415a3c8e0d1d0d5bbee3fa776977a0e42fb3",
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch07.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m13800784366",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m13800784366_3.jpg?1765750916",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch07.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m13800784366",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m13800784366_4.jpg?1765750916",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch07.json"
+    },
+    {
+      "model": "i9-12900KS",
+      "sourceUrl": "https://jp.mercari.com/item/m13800784366",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m13800784366_5.jpg?1765750916",
+      "status": "not-collected",
+      "reason": "",
+      "path": null,
+      "sha256": null,
+      "evidenceFile": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-fetch07.json"
+    }
+  ],
+  "modelStatus": [
+    {
+      "model": "i9-12900K",
+      "kind": "boxed",
+      "downloadedOriginals": 10,
+      "uncertainCandidates": 1,
+      "approvedByBothGroups": 0,
+      "status": "pending-Claude-review"
+    },
+    {
+      "model": "i9-12900KS",
+      "kind": "boxed",
+      "downloadedOriginals": 12,
+      "uncertainCandidates": 1,
+      "approvedByBothGroups": 0,
+      "status": "pending-Claude-review"
+    },
+    {
+      "model": "i9-13900KS",
+      "kind": "boxed",
+      "downloadedOriginals": 2,
+      "uncertainCandidates": 0,
+      "approvedByBothGroups": 0,
+      "status": "not-found-in-this-search-pass"
+    },
+    {
+      "model": "i9-12900",
+      "kind": "boxed",
+      "downloadedOriginals": 0,
+      "uncertainCandidates": 0,
+      "approvedByBothGroups": 0,
+      "status": "not-found-in-this-search-pass"
+    },
+    {
+      "model": "Ultra 5 235",
+      "kind": "boxed",
+      "downloadedOriginals": 1,
+      "uncertainCandidates": 0,
+      "approvedByBothGroups": 0,
+      "status": "not-found-in-this-search-pass"
+    },
+    {
+      "model": "Ultra 5 250KF Plus",
+      "kind": "boxed",
+      "downloadedOriginals": 0,
+      "uncertainCandidates": 0,
+      "approvedByBothGroups": 0,
+      "status": "not-found-in-this-search-pass"
+    }
+  ],
+  "limitations": [
+    "Search is a completed search pass, not proof that suitable images do not exist.",
+    "Many sources have only catalogue box fronts, unreadable/redacted identifiers, old entities, removed pages or HTTP errors.",
+    "Two candidates sent for independent review; neither counted approved yet."
+  ]
+}

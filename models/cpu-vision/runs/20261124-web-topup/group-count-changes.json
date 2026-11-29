@@ -1,0 +1,426 @@
+{
+  "countingRule": "split!=null; category=parent folder; entityGroup else jointGroup else path",
+  "countsAreNotVerifiedPhysicalCpuCounts": true,
+  "rows": [
+    {
+      "model": "R5-8600G",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 4,
+      "addedGroups": 1,
+      "usableGroupsAfter": 5,
+      "trainGroupsBefore": 1,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "R5-8600G",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 5,
+      "addedGroups": 0,
+      "usableGroupsAfter": 5,
+      "trainGroupsBefore": 4,
+      "trainGroupsAfter": 4
+    },
+    {
+      "model": "R7-5800X3D",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 8,
+      "addedGroups": 0,
+      "usableGroupsAfter": 8,
+      "trainGroupsBefore": 7,
+      "trainGroupsAfter": 7
+    },
+    {
+      "model": "R7-5800X3D",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 0,
+      "trainGroupsAfter": 1
+    },
+    {
+      "model": "Ultra 5 225",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "Ultra 5 225",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 2,
+      "addedGroups": 0,
+      "usableGroupsAfter": 2,
+      "trainGroupsBefore": 1,
+      "trainGroupsAfter": 1
+    },
+    {
+      "model": "Ultra 5 250K Plus",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 5,
+      "addedGroups": 0,
+      "usableGroupsAfter": 5,
+      "trainGroupsBefore": 3,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "Ultra 5 250K Plus",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 0,
+      "addedGroups": 1,
+      "usableGroupsAfter": 1,
+      "trainGroupsBefore": 0,
+      "trainGroupsAfter": 1
+    },
+    {
+      "model": "Ultra 7 270K Plus",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "Ultra 7 270K Plus",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 2,
+      "addedGroups": 0,
+      "usableGroupsAfter": 2,
+      "trainGroupsBefore": 1,
+      "trainGroupsAfter": 1
+    },
+    {
+      "model": "Ultra 9 285K",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 5,
+      "addedGroups": 0,
+      "usableGroupsAfter": 5,
+      "trainGroupsBefore": 3,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "Ultra 9 285K",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 0,
+      "addedGroups": 1,
+      "usableGroupsAfter": 1,
+      "trainGroupsBefore": 0,
+      "trainGroupsAfter": 1
+    },
+    {
+      "model": "i3-14100",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 4,
+      "addedGroups": 1,
+      "usableGroupsAfter": 5,
+      "trainGroupsBefore": 1,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i3-14100",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 4,
+      "addedGroups": 0,
+      "usableGroupsAfter": 4,
+      "trainGroupsBefore": 4,
+      "trainGroupsAfter": 4
+    },
+    {
+      "model": "i5-13600KF",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 2,
+      "usableGroupsAfter": 4,
+      "trainGroupsBefore": 0,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i5-13600KF",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 6,
+      "addedGroups": 0,
+      "usableGroupsAfter": 6,
+      "trainGroupsBefore": 4,
+      "trainGroupsAfter": 4
+    },
+    {
+      "model": "i5-14400F",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 2,
+      "usableGroupsAfter": 4,
+      "trainGroupsBefore": 0,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i5-14400F",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 10,
+      "addedGroups": 0,
+      "usableGroupsAfter": 10,
+      "trainGroupsBefore": 8,
+      "trainGroupsAfter": 8
+    },
+    {
+      "model": "i5-14500",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "i5-14500",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 6,
+      "addedGroups": 0,
+      "usableGroupsAfter": 6,
+      "trainGroupsBefore": 4,
+      "trainGroupsAfter": 4
+    },
+    {
+      "model": "i5-14600K",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "i5-14600K",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 4,
+      "addedGroups": 0,
+      "usableGroupsAfter": 4,
+      "trainGroupsBefore": 3,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "i7-12700F",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 3,
+      "addedGroups": 1,
+      "usableGroupsAfter": 4,
+      "trainGroupsBefore": 1,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i7-12700F",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 4,
+      "addedGroups": 0,
+      "usableGroupsAfter": 4,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i7-13700K",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 1,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i7-13700K",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 9,
+      "addedGroups": 0,
+      "usableGroupsAfter": 9,
+      "trainGroupsBefore": 6,
+      "trainGroupsAfter": 6
+    },
+    {
+      "model": "i7-14700",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 1,
+      "addedGroups": 2,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 0,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i7-14700",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 7,
+      "addedGroups": 0,
+      "usableGroupsAfter": 7,
+      "trainGroupsBefore": 4,
+      "trainGroupsAfter": 4
+    },
+    {
+      "model": "i7-14700F",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "i7-14700F",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 5,
+      "addedGroups": 0,
+      "usableGroupsAfter": 5,
+      "trainGroupsBefore": 3,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "i7-14700KF",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 3,
+      "addedGroups": 1,
+      "usableGroupsAfter": 4,
+      "trainGroupsBefore": 1,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i7-14700KF",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 6,
+      "addedGroups": 0,
+      "usableGroupsAfter": 6,
+      "trainGroupsBefore": 5,
+      "trainGroupsAfter": 5
+    },
+    {
+      "model": "i9-13900",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "i9-13900",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 4,
+      "addedGroups": 0,
+      "usableGroupsAfter": 4,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i9-13900K",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 5,
+      "addedGroups": 0,
+      "usableGroupsAfter": 5,
+      "trainGroupsBefore": 3,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "i9-13900K",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 0,
+      "addedGroups": 1,
+      "usableGroupsAfter": 1,
+      "trainGroupsBefore": 0,
+      "trainGroupsAfter": 1
+    },
+    {
+      "model": "i9-14900",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "i9-14900",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 3,
+      "addedGroups": 0,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 2,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i9-14900F",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 2,
+      "addedGroups": 1,
+      "usableGroupsAfter": 3,
+      "trainGroupsBefore": 1,
+      "trainGroupsAfter": 2
+    },
+    {
+      "model": "i9-14900F",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 1,
+      "addedGroups": 0,
+      "usableGroupsAfter": 1,
+      "trainGroupsBefore": 1,
+      "trainGroupsAfter": 1
+    },
+    {
+      "model": "i9-14900KS",
+      "appearance": "bare",
+      "category": "散片",
+      "usableGroupsBefore": 4,
+      "addedGroups": 0,
+      "usableGroupsAfter": 4,
+      "trainGroupsBefore": 3,
+      "trainGroupsAfter": 3
+    },
+    {
+      "model": "i9-14900KS",
+      "appearance": "boxed",
+      "category": "盒裝",
+      "usableGroupsBefore": 0,
+      "addedGroups": 1,
+      "usableGroupsAfter": 1,
+      "trainGroupsBefore": 0,
+      "trainGroupsAfter": 1
+    }
+  ]
+}

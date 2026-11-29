@@ -1,0 +1,52 @@
+{
+  "backups": [
+    {
+      "original": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-r5-5500gt-review-20261123\\review-request.json",
+      "backup": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-r5-5500gt-review-20261123\\review-request.before-claude-integration-20261122T174200Z.json",
+      "sha256": "5d65d63d3f9fdea90f5be1d028fd4022ec3192a9ddfc6a5f89337d6a8b7faa59"
+    },
+    {
+      "original": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\R5-5500GT\\source_20261123_user5500gt_pending.json",
+      "backup": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-r5-5500gt-review-20261123\\source_20261123_user5500gt_pending.before-claude-integration-20261122T174200Z.json",
+      "sha256": "a0dd2f54dd0e79214b65126873a848800f890e82d30393e597d9200ec895ba42"
+    }
+  ],
+  "sourceOriginalImagesUnchanged": 6,
+  "sourceTextUnchanged": true,
+  "oldDatasetImagesUnchanged": 1502,
+  "stagedImagesUnchanged": 4,
+  "sourceOnlyWatermarkImages": [
+    4,
+    5
+  ],
+  "claudeFilesPreserved": {
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-r5-5500gt-review-20261123\\claude-review.json": "ad2642ce46df508d27f15b7f8a49af579d0b45cc3a979acba038e0c7427dac2a",
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-r5-5500gt-review-20261123\\old-identity-readings.json": "b2927d2aa8cee1293a59163694f4fa874b4385c0314df485e00d391a0f9e816a",
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-r5-5500gt-review-20261123\\claude-review.md": "ae9f80c127b9531929ee880b68314eb9104f172089682a12bc7c48ac7454e25e"
+  },
+  "sourceMappingAndRawDownloadConfirmedByUser": true,
+  "reviewedManifestRows": 6,
+  "metadataAndPendingSourceJsonInSync": true,
+  "imagePassed": [
+    1,
+    2,
+    3
+  ],
+  "uncertain": [
+    4,
+    6
+  ],
+  "rejectDuplicate": [
+    5
+  ],
+  "unresolvedIdentifierDisagreements": 0,
+  "oldPartialReadingsNotPromotedToDefiniteIdentity": true,
+  "historicalIdentityUniquenessNotClaimed": true,
+  "formalAdmissions": 0,
+  "trainingStarted": false,
+  "packagesInstalled": false,
+  "datasetImagesCroppedOrRetouched": false,
+  "inspectionViewportExcludedFromTraining": true,
+  "commitOrPushPerformed": false,
+  "sellerOrAccountNamesRecorded": false
+}

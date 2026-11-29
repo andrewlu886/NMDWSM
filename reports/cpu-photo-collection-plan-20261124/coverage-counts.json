@@ -1,0 +1,2182 @@
+{
+  "baseline": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261124-u9285-topup\\split-plan.json",
+  "baselineSha256": "3c719be9adc6173fff971b364f19f3b132a26caba37bd70edbf2b6554b4126e6",
+  "registeredRows": 1531,
+  "classes": 114,
+  "groupingRule": "Only split!=null; category from parent folder; group=entityGroup else jointGroup else path. Derivatives share parent group; counts are traceable group estimates, not verified physical unit counts.",
+  "proposalForDiscussion": {
+    "firstWaveUsableGroupTarget": 3,
+    "firstWaveTrainGroupTarget": 2,
+    "newPhotosTrainOnly": true,
+    "frozenOldTest": true,
+    "fiveGroupsIsOptionalLaterTarget": true
+  },
+  "counts": [
+    {
+      "model": "R3-3200G",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R3-4100",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "R3-4350G-PRO",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "R5-3400G",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 2
+      }
+    },
+    {
+      "model": "R5-3600",
+      "bare": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R5-4500",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R5-4600G",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "R5-5500",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R5-5500GT",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 4,
+        "derivedFiles": 1,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 10,
+        "usableGroups": 8,
+        "trainGroups": 6,
+        "derivedFiles": 2,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R5-5500X3D",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "R5-5600",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R5-5600G",
+      "bare": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R5-5600GT",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "R5-5600X",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      }
+    },
+    {
+      "model": "R5-5600XT",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "R5-7500F",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R5-7600",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R5-7600X",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R5-8400F",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R5-8500G",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R5-8600G",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R5-9500F",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "R5-9600",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "R5-9600X",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R7-4750G-PRO",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "R7-5700",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "R7-5700G",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 2
+      }
+    },
+    {
+      "model": "R7-5700X",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R7-5700X3D",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R7-5800X",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R7-5800X3D",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 7,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "R7-5800XT",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "R7-7700",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 2
+      }
+    },
+    {
+      "model": "R7-7700X",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R7-7800X3D",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R7-8700F",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "R7-9700X",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R7-9800X3D",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R7-9850X3D",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 2
+      }
+    },
+    {
+      "model": "R9-5900X",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "R9-7900",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      }
+    },
+    {
+      "model": "R9-7900X",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "R9-7900X3D",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R9-7950X",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R9-7950X3D",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "R9-9900X",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R9-9900X3D",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R9-9950X",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "R9-9950X3D",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "R9-9950X3D2",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "Ultra 5 225",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "Ultra 5 225F",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "Ultra 5 235",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "Ultra 5 245",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "Ultra 5 245K",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "Ultra 5 245KF",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      }
+    },
+    {
+      "model": "Ultra 5 250K Plus",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "Ultra 5 250KF Plus",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "Ultra 7 265F",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "Ultra 7 265K",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 10,
+        "usableGroups": 10,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "Ultra 7 265KF",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "Ultra 7 270K Plus",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "Ultra 9 285",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 1,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "Ultra 9 285K",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "i3-12100",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 10,
+        "usableGroups": 10,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i3-13100",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 10,
+        "usableGroups": 10,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i3-13100F",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i3-14100",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "i3-14100F",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-12400",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-12400F",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 10,
+        "usableGroups": 10,
+        "trainGroups": 7,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-12500",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-12600",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "i5-12600K",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 10,
+        "usableGroups": 10,
+        "trainGroups": 7,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-12600KF",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-13400",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "i5-13400F",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 10,
+        "usableGroups": 10,
+        "trainGroups": 7,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-13500",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-13600",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "i5-13600K",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-13600KF",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-14400",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "i5-14400F",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 10,
+        "usableGroups": 10,
+        "trainGroups": 8,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-14500",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i5-14600",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 6,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "i5-14600K",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "i5-14600KF",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-12700",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 8,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-12700F",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "i7-12700K",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-12700KF",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-13700",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-13700F",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-13700K",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-13700KF",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 6,
+        "derivedFiles": 1,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 9,
+        "usableGroups": 9,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-14700",
+      "bare": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      },
+      "boxed": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-14700F",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-14700K",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i7-14700KF",
+      "bare": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 2
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i9-12900",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 3
+      }
+    },
+    {
+      "model": "i9-12900F",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "i9-12900K",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "i9-12900KF",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "i9-13900",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      }
+    },
+    {
+      "model": "i9-13900F",
+      "bare": {
+        "usableFiles": 8,
+        "usableGroups": 8,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 5,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i9-13900K",
+      "bare": {
+        "usableFiles": 5,
+        "usableGroups": 5,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "i9-13900KF",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 12,
+        "usableGroups": 9,
+        "trainGroups": 6,
+        "derivedFiles": 2,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "bare": {
+        "usableFiles": 7,
+        "usableGroups": 7,
+        "trainGroups": 4,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    },
+    {
+      "model": "i9-14900",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 3,
+        "trainGroups": 2,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 2
+      }
+    },
+    {
+      "model": "i9-14900F",
+      "bare": {
+        "usableFiles": 2,
+        "usableGroups": 2,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 1,
+        "toFiveUsableGroups": 3
+      },
+      "boxed": {
+        "usableFiles": 3,
+        "usableGroups": 1,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "i9-14900K",
+      "bare": {
+        "usableFiles": 6,
+        "usableGroups": 6,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      },
+      "boxed": {
+        "usableFiles": 1,
+        "usableGroups": 1,
+        "trainGroups": 1,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 2,
+        "toFiveUsableGroups": 4
+      }
+    },
+    {
+      "model": "i9-14900KF",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 10,
+        "usableGroups": 10,
+        "trainGroups": 6,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 0
+      }
+    },
+    {
+      "model": "i9-14900KS",
+      "bare": {
+        "usableFiles": 4,
+        "usableGroups": 4,
+        "trainGroups": 3,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 0,
+        "toFiveUsableGroups": 1
+      },
+      "boxed": {
+        "usableFiles": 0,
+        "usableGroups": 0,
+        "trainGroups": 0,
+        "derivedFiles": 0,
+        "firstWaveProposedNewGroups": 3,
+        "toFiveUsableGroups": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch05 (7 files)",
+  "method": "Re-hashed all 7 (match). Viewed every image, read old Ultra 5 225 and i3-14100F bare photos visually, made and pixel-verified one lossless crop.",
+  "rows": [
+    {"model": "Ultra 5 225", "sha256prefix": "fb846261ea", "reading": {"sSpec": "SRQCG", "fpo": "V434H707"}, "verdict": "pass-with-crop",
+     "reason": "Real tray photo; two chips with the same FPO, counted as 1 group. Right chip cropped losslessly [980,60,1795,1035] (815x975), pixel-verified; all lines sharp. Old Ultra 5 225 bare photos read SRQCZ L442F012(weak) and SRVF7 V512I604, so FPO is new. S-spec SRQCG differs from both old ones (several steppings/variants exist for this SKU); I cannot confirm SRQCG against an official list here, but the marking is clearly printed and consistent with the model line.",
+     "crop": "claude-crop-Ultra 5 225-fb846261ea.json, SHA 23fa415bafb0350908ba4f2fbdcd9a1d0fd3bda73b66941bb4e14dee3ecf3ef0",
+     "entityGroup": "web20261124:Ultra 5 225:V434H707"},
+    {"model": "i3-14100F", "sha256prefix": "dd2d84636e", "reading": {"sSpec": "SRMX2", "fpo": "X345Q271"}, "verdict": "reject",
+     "reason": "Same photo (same motherboard, socket and angle, same FPO X345Q271) as old formal web_20261116_i3bare_4.png, which is in the TEST split (group 14100f-X345Q271). Admitting it would leak a test image into train. Fingerprint dedupe missed it."},
+    {"model": "Ultra 5 245", "sha256prefix": "692565a5b5", "verdict": "reject", "reason": "Agree with Codex: template-style image with no S-spec or FPO printed."},
+    {"model": "i7-14700F", "sha256prefix": "d71fac425c", "verdict": "reject", "reason": "Agree. It reads i7-14700F SRN3Y X338Q965; X338Q965 with SRN3Y is the FPO on an old formal i7-14700 bare photo, so this looks like a relabelled template; also fingerprint hit per Codex."},
+    {"model": "Ultra 5 250K Plus", "appearance": "boxed", "sha256prefix": "408bbb8b66", "verdict": "not-counted",
+     "reason": "Window shows SA4UZ V552G556, the same FPO as formal bare Ultra 5 250K Plus_散片_002 per Codex. Same entity; not a new box group. Do not admit in this round; if ever admitted it must share that bare group's split."},
+    {"model": "i5-14500", "sha256prefix": "55a1b28305", "verdict": "reject", "reason": "Agree: only the back (land side) is visible."},
+    {"model": "i5-13600KF", "sha256prefix": "7a3bd6313b", "verdict": "reject", "reason": "Agree: CPU in a motherboard box photo is far too small to read."}
+  ],
+  "summary": {"pass": ["Ultra 5 225 (crop)"], "reject": ["i3-14100F (same as test image)", "Ultra 5 245", "i7-14700F", "i5-14500", "i5-13600KF"], "notCounted": ["Ultra 5 250K Plus box"]},
+  "independentUnitVerified": false,
+  "notes": ["Second time the fingerprint rule missed a same-photo duplicate; FPO comparison caught it.", "Nothing admitted. One crop PNG created next to its original (exclusive create)."]
+}

@@ -1,0 +1,15 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch09 (4 Codex candidates; Claude's 3 from #209 already verified by Codex)",
+  "method": "Re-hashed the 4 (match). Viewed each original; zoomed the 285K shop and side labels.",
+  "rows": [
+    {"model": "R7-5700", "sha256prefix": "5f49a2b41e", "reading": {"model": "AMD Ryzen 7 5700", "sn": "small, about 9AMY963S50446"}, "verdict": "pass", "reason": "Real photo of box label; model clear, SN small; group by source photo. Differs from admitted 9ABD868W30350 and 9ABF067W30329 as far as readable.", "entityGroup": "box:src-5f49a2b41e"},
+    {"model": "R7-8700F", "sha256prefix": "5f600b06a5", "reading": {"model": "AMD Ryzen 7 8700F (window)"}, "verdict": "pass", "reason": "Clean white-background photo of a real box (not a render: real window and edge shading); window model clear; SN too small; group by source photo.", "entityGroup": "box:src-5f600b06a5"},
+    {"model": "Ultra 9 285K", "sha256prefix": "688cb3a220", "reading": {"model": "285K", "sSpec": "SRQD5", "sn": "about M5405HY502738", "batch": "about L547E706"}, "verdict": "pass", "reason": "Real photo of an empty retail box; physical shop sticker reads INTEL Core U9 285K and the side label reads 285K / SRQD5. SN and batch small; group by source photo. Differs from admitted U56N8R6202440.", "entityGroup": "box:src-688cb3a220"},
+    {"model": "i9-13900K", "sha256prefix": "9c6b3aecc5", "reading": {"sSpec": "SRMBH", "sn": "U2EY273301662", "batch": "X243K492"}, "verdict": "pass", "reason": "Real photo of box label with the CPU; all fields clear. Differs from admitted U2X581V800409 / X233K597.", "entityGroup": "box:U2EY273301662"}
+  ],
+  "summary": {"pass": 4},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. Agree with excluding 9a2a20f377 (parent of admitted crop 973cad5fa4)."]
+}

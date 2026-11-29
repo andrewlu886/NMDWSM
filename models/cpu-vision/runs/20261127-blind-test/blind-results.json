@@ -1,0 +1,4308 @@
+[
+ {
+  "id": 0,
+  "rel": "R3-3200G/盒裝/codex_r2_20261125_R3-3200G_0bd7980cca.png",
+  "label": "R3-3200G",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "0bd7980cca967ede9caced6ff01f9e27dec87a016dfd42025c792b3ebf3c8771",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.39
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.64
+  }
+ },
+ {
+  "id": 1,
+  "rel": "R3-3200G/盒裝/codex_r2_20261125_R3-3200G_359de8f56c.jpg",
+  "label": "R3-3200G",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "359de8f56c1db025611c537292a61b85b13e33133970586383f4201823ae4530",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.92
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.16
+  }
+ },
+ {
+  "id": 5,
+  "rel": "R3-3200G/盒裝/codex_r2_20261125_R3-3200G_efd3768dad.jpg",
+  "label": "R3-3200G",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "efd3768dad743767fac77eb6b7a6733805765f5bd50a08b96877a1002b102a5b",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.88
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.09
+  }
+ },
+ {
+  "id": 6,
+  "rel": "R3-4100/盒裝/codex_r2_20261125_R3-4100_d33ef1049f.jpg",
+  "label": "R3-4100",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "d33ef1049f96be6e671adedc73ece45728a0ee5f1d9bb2d760bdd7ac45cd132f",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.66
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.61
+  }
+ },
+ {
+  "id": 8,
+  "rel": "R5-3600/盒裝/codex_r2_20261125_R5-3600_7981e2d411.jpg",
+  "label": "R5-3600",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "7981e2d41105eb31dc86495d5e3362a259cf22e408730200b205f466f2e1f858",
+  "A": {
+   "accepted": true,
+   "label": "R5-3600",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.38
+  },
+  "B": {
+   "accepted": true,
+   "label": "R5-3600",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.48
+  }
+ },
+ {
+  "id": 10,
+  "rel": "R5-3600/盒裝/codex_r2_20261125_R5-3600_d789ad1c13.jpg",
+  "label": "R5-3600",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "d789ad1c13677ef54ad362ff89266145ca33cf7c92c539ba898ef6411739f437",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.59
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.61
+  }
+ },
+ {
+  "id": 11,
+  "rel": "R5-3600/盒裝/codex_r2_20261125_R5-3600_f1fea83416.jpg",
+  "label": "R5-3600",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "f1fea8341636427945412f7cc821a5aa3782bd864300602d338b64e7a9bf8c0b",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.44
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.47
+  }
+ },
+ {
+  "id": 13,
+  "rel": "R5-5500X3D/盒裝/codex_20261124_R5-5500X3D_87690deaee.webp",
+  "label": "R5-5500X3D",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "87690deaeeb297f3bf47094cbc84eeafc2df4d8699c67372a5cf1c866a70a005",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.69
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.69
+  }
+ },
+ {
+  "id": 14,
+  "rel": "R5-5500X3D/盒裝/codex_r2_20261125_R5-5500X3D_0b65f6d5dd.jpg",
+  "label": "R5-5500X3D",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "0b65f6d5ddfd35f2ccbda443bc96c3fc7c4dfe243a29cbc0305bd067359381ac",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.8
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.78
+  }
+ },
+ {
+  "id": 16,
+  "rel": "R5-5500X3D/盒裝/codex_r2_20261125_R5-5500X3D_3919be5001.jpg",
+  "label": "R5-5500X3D",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "3919be50011d5afc7f795e11bb374fc0c4c3905fb7afcb238e35ce2b0e3000d0",
+  "A": {
+   "accepted": true,
+   "label": "R5-5500X3D",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.51
+  },
+  "B": {
+   "accepted": true,
+   "label": "R5-5500X3D",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.45
+  }
+ },
+ {
+  "id": 19,
+  "rel": "R5-5500/盒裝/codex_20261124_R5-5500_3021a470df.jpg",
+  "label": "R5-5500",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "3021a470dfcd468bdec8da316d59c7c050841420cba30cb2a5021e640c85e0cb",
+  "A": {
+   "accepted": true,
+   "label": "R5-5500",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.56
+  },
+  "B": {
+   "accepted": true,
+   "label": "R5-5500",
+   "reason": "accepted",
+   "codes": {
+    "100-000000457": "R5-5500"
+   },
+   "seconds": 3.58
+  }
+ },
+ {
+  "id": 20,
+  "rel": "R5-5500/盒裝/codex_20261124_R5-5500_701f4e863f.jpg",
+  "label": "R5-5500",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "701f4e863f339087e25c6dc4a1ab994ca843ed35c65352b8e815b75a3cc26db5",
+  "A": {
+   "accepted": true,
+   "label": "R5-5500",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 9.25
+  },
+  "B": {
+   "accepted": true,
+   "label": "R5-5500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 6.22
+  }
+ },
+ {
+  "id": 21,
+  "rel": "R5-5500/盒裝/codex_20261124_R5-5500_9c1aa1ea5b.jpg",
+  "label": "R5-5500",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "9c1aa1ea5bae44332976e0b45e115ce58c63d50c3523a1c539e42f9379adc78a",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.8
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {},
+   "seconds": 3.38
+  }
+ },
+ {
+  "id": 22,
+  "rel": "R5-5600GT/盒裝/codex_r2_20261125_R5-5600GT_0f81efc636.jpg",
+  "label": "R5-5600GT",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "0f81efc63623695d06a1392992edd89744193bd13b2d92d92f56b8e3d0015ba0",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.31
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.47
+  }
+ },
+ {
+  "id": 23,
+  "rel": "R5-5600GT/盒裝/codex_r2_20261125_R5-5600GT_401bf89d2d.jpg",
+  "label": "R5-5600GT",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "401bf89d2ddefc3e6b2d2b395107cf653996e252bc8302b8cdc4f3d565e659d5",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.89
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.09
+  }
+ },
+ {
+  "id": 24,
+  "rel": "R5-5600GT/盒裝/codex_r2_20261125_R5-5600GT_7f84e3bd39.jpg",
+  "label": "R5-5600GT",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "7f84e3bd39b2d1da7339d2bc85b3e06ebe6ae6e6cd6f238b7b5c43a4a2cf53d5",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.55
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 4.64
+  }
+ },
+ {
+  "id": 25,
+  "rel": "R5-5600GT/盒裝/codex_r2_20261125_R5-5600GT_9e904e6020.jpg",
+  "label": "R5-5600GT",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "9e904e6020f865aecda97f0f1ab718eaec6855db6ffdd905793ce7941bd98a8a",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.89
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.91
+  }
+ },
+ {
+  "id": 26,
+  "rel": "R5-5600GT/盒裝/codex_r2_20261125_R5-5600GT_d9350b7d79.jpg",
+  "label": "R5-5600GT",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "d9350b7d79d0a60ae3435baf9b925892925a05a9ad6b1e9809ff95a29c751c40",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.27
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {
+    "100-000001488": "R5-5600GT"
+   },
+   "seconds": 4.11
+  }
+ },
+ {
+  "id": 27,
+  "rel": "R5-5600G/盒裝/codex_r2_20261125_R5-5600G_13d4b4d420.jpg",
+  "label": "R5-5600G",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "13d4b4d420fce5f9f9832dc6ac9527624673d7e719eb7917f33772c652c62a18",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.91
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.17
+  }
+ },
+ {
+  "id": 28,
+  "rel": "R5-5600G/盒裝/codex_r2_20261125_R5-5600G_24c9914a59.jpg",
+  "label": "R5-5600G",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "24c9914a59113ac767138486f1bee544343bcee44309523013734a3d8d9d6971",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 7.41
+  },
+  "B": {
+   "accepted": true,
+   "label": "R5-5600G",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.03
+  }
+ },
+ {
+  "id": 29,
+  "rel": "R5-5600G/盒裝/codex_r2_20261125_R5-5600G_3ca4db18b1.jpg",
+  "label": "R5-5600G",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "3ca4db18b1cbd3d2bd483234fd2b7dc7a73b55f541ed9e3e3027c4ef1d8d5d6d",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.89
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.77
+  }
+ },
+ {
+  "id": 30,
+  "rel": "R5-5600G/盒裝/codex_r2_20261125_R5-5600G_49d4829693.jpg",
+  "label": "R5-5600G",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "49d4829693275c74c3f4e5937ed8b94d817b31ea9206f50b630dea283edc4578",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.0
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.11
+  }
+ },
+ {
+  "id": 32,
+  "rel": "R5-5600G/盒裝/codex_r2_20261125_R5-5600G_9c335a659f.jpg",
+  "label": "R5-5600G",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "9c335a659f4cca93796216a49b198841c5f7db13d9c2ddbd24bcfb091a27a4a3",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.81
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.42
+  }
+ },
+ {
+  "id": 33,
+  "rel": "R5-5600G/盒裝/codex_r2_20261125_R5-5600G_c917183e0b.jpg",
+  "label": "R5-5600G",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "c917183e0bbc661160b8c5c3e4068d5f094c61875229bad13cef1390bbcf42fb",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.89
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.83
+  }
+ },
+ {
+  "id": 34,
+  "rel": "R5-5600XT/盒裝/codex_r2_20261125_R5-5600XT_1060c2fd05.jpg",
+  "label": "R5-5600XT",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "1060c2fd055fa550415164683c48957b0ba14ee1dce9eb300f685f8d076b4945",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.91
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.83
+  }
+ },
+ {
+  "id": 35,
+  "rel": "R5-5600XT/盒裝/codex_r2_20261125_R5-5600XT_30626465d1.jpg",
+  "label": "R5-5600XT",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "30626465d18134d10ada6ba52f8a52e33183e2303f4e382a1dc834d97d322a08",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.67
+  },
+  "B": {
+   "accepted": true,
+   "label": "R5-5600XT",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.42
+  }
+ },
+ {
+  "id": 36,
+  "rel": "R5-5600XT/盒裝/codex_r2_20261125_R5-5600XT_61e26f451d.jpg",
+  "label": "R5-5600XT",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "61e26f451d0eb0a8cbf6cdfabce7413626a49c6ae2cbd94b399bbb5685f17581",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.83
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.67
+  }
+ },
+ {
+  "id": 38,
+  "rel": "R5-5600XT/盒裝/codex_r2_20261125_R5-5600XT_9d86cb7d2b.jpg",
+  "label": "R5-5600XT",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "9d86cb7d2bb66b967464fcb9d64858f457aa1d7ece31a5ac6aab971dd862bc61",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.78
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.83
+  }
+ },
+ {
+  "id": 40,
+  "rel": "R5-5600XT/盒裝/codex_r2_20261125_R5-5600XT_dec0ff2630.jpg",
+  "label": "R5-5600XT",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "dec0ff2630be4b499fa9ef7d3af9826a5d926b2bb4973e8c44719aa119c5535f",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.06
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.02
+  }
+ },
+ {
+  "id": 42,
+  "rel": "R5-5600/盒裝/codex_r2_20261125_R5-5600_d5b2b4f497.jpg",
+  "label": "R5-5600",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "d5b2b4f4973785b32e81069ca41dcd276bc12f98003106f2328c6617a4842032",
+  "A": {
+   "accepted": true,
+   "label": "R5-5600",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.88
+  },
+  "B": {
+   "accepted": true,
+   "label": "R5-5600",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.84
+  }
+ },
+ {
+  "id": 43,
+  "rel": "R5-5600/盒裝/codex_r2_20261125_R5-5600_f4058f5a02.jpg",
+  "label": "R5-5600",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "f4058f5a02445ecc88ec6b2ba25609b74b599ccaa09e2215720624577f58bde7",
+  "A": {
+   "accepted": true,
+   "label": "R5-5600",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.0
+  },
+  "B": {
+   "accepted": true,
+   "label": "R5-5600",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.02
+  }
+ },
+ {
+  "id": 44,
+  "rel": "R5-7500F/盒裝/codex_r2_20261125_R5-7500F_4c20e64e16.jpg",
+  "label": "R5-7500F",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "4c20e64e16d0f21707683dea0713019663d579eb38fd71c8713986fd2b29be09",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.91
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.88
+  }
+ },
+ {
+  "id": 45,
+  "rel": "R5-8400F/盒裝/codex_r2_20261125_R5-8400F_247eac56ed.jpg",
+  "label": "R5-8400F",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "247eac56ed94db364dacce474fc6c0adcdc49667349b89cff2a5405f31ad8493",
+  "A": {
+   "accepted": true,
+   "label": "R5-8400F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.14
+  },
+  "B": {
+   "accepted": true,
+   "label": "R5-8400F",
+   "reason": "accepted",
+   "codes": {
+    "100-000001591": "R5-8400F"
+   },
+   "seconds": 4.14
+  }
+ },
+ {
+  "id": 47,
+  "rel": "R5-9600/盒裝/claude_20261125_R5-9600_e1d89bc3c6.jpg",
+  "label": "R5-9600",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "e1d89bc3c6957b2156a8064872e98c7626541c632f87cb31b0c8387026f447d4",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.23
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.08
+  }
+ },
+ {
+  "id": 49,
+  "rel": "R7-5700G/盒裝/codex_r2_20261125_R7-5700G_15d3512a6a.jpg",
+  "label": "R7-5700G",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "15d3512a6a2f3c77d9f0edea42b2d6f12bd4210724648f43e37358bd7946bdfb",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.47
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.59
+  }
+ },
+ {
+  "id": 50,
+  "rel": "R7-5700G/盒裝/codex_r2_20261125_R7-5700G_6bff030dbd.jpg",
+  "label": "R7-5700G",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "6bff030dbd8b425aacdafbab7c7ca22566da99f0746b0c254e4f77a56e8ed3bf",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.34
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.25
+  }
+ },
+ {
+  "id": 51,
+  "rel": "R7-5700G/盒裝/codex_r2_20261125_R7-5700G_8223bd8b58.jpg",
+  "label": "R7-5700G",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "8223bd8b58a7d7c3ea8902056f0c6c46174f0944b1523e72846e729a346cb496",
+  "A": {
+   "accepted": true,
+   "label": "R7-5700G",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.91
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-5700G",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.89
+  }
+ },
+ {
+  "id": 52,
+  "rel": "R7-5700X3D/盒裝/codex_r2_20261125_R7-5700X3D_02b4df3ee0.jpg",
+  "label": "R7-5700X3D",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "02b4df3ee0895c4d616d4ad33db0cab310d4340ccb13bb8fd422363daacc8eef",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.39
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-5700X3D",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.28
+  }
+ },
+ {
+  "id": 54,
+  "rel": "R7-5700X3D/盒裝/codex_r2_20261125_R7-5700X3D_8a9f51829d.jpg",
+  "label": "R7-5700X3D",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "8a9f51829da9a68efc669110684a2e4418c1c993c2ccacece7669db55afefe47",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 6.05
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 6.19
+  }
+ },
+ {
+  "id": 55,
+  "rel": "R7-5700X3D/盒裝/codex_r2_20261125_R7-5700X3D_cd6e7fff29.jpg",
+  "label": "R7-5700X3D",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "cd6e7fff29afa9899f9de4fb239e5529c6c150a19d834da7b8ef01b516f64d17",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.02
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "visual_disagrees",
+   "codes": {
+    "100-000001503": "R7-5700X3D"
+   },
+   "seconds": 5.03
+  }
+ },
+ {
+  "id": 56,
+  "rel": "R7-5700X3D/盒裝/codex_r2_20261125_R7-5700X3D_e1b21ec4fc.jpg",
+  "label": "R7-5700X3D",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "e1b21ec4fc3d76719330ce84ea066082d73fa248543e0284aebb7bd1d07fb362",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.31
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.5
+  }
+ },
+ {
+  "id": 59,
+  "rel": "R7-5700X/盒裝/codex_r2_20261125_R7-5700X_1854a09dd7.jpg",
+  "label": "R7-5700X",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "1854a09dd7b18e2e0a6b183bd67d9c6b6ae799baec7b1d419de7c28fbf32fc56",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.34
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {
+    "100-000000926": "R7-5700X"
+   },
+   "seconds": 3.25
+  }
+ },
+ {
+  "id": 60,
+  "rel": "R7-5700X/盒裝/codex_r2_20261125_R7-5700X_1b3309194a.jpg",
+  "label": "R7-5700X",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "1b3309194a32edd3325f9560a53b4dc078126e559aaa7f2e218111e552387c65",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.38
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.28
+  }
+ },
+ {
+  "id": 61,
+  "rel": "R7-5700X/盒裝/codex_r2_20261125_R7-5700X_4731e0a8c1.jpg",
+  "label": "R7-5700X",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "4731e0a8c1085bf5c330742934a290f27e212109380c71b599dea016e1f75267",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.88
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.81
+  }
+ },
+ {
+  "id": 62,
+  "rel": "R7-5700X/盒裝/codex_r2_20261125_R7-5700X_5f065d9563.jpg",
+  "label": "R7-5700X",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "5f065d956383a2e7c420b31e7fb73bd4aa842afa3b11ee1dfcf97ab586404a70",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.77
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.73
+  }
+ },
+ {
+  "id": 64,
+  "rel": "R7-5700X/盒裝/codex_r2_20261125_R7-5700X_8a1a3eb50d.jpg",
+  "label": "R7-5700X",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "8a1a3eb50db18047776cac0e1f55e5c8b094a3c8f66b93a88a744f6992b3cadc",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.12
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.11
+  }
+ },
+ {
+  "id": 67,
+  "rel": "R7-5700X/盒裝/codex_r2_20261125_R7-5700X_d4ebe6e0fa.jpg",
+  "label": "R7-5700X",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "d4ebe6e0fa4be73d7c1ec432bea634339af7a39efad0d0d68674f30cd63c67f8",
+  "A": {
+   "accepted": true,
+   "label": "R7-5700X",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 5.39
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-5700X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.89
+  }
+ },
+ {
+  "id": 68,
+  "rel": "R7-5700X/盒裝/codex_r2_20261125_R7-5700X_f48788101a.jpg",
+  "label": "R7-5700X",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "f48788101ad41bd763e9006b0aef5a632375f45cf24fcc9fca9196e1d300f6ea",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.95
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.88
+  }
+ },
+ {
+  "id": 69,
+  "rel": "R7-5700X/盒裝/codex_r2_20261125_R7-5700X_f960a513fd.jpg",
+  "label": "R7-5700X",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "f960a513fd8a0413455a8b34c559a58ec238bf64302c76665e1e4a637834076b",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 7.62
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 7.03
+  }
+ },
+ {
+  "id": 70,
+  "rel": "R7-5700/盒裝/codex_r2_20261125_R7-5700_01c6ce25b0.jpg",
+  "label": "R7-5700",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "01c6ce25b0b98fbaba923498e9838442a1da41dbf9d123a2765feb92e0a89531",
+  "A": {
+   "accepted": true,
+   "label": "R7-5700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.95
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-5700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.14
+  }
+ },
+ {
+  "id": 71,
+  "rel": "R7-5700/盒裝/codex_r2_20261125_R7-5700_1e70944a3f.jpg",
+  "label": "R7-5700",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "1e70944a3f1f2331add5725ce912ad057718a567da0be1fab15cf6054b4d722a",
+  "A": {
+   "accepted": true,
+   "label": "R7-5700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 7.48
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-5700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 7.22
+  }
+ },
+ {
+  "id": 72,
+  "rel": "R7-5700/盒裝/codex_r2_20261125_R7-5700_34a93f17e6.jpg",
+  "label": "R7-5700",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "34a93f17e6fa3c1e23f8a3823a39aad931c70b7faba1f9e03ffe2b37a111278f",
+  "A": {
+   "accepted": true,
+   "label": "R7-5700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.16
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-5700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.2
+  }
+ },
+ {
+  "id": 74,
+  "rel": "R7-5700/盒裝/codex_r2_20261125_R7-5700_9857d4ecf1.jpg",
+  "label": "R7-5700",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "9857d4ecf1e71a8ef7ecea8d97fc250ce65c82f21f5bad88575e092843965d86",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.72
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.73
+  }
+ },
+ {
+  "id": 75,
+  "rel": "R7-5700/盒裝/codex_r2_20261125_R7-5700_ac5eba71ce.jpg",
+  "label": "R7-5700",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "ac5eba71ce09ae2b03acb3736cf53fe2cba606321fae4058018cb1ed1fbcd177",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 13.39
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 12.25
+  }
+ },
+ {
+  "id": 76,
+  "rel": "R7-5700/盒裝/codex_r2_20261125_R7-5700_bb83f65c84.jpg",
+  "label": "R7-5700",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "bb83f65c84296ec11e601ef41b159e727dfda80e0f8be147f14fd5055edd361f",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.33
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.38
+  }
+ },
+ {
+  "id": 77,
+  "rel": "R7-5700/盒裝/codex_r2_20261125_R7-5700_fddbc18f52.jpg",
+  "label": "R7-5700",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "fddbc18f52b6b30698d0d5279009d00e9d8865b431c32e9d1ac3bf5c264ac920",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.14
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.75
+  }
+ },
+ {
+  "id": 78,
+  "rel": "R7-5800X3D/盒裝/codex_r2_20261125_R7-5800X3D_2221bc25a7.jpg",
+  "label": "R7-5800X3D",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "2221bc25a72378d013b4b14e5eddda70631fb078cf86aafb418d8b8a513719b3",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.59
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.7
+  }
+ },
+ {
+  "id": 79,
+  "rel": "R7-5800X3D/盒裝/codex_r2_20261125_R7-5800X3D_4a0c29e211.jpg",
+  "label": "R7-5800X3D",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "4a0c29e21113c8996b16bba11459caa6d77dceb349d777b7a7b723de7effa628",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.22
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-5800X3D",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.3
+  }
+ },
+ {
+  "id": 80,
+  "rel": "R7-5800X3D/盒裝/codex_r2_20261125_R7-5800X3D_743f4e1db9.jpg",
+  "label": "R7-5800X3D",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "743f4e1db95005ccd43d63cf028d36159a0006bb21edefca4062ef5afcb6b1b4",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.52
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.69
+  }
+ },
+ {
+  "id": 81,
+  "rel": "R7-5800X3D/盒裝/codex_r2_20261125_R7-5800X3D_ee29c9d824.jpg",
+  "label": "R7-5800X3D",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "ee29c9d824ac73c56c7132f54719243086d940d641c7662985ed0d7fa8ce41be",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.25
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.2
+  }
+ },
+ {
+  "id": 82,
+  "rel": "R7-5800XT/盒裝/codex_r2_20261125_R7-5800XT_03e3421d98.jpg",
+  "label": "R7-5800XT",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "03e3421d98bcc392e994ddad57f6a7fad52e6c2c34fd7ab08432bc3519375440",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.22
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-5800XT",
+   "reason": "accepted",
+   "codes": {
+    "100-000001582": "R7-5800XT"
+   },
+   "seconds": 0.56
+  }
+ },
+ {
+  "id": 83,
+  "rel": "R7-5800XT/盒裝/codex_r2_20261125_R7-5800XT_39f6a92532.jpg",
+  "label": "R7-5800XT",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "39f6a925324bc493d55b02089e76cf66d796e74b3eb46808919a081b2e221895",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.5
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.5
+  }
+ },
+ {
+  "id": 85,
+  "rel": "R7-5800XT/盒裝/codex_r2_20261125_R7-5800XT_9002c46277.jpg",
+  "label": "R7-5800XT",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "9002c462771f9184530cf7253de204b05e165437bbd04b423967a3d9e5b4e3ff",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.28
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-5800XT",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.62
+  }
+ },
+ {
+  "id": 86,
+  "rel": "R7-5800XT/盒裝/codex_r2_20261125_R7-5800XT_ee0ef3b6d2.jpg",
+  "label": "R7-5800XT",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "ee0ef3b6d26af5042b5c6c3e6f482d3ed8571178c7e2fe4525d8604aa49c3672",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.16
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.2
+  }
+ },
+ {
+  "id": 87,
+  "rel": "R7-5800X/盒裝/codex_r2_20261125_R7-5800X_583e2cec5d.jpg",
+  "label": "R7-5800X",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "583e2cec5d57bc785f43fd64d0a25733c0e20a8882cbc5b898eba4e0e570ab62",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.62
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.66
+  }
+ },
+ {
+  "id": 88,
+  "rel": "R7-5800X/盒裝/codex_r2_20261125_R7-5800X_75a21a3d19.jpg",
+  "label": "R7-5800X",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "75a21a3d19a5bc62d21825524df613a52352e8970ce6f88c76001010885d0261",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.16
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.09
+  }
+ },
+ {
+  "id": 90,
+  "rel": "R7-5800X/盒裝/codex_r2_20261125_R7-5800X_9e8c463dc1.jpg",
+  "label": "R7-5800X",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "9e8c463dc11cd991224ae25c1fdc1f9bde6ca152709c15feed8eed8cc6c7443d",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.36
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.34
+  }
+ },
+ {
+  "id": 91,
+  "rel": "R7-5800X/盒裝/codex_r2_20261125_R7-5800X_e2cd0c67ce.jpg",
+  "label": "R7-5800X",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "e2cd0c67ce96c95af3c2516e0ace458e869c9aacf889ad2f27f9dc4cf616bd09",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.47
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.45
+  }
+ },
+ {
+  "id": 94,
+  "rel": "R7-7700/盒裝/codex_r2_20261125_R7-7700_37b7a47141.jpg",
+  "label": "R7-7700",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "37b7a471410a6ef869855820eea942373c6bb578d4f7eb0b9455b3fd0b6c5afd",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.59
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.61
+  }
+ },
+ {
+  "id": 95,
+  "rel": "R7-7700/盒裝/codex_r2_20261125_R7-7700_61e18da203.jpg",
+  "label": "R7-7700",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "61e18da203267520d4b01748e73052a4d9eb98259827e77114a3b373cab0f5d0",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 14.3
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 16.05
+  }
+ },
+ {
+  "id": 96,
+  "rel": "R7-7700/盒裝/codex_r2_20261125_R7-7700_716f3398b9.jpg",
+  "label": "R7-7700",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "716f3398b9eb256d6d56eda573d793db957d1d3efec8d2079a4551b017a38058",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.51
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.47
+  }
+ },
+ {
+  "id": 99,
+  "rel": "R7-8700F/盒裝/codex_r2_20261125_R7-8700F_eb248d1683.jpg",
+  "label": "R7-8700F",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "eb248d1683cf924f01dfa3facd7983066ad26fae41409f3bbb3e89b053981972",
+  "A": {
+   "accepted": true,
+   "label": "R7-8700F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 5.84
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-8700F",
+   "reason": "accepted",
+   "codes": {
+    "100-000001590": "R7-8700F"
+   },
+   "seconds": 4.53
+  }
+ },
+ {
+  "id": 100,
+  "rel": "R7-8700F/盒裝/codex_r2_20261125_R7-8700F_f1acb519cb.jpg",
+  "label": "R7-8700F",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "f1acb519cb901979032879076b9cf9e142b256aaf3f2dba4f448626e56cd7037",
+  "A": {
+   "accepted": true,
+   "label": "R7-8700F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.39
+  },
+  "B": {
+   "accepted": true,
+   "label": "R7-8700F",
+   "reason": "accepted",
+   "codes": {
+    "100-000001590": "R7-8700F"
+   },
+   "seconds": 3.47
+  }
+ },
+ {
+  "id": 103,
+  "rel": "R9-9950X3D2/盒裝/codex_r2_20261125_R9-9950X3D2_5c14dd9c7e.jpg",
+  "label": "R9-9950X3D2",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "5c14dd9c7eb664c3035c9a1a3374ced7f439fb9da70092357a884edaba1434f9",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.16
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.12
+  }
+ },
+ {
+  "id": 104,
+  "rel": "R9-9950X3D2/盒裝/codex_r2_20261125_R9-9950X3D2_c7cddba633.jpg",
+  "label": "R9-9950X3D2",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "c7cddba633204f82e17fdf58ad32d851f7e5f43ceed7aab6f21abe65a2e44a56",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.41
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.33
+  }
+ },
+ {
+  "id": 105,
+  "rel": "R9-9950X3D2/盒裝/codex_r2_20261125_R9-9950X3D2_d6d9770738.jpg",
+  "label": "R9-9950X3D2",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "d6d9770738dd960b347e52c55ddcd2199d7fffed51872984f0a58cfcb8bd0f58",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.36
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.33
+  }
+ },
+ {
+  "id": 111,
+  "rel": "Ultra 5 225/盒裝/codex_r2_20261125_Ultra_5_225_30f1156c19.jpg",
+  "label": "Ultra 5 225",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "30f1156c19ca1c4bced2b3498bc03515491eeef204701ed610630382e754c0c0",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.78
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.69
+  }
+ },
+ {
+  "id": 115,
+  "rel": "Ultra 5 225/盒裝/codex_r2_20261125_Ultra_5_225_d013fed3c2.jpg",
+  "label": "Ultra 5 225",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "d013fed3c2083153c70d83188b3dd4c84dbe0eef8c89443e06fb930d9d188e5e",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.23
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.19
+  }
+ },
+ {
+  "id": 116,
+  "rel": "Ultra 5 225/盒裝/codex_r2_20261125_Ultra_5_225_d19327ec4d.jpg",
+  "label": "Ultra 5 225",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "d19327ec4dbdfc68b66f4ef0f768178288c63471933221b8b7f11cb302706b8a",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.38
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.55
+  }
+ },
+ {
+  "id": 117,
+  "rel": "Ultra 5 225/盒裝/codex_r2_20261125_Ultra_5_225_e0629912d6.jpg",
+  "label": "Ultra 5 225",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "e0629912d67c2d220bc258d3e874615fade75e9f535ffa53849e5d1b63ec04ad",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.92
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.98
+  }
+ },
+ {
+  "id": 119,
+  "rel": "Ultra 5 225/盒裝/codex_r2_20261125_Ultra_5_225_e9d4bfe147.jpg",
+  "label": "Ultra 5 225",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "e9d4bfe1475bba29dbfa6402054899ff7a95ad501a9dbc692fc7a6eb738b33ef",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.11
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.81
+  }
+ },
+ {
+  "id": 120,
+  "rel": "Ultra 5 225/盒裝/codex_r2_20261125_Ultra_5_225_f5c3044adf.jpg",
+  "label": "Ultra 5 225",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "f5c3044adf7db7d038cf6f515b01378df822b929b86f66f6c113907f10596cab",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.08
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.81
+  }
+ },
+ {
+  "id": 123,
+  "rel": "Ultra 5 235/盒裝/codex_r2_20261125_Ultra_5_235_724b3dc7eb.jpg",
+  "label": "Ultra 5 235",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "724b3dc7ebfea075dc59cd718efd41661219e919bde79d616ee6e58bb999a072",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.59
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.66
+  }
+ },
+ {
+  "id": 127,
+  "rel": "Ultra 5 250K Plus/盒裝/codex_20261124_Ultra_5_250K_Plus_408bbb8b66.jpg",
+  "label": "Ultra 5 250K Plus",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "408bbb8b665f90e4fc014cc5c855099243981e92d467ba1c596f30d4ea2e1955",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.31
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {
+    "SA4UZ": "Ultra 5 250K Plus"
+   },
+   "seconds": 4.28
+  }
+ },
+ {
+  "id": 131,
+  "rel": "Ultra 5 250K Plus/盒裝/codex_r2_20261125_Ultra_5_250K_Plus_27ec027896.webp",
+  "label": "Ultra 5 250K Plus",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "27ec02789607c3e6b165c2fa97d35cab60f87722a1a7005f3143ef63170926f1",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.91
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.77
+  }
+ },
+ {
+  "id": 132,
+  "rel": "Ultra 5 250K Plus/盒裝/codex_r2_20261125_Ultra_5_250K_Plus_4149112e95.webp",
+  "label": "Ultra 5 250K Plus",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "4149112e95b5184caf7c664b36dd2866c98dd5f9296e795b890ed2024e93dfef",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.62
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.92
+  }
+ },
+ {
+  "id": 133,
+  "rel": "Ultra 5 250K Plus/盒裝/codex_r2_20261125_Ultra_5_250K_Plus_5ec9c63cb3.webp",
+  "label": "Ultra 5 250K Plus",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "5ec9c63cb321af1d272a0b1f950cc6db1508e733daf01ea02bb1c0d1a6e35020",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.39
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.09
+  }
+ },
+ {
+  "id": 134,
+  "rel": "Ultra 5 250K Plus/盒裝/codex_r2_20261125_Ultra_5_250K_Plus_a57e572fec.jpg",
+  "label": "Ultra 5 250K Plus",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "a57e572fecaee1b885791119de945c1d01f1a47e0f4dbf01f0c138508a2577b5",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.14
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.09
+  }
+ },
+ {
+  "id": 139,
+  "rel": "Ultra 7 270K Plus/散片/codex_20261124_Ultra_7_270K_Plus_9a13ea2ffd.jpg",
+  "label": "Ultra 7 270K Plus",
+  "category": "散片",
+  "blindClass": "legible",
+  "sha256": "9a13ea2ffd44d784fad266463fcb25689d7af2acd8f3255889f51bbc23fe8f8c",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.17
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 5.02
+  }
+ },
+ {
+  "id": 141,
+  "rel": "Ultra 7 270K Plus/盒裝/codex_r2_20261125_Ultra_7_270K_Plus_20b041a911.jpg",
+  "label": "Ultra 7 270K Plus",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "20b041a91150389f598b58649a1829455c363dc6163c797db0ecfef7a580f049",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.61
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.55
+  }
+ },
+ {
+  "id": 144,
+  "rel": "Ultra 7 270K Plus/盒裝/codex_r2_20261125_Ultra_7_270K_Plus_8a648d53d3.jpg",
+  "label": "Ultra 7 270K Plus",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "8a648d53d3589b6e1c244b505dac3f56dc0b1cbf8fef3ad9ac1e4041df74d88d",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.78
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.78
+  }
+ },
+ {
+  "id": 148,
+  "rel": "Ultra 7 270K Plus/盒裝/codex_r2_20261125_Ultra_7_270K_Plus_d0a199465c.webp",
+  "label": "Ultra 7 270K Plus",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "d0a199465cf9e18d1b3953c539932829342baffc48001bb3fd8e0a234c021f44",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.59
+  },
+  "B": {
+   "accepted": true,
+   "label": "Ultra 7 270K Plus",
+   "reason": "accepted",
+   "codes": {
+    "SA4V6": "Ultra 7 270K Plus"
+   },
+   "seconds": 2.67
+  }
+ },
+ {
+  "id": 149,
+  "rel": "Ultra 7 270K Plus/盒裝/codex_r2_20261125_Ultra_7_270K_Plus_db5b3a1d96.webp",
+  "label": "Ultra 7 270K Plus",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "db5b3a1d9680c9d77d190defca449319f905261a86ee760aaffdd8e7c53cffde",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.72
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.67
+  }
+ },
+ {
+  "id": 150,
+  "rel": "Ultra 7 270K Plus/盒裝/codex_r2_20261125_Ultra_7_270K_Plus_e1639b7db0.jpg",
+  "label": "Ultra 7 270K Plus",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "e1639b7db0162bfa0dea2ad3b5746b373044c300cb3dca8c088fb5cd696a8aea",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 7.01
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 7.08
+  }
+ },
+ {
+  "id": 152,
+  "rel": "Ultra 9 285K/盒裝/codex_r2_20261125_Ultra_9_285K_2e58666d4f.jpg",
+  "label": "Ultra 9 285K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "2e58666d4fda4dd5c964c85be49df1b9a506459d2d035bbc1f8a5f0bec1eb196",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.62
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.34
+  }
+ },
+ {
+  "id": 153,
+  "rel": "Ultra 9 285K/盒裝/codex_r2_20261125_Ultra_9_285K_97adff9c2d.jpg",
+  "label": "Ultra 9 285K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "97adff9c2d5e61ce0643227c790989b01cbb71c4cc8cf6416f3c3eed73d6b477",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.78
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.69
+  }
+ },
+ {
+  "id": 154,
+  "rel": "Ultra 9 285/盒裝/codex_r2_20261125_Ultra_9_285_04999f30c9.jpg",
+  "label": "Ultra 9 285",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "04999f30c94997cc8cd39868cc51561e800a32e7dc14531ba50736c4a03121ca",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.72
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.52
+  }
+ },
+ {
+  "id": 156,
+  "rel": "i3-14100F/散片/codex_20261124_i3-14100F_dd2d84636e.jpg",
+  "label": "i3-14100F",
+  "category": "散片",
+  "blindClass": "notLegible",
+  "sha256": "dd2d84636ed498568915ee3b9088bbc49fd595bc6023a4168728562d6d1931f8",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.66
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRMX2": "i3-14100F"
+   },
+   "seconds": 4.7
+  }
+ },
+ {
+  "id": 157,
+  "rel": "i3-14100F/散片/codex_20261124_i3-14100F_fbbcfbaaea.jpg",
+  "label": "i3-14100F",
+  "category": "散片",
+  "blindClass": "legible",
+  "sha256": "fbbcfbaaea223c7e624bba88b894024c86961c0d4b0f55c999bb49bb71081ccb",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.5
+  },
+  "B": {
+   "accepted": true,
+   "label": "i3-14100F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.8
+  }
+ },
+ {
+  "id": 159,
+  "rel": "i5-13600KF/散片/codex_20261124_i5-13600KF_ae8138b96b.jpg",
+  "label": "i5-13600KF",
+  "category": "散片",
+  "blindClass": "legible",
+  "sha256": "ae8138b96bd859b42c698f739304eace6a615035e3c0b86536310b1aeed6ea36",
+  "A": {
+   "accepted": true,
+   "label": "i5-13600KF",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.25
+  },
+  "B": {
+   "accepted": true,
+   "label": "i5-13600KF",
+   "reason": "accepted",
+   "codes": {
+    "SRMBE": "i5-13600KF"
+   },
+   "seconds": 1.94
+  }
+ },
+ {
+  "id": 160,
+  "rel": "i5-13600KF/散片/codex_20261124_i5-13600KF_ec9c4c1f73.jpg",
+  "label": "i5-13600KF",
+  "category": "散片",
+  "blindClass": "notLegible",
+  "sha256": "ec9c4c1f7357350f887dd126d8d195d21bd5d456c65f182a2aa2760bb8ab738e",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.5
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.48
+  }
+ },
+ {
+  "id": 161,
+  "rel": "i5-14400/盒裝/codex_r2_20261125_i5-14400_045973dcf8.jpg",
+  "label": "i5-14400",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "045973dcf825d6d9bbe1e0e2f447867b8050a4350528bf9628e2bd0d0e36d522",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.75
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.59
+  }
+ },
+ {
+  "id": 164,
+  "rel": "i5-14400/盒裝/codex_r2_20261125_i5-14400_67546d113d.jpg",
+  "label": "i5-14400",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "67546d113d3b33a90ce2a4b759b956a77736d2f83f4be18db69b3c6075786ae2",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 8.53
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 8.55
+  }
+ },
+ {
+  "id": 166,
+  "rel": "i5-14400/盒裝/codex_r2_20261125_i5-14400_78a0ba9d0c.jpg",
+  "label": "i5-14400",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "78a0ba9d0cd4659af1e60137fdda86dfe88f35ff4fdade88e5ebd5282b75ff4f",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.28
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.26
+  }
+ },
+ {
+  "id": 168,
+  "rel": "i5-14400/盒裝/codex_r2_20261125_i5-14400_90a2602406.jpg",
+  "label": "i5-14400",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "90a260240617afae86c0ae9c2a352486549ea4e4bb3bc4b7961e4a8a30a7c19c",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.36
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.49
+  }
+ },
+ {
+  "id": 172,
+  "rel": "i5-14400/盒裝/codex_r2_20261125_i5-14400_d5fe2f34c9.jpg",
+  "label": "i5-14400",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "d5fe2f34c989d84bae8be4f16e703ea42eb7cac94279840d9fc4fecdeeb9179c",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.47
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.39
+  }
+ },
+ {
+  "id": 173,
+  "rel": "i5-14400/盒裝/codex_r2_20261125_i5-14400_d79a6f7b62.jpg",
+  "label": "i5-14400",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "d79a6f7b62f5505031e47456600236b8fd350ec00fd9e73b019c81eb8ed23ba8",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 5.86
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 5.75
+  }
+ },
+ {
+  "id": 177,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_0e204697cb.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "0e204697cb3667d6acb649d69cdc1ad559745d729bf62e9a61828e94d0e2348c",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 9.78
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 9.67
+  }
+ },
+ {
+  "id": 178,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_179b8eb0d8.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "179b8eb0d8a6f8c903490754ff9131b803852717607e8969d7510970d344c18c",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.81
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRLDD": "i9-12900KS"
+   },
+   "seconds": 4.88
+  }
+ },
+ {
+  "id": 179,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_1937d99ba9.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "1937d99ba99c20810ffb1b8b4e5f38435201926d682c7cc61d7a8c52876afad9",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.94
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.92
+  }
+ },
+ {
+  "id": 180,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_5e7d417997.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "5e7d41799758f49b3addc22cdc0b0ceb4a7e49b2c801f8ab2bd93c5851321967",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.56
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.67
+  }
+ },
+ {
+  "id": 181,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_5f83a5e6cc.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "5f83a5e6cc0ce9a9b9719bfe0a880552dbfcd17fa4cbd27ba70723041295eb5b",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.69
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.67
+  }
+ },
+ {
+  "id": 182,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_65a3c4fc96.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "65a3c4fc96bbb80941dda3a1d7f7b1f4573ed9f77fb5623a589cfc1d0aec2c1e",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.08
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.11
+  }
+ },
+ {
+  "id": 183,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_a5b16c57bf.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "a5b16c57bf78c16afeacbd0648b7b161e6c7340ca8c06e288a96509cb7d4e035",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.95
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.94
+  }
+ },
+ {
+  "id": 184,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_c2e33eb001.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "c2e33eb001dfb3d64426f24851d3063d7e9fa4585e7ebfd75c266802a0821173",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.95
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.95
+  }
+ },
+ {
+  "id": 185,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_d488c9f673.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "d488c9f673181a306e8992ced9017cc6d08fff4eb742d48194c9720931bc3257",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.09
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.12
+  }
+ },
+ {
+  "id": 186,
+  "rel": "i9-12900KS/盒裝/codex_20261125_i9-12900KS_e54b745cd4.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "e54b745cd4c8a0dbb834bd4ac14d415a3c8e0d1d0d5bbee3fa776977a0e42fb3",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.91
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.92
+  }
+ },
+ {
+  "id": 187,
+  "rel": "i9-12900KS/盒裝/codex_r2_20261125_i9-12900KS_09405d7128.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "09405d71283b4ecee81e3a84c58b499cb77cb21746c04d16c8f59f6f55e5901d",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.7
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.7
+  }
+ },
+ {
+  "id": 188,
+  "rel": "i9-12900KS/盒裝/codex_r2_20261125_i9-12900KS_129a9d91e1.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "129a9d91e1293ea61ee3e53a6836975404247ab1761141daf3a10239c38be6f9",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.62
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-12900KS",
+   "reason": "accepted",
+   "codes": {
+    "SRLDD": "i9-12900KS"
+   },
+   "seconds": 3.5
+  }
+ },
+ {
+  "id": 189,
+  "rel": "i9-12900KS/盒裝/codex_r2_20261125_i9-12900KS_1612bb6f3b.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "1612bb6f3b7915e20d5c3fb2b2519c6ab706e154129b6ff1c581c4898dc12257",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.52
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "model_text_vs_code_conflict",
+   "codes": {
+    "SRLDD": "i9-12900KS"
+   },
+   "seconds": 3.48
+  }
+ },
+ {
+  "id": 191,
+  "rel": "i9-12900KS/盒裝/codex_r2_20261125_i9-12900KS_377d4ee249.jpg",
+  "label": "i9-12900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "377d4ee249d39c04141b4254c268b2d0a9fed997acffe2c87fe1b0a4c6008465",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 9.27
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 8.84
+  }
+ },
+ {
+  "id": 196,
+  "rel": "i9-12900K/盒裝/codex_20261125_i9-12900K_10b7b49c58.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "10b7b49c5842810c3432a90fc954fc74cbbd4e47a6f87f7d254d4adf2fe15866",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.34
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.3
+  }
+ },
+ {
+  "id": 197,
+  "rel": "i9-12900K/盒裝/codex_20261125_i9-12900K_1508e89fac.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "1508e89fac61c2f0bdf66d9cd37566dfcf81acbd7e9533b9c0046a7a398bd9a0",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.31
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.42
+  }
+ },
+ {
+  "id": 198,
+  "rel": "i9-12900K/盒裝/codex_20261125_i9-12900K_31bb32ae5c.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "31bb32ae5ca56e586a6b0332eebc0e1ea1c3b8062ef2c1a646cce6de289217c1",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.61
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.58
+  }
+ },
+ {
+  "id": 199,
+  "rel": "i9-12900K/盒裝/codex_20261125_i9-12900K_7e301e3e66.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "7e301e3e66dce537d83406cca7f1d892cd31afda84b033ed41784019c9f7e51d",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.86
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-12900K",
+   "reason": "accepted",
+   "codes": {
+    "SRL4H": "i9-12900K"
+   },
+   "seconds": 1.74
+  }
+ },
+ {
+  "id": 200,
+  "rel": "i9-12900K/盒裝/codex_20261125_i9-12900K_85e751fe86.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "85e751fe865b0727c9d6b6d4dc9d239d72c7d29cd463595e0562591f41af333d",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.17
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.22
+  }
+ },
+ {
+  "id": 201,
+  "rel": "i9-12900K/盒裝/codex_20261125_i9-12900K_866273cd88.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "866273cd8838013c9ead2c79f3dc66d133069efa3f15fa70371f2f9156c777da",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.67
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.75
+  }
+ },
+ {
+  "id": 202,
+  "rel": "i9-12900K/盒裝/codex_20261125_i9-12900K_aa97ae03a8.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "aa97ae03a8975c0c9edde90c4f990d9458c1fae1fb5a5fa886848e73a1f5c963",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.23
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.33
+  }
+ },
+ {
+  "id": 203,
+  "rel": "i9-12900K/盒裝/codex_20261125_i9-12900K_c367f203c6.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "c367f203c627d065cce254aa0136c1610b39c9ed8b60c0921595dfa6daf6a08a",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.8
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.89
+  }
+ },
+ {
+  "id": 204,
+  "rel": "i9-12900K/盒裝/codex_20261125_i9-12900K_c90092cc62.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "c90092cc622180094b0337b8507acaed4b8d0bad9c07a070f78d8721c3ba9db5",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.84
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.86
+  }
+ },
+ {
+  "id": 205,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_0a9e830e27.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "0a9e830e272f89651652ff655958e379c98861e5146abd8417010dc64fdf1b11",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.59
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.62
+  }
+ },
+ {
+  "id": 206,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_0d6e38c6ee.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "0d6e38c6eedca8144d4c35ebfb98dd003bdd7e071153ccb9057e7f61f3e2405e",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.61
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.52
+  }
+ },
+ {
+  "id": 207,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_28693dea50.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "28693dea500221c66c260f36c77b8244d773b505f828a853fd9d1d378cde2345",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 7.44
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 7.2
+  }
+ },
+ {
+  "id": 208,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_28bf5666c3.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "28bf5666c3d5d77f00de2e9537467785cf059a7deece3277b5fa50a718578275",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.64
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.55
+  }
+ },
+ {
+  "id": 209,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_29a4a91535.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "29a4a91535476086d4c62ad7f8008e819d9f30c8d8443adc8135fc0703b7865f",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.58
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.48
+  }
+ },
+ {
+  "id": 210,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_369b1902ed.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "369b1902ed571da3a8d3d287596ad9c45c676fbf91c68838bc40cb974e86a5ca",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.84
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.78
+  }
+ },
+ {
+  "id": 211,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_43a3022495.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "43a3022495d8a46d0dbdc27f570875006bdb7105d1853e62322b58acf4ea4fb3",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.56
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.62
+  }
+ },
+ {
+  "id": 212,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_4fb96e4558.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "4fb96e45580193268d12003ae83a33ad93f8fe9c34db81037603d7dec9aa0a3b",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.45
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.48
+  }
+ },
+ {
+  "id": 213,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_58b4112173.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "58b4112173d7ddf23b62367002662bca92690a749067ceaa52e3291b48797c95",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.75
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.69
+  }
+ },
+ {
+  "id": 214,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_5a592841a3.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "5a592841a384d3f4df23b2f724f89f23fa7f75d213d444235f7ebb28a1cd61c9",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.36
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.22
+  }
+ },
+ {
+  "id": 215,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_6771f97e7f.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "6771f97e7f6306a210a8b339cdaa46fa61aebfd2a56c4a335a4098378cf8787f",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.61
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.61
+  }
+ },
+ {
+  "id": 216,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_84cb0941a5.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "84cb0941a568a9c09279452f317aa69c4b03bce9844dfc37efa37652cfbf34f1",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.5
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.62
+  }
+ },
+ {
+  "id": 217,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_8708ea5472.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "8708ea547255822e0bd314f0d0a9bcab005268c01cef286220e0eb37af5d8861",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.45
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.36
+  }
+ },
+ {
+  "id": 218,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_db50bd5101.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "db50bd510126c7019ab29717f843b722cb1c8883d40becf843a9e12960c4485a",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 5.59
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-12900K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.55
+  }
+ },
+ {
+  "id": 219,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_de0a856c77.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "de0a856c77fe04d7699b47f4f553bcbdf12945f527e34e198ecfd730e31f9d0a",
+  "A": {
+   "accepted": true,
+   "label": "i9-12900K",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.38
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-12900K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.3
+  }
+ },
+ {
+  "id": 220,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_de7f44fbaa.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "de7f44fbaa0f26aaac29b8bb6594b08b530a47321d92013e88b1a6edbe4adaaf",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.78
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-12900K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.69
+  }
+ },
+ {
+  "id": 221,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_e6a2be3ab0.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "e6a2be3ab0c0aa036643cab61dd76b48dfe14c28586e115216643e8251b64176",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.88
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.88
+  }
+ },
+ {
+  "id": 222,
+  "rel": "i9-12900K/盒裝/codex_r2_20261125_i9-12900K_fcbb28a10f.jpg",
+  "label": "i9-12900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "fcbb28a10f845ed73e5b0e7ce07ee2da1ffff99721a3f1b7101821e704985f45",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.52
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.45
+  }
+ },
+ {
+  "id": 224,
+  "rel": "i9-12900/盒裝/codex_r2_20261125_i9-12900_58bededbbb.jpg",
+  "label": "i9-12900",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "58bededbbb8b75323777047cda14c06de7c2eaed034ad391295d4c18dfa30b5d",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.14
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.14
+  }
+ },
+ {
+  "id": 228,
+  "rel": "i9-13900KS/盒裝/codex_20261125_i9-13900KS_55d6810b9e.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "55d6810b9e81d13927a5cec5d11cabff041036d3fb2333b9ee07a7c50591c2c2",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.12
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-13900KS",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.28
+  }
+ },
+ {
+  "id": 229,
+  "rel": "i9-13900KS/盒裝/codex_20261125_i9-13900KS_692b287534.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "692b28753425fdfac0c6571cca861ea1bbcd1754944b9e2273e249a6760d9037",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.2
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.17
+  }
+ },
+ {
+  "id": 231,
+  "rel": "i9-13900KS/盒裝/codex_20261125_i9-13900KS_8b929bc1e3.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "8b929bc1e3c644da79a72ce88cb65babfefaccc661d1ae2effe2b08beee4f8a9",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.22
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.22
+  }
+ },
+ {
+  "id": 236,
+  "rel": "i9-13900KS/盒裝/codex_r2_20261125_i9-13900KS_0dc20e1366.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "0dc20e13660573e97847163d26c8c1ce478396c981dd514e0e0c14ade13d7f20",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.55
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.58
+  }
+ },
+ {
+  "id": 237,
+  "rel": "i9-13900KS/盒裝/codex_r2_20261125_i9-13900KS_14d68ac9e4.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "14d68ac9e43b3d5b41045351ca7efed4d95159940113d04022f76f514415a99b",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.2
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.22
+  }
+ },
+ {
+  "id": 238,
+  "rel": "i9-13900KS/盒裝/codex_r2_20261125_i9-13900KS_28f0834bd4.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "28f0834bd4e8252dc648eb585b0450e6231b49f8b1df64026ab02b9cf0f2362a",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.64
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.64
+  }
+ },
+ {
+  "id": 239,
+  "rel": "i9-13900KS/盒裝/codex_r2_20261125_i9-13900KS_69d15cb49d.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "69d15cb49d6fe3bb0e89bc9a87d0e586cd0c3f5e771c9fce17d08bc695c99713",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.67
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-13900KS",
+   "reason": "accepted",
+   "codes": {
+    "SRMBX": "i9-13900KS"
+   },
+   "seconds": 3.7
+  }
+ },
+ {
+  "id": 240,
+  "rel": "i9-13900KS/盒裝/codex_r2_20261125_i9-13900KS_6ff6b2caa1.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "6ff6b2caa172066c907ce910835adf41d21acbc0ad0239738e64fae5dfd0791e",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.38
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.45
+  }
+ },
+ {
+  "id": 242,
+  "rel": "i9-13900KS/盒裝/codex_r2_20261125_i9-13900KS_8236e51cde.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "8236e51cde48c109c9344d2352a0c47f760392aaf9d102da9fdc678ee5264136",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.44
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-13900KS",
+   "reason": "accepted",
+   "codes": {
+    "SRMBX": "i9-13900KS"
+   },
+   "seconds": 2.36
+  }
+ },
+ {
+  "id": 243,
+  "rel": "i9-13900KS/盒裝/codex_r2_20261125_i9-13900KS_a716be5703.png",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "a716be57033267c8dcc7942b16dcb37ebb44bdea76e2fa5014ffbf5dc1f843e9",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.38
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.16
+  }
+ },
+ {
+  "id": 245,
+  "rel": "i9-13900KS/盒裝/codex_r2_20261125_i9-13900KS_f7215bdba8.jpg",
+  "label": "i9-13900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "f7215bdba84d860416cf547e5f69ef31c18b26061da6c164e8cab3962831b952",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.66
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.72
+  }
+ },
+ {
+  "id": 247,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_01e4e43f08.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "01e4e43f0840bfb8e3a99b44bc6a4af4c546cd112892d9b08c0343d8c226ee07",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.59
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.58
+  }
+ },
+ {
+  "id": 248,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_0287791817.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "02877918173522976668397ab8d583040a03097107d0234e7e8567704d3eda77",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.41
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.5
+  }
+ },
+ {
+  "id": 250,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_15eb6865e6.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "15eb6865e631fb26c414169484f164a441496507cbf3889e42e055d004bfe9ce",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.91
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-13900K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.48
+  }
+ },
+ {
+  "id": 251,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_19a8d0f605.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "19a8d0f605ea85b43dfb9eb36dc55931856b1572659e6abec96e4b4ed4dedcf3",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.92
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-13900K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.84
+  }
+ },
+ {
+  "id": 252,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_1d62496850.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "1d62496850806c020036c50e9e8ae1fb2e6edbdcf1ee0d8abe3fee0cd23d6c7c",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.45
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.56
+  }
+ },
+ {
+  "id": 255,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_363b047081.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "363b0470811075e05f86d7edfa3ed788729e722e51761b87078d27c6b35a7bdd",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.2
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.11
+  }
+ },
+ {
+  "id": 256,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_3a87c26d8b.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "3a87c26d8baaab2fafcc61373ab6951287183985f972e37efb30bdeb3399e424",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.62
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.62
+  }
+ },
+ {
+  "id": 257,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_4a10dd5780.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "4a10dd57807427914ce8cdd10e14a1e4de5e76bde37b4aa1cb941d36add63255",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.5
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.5
+  }
+ },
+ {
+  "id": 258,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_5721e608a6.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "5721e608a661fdf01748e62f9f8dcd4f5bedc5f07b0588079e2106eea20deedf",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.53
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.58
+  }
+ },
+ {
+  "id": 259,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_5768f36fe7.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "5768f36fe7c0b875fdc655d6ecfb274eb71230ccdd4f7d37d16e5b29b80870b6",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.0
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.94
+  }
+ },
+ {
+  "id": 261,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_68b3f88597.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "68b3f88597a088c3021a84b4e3ccee880f6ba5868d9c5e0e480f4c09acab3e1c",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.47
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.48
+  }
+ },
+ {
+  "id": 262,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_6b6b6ac031.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "6b6b6ac031fe60ccc2ca3de3d92a5f4bff74f42250eb5611d9fb8752f9daca0e",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.59
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.58
+  }
+ },
+ {
+  "id": 263,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_70ea05dc36.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "70ea05dc369a77564844ec55e58f6c103614e0bb51582e7dc12273b2ae83d5a3",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.34
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-13900K",
+   "reason": "accepted",
+   "codes": {
+    "SRMBH": "i9-13900K"
+   },
+   "seconds": 0.69
+  }
+ },
+ {
+  "id": 264,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_76dbaac342.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "76dbaac3420425d53b108a17506bf35722dd2d9fcd49d304b2df41bc90bdfa34",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.61
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.62
+  }
+ },
+ {
+  "id": 267,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_7b5e8089ea.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "7b5e8089ea364959b1b60a5d114e0b76ab3b714c80e67aede14bc7b72cfd73b4",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.45
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.55
+  }
+ },
+ {
+  "id": 268,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_7c1620bc3f.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "7c1620bc3f95eeeb6c747d306481059137945af7706e0c43bd04c73e4bbc021f",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.58
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.56
+  }
+ },
+ {
+  "id": 270,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_93b4dae621.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "93b4dae621f4b6e81f7da61624174bea3d7601837961e08b654719a20f3340b8",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.62
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.62
+  }
+ },
+ {
+  "id": 275,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_b0de9da87f.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "b0de9da87fb1a1d0d702ceab01aee4ed68aff107c98891d860f807e4c8a5b899",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.58
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.56
+  }
+ },
+ {
+  "id": 276,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_bd15d3e0bd.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "bd15d3e0bde4b298824b44c3117fdb1d656425db5b471415be69e933f08c7c43",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.27
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.28
+  }
+ },
+ {
+  "id": 277,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_c25ccdde28.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "c25ccdde2846e3bacfb96aed9bdece67d124d30cec75737bb771a93212becb77",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.58
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.59
+  }
+ },
+ {
+  "id": 278,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_c64cde8278.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "c64cde8278da1a603937b516840717f6960e84762c2ef840cc5f43e090017b62",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.44
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.38
+  }
+ },
+ {
+  "id": 280,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_dbd4de5cd8.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "dbd4de5cd85783afc0fb0e4d1f121e58db16906977f1a6442697e3a753c43977",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.19
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.22
+  }
+ },
+ {
+  "id": 281,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_eb33c9a4f7.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "eb33c9a4f7a68f1ea00bb62f7c1afd5bbee8a94d373f6816746de3a0f0674bf0",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.33
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.36
+  }
+ },
+ {
+  "id": 282,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_f00b2da2dd.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "f00b2da2dd96c58f3902051f9b4d28b6a2a0e4e51be27c390a9c7cfd3f88abec",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.28
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.39
+  }
+ },
+ {
+  "id": 283,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_f0fd9d54cc.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "f0fd9d54cc743e65854c9e808722c10e86c175ca58aaadecf61be2d23ab3a634",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.41
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.39
+  }
+ },
+ {
+  "id": 284,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_f29d575eca.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "f29d575eca54ab0eae17bdcf373bfed8555b730fc42f37bb9710b0883f1802d3",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.88
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.91
+  }
+ },
+ {
+  "id": 285,
+  "rel": "i9-13900K/盒裝/codex_r2_20261125_i9-13900K_f41948f51f.jpg",
+  "label": "i9-13900K",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "f41948f51faa656660a720a11b641d5661adf508c71227776a03bd7f04ab9bb8",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.38
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.39
+  }
+ },
+ {
+  "id": 288,
+  "rel": "i9-14900F/盒裝/codex_r2_20261125_i9-14900F_2894295c42.webp",
+  "label": "i9-14900F",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "2894295c42e831b11ebfc5583b9c164566584622801dc07ece557661358ef2ed",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.62
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-14900F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.27
+  }
+ },
+ {
+  "id": 292,
+  "rel": "i9-14900KS/盒裝/codex_20261124_i9-14900KS_7359548601.jpg",
+  "label": "i9-14900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "7359548601b77e1c35d9b0b9c479747ed17c105e95f520b26816a3272319b0d7",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.33
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.3
+  }
+ },
+ {
+  "id": 293,
+  "rel": "i9-14900KS/盒裝/codex_r2_20261125_i9-14900KS_d685c99f3e.jpg",
+  "label": "i9-14900KS",
+  "category": "盒裝",
+  "blindClass": "notLegible",
+  "sha256": "d685c99f3e7415905685963d382869c7cc0cb8363e59115546099ce7b06aa3f0",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 6.0
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.8
+  }
+ },
+ {
+  "id": 294,
+  "rel": "i9-14900KS/盒裝/codex_r2_20261125_i9-14900KS_e78aee6788.jpg",
+  "label": "i9-14900KS",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "e78aee67887f7ee5c541bd013fe139f4b6237f3ef93e2d5a1f4f75aea106c107",
+  "A": {
+   "accepted": true,
+   "label": "i9-14900KS",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.58
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-14900KS",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.58
+  }
+ },
+ {
+  "id": 295,
+  "rel": "i9-14900K/盒裝/codex_r2_20261125_i9-14900K_766d201a05.jpg",
+  "label": "i9-14900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "766d201a05754db42a1d6d394699f20f8026fc670d88a8031d2d5a9cdc1025a7",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.69
+  },
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "visual_disagrees",
+   "codes": {},
+   "seconds": 4.66
+  }
+ },
+ {
+  "id": 296,
+  "rel": "i9-14900K/盒裝/codex_r2_20261125_i9-14900K_b7a7005f37.jpg",
+  "label": "i9-14900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "b7a7005f37c923c86c8a2eb23603e178850e64be44cefedd1d27d836e5aabd29",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 5.52
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-14900K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.5
+  }
+ },
+ {
+  "id": 297,
+  "rel": "i9-14900K/盒裝/codex_r2_20261125_i9-14900K_bdf5bb1e6c.jpg",
+  "label": "i9-14900K",
+  "category": "盒裝",
+  "blindClass": "legible",
+  "sha256": "bdf5bb1e6cd8ea0a9e6edfa7404ad5504f6d5666a847e7c6102c6432a0a808f7",
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 6.86
+  },
+  "B": {
+   "accepted": true,
+   "label": "i9-14900K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.0
+  }
+ }
+]

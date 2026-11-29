@@ -1,0 +1,8092 @@
+[
+  {
+    "set": "validation",
+    "image": "i3-13100/散片/i3-13100_散片_053.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\散片\\i3-13100_散片_053.jpg",
+    "sha256": "c7ab38ce8bb8cedc92d5872b72fd0b1143e063fe80b70cdc73a23869e1540cdd",
+    "truth": "i3-13100",
+    "easyLines": [
+      [
+        "[NTeL",
+        0.3548487129735908
+      ],
+      [
+        "coret\" i}",
+        0.08493420387655325
+      ],
+      [
+        "i3-13100",
+        0.4274771864446128
+      ],
+      [
+        "SRMBU",
+        0.991223163152812
+      ],
+      [
+        "X322L922",
+        0.9358174377143917
+      ],
+      [
+        "07322",
+        0.026086372751225998
+      ],
+      [
+        "INTEL(R",
+        0.33603656532904547
+      ],
+      [
+        "CORET I 3",
+        0.09725589410169946
+      ],
+      [
+        "63=13100",
+        0.4681715586410881
+      ],
+      [
+        "SRMBU",
+        0.9955791190792252
+      ],
+      [
+        "X322L922",
+        0.6300836591127906
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "INTEL(R) CORE™ i3",
+          "legibility": "clear"
+        },
+        {
+          "text": "i3-13100",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRMBU",
+          "legibility": "clear"
+        },
+        {
+          "text": "X322L922",
+          "legibility": "clear"
+        },
+        {
+          "text": "e4",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2781,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R3-3200G",
+              "score": 0.08318
+            },
+            {
+              "model": "R5-5500",
+              "score": 0.07629
+            },
+            {
+              "model": "i9-12900KS",
+              "score": 0.06677
+            },
+            {
+              "model": "R7-5700G",
+              "score": 0.04783
+            },
+            {
+              "model": "R7-5700X3D",
+              "score": 0.04287
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRMBU": "i3-13100"
+          },
+          "evidence": [
+            "SRMBU",
+            "X322L922",
+            "SRMBU",
+            "X322L922"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-13100"
+        ],
+        "gCoded": [
+          "i3-13100"
+        ],
+        "gAll": [
+          "i3-13100"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "i3-13100"
+        ],
+        "eRaw": [
+          "i3-13100"
+        ],
+        "eRawCodes": [
+          "i3-13100"
+        ]
+      },
+      "v3+gemma": {
+        "label": "i3-13100",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R3-3200G",
+              "score": 0.08318
+            },
+            {
+              "model": "R5-5500",
+              "score": 0.07629
+            },
+            {
+              "model": "i9-12900KS",
+              "score": 0.06677
+            },
+            {
+              "model": "R7-5700G",
+              "score": 0.04783
+            },
+            {
+              "model": "R7-5700X3D",
+              "score": 0.04287
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRMBU": "i3-13100"
+          },
+          "evidence": [
+            "SRMBU",
+            "X322L922",
+            "SRMBU",
+            "X322L922"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-13100"
+        ],
+        "gCoded": [
+          "i3-13100"
+        ],
+        "gAll": [
+          "i3-13100"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "i3-13100"
+        ],
+        "eRaw": [
+          "i3-13100"
+        ],
+        "eRawCodes": [
+          "i3-13100"
+        ]
+      },
+      "strict": {
+        "label": "i3-13100",
+        "reason": "both_engines",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R3-3200G",
+              "score": 0.08318
+            },
+            {
+              "model": "R5-5500",
+              "score": 0.07629
+            },
+            {
+              "model": "i9-12900KS",
+              "score": 0.06677
+            },
+            {
+              "model": "R7-5700G",
+              "score": 0.04783
+            },
+            {
+              "model": "R7-5700X3D",
+              "score": 0.04287
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRMBU": "i3-13100"
+          },
+          "evidence": [
+            "SRMBU",
+            "X322L922",
+            "SRMBU",
+            "X322L922"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-13100"
+        ],
+        "gCoded": [
+          "i3-13100"
+        ],
+        "gAll": [
+          "i3-13100"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "i3-13100"
+        ],
+        "eRaw": [
+          "i3-13100"
+        ],
+        "eRawCodes": [
+          "i3-13100"
+        ]
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3"
+    },
+    "reply": null,
+    "visualTop1": "R3-3200G",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9465624690055847,
+    "topFamily": "i9",
+    "topFamilyScore": 0.6369556784629822
+  },
+  {
+    "set": "validation",
+    "image": "i3-13100F/盒裝/i3-13100F_盒裝_004.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\盒裝\\i3-13100F_盒裝_004.jpg",
+    "sha256": "4031260367d7862222ed454a14f3c88d0191e5a88514528a1559af7ed7f1efb3",
+    "truth": "i3-13100F",
+    "easyLines": [
+      [
+        "i3",
+        0.756302109666745
+      ],
+      [
+        "intel",
+        0.9851246963526804
+      ],
+      [
+        "GEN",
+        0.902267575263977
+      ],
+      [
+        "Graphics",
+        0.9997048697262974
+      ],
+      [
+        "CORe",
+        0.9994480013847351
+      ],
+      [
+        "aTH",
+        0.1771222712725657
+      ],
+      [
+        "~i3-13100F_",
+        0.1550082731409241
+      ],
+      [
+        "intel",
+        0.5184398168748218
+      ],
+      [
+        "~Lga17o0",
+        0.16748491519650288
+      ],
+      [
+        "Required",
+        0.7355457300351861
+      ],
+      [
+        "Discrete'",
+        0.5264729888712872
+      ],
+      [
+        "18",
+        0.5373170793766043
+      ],
+      [
+        "intel",
+        0.9941019010736658
+      ],
+      [
+        "CORe",
+        0.9994743466377258
+      ],
+      [
+        "IBTAGen",
+        0.10198515351031659
+      ],
+      [
+        "13-13100F",
+        0.41438048292447954
+      ],
+      [
+        "intel",
+        0.4549423058550939
+      ],
+      [
+        "LGA17oo",
+        0.6825824361592278
+      ],
+      [
+        "Required",
+        0.9893685030798841
+      ],
+      [
+        "Graphics",
+        0.9998020281351236
+      ],
+      [
+        "Discrete !",
+        0.2744201340389786
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "i3",
+          "legibility": "clear"
+        },
+        {
+          "text": "intel",
+          "legibility": "clear"
+        },
+        {
+          "text": "CORE",
+          "legibility": "clear"
+        },
+        {
+          "text": "13TH GEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "i3-13100F",
+          "legibility": "clear"
+        },
+        {
+          "text": "LGA1700",
+          "legibility": "clear"
+        },
+        {
+          "text": "Discrete Graphics Required",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 3360,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i3-12100",
+              "score": 0.06419
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.04035
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03854
+            },
+            {
+              "model": "i3-14100",
+              "score": 0.03335
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.03287
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I3",
+            "INTEL",
+            "GEN",
+            "GRAPHICS",
+            "CORE",
+            "REQUIRED",
+            "INTEL",
+            "CORE",
+            "LGA17OO",
+            "REQUIRED",
+            "GRAPHICS"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-13100F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i3-13100F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i3-13100F"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i3-13100F",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i3-12100",
+              "score": 0.06419
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.04035
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03854
+            },
+            {
+              "model": "i3-14100",
+              "score": 0.03335
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.03287
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I3",
+            "INTEL",
+            "GEN",
+            "GRAPHICS",
+            "CORE",
+            "REQUIRED",
+            "INTEL",
+            "CORE",
+            "LGA17OO",
+            "REQUIRED",
+            "GRAPHICS"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-13100F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i3-13100F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i3-13100F"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i3-12100",
+              "score": 0.06419
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.04035
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03854
+            },
+            {
+              "model": "i3-14100",
+              "score": 0.03335
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.03287
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I3",
+            "INTEL",
+            "GEN",
+            "GRAPHICS",
+            "CORE",
+            "REQUIRED",
+            "INTEL",
+            "CORE",
+            "LGA17OO",
+            "REQUIRED",
+            "GRAPHICS"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-13100F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i3-13100F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i3-13100F"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3",
+      "series": "13 代"
+    },
+    "reply": null,
+    "visualTop1": "i3-12100",
+    "topBrand": "Intel",
+    "topBrandScore": 0.999919056892395,
+    "topFamily": "i3",
+    "topFamilyScore": 0.7003062963485718
+  },
+  {
+    "set": "validation",
+    "image": "i5-12600K/散片/i5-12600K_散片_002.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\散片\\i5-12600K_散片_002.jpg",
+    "sha256": "4e23da96c373e6b61e9bc20aa74c4030404142f1527184c5dbe5b54949dd9035",
+    "truth": "i5-12600K",
+    "easyLines": [
+      [
+        "INTEL@) COREtx i5",
+        0.17361777819033347
+      ],
+      [
+        "i5-12600k",
+        0.4870492622895994
+      ],
+      [
+        "SRL4T",
+        0.67449157357735
+      ],
+      [
+        "V1361823",
+        0.75346415668746
+      ],
+      [
+        "0",
+        0.4191912324245983
+      ],
+      [
+        "Intel(R;",
+        0.10169877577512837
+      ],
+      [
+        "CORET\" i5",
+        0.4827654057813803
+      ],
+      [
+        "i5-12690k",
+        0.34290161778896255
+      ],
+      [
+        "SRLAT",
+        0.5808731771085224
+      ],
+      [
+        "V1361823",
+        0.80113302850062
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "INTEL CORE i5",
+          "legibility": "clear"
+        },
+        {
+          "text": "i5-12600K",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRL4T",
+          "legibility": "clear"
+        },
+        {
+          "text": "V1361823",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2594,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600",
+              "score": 0.04151
+            },
+            {
+              "model": "i5-13600K",
+              "score": 0.03418
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.03182
+            },
+            {
+              "model": "Ultra 5 250K Plus",
+              "score": 0.03105
+            },
+            {
+              "model": "i5-13400",
+              "score": 0.02698
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRL4T": "i5-12600K"
+          },
+          "evidence": [
+            "SRL4T",
+            "V1361823",
+            "V1361823"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-12600K"
+        ],
+        "gCoded": [
+          "i5-12600K"
+        ],
+        "gAll": [
+          "i5-12600K"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "i5-12600K"
+        ],
+        "eRaw": [
+          "i5-12600K"
+        ],
+        "eRawCodes": [
+          "i5-12600K"
+        ]
+      },
+      "v3+gemma": {
+        "label": "i5-12600K",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600",
+              "score": 0.04151
+            },
+            {
+              "model": "i5-13600K",
+              "score": 0.03418
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.03182
+            },
+            {
+              "model": "Ultra 5 250K Plus",
+              "score": 0.03105
+            },
+            {
+              "model": "i5-13400",
+              "score": 0.02698
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRL4T": "i5-12600K"
+          },
+          "evidence": [
+            "SRL4T",
+            "V1361823",
+            "V1361823"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-12600K"
+        ],
+        "gCoded": [
+          "i5-12600K"
+        ],
+        "gAll": [
+          "i5-12600K"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "i5-12600K"
+        ],
+        "eRaw": [
+          "i5-12600K"
+        ],
+        "eRawCodes": [
+          "i5-12600K"
+        ]
+      },
+      "strict": {
+        "label": "i5-12600K",
+        "reason": "both_engines",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600",
+              "score": 0.04151
+            },
+            {
+              "model": "i5-13600K",
+              "score": 0.03418
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.03182
+            },
+            {
+              "model": "Ultra 5 250K Plus",
+              "score": 0.03105
+            },
+            {
+              "model": "i5-13400",
+              "score": 0.02698
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRL4T": "i5-12600K"
+          },
+          "evidence": [
+            "SRL4T",
+            "V1361823",
+            "V1361823"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-12600K"
+        ],
+        "gCoded": [
+          "i5-12600K"
+        ],
+        "gAll": [
+          "i5-12600K"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "i5-12600K"
+        ],
+        "eRaw": [
+          "i5-12600K"
+        ],
+        "eRawCodes": [
+          "i5-12600K"
+        ]
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": null,
+    "visualTop1": "i5-13600",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9987478256225586,
+    "topFamily": "i5",
+    "topFamilyScore": 0.42729976773262024
+  },
+  {
+    "set": "validation",
+    "image": "i5-12600KF/盒裝/i5-12600KF_盒裝_020.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\盒裝\\i5-12600KF_盒裝_020.jpg",
+    "sha256": "f4d2d8a142b8a88004ccf4d26af1dbfdecf4d81493b51b9acc5409c8fc64b7f3",
+    "truth": "i5-12600KF",
+    "easyLines": [
+      [
+        "15",
+        0.6989900650440766
+      ],
+      [
+        "12tH GEN",
+        0.2507311524274651
+      ],
+      [
+        "intel",
+        0.9966183830819327
+      ],
+      [
+        "CORe",
+        0.9976589679718018
+      ],
+      [
+        "U NL 0 € k E D",
+        0.3085391789667814
+      ],
+      [
+        "i5-I2600KF",
+        0.4594329954623113
+      ],
+      [
+        "Dilerete",
+        0.28640842322333493
+      ],
+      [
+        "Sraphllcs",
+        0.19946949845281897
+      ],
+      [
+        "LGA17O0",
+        0.3798451255668556
+      ],
+      [
+        "Regulred",
+        0.3938601993304175
+      ],
+      [
+        "12th GEN",
+        0.38098324544743306
+      ],
+      [
+        "intel",
+        0.9541352589623288
+      ],
+      [
+        "D",
+        0.0070655121596205905
+      ],
+      [
+        "CORe",
+        0.9930146932601929
+      ],
+      [
+        "UNL 0 C K E D",
+        0.3872839479330032
+      ],
+      [
+        "15-12600kF",
+        0.3204843488625774
+      ],
+      [
+        "Dikcrete",
+        0.31224333740950827
+      ],
+      [
+        "Graphics",
+        0.6072033495772037
+      ],
+      [
+        "LGA17OO",
+        0.3754187325564658
+      ],
+      [
+        "Requlred",
+        0.9513681734840309
+      ],
+      [
+        "rst",
+        0.00771069031077127
+      ],
+      [
+        "T",
+        0.005398797266048527
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "intel.",
+          "legibility": "clear"
+        },
+        {
+          "text": "CORE",
+          "legibility": "clear"
+        },
+        {
+          "text": "UNLOCKED",
+          "legibility": "clear"
+        },
+        {
+          "text": "12TH GEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "i5",
+          "legibility": "clear"
+        },
+        {
+          "text": "Discrete",
+          "legibility": "clear"
+        },
+        {
+          "text": "Graphics",
+          "legibility": "clear"
+        },
+        {
+          "text": "Required",
+          "legibility": "clear"
+        },
+        {
+          "text": "I5-12600KF",
+          "legibility": "clear"
+        },
+        {
+          "text": "LGA1700",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 4172,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i7-12700K",
+              "score": 0.02844
+            },
+            {
+              "model": "R9-7950X3D",
+              "score": 0.02408
+            },
+            {
+              "model": "i5-12600KF",
+              "score": 0.02299
+            },
+            {
+              "model": "R5-8400F",
+              "score": 0.02257
+            },
+            {
+              "model": "i7-14700F",
+              "score": 0.02233
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "15",
+            "INTEL",
+            "CORE",
+            "INTEL",
+            "CORE",
+            "GRAPHICS",
+            "REQULRED"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-12600KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i5-12600KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i5-12600KF"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i5-12600KF",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i7-12700K",
+              "score": 0.02844
+            },
+            {
+              "model": "R9-7950X3D",
+              "score": 0.02408
+            },
+            {
+              "model": "i5-12600KF",
+              "score": 0.02299
+            },
+            {
+              "model": "R5-8400F",
+              "score": 0.02257
+            },
+            {
+              "model": "i7-14700F",
+              "score": 0.02233
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "15",
+            "INTEL",
+            "CORE",
+            "INTEL",
+            "CORE",
+            "GRAPHICS",
+            "REQULRED"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-12600KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i5-12600KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i5-12600KF"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i7-12700K",
+              "score": 0.02844
+            },
+            {
+              "model": "R9-7950X3D",
+              "score": 0.02408
+            },
+            {
+              "model": "i5-12600KF",
+              "score": 0.02299
+            },
+            {
+              "model": "R5-8400F",
+              "score": 0.02257
+            },
+            {
+              "model": "i7-14700F",
+              "score": 0.02233
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "15",
+            "INTEL",
+            "CORE",
+            "INTEL",
+            "CORE",
+            "GRAPHICS",
+            "REQULRED"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-12600KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i5-12600KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i5-12600KF"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5",
+      "series": "12 代"
+    },
+    "reply": null,
+    "visualTop1": "i7-12700K",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9984070658683777,
+    "topFamily": "i7",
+    "topFamilyScore": 0.5782967805862427
+  },
+  {
+    "set": "validation",
+    "image": "i7-12700KF/盒裝/i7-12700KF_盒裝_007.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\盒裝\\i7-12700KF_盒裝_007.jpg",
+    "sha256": "29fbe87a39fc8546cf73aa9d5788c80d9028c16e98f7c5ee793093c1e8f55d86",
+    "truth": "i7-12700KF",
+    "easyLines": [
+      [
+        "I",
+        0.01537093709572468
+      ],
+      [
+        "i7",
+        0.3697688467129093
+      ],
+      [
+        "12T6 GEN",
+        0.4277975139326266
+      ],
+      [
+        "intel",
+        0.9996367241405442
+      ],
+      [
+        "CORe",
+        0.9901712536811829
+      ],
+      [
+        "U N L 0 € K E D",
+        0.6309583194195459
+      ],
+      [
+        "17-12700KF",
+        0.4072116121960439
+      ],
+      [
+        "Discrete",
+        0.6869311124068913
+      ],
+      [
+        "Graphlcs",
+        0.9852513006136244
+      ],
+      [
+        "LGA17O0",
+        0.387190187598514
+      ],
+      [
+        "Requlrad",
+        0.602518882746714
+      ],
+      [
+        "IzGen",
+        0.14230757711481745
+      ],
+      [
+        "intel",
+        0.9993483421738546
+      ],
+      [
+        "0",
+        0.6873655181862546
+      ],
+      [
+        "CORe",
+        0.8598665599292088
+      ],
+      [
+        "U N L 0 € K E D",
+        0.39792109398553777
+      ],
+      [
+        "i7-1270KF",
+        0.7257676552397968
+      ],
+      [
+        "Discrete",
+        0.865326129025576
+      ],
+      [
+        "Graphlcs",
+        0.9029784649311101
+      ],
+      [
+        "LGA1ZOO",
+        0.7350822324574158
+      ],
+      [
+        "Requlred",
+        0.633811497478795
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "12th GEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "intel",
+          "legibility": "clear"
+        },
+        {
+          "text": "CORE",
+          "legibility": "clear"
+        },
+        {
+          "text": "UNLOCKED",
+          "legibility": "clear"
+        },
+        {
+          "text": "i7",
+          "legibility": "clear"
+        },
+        {
+          "text": "i7-12700KF",
+          "legibility": "clear"
+        },
+        {
+          "text": "LGA1700",
+          "legibility": "clear"
+        },
+        {
+          "text": "Discrete",
+          "legibility": "clear"
+        },
+        {
+          "text": "Graphics",
+          "legibility": "clear"
+        },
+        {
+          "text": "Required",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 4094,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-14400F",
+              "score": 0.08367
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.03792
+            },
+            {
+              "model": "i5-12600KF",
+              "score": 0.03697
+            },
+            {
+              "model": "i7-14700KF",
+              "score": 0.03254
+            },
+            {
+              "model": "i5-12600",
+              "score": 0.02886
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "INTEL",
+            "CORE",
+            "U N L 0 € K E D",
+            "DISCRETE",
+            "GRAPHLCS",
+            "REQULRAD",
+            "INTEL",
+            "0",
+            "CORE",
+            "I7-1270KF",
+            "DISCRETE",
+            "GRAPHLCS",
+            "LGA1ZOO",
+            "REQULRED"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-12700KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i7-12700KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i7-12700KF"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i7-12700KF",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-14400F",
+              "score": 0.08367
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.03792
+            },
+            {
+              "model": "i5-12600KF",
+              "score": 0.03697
+            },
+            {
+              "model": "i7-14700KF",
+              "score": 0.03254
+            },
+            {
+              "model": "i5-12600",
+              "score": 0.02886
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "INTEL",
+            "CORE",
+            "U N L 0 € K E D",
+            "DISCRETE",
+            "GRAPHLCS",
+            "REQULRAD",
+            "INTEL",
+            "0",
+            "CORE",
+            "I7-1270KF",
+            "DISCRETE",
+            "GRAPHLCS",
+            "LGA1ZOO",
+            "REQULRED"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-12700KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i7-12700KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i7-12700KF"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-14400F",
+              "score": 0.08367
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.03792
+            },
+            {
+              "model": "i5-12600KF",
+              "score": 0.03697
+            },
+            {
+              "model": "i7-14700KF",
+              "score": 0.03254
+            },
+            {
+              "model": "i5-12600",
+              "score": 0.02886
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "INTEL",
+            "CORE",
+            "U N L 0 € K E D",
+            "DISCRETE",
+            "GRAPHLCS",
+            "REQULRAD",
+            "INTEL",
+            "0",
+            "CORE",
+            "I7-1270KF",
+            "DISCRETE",
+            "GRAPHLCS",
+            "LGA1ZOO",
+            "REQULRED"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-12700KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i7-12700KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i7-12700KF"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7",
+      "series": "12 代"
+    },
+    "reply": null,
+    "visualTop1": "i5-14400F",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9998072981834412,
+    "topFamily": "i5",
+    "topFamilyScore": 0.8214274644851685
+  },
+  {
+    "set": "validation",
+    "image": "i7-12700KF/盒裝/i7-12700KF_盒裝_009.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\盒裝\\i7-12700KF_盒裝_009.jpg",
+    "sha256": "31bde03f4b80516213c454646fca6988f790c38da34a87299e33ef7241f96306",
+    "truth": "i7-12700KF",
+    "easyLines": [
+      [
+        "i7",
+        0.38299891364533484
+      ],
+      [
+        "1214 GEN",
+        0.15285302051269178
+      ],
+      [
+        "intel",
+        0.9982558244228084
+      ],
+      [
+        "CORe",
+        0.995083212852478
+      ],
+      [
+        "UNL",
+        0.5900157722492777
+      ],
+      [
+        "ocked",
+        0.28476109005638156
+      ],
+      [
+        "intel",
+        0.3700224713455683
+      ],
+      [
+        "Diorell",
+        0.044167884810911676
+      ],
+      [
+        "Grctc",
+        0.04436985122340964
+      ],
+      [
+        "17-12700kF",
+        0.22647382862040769
+      ],
+      [
+        "Lga1700",
+        0.25686960650057394
+      ],
+      [
+        "Aeuhicu",
+        0.0046220689256189435
+      ],
+      [
+        "E",
+        0.003190884447819023
+      ],
+      [
+        "12tH GEN",
+        0.330609513944409
+      ],
+      [
+        "17",
+        0.6082399972530514
+      ],
+      [
+        "intel",
+        0.9988412373951104
+      ],
+      [
+        "CORe",
+        0.9988039135932922
+      ],
+      [
+        "Unlocked",
+        0.6934080254658038
+      ],
+      [
+        "17-12700KF",
+        0.36449867576441364
+      ],
+      [
+        "inlel",
+        0.8059081364583305
+      ],
+      [
+        "LGA1700 ",
+        0.10178419814030062
+      ],
+      [
+        "plsoeic ",
+        0.11928835339648655
+      ],
+      [
+        "Grpnc",
+        0.14910137281123265
+      ],
+      [
+        "Rsolired",
+        0.10087393128848975
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "i7",
+          "legibility": "clear"
+        },
+        {
+          "text": "12TH GEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "intel.",
+          "legibility": "clear"
+        },
+        {
+          "text": "CORE",
+          "legibility": "clear"
+        },
+        {
+          "text": "UNLOCKED",
+          "legibility": "clear"
+        },
+        {
+          "text": "17-12700KF",
+          "legibility": "clear"
+        },
+        {
+          "text": "LGA1700",
+          "legibility": "clear"
+        },
+        {
+          "text": "Discrete",
+          "legibility": "clear"
+        },
+        {
+          "text": "Graphics",
+          "legibility": "clear"
+        },
+        {
+          "text": "Required",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 4109,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i3-12100",
+              "score": 0.05593
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.04236
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.03655
+            },
+            {
+              "model": "i5-13600KF",
+              "score": 0.03406
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03228
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "INTEL",
+            "CORE",
+            "17",
+            "INTEL",
+            "CORE",
+            "UNLOCKED",
+            "INLEL"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-12700KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i7-12700KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i7-12700KF"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i7-12700KF",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i3-12100",
+              "score": 0.05593
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.04236
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.03655
+            },
+            {
+              "model": "i5-13600KF",
+              "score": 0.03406
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03228
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "INTEL",
+            "CORE",
+            "17",
+            "INTEL",
+            "CORE",
+            "UNLOCKED",
+            "INLEL"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-12700KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i7-12700KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i7-12700KF"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i3-12100",
+              "score": 0.05593
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.04236
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.03655
+            },
+            {
+              "model": "i5-13600KF",
+              "score": 0.03406
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03228
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "INTEL",
+            "CORE",
+            "17",
+            "INTEL",
+            "CORE",
+            "UNLOCKED",
+            "INLEL"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-12700KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i7-12700KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i7-12700KF"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7",
+      "series": "12 代"
+    },
+    "reply": null,
+    "visualTop1": "i3-12100",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9999762773513794,
+    "topFamily": "i3",
+    "topFamilyScore": 0.34383147954940796
+  },
+  {
+    "set": "validation",
+    "image": "i7-13700/散片/i7-13700_散片_006.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\散片\\i7-13700_散片_006.jpg",
+    "sha256": "68a107079131a9e707568de338828a118252cf6a13ee41514475a9e294aeb5c2",
+    "truth": "i7-13700",
+    "easyLines": [
+      [
+        "Co",
+        0.5539207932197647
+      ],
+      [
+        "@",
+        0.6633005912404464
+      ],
+      [
+        "'coretk [",
+        0.2257842893310384
+      ],
+      [
+        "INTEL@",
+        0.9504187234228663
+      ],
+      [
+        "i7-13700",
+        0.5728919433796059
+      ],
+      [
+        "SRMBA",
+        0.9921927416140887
+      ],
+      [
+        "X2451331",
+        0.9364651665967013
+      ],
+      [
+        "0",
+        0.2098229464557031
+      ],
+      [
+        "8",
+        0.18850121477215964
+      ],
+      [
+        "coreti",
+        0.29211460046524007
+      ],
+      [
+        "INTeL",
+        0.23945808508734895
+      ],
+      [
+        "i7-13700",
+        0.5036322241450674
+      ],
+      [
+        "SRMBA",
+        0.9965900097002617
+      ],
+      [
+        "X2451331",
+        0.9483487573099617
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "INTEL CORE i7",
+          "legibility": "clear"
+        },
+        {
+          "text": "i7-13700",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRMBA",
+          "legibility": "clear"
+        },
+        {
+          "text": "X245331",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2578,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600K",
+              "score": 0.05441
+            },
+            {
+              "model": "R7-5700X",
+              "score": 0.04173
+            },
+            {
+              "model": "i9-14900K",
+              "score": 0.02941
+            },
+            {
+              "model": "R7-9850X3D",
+              "score": 0.02921
+            },
+            {
+              "model": "Ultra 7 265F",
+              "score": 0.02899
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRMBA": "i7-13700"
+          },
+          "evidence": [
+            "@",
+            "INTEL@",
+            "SRMBA",
+            "X2451331",
+            "SRMBA",
+            "X2451331"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-13700"
+        ],
+        "gCoded": [
+          "i7-13700"
+        ],
+        "gAll": [
+          "i7-13700"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "i7-13700"
+        ],
+        "eRaw": [
+          "i7-13700"
+        ],
+        "eRawCodes": [
+          "i7-13700"
+        ]
+      },
+      "v3+gemma": {
+        "label": "i7-13700",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600K",
+              "score": 0.05441
+            },
+            {
+              "model": "R7-5700X",
+              "score": 0.04173
+            },
+            {
+              "model": "i9-14900K",
+              "score": 0.02941
+            },
+            {
+              "model": "R7-9850X3D",
+              "score": 0.02921
+            },
+            {
+              "model": "Ultra 7 265F",
+              "score": 0.02899
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRMBA": "i7-13700"
+          },
+          "evidence": [
+            "@",
+            "INTEL@",
+            "SRMBA",
+            "X2451331",
+            "SRMBA",
+            "X2451331"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-13700"
+        ],
+        "gCoded": [
+          "i7-13700"
+        ],
+        "gAll": [
+          "i7-13700"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "i7-13700"
+        ],
+        "eRaw": [
+          "i7-13700"
+        ],
+        "eRawCodes": [
+          "i7-13700"
+        ]
+      },
+      "strict": {
+        "label": "i7-13700",
+        "reason": "both_engines",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600K",
+              "score": 0.05441
+            },
+            {
+              "model": "R7-5700X",
+              "score": 0.04173
+            },
+            {
+              "model": "i9-14900K",
+              "score": 0.02941
+            },
+            {
+              "model": "R7-9850X3D",
+              "score": 0.02921
+            },
+            {
+              "model": "Ultra 7 265F",
+              "score": 0.02899
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRMBA": "i7-13700"
+          },
+          "evidence": [
+            "@",
+            "INTEL@",
+            "SRMBA",
+            "X2451331",
+            "SRMBA",
+            "X2451331"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-13700"
+        ],
+        "gCoded": [
+          "i7-13700"
+        ],
+        "gAll": [
+          "i7-13700"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "i7-13700"
+        ],
+        "eRaw": [
+          "i7-13700"
+        ],
+        "eRawCodes": [
+          "i7-13700"
+        ]
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": null,
+    "visualTop1": "i5-13600K",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9998778104782104,
+    "topFamily": "i9",
+    "topFamilyScore": 0.48470279574394226
+  },
+  {
+    "set": "validation",
+    "image": "i9-13900F/盒裝/i9-13900F_盒裝_006.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\盒裝\\i9-13900F_盒裝_006.jpg",
+    "sha256": "2bede7a30667b10d7c29e6e29763017cf2a51b08f85c873c447765c3208bc338",
+    "truth": "i9-13900F",
+    "easyLines": [
+      [
+        "i9",
+        0.7413791695768402
+      ],
+      [
+        "intel",
+        0.9999601758311973
+      ],
+      [
+        "CORe",
+        0.9852145314216614
+      ],
+      [
+        "J8th GEN",
+        0.37724556040857044
+      ],
+      [
+        "19-13900F",
+        0.3922742296370424
+      ],
+      [
+        "Discret area",
+        0.03812779885636087
+      ],
+      [
+        "LGA1zoo",
+        0.16030534035849167
+      ],
+      [
+        "intel",
+        0.9999801679072089
+      ],
+      [
+        "CORe",
+        0.9983664751052856
+      ],
+      [
+        "J3th GEN",
+        0.26156321774027924
+      ],
+      [
+        "i9-13900F",
+        0.4045829295073134
+      ],
+      [
+        "Discroto Graohieseu",
+        0.06371498356389763
+      ],
+      [
+        "LGA1700",
+        0.658632641322656
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "i9",
+          "legibility": "clear"
+        },
+        {
+          "text": "intel",
+          "legibility": "clear"
+        },
+        {
+          "text": "CORE",
+          "legibility": "clear"
+        },
+        {
+          "text": "13TH GEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "Discrete Graphics Required",
+          "legibility": "clear"
+        },
+        {
+          "text": "i9-13900F",
+          "legibility": "clear"
+        },
+        {
+          "text": "LGA1700",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 3375,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-12600K",
+              "score": 0.04194
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.03675
+            },
+            {
+              "model": "i7-14700K",
+              "score": 0.03133
+            },
+            {
+              "model": "i9-13900KF",
+              "score": 0.03133
+            },
+            {
+              "model": "i7-13700",
+              "score": 0.03099
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9",
+            "INTEL",
+            "CORE",
+            "INTEL",
+            "CORE",
+            "LGA1700"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-13900F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i9-13900F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-13900F"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i9-13900F",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-12600K",
+              "score": 0.04194
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.03675
+            },
+            {
+              "model": "i7-14700K",
+              "score": 0.03133
+            },
+            {
+              "model": "i9-13900KF",
+              "score": 0.03133
+            },
+            {
+              "model": "i7-13700",
+              "score": 0.03099
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9",
+            "INTEL",
+            "CORE",
+            "INTEL",
+            "CORE",
+            "LGA1700"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-13900F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i9-13900F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-13900F"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-12600K",
+              "score": 0.04194
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.03675
+            },
+            {
+              "model": "i7-14700K",
+              "score": 0.03133
+            },
+            {
+              "model": "i9-13900KF",
+              "score": 0.03133
+            },
+            {
+              "model": "i7-13700",
+              "score": 0.03099
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9",
+            "INTEL",
+            "CORE",
+            "INTEL",
+            "CORE",
+            "LGA1700"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-13900F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i9-13900F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-13900F"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9",
+      "series": "13 代"
+    },
+    "reply": null,
+    "visualTop1": "i5-12600K",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9999561309814453,
+    "topFamily": "i7",
+    "topFamilyScore": 0.43944233655929565
+  },
+  {
+    "set": "validation",
+    "image": "i9-13900KF/盒裝/i9-13900KF_盒裝_008.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KF\\盒裝\\i9-13900KF_盒裝_008.jpg",
+    "sha256": "0f52858a36f341f56a7b718cdf6818a078eea84564e52535b997750ae436e303",
+    "truth": "i9-13900KF",
+    "easyLines": [
+      [
+        "GUHING MAT",
+        0.5538631517092043
+      ],
+      [
+        "No4616",
+        0.2595789135854508
+      ],
+      [
+        "i9",
+        0.9814923824072274
+      ],
+      [
+        "intel:",
+        0.9774492198303222
+      ],
+      [
+        "00",
+        0.19250051277003147
+      ],
+      [
+        "CORe",
+        0.9201279282569885
+      ],
+      [
+        "0",
+        0.7183970359643013
+      ],
+      [
+        "3",
+        0.21548567036401867
+      ],
+      [
+        "U NL 0 € K E D",
+        0.3624732756517946
+      ],
+      [
+        "73th GEN",
+        0.20084126632504914
+      ],
+      [
+        "i9-13900KF",
+        0.5915117217496124
+      ],
+      [
+        "Discrete Graphics Required",
+        0.8239736299895507
+      ],
+      [
+        "LGA17OO",
+        0.9434508497151187
+      ],
+      [
+        "1",
+        0.2004849750398927
+      ],
+      [
+        "CUHTING MAT",
+        0.22141502278661768
+      ],
+      [
+        "No4616",
+        0.43045811921876426
+      ],
+      [
+        "i9",
+        0.9795553773197572
+      ],
+      [
+        "intel",
+        0.9999489269356873
+      ],
+      [
+        "CORe",
+        0.996812105178833
+      ],
+      [
+        "U N L 0 € K E D",
+        0.4063973864061984
+      ],
+      [
+        "18th GEN",
+        0.3611069411819657
+      ],
+      [
+        "i9-1390KF",
+        0.9310710860276101
+      ],
+      [
+        "Discrete Graphics Required",
+        0.7107495341926238
+      ],
+      [
+        "LGA17OO",
+        0.9226956941380855
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "CUTTING MAT NO. 1615",
+          "legibility": "clear"
+        },
+        {
+          "text": "i9",
+          "legibility": "clear"
+        },
+        {
+          "text": "intel.",
+          "legibility": "clear"
+        },
+        {
+          "text": "CORE",
+          "legibility": "clear"
+        },
+        {
+          "text": "13TH GEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "Discrete Graphics Required",
+          "legibility": "clear"
+        },
+        {
+          "text": "i9-13900KF",
+          "legibility": "clear"
+        },
+        {
+          "text": "LGA1700",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 3844,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-13900KF",
+              "score": 0.04272
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03236
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.03034
+            },
+            {
+              "model": "i3-12100",
+              "score": 0.02906
+            },
+            {
+              "model": "i9-12900KF",
+              "score": 0.02807
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9",
+            "INTEL:",
+            "CORE",
+            "0",
+            "DISCRETE GRAPHICS REQUIRED",
+            "LGA17OO",
+            "I9",
+            "INTEL",
+            "CORE",
+            "I9-1390KF",
+            "DISCRETE GRAPHICS REQUIRED",
+            "LGA17OO"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-13900KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i9-13900KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-13900KF"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i9-13900KF",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-13900KF",
+              "score": 0.04272
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03236
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.03034
+            },
+            {
+              "model": "i3-12100",
+              "score": 0.02906
+            },
+            {
+              "model": "i9-12900KF",
+              "score": 0.02807
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9",
+            "INTEL:",
+            "CORE",
+            "0",
+            "DISCRETE GRAPHICS REQUIRED",
+            "LGA17OO",
+            "I9",
+            "INTEL",
+            "CORE",
+            "I9-1390KF",
+            "DISCRETE GRAPHICS REQUIRED",
+            "LGA17OO"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-13900KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i9-13900KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-13900KF"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-13900KF",
+              "score": 0.04272
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03236
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.03034
+            },
+            {
+              "model": "i3-12100",
+              "score": 0.02906
+            },
+            {
+              "model": "i9-12900KF",
+              "score": 0.02807
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9",
+            "INTEL:",
+            "CORE",
+            "0",
+            "DISCRETE GRAPHICS REQUIRED",
+            "LGA17OO",
+            "I9",
+            "INTEL",
+            "CORE",
+            "I9-1390KF",
+            "DISCRETE GRAPHICS REQUIRED",
+            "LGA17OO"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-13900KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i9-13900KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-13900KF"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9",
+      "series": "13 代"
+    },
+    "reply": null,
+    "visualTop1": "i9-13900KF",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9982068538665771,
+    "topFamily": "i5",
+    "topFamilyScore": 0.4420500099658966
+  },
+  {
+    "set": "validation",
+    "image": "i9-13900KF/盒裝/i9-13900KF_盒裝_009.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KF\\盒裝\\i9-13900KF_盒裝_009.jpg",
+    "sha256": "dc5a435ec6a55b5af4c1902b03ee18119edfac037749d6eeb50378ec2fd32e5b",
+    "truth": "i9-13900KF",
+    "easyLines": [
+      [
+        "i9",
+        0.7784244202842857
+      ],
+      [
+        "intel ",
+        0.734801755639571
+      ],
+      [
+        "CORe",
+        0.9961526393890381
+      ],
+      [
+        "Unlocked",
+        0.45135086770794064
+      ],
+      [
+        "IJthoIN",
+        0.200716033444948
+      ],
+      [
+        "19-13900KF",
+        0.3997393716453672
+      ],
+      [
+        "Drcrelo (rcET",
+        0.0019440911956853004
+      ],
+      [
+        "Lga170O",
+        0.15729699174598347
+      ],
+      [
+        "intel",
+        0.9997157355666944
+      ],
+      [
+        "CORe",
+        0.9988722801208496
+      ],
+      [
+        "U nLo C ked",
+        0.1662414366579957
+      ],
+      [
+        "DJtaGIN",
+        0.009978841634037035
+      ],
+      [
+        "19-13900Kf",
+        0.15130719496243566
+      ],
+      [
+        "Drcreto Grena rtonurd",
+        0.011355700365395113
+      ],
+      [
+        "LgA1700",
+        0.40918519208082593
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "intel",
+          "legibility": "clear"
+        },
+        {
+          "text": "CORE",
+          "legibility": "clear"
+        },
+        {
+          "text": "UNLOCKED",
+          "legibility": "clear"
+        },
+        {
+          "text": "13TH GEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "Discrete Graphics Required",
+          "legibility": "clear"
+        },
+        {
+          "text": "i9",
+          "legibility": "clear"
+        },
+        {
+          "text": "i9-13900KF",
+          "legibility": "clear"
+        },
+        {
+          "text": "LGA1700",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 3703,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i7-14700KF",
+              "score": 0.04544
+            },
+            {
+              "model": "i5-14400F",
+              "score": 0.0377
+            },
+            {
+              "model": "i7-13700K",
+              "score": 0.03639
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.03274
+            },
+            {
+              "model": "i5-12600KF",
+              "score": 0.03091
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9",
+            "INTEL ",
+            "CORE",
+            "INTEL",
+            "CORE"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-13900KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i9-13900KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-13900KF"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i9-13900KF",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i7-14700KF",
+              "score": 0.04544
+            },
+            {
+              "model": "i5-14400F",
+              "score": 0.0377
+            },
+            {
+              "model": "i7-13700K",
+              "score": 0.03639
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.03274
+            },
+            {
+              "model": "i5-12600KF",
+              "score": 0.03091
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9",
+            "INTEL ",
+            "CORE",
+            "INTEL",
+            "CORE"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-13900KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i9-13900KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-13900KF"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i7-14700KF",
+              "score": 0.04544
+            },
+            {
+              "model": "i5-14400F",
+              "score": 0.0377
+            },
+            {
+              "model": "i7-13700K",
+              "score": 0.03639
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.03274
+            },
+            {
+              "model": "i5-12600KF",
+              "score": 0.03091
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9",
+            "INTEL ",
+            "CORE",
+            "INTEL",
+            "CORE"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-13900KF"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i9-13900KF"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-13900KF"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9",
+      "series": "13 代"
+    },
+    "reply": null,
+    "visualTop1": "i7-14700KF",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9905780553817749,
+    "topFamily": "i7",
+    "topFamilyScore": 0.5409728288650513
+  },
+  {
+    "set": "validation",
+    "image": "R5-3400G/散片/R5-3400G_散片_007.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\散片\\R5-3400G_散片_007.jpg",
+    "sha256": "d3a3c6a7986e9dc9b46e596378c891c4d166996fa20ee6ad62d9005fd7cafc80",
+    "truth": "R5-3400G",
+    "easyLines": [
+      [
+        "470 80200 5 3400g",
+        0.11359570489293629
+      ],
+      [
+        "AMD",
+        0.2469148683687182
+      ],
+      [
+        "RYZEN",
+        0.984819016090679
+      ],
+      [
+        "Yd34oocsmGafk",
+        0.08112534991921219
+      ],
+      [
+        "AX",
+        0.7790351581611022
+      ],
+      [
+        "2020p6s",
+        0.2519164440224354
+      ],
+      [
+        "94Z2822000303",
+        0.51752367315826
+      ],
+      [
+        "DIFFUSED",
+        0.6469851371717898
+      ],
+      [
+        "IM",
+        0.4251193320894227
+      ],
+      [
+        "USA",
+        0.9821537567503508
+      ],
+      [
+        "MAdE",
+        0.5322174899660393
+      ],
+      [
+        "In",
+        0.9521865856554159
+      ],
+      [
+        "MALAYSIA",
+        0.7054335200377337
+      ],
+      [
+        "2016",
+        0.9999390244483948
+      ],
+      [
+        "AMD",
+        0.940639782886283
+      ],
+      [
+        "GNo 87280 5 3400g",
+        0.24880017028753115
+      ],
+      [
+        "AMdA",
+        0.06133391708135605
+      ],
+      [
+        "RYZEN",
+        0.9006051338763981
+      ],
+      [
+        "Yd34oocsmGafh",
+        0.1242368564606499
+      ],
+      [
+        "AX",
+        0.9628285701652011
+      ],
+      [
+        "2020p6s",
+        0.3737180144902763
+      ],
+      [
+        "94Z2822000303",
+        0.6536090200022413
+      ],
+      [
+        "DIFFUSED",
+        0.7878819770323953
+      ],
+      [
+        "IN",
+        0.7875325220781597
+      ],
+      [
+        "USA",
+        0.9298922347463766
+      ],
+      [
+        "MADE",
+        0.9291632771492004
+      ],
+      [
+        "In",
+        0.9151403523036054
+      ],
+      [
+        "MALAYSIA",
+        0.7876920674067426
+      ],
+      [
+        "2016",
+        0.9998353719711304
+      ],
+      [
+        "AMD",
+        0.8956031974155537
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "AMD Ryzen 5 3400G",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "YD3400C5M4MFH",
+          "legibility": "clear"
+        },
+        {
+          "text": "AX 2020PGS",
+          "legibility": "clear"
+        },
+        {
+          "text": "9H22822Q00303",
+          "legibility": "clear"
+        },
+        {
+          "text": "DIFFUSED IN USA",
+          "legibility": "clear"
+        },
+        {
+          "text": "MADE IN MALAYSIA",
+          "legibility": "clear"
+        },
+        {
+          "text": "© 2016 AMD",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 4047,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R5-5600XT",
+              "score": 0.03575
+            },
+            {
+              "model": "R7-5800X3D",
+              "score": 0.03012
+            },
+            {
+              "model": "R7-4750G-PRO",
+              "score": 0.02923
+            },
+            {
+              "model": "i9-13900K",
+              "score": 0.02728
+            },
+            {
+              "model": "Ultra 7 265KF",
+              "score": 0.02457
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "AX",
+            "DIFFUSED",
+            "USA",
+            "IN",
+            "MALAYSIA",
+            "2016",
+            "AMD",
+            "RYZEN",
+            "AX",
+            "94Z2822000303",
+            "DIFFUSED",
+            "IN",
+            "USA",
+            "MADE",
+            "IN",
+            "MALAYSIA",
+            "2016",
+            "AMD"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R5-3400G"
+        ],
+        "gCoded": [
+          "R5-3400G"
+        ],
+        "gAll": [
+          "R5-3400G"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R5-3400G"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "R5-3400G",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R5-5600XT",
+              "score": 0.03575
+            },
+            {
+              "model": "R7-5800X3D",
+              "score": 0.03012
+            },
+            {
+              "model": "R7-4750G-PRO",
+              "score": 0.02923
+            },
+            {
+              "model": "i9-13900K",
+              "score": 0.02728
+            },
+            {
+              "model": "Ultra 7 265KF",
+              "score": 0.02457
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "AX",
+            "DIFFUSED",
+            "USA",
+            "IN",
+            "MALAYSIA",
+            "2016",
+            "AMD",
+            "RYZEN",
+            "AX",
+            "94Z2822000303",
+            "DIFFUSED",
+            "IN",
+            "USA",
+            "MADE",
+            "IN",
+            "MALAYSIA",
+            "2016",
+            "AMD"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R5-3400G"
+        ],
+        "gCoded": [
+          "R5-3400G"
+        ],
+        "gAll": [
+          "R5-3400G"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R5-3400G"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R5-5600XT",
+              "score": 0.03575
+            },
+            {
+              "model": "R7-5800X3D",
+              "score": 0.03012
+            },
+            {
+              "model": "R7-4750G-PRO",
+              "score": 0.02923
+            },
+            {
+              "model": "i9-13900K",
+              "score": 0.02728
+            },
+            {
+              "model": "Ultra 7 265KF",
+              "score": 0.02457
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "AX",
+            "DIFFUSED",
+            "USA",
+            "IN",
+            "MALAYSIA",
+            "2016",
+            "AMD",
+            "RYZEN",
+            "AX",
+            "94Z2822000303",
+            "DIFFUSED",
+            "IN",
+            "USA",
+            "MADE",
+            "IN",
+            "MALAYSIA",
+            "2016",
+            "AMD"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R5-3400G"
+        ],
+        "gCoded": [
+          "R5-3400G"
+        ],
+        "gAll": [
+          "R5-3400G"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R5-3400G"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": null,
+    "visualTop1": "R5-5600XT",
+    "topBrand": "AMD",
+    "topBrandScore": 0.9873892068862915,
+    "topFamily": "R3",
+    "topFamilyScore": 0.4659433960914612
+  },
+  {
+    "set": "validation",
+    "image": "R7-7700X/盒裝/R7-7700X_盒裝_007.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_007.jpg",
+    "sha256": "e853f907e08d48a3ddd9fbb2a3cd2af3e34d5989b2f15db454d4496bec02f9c7",
+    "truth": "R7-7700X",
+    "easyLines": [
+      [
+        "AMDA",
+        0.9593226909637451
+      ],
+      [
+        "RYZEN",
+        0.5572273450801899
+      ],
+      [
+        "AMD Ryion 7 T7ooX",
+        0.27745152285559066
+      ],
+      [
+        "00dogo >",
+        0.01870187526099511
+      ],
+      [
+        "AMDA",
+        0.9525136947631836
+      ],
+      [
+        "RYZEN",
+        0.9925810432545219
+      ],
+      [
+        "7000 SERIES PROCESSOR",
+        0.8073867048929906
+      ],
+      [
+        "AMDA",
+        0.7041254043579102
+      ],
+      [
+        "RYZEN",
+        0.9323312053377552
+      ],
+      [
+        "AMD Ryzon 7 7700X",
+        0.2602416377957106
+      ],
+      [
+        "Job-Oooooo t",
+        0.02238600335503733
+      ],
+      [
+        "pe",
+        0.10374957347238536
+      ],
+      [
+        "WJu'",
+        0.056310877203941345
+      ],
+      [
+        "Suioora",
+        0.013157257341791323
+      ],
+      [
+        "0",
+        0.25842300984459143
+      ],
+      [
+        "Uaae",
+        0.0010002038907259703
+      ],
+      [
+        "L",
+        0.016173678548200066
+      ],
+      [
+        "aa",
+        0.28583826219097985
+      ],
+      [
+        "Aor",
+        0.17641549345622
+      ],
+      [
+        "I",
+        0.07427421958070202
+      ],
+      [
+        "aaa",
+        0.026069922498851796
+      ],
+      [
+        "708",
+        0.019851362154948548
+      ],
+      [
+        "AMDA",
+        0.8343737125396729
+      ],
+      [
+        "RYZEN",
+        0.9946578886338446
+      ],
+      [
+        "7000 SERIES PROCESSOR",
+        0.9839681530343175
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD Ryzen 7 7700X",
+          "legibility": "clear"
+        },
+        {
+          "text": "100-2035005371",
+          "legibility": "clear"
+        },
+        {
+          "text": "653966",
+          "legibility": "clear"
+        },
+        {
+          "text": "MADE IN CHINA",
+          "legibility": "clear"
+        },
+        {
+          "text": "MADE IN TAIWAN",
+          "legibility": "clear"
+        },
+        {
+          "text": "H. 0016 AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "7000 SERIES PROCESSOR",
+          "legibility": "clear"
+        },
+        {
+          "text": "7",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 4875,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-9700X",
+              "score": 0.06937
+            },
+            {
+              "model": "R5-7600X",
+              "score": 0.06538
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.0566
+            },
+            {
+              "model": "R9-9900X",
+              "score": 0.0514
+            },
+            {
+              "model": "R9-9950X3D",
+              "score": 0.04719
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "AMDA",
+            "AMDA",
+            "RYZEN",
+            "7000 SERIES PROCESSOR",
+            "AMDA",
+            "RYZEN",
+            "AMDA",
+            "RYZEN",
+            "7000 SERIES PROCESSOR"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R7-7700X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R7-7700X"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R7-7700X"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "R7-7700X",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-9700X",
+              "score": 0.06937
+            },
+            {
+              "model": "R5-7600X",
+              "score": 0.06538
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.0566
+            },
+            {
+              "model": "R9-9900X",
+              "score": 0.0514
+            },
+            {
+              "model": "R9-9950X3D",
+              "score": 0.04719
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "AMDA",
+            "AMDA",
+            "RYZEN",
+            "7000 SERIES PROCESSOR",
+            "AMDA",
+            "RYZEN",
+            "AMDA",
+            "RYZEN",
+            "7000 SERIES PROCESSOR"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R7-7700X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R7-7700X"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R7-7700X"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-9700X",
+              "score": 0.06937
+            },
+            {
+              "model": "R5-7600X",
+              "score": 0.06538
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.0566
+            },
+            {
+              "model": "R9-9900X",
+              "score": 0.0514
+            },
+            {
+              "model": "R9-9950X3D",
+              "score": 0.04719
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "AMDA",
+            "AMDA",
+            "RYZEN",
+            "7000 SERIES PROCESSOR",
+            "AMDA",
+            "RYZEN",
+            "AMDA",
+            "RYZEN",
+            "7000 SERIES PROCESSOR"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R7-7700X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R7-7700X"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R7-7700X"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "7000 系列"
+    },
+    "reply": null,
+    "visualTop1": "R7-9700X",
+    "topBrand": "AMD",
+    "topBrandScore": 0.9997207522392273,
+    "topFamily": "R5",
+    "topFamilyScore": 0.3524441123008728
+  },
+  {
+    "set": "validation",
+    "image": "R9-7900X/盒裝/R9-7900X_盒裝_003.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X\\盒裝\\R9-7900X_盒裝_003.jpg",
+    "sha256": "86e400c5f26e7a365aa0891ea27cdf1f646fae5572807071c500c52d159678da",
+    "truth": "R9-7900X",
+    "easyLines": [
+      [
+        "AdE",
+        0.06337296114691696
+      ],
+      [
+        "RYZEN",
+        0.9395066316299501
+      ],
+      [
+        "AMD Ryron 9 7900 X",
+        0.4242154065864278
+      ],
+      [
+        "13 0",
+        0.40297195315361023
+      ],
+      [
+        "S000co: 29",
+        0.08649765524260664
+      ],
+      [
+        "17,-0",
+        0.12283925910280817
+      ],
+      [
+        "\"6700t20392",
+        0.054517256706090755
+      ],
+      [
+        "Fusec",
+        0.025288238113947155
+      ],
+      [
+        "70 2 4",
+        0.27141097674925585
+      ],
+      [
+        "AMDA",
+        0.9933142066001892
+      ],
+      [
+        "RYZEN",
+        0.9448348263965547
+      ],
+      [
+        "9",
+        0.9879476405005825
+      ],
+      [
+        "7000 SERIES PROCESSOR",
+        0.9800039430514732
+      ],
+      [
+        "le",
+        0.047091091078143854
+      ],
+      [
+        "RYZEN",
+        0.809654175575061
+      ],
+      [
+        "AMD Ryron 9 7900*",
+        0.5075355742302824
+      ],
+      [
+        "160",
+        0.23605532926539535
+      ],
+      [
+        "Coooco: 0$",
+        0.13627712671057216
+      ],
+      [
+        "0 9",
+        0.4697924329065893
+      ],
+      [
+        "228Je0",
+        0.03580937368984163
+      ],
+      [
+        "9078200720332",
+        0.12392277773858514
+      ],
+      [
+        "Difeused",
+        0.11846199143514365
+      ],
+      [
+        "Tm",
+        0.004881504981448229
+      ],
+      [
+        "W",
+        0.23636862341346898
+      ],
+      [
+        "Wio",
+        0.013231741138535565
+      ],
+      [
+        "I",
+        0.11475562417226914
+      ],
+      [
+        "Cal $",
+        0.004514871834790207
+      ],
+      [
+        "202 ?",
+        0.8544478485960877
+      ],
+      [
+        "4rd",
+        0.0840712415047643
+      ],
+      [
+        "AMDA",
+        0.8136810660362244
+      ],
+      [
+        "RYZEN",
+        0.5159722077559968
+      ],
+      [
+        "7000 SERIES PROCESSOR",
+        0.9945129632469724
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD Ryzen 9 7900X",
+          "legibility": "clear"
+        },
+        {
+          "text": "100-80000589",
+          "legibility": "clear"
+        },
+        {
+          "text": "SKU: 723391",
+          "legibility": "clear"
+        },
+        {
+          "text": "MADE IN MALAYSIA",
+          "legibility": "clear"
+        },
+        {
+          "text": "© 2027 AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "7000 SERIES PROCESSOR",
+          "legibility": "clear"
+        },
+        {
+          "text": "9",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 4578,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-7700X",
+              "score": 0.10695
+            },
+            {
+              "model": "R5-7600X",
+              "score": 0.08723
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.07547
+            },
+            {
+              "model": "R7-9700X",
+              "score": 0.06001
+            },
+            {
+              "model": "R9-9900X",
+              "score": 0.04455
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "AMDA",
+            "RYZEN",
+            "9",
+            "7000 SERIES PROCESSOR",
+            "RYZEN",
+            "202 ?",
+            "AMDA",
+            "7000 SERIES PROCESSOR"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R9-7900X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R9-7900X"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R9-7900",
+          "R9-7900X"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "R9-7900X",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-7700X",
+              "score": 0.10695
+            },
+            {
+              "model": "R5-7600X",
+              "score": 0.08723
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.07547
+            },
+            {
+              "model": "R7-9700X",
+              "score": 0.06001
+            },
+            {
+              "model": "R9-9900X",
+              "score": 0.04455
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "AMDA",
+            "RYZEN",
+            "9",
+            "7000 SERIES PROCESSOR",
+            "RYZEN",
+            "202 ?",
+            "AMDA",
+            "7000 SERIES PROCESSOR"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R9-7900X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R9-7900X"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R9-7900",
+          "R9-7900X"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-7700X",
+              "score": 0.10695
+            },
+            {
+              "model": "R5-7600X",
+              "score": 0.08723
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.07547
+            },
+            {
+              "model": "R7-9700X",
+              "score": 0.06001
+            },
+            {
+              "model": "R9-9900X",
+              "score": 0.04455
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "AMDA",
+            "RYZEN",
+            "9",
+            "7000 SERIES PROCESSOR",
+            "RYZEN",
+            "202 ?",
+            "AMDA",
+            "7000 SERIES PROCESSOR"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R9-7900X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R9-7900X"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R9-7900",
+          "R9-7900X"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "7000 系列"
+    },
+    "reply": null,
+    "visualTop1": "R7-7700X",
+    "topBrand": "AMD",
+    "topBrandScore": 0.9999979734420776,
+    "topFamily": "R5",
+    "topFamilyScore": 0.42863839864730835
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 5 225F/散片/Ultra 5 225F_散片_005.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\散片\\Ultra 5 225F_散片_005.jpg",
+    "sha256": "dfd42503c6bcd62c68721f10dc8901486172d3d04efd2cc293a33d7ff03d155e",
+    "truth": "Ultra 5 225F",
+    "easyLines": [
+      [
+        "INTEL core ULTRA 5",
+        0.4490326439202097
+      ],
+      [
+        "225F",
+        0.7800787091255188
+      ],
+      [
+        "SRQDZ",
+        0.4486150573223738
+      ],
+      [
+        "L443e553",
+        0.9257499539721223
+      ],
+      [
+        "FE",
+        0.0262999511310353
+      ],
+      [
+        "INTEL CoRe ULTRA 5",
+        0.33674181922960483
+      ],
+      [
+        "225f",
+        0.3766371011734009
+      ],
+      [
+        "SRQDZ",
+        0.9728042410305091
+      ],
+      [
+        "L443e553",
+        0.7669805670288409
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "INTEL CORE ULTRA 5",
+          "legibility": "clear"
+        },
+        {
+          "text": "225F",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRQDJ2",
+          "legibility": "clear"
+        },
+        {
+          "text": "L443E553",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2453,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R9-9950X3D2",
+              "score": 0.03779
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.03672
+            },
+            {
+              "model": "i7-13700KF",
+              "score": 0.03547
+            },
+            {
+              "model": "i9-12900KS",
+              "score": 0.02892
+            },
+            {
+              "model": "R7-7700",
+              "score": 0.02453
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "225F",
+            "L443E553",
+            "SRQDZ",
+            "L443E553"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "Ultra 5 225F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "Ultra 5 225F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "Ultra 5 225F"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "Ultra 5 225F",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R9-9950X3D2",
+              "score": 0.03779
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.03672
+            },
+            {
+              "model": "i7-13700KF",
+              "score": 0.03547
+            },
+            {
+              "model": "i9-12900KS",
+              "score": 0.02892
+            },
+            {
+              "model": "R7-7700",
+              "score": 0.02453
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "225F",
+            "L443E553",
+            "SRQDZ",
+            "L443E553"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "Ultra 5 225F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "Ultra 5 225F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "Ultra 5 225F"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R9-9950X3D2",
+              "score": 0.03779
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.03672
+            },
+            {
+              "model": "i7-13700KF",
+              "score": 0.03547
+            },
+            {
+              "model": "i9-12900KS",
+              "score": 0.02892
+            },
+            {
+              "model": "R7-7700",
+              "score": 0.02453
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "225F",
+            "L443E553",
+            "SRQDZ",
+            "L443E553"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "Ultra 5 225F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "Ultra 5 225F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "Ultra 5 225F"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core Ultra 5"
+    },
+    "reply": null,
+    "visualTop1": "R9-9950X3D2",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9997443556785583,
+    "topFamily": "i9",
+    "topFamilyScore": 0.5969541668891907
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 7 265K/散片/Ultra 7 265K_散片_003.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\散片\\Ultra 7 265K_散片_003.jpg",
+    "sha256": "3214fc99c2d3b5948c69940a99d6e647e256345b65d8ec2eb15e443fb6a0a322",
+    "truth": "Ultra 7 265K",
+    "easyLines": [
+      [
+        "Intel core UltRA 7",
+        0.3214315159291386
+      ],
+      [
+        "265K",
+        0.571945309638977
+      ],
+      [
+        "Srocw",
+        0.5035674330340386
+      ],
+      [
+        "X440k5e_'",
+        0.12257100314024459
+      ],
+      [
+        "Z82",
+        0.041486046741799155
+      ],
+      [
+        "Lo",
+        0.022972212092931696
+      ],
+      [
+        "Intel core ULTRA",
+        0.21370279480777632
+      ],
+      [
+        "7",
+        0.20652670884573254
+      ],
+      [
+        "265K",
+        0.46158701181411743
+      ],
+      [
+        "Srrcw",
+        0.3224674207929433
+      ],
+      [
+        "Xa40k5e ?",
+        0.14741335823784718
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "INTEL CORE ULTRA 7",
+          "legibility": "clear"
+        },
+        {
+          "text": "265K",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRQCW",
+          "legibility": "clear"
+        },
+        {
+          "text": "X440K543 (5S)",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2469,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-12900",
+              "score": 0.03567
+            },
+            {
+              "model": "i9-13900K",
+              "score": 0.03075
+            },
+            {
+              "model": "i9-12900KS",
+              "score": 0.02994
+            },
+            {
+              "model": "Ultra 5 225",
+              "score": 0.02876
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.02755
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "Ultra 7 265K"
+        ],
+        "gCoded": [
+          "Ultra 7 265K"
+        ],
+        "gAll": [
+          "Ultra 7 265K"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "Ultra 7 265K"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "Ultra 7 265K",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-12900",
+              "score": 0.03567
+            },
+            {
+              "model": "i9-13900K",
+              "score": 0.03075
+            },
+            {
+              "model": "i9-12900KS",
+              "score": 0.02994
+            },
+            {
+              "model": "Ultra 5 225",
+              "score": 0.02876
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.02755
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "Ultra 7 265K"
+        ],
+        "gCoded": [
+          "Ultra 7 265K"
+        ],
+        "gAll": [
+          "Ultra 7 265K"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "Ultra 7 265K"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-12900",
+              "score": 0.03567
+            },
+            {
+              "model": "i9-13900K",
+              "score": 0.03075
+            },
+            {
+              "model": "i9-12900KS",
+              "score": 0.02994
+            },
+            {
+              "model": "Ultra 5 225",
+              "score": 0.02876
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.02755
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "Ultra 7 265K"
+        ],
+        "gCoded": [
+          "Ultra 7 265K"
+        ],
+        "gAll": [
+          "Ultra 7 265K"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "Ultra 7 265K"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core Ultra 7"
+    },
+    "reply": null,
+    "visualTop1": "i9-12900",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9958934783935547,
+    "topFamily": "Ultra 5",
+    "topFamilyScore": 0.30519232153892517
+  },
+  {
+    "set": "validation",
+    "image": "i3-14100F/盒裝/web_20261116_cpu_images_i314100f_1.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100F\\盒裝\\web_20261116_cpu_images_i314100f_1.jpg",
+    "sha256": "86d3e9625fdd5dee5fc718d132a330673a1f54ec3b1f6952bf5c4952aeaeb3e3",
+    "truth": "i3-14100F",
+    "easyLines": [
+      [
+        "63",
+        0.3123166549582308
+      ],
+      [
+        "\"4th GEN",
+        0.45694246191358623
+      ],
+      [
+        "intel",
+        0.9999704650922101
+      ],
+      [
+        "CORe",
+        0.9782747746641216
+      ],
+      [
+        "Discrete Graphics Required",
+        0.8045616735470165
+      ],
+      [
+        "13-14100F",
+        0.4472763763056849
+      ],
+      [
+        "LGA17OO",
+        0.6173468017637465
+      ],
+      [
+        "intel",
+        0.9999762228079455
+      ],
+      [
+        "CORe",
+        0.9964773058891296
+      ],
+      [
+        "Discrete Graphics Required",
+        0.9606351192825571
+      ],
+      [
+        "13-140OF",
+        0.6696741740618384
+      ],
+      [
+        "LGA17OO",
+        0.1677460366858287
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "i3",
+          "legibility": "clear"
+        },
+        {
+          "text": "14TH GEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "intel",
+          "legibility": "clear"
+        },
+        {
+          "text": "CORE",
+          "legibility": "clear"
+        },
+        {
+          "text": "Discrete Graphics Required",
+          "legibility": "clear"
+        },
+        {
+          "text": "i3-14100F",
+          "legibility": "clear"
+        },
+        {
+          "text": "LGA1700",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 3344,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600KF",
+              "score": 0.04846
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.04461
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03149
+            },
+            {
+              "model": "i9-13900KF",
+              "score": 0.03024
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.02971
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "INTEL",
+            "CORE",
+            "DISCRETE GRAPHICS REQUIRED",
+            "LGA17OO",
+            "INTEL",
+            "CORE",
+            "DISCRETE GRAPHICS REQUIRED",
+            "13-140OF"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-14100F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i3-14100F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i3-14100F"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i3-14100F",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600KF",
+              "score": 0.04846
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.04461
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03149
+            },
+            {
+              "model": "i9-13900KF",
+              "score": 0.03024
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.02971
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "INTEL",
+            "CORE",
+            "DISCRETE GRAPHICS REQUIRED",
+            "LGA17OO",
+            "INTEL",
+            "CORE",
+            "DISCRETE GRAPHICS REQUIRED",
+            "13-140OF"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-14100F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i3-14100F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i3-14100F"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600KF",
+              "score": 0.04846
+            },
+            {
+              "model": "i5-13400F",
+              "score": 0.04461
+            },
+            {
+              "model": "i3-13100",
+              "score": 0.03149
+            },
+            {
+              "model": "i9-13900KF",
+              "score": 0.03024
+            },
+            {
+              "model": "i5-12600K",
+              "score": 0.02971
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "INTEL",
+            "CORE",
+            "DISCRETE GRAPHICS REQUIRED",
+            "LGA17OO",
+            "INTEL",
+            "CORE",
+            "DISCRETE GRAPHICS REQUIRED",
+            "13-140OF"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-14100F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i3-14100F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i3-14100F"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3",
+      "series": "14 代"
+    },
+    "reply": null,
+    "visualTop1": "i5-13600KF",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9997922778129578,
+    "topFamily": "i5",
+    "topFamilyScore": 0.5300341248512268
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i3-13100F/盒裝/i3-13100F_盒裝_039.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\盒裝\\i3-13100F_盒裝_039.jpg",
+    "sha256": "3ded16324a307ae252e973ce0491e4f9e0d9eb84c25b30d199e0f247032cfc30",
+    "truth": "i3-13100F",
+    "easyLines": [
+      [
+        "i3",
+        0.87039606682016
+      ],
+      [
+        "intel",
+        0.9982794464793345
+      ],
+      [
+        "CORe",
+        0.972263753414154
+      ],
+      [
+        "1TH GEN",
+        0.32307177636042844
+      ],
+      [
+        "Graphics Required",
+        0.9221581825410708
+      ],
+      [
+        "03-13100F",
+        0.43726612146844507
+      ],
+      [
+        "LGA1700",
+        0.8473136446970135
+      ],
+      [
+        "Lu",
+        0.007152985245067503
+      ],
+      [
+        "Co",
+        0.003978349376129591
+      ],
+      [
+        "Discrete",
+        0.9997900574187778
+      ],
+      [
+        "Pencd",
+        0.42719016079602723
+      ],
+      [
+        "DUAL",
+        0.9960536956787109
+      ],
+      [
+        "Bearinor",
+        0.42647975584322206
+      ],
+      [
+        "2xlonger Ulesp",
+        0.21217427549999973
+      ],
+      [
+        "GDDRS",
+        0.9602701177022108
+      ],
+      [
+        "Ball ",
+        0.2505731176280329
+      ],
+      [
+        "AGB",
+        0.3541576178874149
+      ],
+      [
+        "ANSEL",
+        0.9928753124087512
+      ],
+      [
+        "intel",
+        0.999777472726785
+      ],
+      [
+        "TM",
+        0.9969340993358763
+      ],
+      [
+        "CORe",
+        0.9588761657994167
+      ],
+      [
+        "18TH GEN",
+        0.6939071339896338
+      ],
+      [
+        "'Graphics Required",
+        0.9009255405951173
+      ],
+      [
+        "13-13100F",
+        0.5524846724175511
+      ],
+      [
+        "LGA1700",
+        0.8497585470085678
+      ],
+      [
+        "Discrete:",
+        0.6564297979938983
+      ],
+      [
+        "Pencd",
+        0.13105777788894715
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "intel.",
+          "legibility": "clear"
+        },
+        {
+          "text": "CORE™",
+          "legibility": "clear"
+        },
+        {
+          "text": "13TH GEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "Discrete Graphics Required",
+          "legibility": "clear"
+        },
+        {
+          "text": "i3-13100F",
+          "legibility": "clear"
+        },
+        {
+          "text": "LGA1700",
+          "legibility": "clear"
+        },
+        {
+          "text": "GDDR5",
+          "legibility": "clear"
+        },
+        {
+          "text": "4GB",
+          "legibility": "clear"
+        },
+        {
+          "text": "DUAL Bearings",
+          "legibility": "clear"
+        },
+        {
+          "text": "2x Longer Lifespan",
+          "legibility": "clear"
+        },
+        {
+          "text": "?",
+          "legibility": "unreadable"
+        }
+      ],
+      "elapsedMs": 4390,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-12600KF",
+              "score": 0.06579
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.05702
+            },
+            {
+              "model": "i7-14700KF",
+              "score": 0.03566
+            },
+            {
+              "model": "i5-14400F",
+              "score": 0.03283
+            },
+            {
+              "model": "i7-13700K",
+              "score": 0.03149
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I3",
+            "INTEL",
+            "CORE",
+            "GRAPHICS REQUIRED",
+            "LGA1700",
+            "DISCRETE",
+            "DUAL",
+            "GDDRS",
+            "ANSEL",
+            "INTEL",
+            "TM",
+            "CORE",
+            "18TH GEN",
+            "'GRAPHICS REQUIRED",
+            "LGA1700",
+            "DISCRETE:"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-13100F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i3-13100F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i3-13100F"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i3-13100F",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-12600KF",
+              "score": 0.06579
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.05702
+            },
+            {
+              "model": "i7-14700KF",
+              "score": 0.03566
+            },
+            {
+              "model": "i5-14400F",
+              "score": 0.03283
+            },
+            {
+              "model": "i7-13700K",
+              "score": 0.03149
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I3",
+            "INTEL",
+            "CORE",
+            "GRAPHICS REQUIRED",
+            "LGA1700",
+            "DISCRETE",
+            "DUAL",
+            "GDDRS",
+            "ANSEL",
+            "INTEL",
+            "TM",
+            "CORE",
+            "18TH GEN",
+            "'GRAPHICS REQUIRED",
+            "LGA1700",
+            "DISCRETE:"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-13100F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i3-13100F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i3-13100F"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-12600KF",
+              "score": 0.06579
+            },
+            {
+              "model": "i7-12700K",
+              "score": 0.05702
+            },
+            {
+              "model": "i7-14700KF",
+              "score": 0.03566
+            },
+            {
+              "model": "i5-14400F",
+              "score": 0.03283
+            },
+            {
+              "model": "i7-13700K",
+              "score": 0.03149
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I3",
+            "INTEL",
+            "CORE",
+            "GRAPHICS REQUIRED",
+            "LGA1700",
+            "DISCRETE",
+            "DUAL",
+            "GDDRS",
+            "ANSEL",
+            "INTEL",
+            "TM",
+            "CORE",
+            "18TH GEN",
+            "'GRAPHICS REQUIRED",
+            "LGA1700",
+            "DISCRETE:"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i3-13100F"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "i3-13100F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i3-13100F"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3",
+      "series": "18 代"
+    },
+    "reply": null,
+    "visualTop1": "i5-12600KF",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9989771842956543,
+    "topFamily": "i5",
+    "topFamilyScore": 0.5218639373779297
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-12500/散片/i5-12500_散片_006.png",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_006.png",
+    "sha256": "ae8bc1a6dd1a8b53907dfaa46c2ea3f45fa320ebab364e5238f2f082f39c8634",
+    "truth": "i5-12500",
+    "easyLines": [
+      [
+        "2",
+        0.41269272706273696
+      ],
+      [
+        "CORETM",
+        0.8705943642570018
+      ],
+      [
+        "INTEL@)",
+        0.9463599763745254
+      ],
+      [
+        "i5-12500}",
+        0.2291393745481572
+      ],
+      [
+        "00335",
+        0.9889012482098041
+      ],
+      [
+        "SRLSV",
+        0.9719765601815773
+      ],
+      [
+        "V1401597",
+        0.9707702074606792
+      ],
+      [
+        "0",
+        0.10295326147246797
+      ],
+      [
+        "&",
+        0.6242294375291557
+      ],
+      [
+        "CORETM",
+        0.9984347889013764
+      ],
+      [
+        "i5-12500",
+        0.5761417297038376
+      ],
+      [
+        "INTELC",
+        0.9976004106822713
+      ],
+      [
+        "00335",
+        0.9943382711622135
+      ],
+      [
+        "SrLSV",
+        0.6367259492845824
+      ],
+      [
+        "V1401597",
+        0.7608078081393935
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "INTEL CORE™ i5",
+          "legibility": "clear"
+        },
+        {
+          "text": "15-12500",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRL5V",
+          "legibility": "clear"
+        },
+        {
+          "text": "V1401597",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2516,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "Ultra 5 250K Plus",
+              "score": 0.05587
+            },
+            {
+              "model": "i7-13700",
+              "score": 0.04989
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.03516
+            },
+            {
+              "model": "Ultra 5 225",
+              "score": 0.02616
+            },
+            {
+              "model": "R7-4750G-PRO",
+              "score": 0.02525
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "CORETM",
+            "INTEL@)",
+            "00335",
+            "SRLSV",
+            "V1401597",
+            "&",
+            "CORETM",
+            "INTELC",
+            "00335",
+            "SRLSV",
+            "V1401597"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-12500"
+        ],
+        "gCoded": [
+          "i5-12500"
+        ],
+        "gAll": [
+          "i5-12500"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i5-12500"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i5-12500",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "Ultra 5 250K Plus",
+              "score": 0.05587
+            },
+            {
+              "model": "i7-13700",
+              "score": 0.04989
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.03516
+            },
+            {
+              "model": "Ultra 5 225",
+              "score": 0.02616
+            },
+            {
+              "model": "R7-4750G-PRO",
+              "score": 0.02525
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "CORETM",
+            "INTEL@)",
+            "00335",
+            "SRLSV",
+            "V1401597",
+            "&",
+            "CORETM",
+            "INTELC",
+            "00335",
+            "SRLSV",
+            "V1401597"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-12500"
+        ],
+        "gCoded": [
+          "i5-12500"
+        ],
+        "gAll": [
+          "i5-12500"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i5-12500"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "Ultra 5 250K Plus",
+              "score": 0.05587
+            },
+            {
+              "model": "i7-13700",
+              "score": 0.04989
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.03516
+            },
+            {
+              "model": "Ultra 5 225",
+              "score": 0.02616
+            },
+            {
+              "model": "R7-4750G-PRO",
+              "score": 0.02525
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "CORETM",
+            "INTEL@)",
+            "00335",
+            "SRLSV",
+            "V1401597",
+            "&",
+            "CORETM",
+            "INTELC",
+            "00335",
+            "SRLSV",
+            "V1401597"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-12500"
+        ],
+        "gCoded": [
+          "i5-12500"
+        ],
+        "gAll": [
+          "i5-12500"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i5-12500"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": null,
+    "visualTop1": "Ultra 5 250K Plus",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9182608723640442,
+    "topFamily": "i5",
+    "topFamilyScore": 0.29672831296920776
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-14400F/散片/i5-14400F_散片_002.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\散片\\i5-14400F_散片_002.jpg",
+    "sha256": "4734a61fc62e697bab7e9e713e3cac05b81170359a82fdc611fe7910eb606d04",
+    "truth": "i5-14400F",
+    "easyLines": [
+      [
+        "Kntel0",
+        0.14683084654144865
+      ],
+      [
+        "CoretM :5",
+        0.22820930253022614
+      ],
+      [
+        "65-14400F",
+        0.4252958527392556
+      ],
+      [
+        "Srn47",
+        0.42912040622238834
+      ],
+      [
+        "X431n887",
+        0.9427926247713394
+      ],
+      [
+        "E3zi",
+        0.2083924412727356
+      ],
+      [
+        "Intel(k",
+        0.17503272938274891
+      ],
+      [
+        "CoretM ;5",
+        0.15310868038391875
+      ],
+      [
+        "6514400F",
+        0.21357646886040252
+      ],
+      [
+        "Srn47",
+        0.4980839028805775
+      ],
+      [
+        "X431n887",
+        0.8061682653887919
+      ],
+      [
+        "\"GA",
+        0.013463850334162022
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "INTEL CORE™ i5",
+          "legibility": "clear"
+        },
+        {
+          "text": "i5-14400F",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRN47",
+          "legibility": "clear"
+        },
+        {
+          "text": "X431N887",
+          "legibility": "clear"
+        },
+        {
+          "text": "(24)",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2844,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "no_readable_sku",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-12900KS",
+              "score": 0.13727
+            },
+            {
+              "model": "Ultra 9 285K",
+              "score": 0.04415
+            },
+            {
+              "model": "i5-14600KF",
+              "score": 0.04053
+            },
+            {
+              "model": "R5-5500",
+              "score": 0.03766
+            },
+            {
+              "model": "i7-14700F",
+              "score": 0.03679
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "X431N887",
+            "X431N887"
+          ],
+          "reason": "no_readable_sku",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-14400F"
+        ],
+        "gCoded": [
+          "i5-14400F"
+        ],
+        "gAll": [
+          "i5-14400F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [],
+        "eRawCodes": [
+          "i5-14400F"
+        ]
+      },
+      "v3+gemma": {
+        "label": "i5-14400F",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-12900KS",
+              "score": 0.13727
+            },
+            {
+              "model": "Ultra 9 285K",
+              "score": 0.04415
+            },
+            {
+              "model": "i5-14600KF",
+              "score": 0.04053
+            },
+            {
+              "model": "R5-5500",
+              "score": 0.03766
+            },
+            {
+              "model": "i7-14700F",
+              "score": 0.03679
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "X431N887",
+            "X431N887"
+          ],
+          "reason": "no_readable_sku",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-14400F"
+        ],
+        "gCoded": [
+          "i5-14400F"
+        ],
+        "gAll": [
+          "i5-14400F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [],
+        "eRawCodes": [
+          "i5-14400F"
+        ]
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-12900KS",
+              "score": 0.13727
+            },
+            {
+              "model": "Ultra 9 285K",
+              "score": 0.04415
+            },
+            {
+              "model": "i5-14600KF",
+              "score": 0.04053
+            },
+            {
+              "model": "R5-5500",
+              "score": 0.03766
+            },
+            {
+              "model": "i7-14700F",
+              "score": 0.03679
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "X431N887",
+            "X431N887"
+          ],
+          "reason": "no_readable_sku",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i5-14400F"
+        ],
+        "gCoded": [
+          "i5-14400F"
+        ],
+        "gAll": [
+          "i5-14400F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [],
+        "eRawCodes": [
+          "i5-14400F"
+        ]
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": null,
+    "visualTop1": "i9-12900KS",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9981486797332764,
+    "topFamily": "i9",
+    "topFamilyScore": 0.4723084568977356
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i7-13700F/散片/i7-13700F_散片_004.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\散片\\i7-13700F_散片_004.jpg",
+    "sha256": "957f518bec9550ae6596e75e8dc0f56d1fc171c25efede89c299bd1c55ca6b12",
+    "truth": "i7-13700F",
+    "easyLines": [
+      [
+        "Intel() CCRETA i7",
+        0.1541216897029001
+      ],
+      [
+        "17-J700F",
+        0.5025690818440718
+      ],
+      [
+        "Gama",
+        0.011164123192429543
+      ],
+      [
+        "K4134984",
+        0.37794836442464824
+      ],
+      [
+        "ALLE",
+        0.11596745997667313
+      ],
+      [
+        "ntele",
+        0.2196639142317755
+      ],
+      [
+        "COREIA 7",
+        0.3381218637598231
+      ],
+      [
+        "17-13700F",
+        0.1532572785371432
+      ],
+      [
+        "SRKBB",
+        0.44774617654132515
+      ],
+      [
+        "X4134984",
+        0.33424628130764544
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "INTEL© CORE™ i7",
+          "legibility": "clear"
+        },
+        {
+          "text": "I7-13700F",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRMBB",
+          "legibility": "clear"
+        },
+        {
+          "text": "X413M984",
+          "legibility": "clear"
+        },
+        {
+          "text": "E4",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2797,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600",
+              "score": 0.06438
+            },
+            {
+              "model": "i9-12900",
+              "score": 0.03287
+            },
+            {
+              "model": "Ultra 5 250K Plus",
+              "score": 0.03267
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.03093
+            },
+            {
+              "model": "Ultra 5 225",
+              "score": 0.02193
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-13700F"
+        ],
+        "gCoded": [
+          "i7-13700F"
+        ],
+        "gAll": [
+          "i7-13700F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i7-13700F"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i7-13700F",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600",
+              "score": 0.06438
+            },
+            {
+              "model": "i9-12900",
+              "score": 0.03287
+            },
+            {
+              "model": "Ultra 5 250K Plus",
+              "score": 0.03267
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.03093
+            },
+            {
+              "model": "Ultra 5 225",
+              "score": 0.02193
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-13700F"
+        ],
+        "gCoded": [
+          "i7-13700F"
+        ],
+        "gAll": [
+          "i7-13700F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i7-13700F"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600",
+              "score": 0.06438
+            },
+            {
+              "model": "i9-12900",
+              "score": 0.03287
+            },
+            {
+              "model": "Ultra 5 250K Plus",
+              "score": 0.03267
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.03093
+            },
+            {
+              "model": "Ultra 5 225",
+              "score": 0.02193
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i7-13700F"
+        ],
+        "gCoded": [
+          "i7-13700F"
+        ],
+        "gAll": [
+          "i7-13700F"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i7-13700F"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": null,
+    "visualTop1": "i5-13600",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9997619986534119,
+    "topFamily": "i9",
+    "topFamilyScore": 0.30695173144340515
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i9-12900/散片/i9-12900_散片_007.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\散片\\i9-12900_散片_007.jpg",
+    "sha256": "0a01593b9f3893eb9ab0f7fc10d47a2f3492141d7832f47b080ff6c5326a4a2e",
+    "truth": "i9-12900",
+    "easyLines": [
+      [
+        "INTEL (R) coREIn i9",
+        0.3567220575886588
+      ],
+      [
+        "i9=12900",
+        0.6888243964945775
+      ],
+      [
+        "SRLAK",
+        0.904553564096105
+      ],
+      [
+        "V207g380",
+        0.7225448205397399
+      ],
+      [
+        "EXE",
+        0.5612283622046516
+      ],
+      [
+        "D",
+        0.6122022905730127
+      ],
+      [
+        "INTEL (R",
+        0.8145082638333745
+      ],
+      [
+        "COREmi9",
+        0.6468419209808728
+      ],
+      [
+        "19-12900",
+        0.3282465986534182
+      ],
+      [
+        "SRLAK",
+        0.5239837720675516
+      ],
+      [
+        "V2076300",
+        0.5340915502755967
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "Intel Core i9",
+          "legibility": "clear"
+        },
+        {
+          "text": "i9-12900",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRL4K",
+          "legibility": "clear"
+        },
+        {
+          "text": "V207G380",
+          "legibility": "clear"
+        },
+        {
+          "text": "E4",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2718,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-12900KS",
+              "score": 0.05055
+            },
+            {
+              "model": "i9-14900K",
+              "score": 0.03727
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.02936
+            },
+            {
+              "model": "Ultra 9 285K",
+              "score": 0.02708
+            },
+            {
+              "model": "i9-12900",
+              "score": 0.02527
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9=12900",
+            "SRLAK",
+            "V207G380",
+            "D",
+            "INTEL (R",
+            "COREMI9"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-12900"
+        ],
+        "gCoded": [
+          "i9-12900"
+        ],
+        "gAll": [
+          "i9-12900"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-12900"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "i9-12900",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-12900KS",
+              "score": 0.05055
+            },
+            {
+              "model": "i9-14900K",
+              "score": 0.03727
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.02936
+            },
+            {
+              "model": "Ultra 9 285K",
+              "score": 0.02708
+            },
+            {
+              "model": "i9-12900",
+              "score": 0.02527
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9=12900",
+            "SRLAK",
+            "V207G380",
+            "D",
+            "INTEL (R",
+            "COREMI9"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-12900"
+        ],
+        "gCoded": [
+          "i9-12900"
+        ],
+        "gAll": [
+          "i9-12900"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-12900"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i9-12900KS",
+              "score": 0.05055
+            },
+            {
+              "model": "i9-14900K",
+              "score": 0.03727
+            },
+            {
+              "model": "i9-13900KS",
+              "score": 0.02936
+            },
+            {
+              "model": "Ultra 9 285K",
+              "score": 0.02708
+            },
+            {
+              "model": "i9-12900",
+              "score": 0.02527
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "I9=12900",
+            "SRLAK",
+            "V207G380",
+            "D",
+            "INTEL (R",
+            "COREMI9"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "i9-12900"
+        ],
+        "gCoded": [
+          "i9-12900"
+        ],
+        "gAll": [
+          "i9-12900"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "i9-12900"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9"
+    },
+    "reply": null,
+    "visualTop1": "i9-12900KS",
+    "topBrand": "Intel",
+    "topBrandScore": 0.999687910079956,
+    "topFamily": "i9",
+    "topFamilyScore": 0.48550814390182495
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-3400G/散片/R5-3400G_散片_004.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\散片\\R5-3400G_散片_004.jpg",
+    "sha256": "494edb68798036d7f62c1bc08fe93933d256a0ee79ac557f71bb9d9de7df1107",
+    "truth": "R5-3400G",
+    "easyLines": [
+      [
+        "AMD Ryzen- 5 3400G",
+        0.24299222087066363
+      ],
+      [
+        "AMD 4",
+        0.28826280686790967
+      ],
+      [
+        "RYZEN",
+        0.9503805202183845
+      ],
+      [
+        "Ydsloosmsmfh",
+        0.1831216524826455
+      ],
+      [
+        "1939 5U5",
+        0.362823201552098
+      ],
+      [
+        "9HU7016 V 9",
+        0.5968939174834815
+      ],
+      [
+        "18 /",
+        0.4409517020319584
+      ],
+      [
+        "DIF F USED",
+        0.579795660216141
+      ],
+      [
+        "VSA",
+        0.17634396510107697
+      ],
+      [
+        "MAde",
+        0.21862834692001343
+      ],
+      [
+        "in",
+        0.11169078942709347
+      ],
+      [
+        "CHINA",
+        0.49841226237652625
+      ],
+      [
+        "2016",
+        0.9727076888084412
+      ],
+      [
+        "AMD",
+        0.5539013840316032
+      ],
+      [
+        "AMD Ryzen $ 3400G",
+        0.3882033606062321
+      ],
+      [
+        "AMD €",
+        0.3524307517412787
+      ],
+      [
+        "RYZEN",
+        0.987461564189625
+      ],
+      [
+        "dscoocsm mff",
+        0.040902274823249006
+      ],
+      [
+        "AX",
+        0.751349619645519
+      ],
+      [
+        "1939 SUS",
+        0.29051157885858486
+      ],
+      [
+        "9 HU7o16 V9018 7",
+        0.5218813810129723
+      ],
+      [
+        "DIFF USED",
+        0.7242450227025581
+      ],
+      [
+        "IN",
+        0.39739635612342183
+      ],
+      [
+        "USA",
+        0.544874982733419
+      ],
+      [
+        "MADE",
+        0.24613535404205322
+      ],
+      [
+        "In",
+        0.3837427349933814
+      ],
+      [
+        "CHInA",
+        0.3874825627133682
+      ],
+      [
+        "12016",
+        0.23342497567635462
+      ],
+      [
+        "Aird",
+        0.19501586258411407
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "AMD Ryzen 5 3400G",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "YD54600C5H4RFH",
+          "legibility": "clear"
+        },
+        {
+          "text": "AX 1939SU5",
+          "legibility": "clear"
+        },
+        {
+          "text": "SHU7016V907187",
+          "legibility": "clear"
+        },
+        {
+          "text": "DIFFUSED IN USA",
+          "legibility": "clear"
+        },
+        {
+          "text": "MADE IN CHINA",
+          "legibility": "clear"
+        },
+        {
+          "text": "© 2016 AMD",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 4157,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R5-3600",
+              "score": 0.03937
+            },
+            {
+              "model": "R7-5700X",
+              "score": 0.03921
+            },
+            {
+              "model": "i7-14700K",
+              "score": 0.03429
+            },
+            {
+              "model": "i5-13600K",
+              "score": 0.0328
+            },
+            {
+              "model": "i9-14900K",
+              "score": 0.03185
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "2016",
+            "RYZEN",
+            "AX",
+            "DIFF USED"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R5-3400G"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R5-3400G"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R5-3400G"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "R5-3400G",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R5-3600",
+              "score": 0.03937
+            },
+            {
+              "model": "R7-5700X",
+              "score": 0.03921
+            },
+            {
+              "model": "i7-14700K",
+              "score": 0.03429
+            },
+            {
+              "model": "i5-13600K",
+              "score": 0.0328
+            },
+            {
+              "model": "i9-14900K",
+              "score": 0.03185
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "2016",
+            "RYZEN",
+            "AX",
+            "DIFF USED"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R5-3400G"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R5-3400G"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R5-3400G"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R5-3600",
+              "score": 0.03937
+            },
+            {
+              "model": "R7-5700X",
+              "score": 0.03921
+            },
+            {
+              "model": "i7-14700K",
+              "score": 0.03429
+            },
+            {
+              "model": "i5-13600K",
+              "score": 0.0328
+            },
+            {
+              "model": "i9-14900K",
+              "score": 0.03185
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "2016",
+            "RYZEN",
+            "AX",
+            "DIFF USED"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R5-3400G"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R5-3400G"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R5-3400G"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": null,
+    "visualTop1": "R5-3600",
+    "topBrand": "AMD",
+    "topBrandScore": 0.7530682682991028,
+    "topFamily": "R7",
+    "topFamilyScore": 0.26815265417099
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-5600XT/散片/R5-5600XT_散片_002.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\R5-5600XT_散片_002.jpg",
+    "sha256": "4e9fa32273970c5d8f15f9f6179c4fed83ae01cb5f255521fe619bd7370d878a",
+    "truth": "R5-5600XT",
+    "easyLines": [
+      [
+        "AMD RYEOn $ 5600XT",
+        0.17802971097071296
+      ],
+      [
+        "AMD",
+        0.9191784525775515
+      ],
+      [
+        "RYZEN",
+        0.9918127467883198
+      ],
+      [
+        "wmadoadwnmoW",
+        0.007310731219038938
+      ],
+      [
+        "AMD Ryzon $ 5600 XT",
+        0.4535521817197921
+      ],
+      [
+        "AMD 9",
+        0.30183513112554006
+      ],
+      [
+        "RYZEN",
+        0.7191760782782848
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "AMD Ryzen 5 5600XT",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD ?",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "660-00000101",
+          "legibility": "clear"
+        },
+        {
+          "text": "660-2515155",
+          "legibility": "clear"
+        },
+        {
+          "text": "660-00000101",
+          "legibility": "clear"
+        },
+        {
+          "text": "MADE IN CHINA",
+          "legibility": "clear"
+        },
+        {
+          "text": "© 2020 AMD",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 3782,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R5-5600X",
+              "score": 0.03759
+            },
+            {
+              "model": "R5-4500",
+              "score": 0.03047
+            },
+            {
+              "model": "R5-3600",
+              "score": 0.02605
+            },
+            {
+              "model": "R7-5800X3D",
+              "score": 0.02486
+            },
+            {
+              "model": "i3-13100F",
+              "score": 0.02406
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "AMD",
+            "RYZEN",
+            "RYZEN"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R5-5600XT"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R5-5600XT"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R5-5600XT"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "R5-5600XT",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R5-5600X",
+              "score": 0.03759
+            },
+            {
+              "model": "R5-4500",
+              "score": 0.03047
+            },
+            {
+              "model": "R5-3600",
+              "score": 0.02605
+            },
+            {
+              "model": "R7-5800X3D",
+              "score": 0.02486
+            },
+            {
+              "model": "i3-13100F",
+              "score": 0.02406
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "AMD",
+            "RYZEN",
+            "RYZEN"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R5-5600XT"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R5-5600XT"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R5-5600XT"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R5-5600X",
+              "score": 0.03759
+            },
+            {
+              "model": "R5-4500",
+              "score": 0.03047
+            },
+            {
+              "model": "R5-3600",
+              "score": 0.02605
+            },
+            {
+              "model": "R7-5800X3D",
+              "score": 0.02486
+            },
+            {
+              "model": "i3-13100F",
+              "score": 0.02406
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "AMD",
+            "RYZEN",
+            "RYZEN"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R5-5600XT"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R5-5600XT"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R5-5600XT"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": null,
+    "visualTop1": "R5-5600X",
+    "topBrand": "AMD",
+    "topBrandScore": 0.9921878576278687,
+    "topFamily": "R5",
+    "topFamilyScore": 0.3745231032371521
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-5700G/散片/R7-5700G_散片_005.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\散片\\R7-5700G_散片_005.jpg",
+    "sha256": "bbefbfa7afeaf5434fe993b68d902a3858dbcb3418bf38b58c9ca0bee6ce2108",
+    "truth": "R7-5700G",
+    "easyLines": [
+      [
+        "AMD Ryzen 7 5700G",
+        0.5179203507527258
+      ],
+      [
+        "AMD",
+        0.9991258295101133
+      ],
+      [
+        "RYZEN",
+        0.9863366369854267
+      ],
+      [
+        "100-000000263",
+        0.993238269205026
+      ],
+      [
+        "EF",
+        0.5798876525922702
+      ],
+      [
+        "23275U5",
+        0.6394767971455552
+      ],
+      [
+        "91x7276530505",
+        0.5478216708245494
+      ],
+      [
+        "MADE",
+        0.5703272223472595
+      ],
+      [
+        "In",
+        0.7817694494342334
+      ],
+      [
+        "CHINA",
+        0.22480153646417061
+      ],
+      [
+        "2020",
+        0.8473303914070129
+      ],
+      [
+        "AMD",
+        0.4993743149090482
+      ],
+      [
+        "anca komputer",
+        0.9423080731520637
+      ],
+      [
+        "AMD Ryzen 7 5700G",
+        0.5787449063578254
+      ],
+      [
+        "AMD",
+        0.99944356645275
+      ],
+      [
+        "RYZEN",
+        0.9958945120291481
+      ],
+      [
+        "100-000000263",
+        0.683464929278378
+      ],
+      [
+        "EF",
+        0.6138953263052146
+      ],
+      [
+        "25275U5",
+        0.37391839404192734
+      ],
+      [
+        "91x7276530505",
+        0.6912055408451788
+      ],
+      [
+        "MADE",
+        0.8930901288986206
+      ],
+      [
+        "In",
+        0.2984749278708607
+      ],
+      [
+        "CHINA",
+        0.8413056664668562
+      ],
+      [
+        "2020",
+        0.77460116147995
+      ],
+      [
+        "AMD",
+        0.39831459522247314
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "AMD Ryzen 7 5700G",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "100-000000263",
+          "legibility": "clear"
+        },
+        {
+          "text": "EF 2327S0S",
+          "legibility": "clear"
+        },
+        {
+          "text": "9LX7276S30505",
+          "legibility": "clear"
+        },
+        {
+          "text": "2020 AMD",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 3500,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-5700X3D",
+              "score": 0.1146
+            },
+            {
+              "model": "R5-5500",
+              "score": 0.09245
+            },
+            {
+              "model": "R5-5600X",
+              "score": 0.07523
+            },
+            {
+              "model": "R5-4500",
+              "score": 0.05234
+            },
+            {
+              "model": "R7-5800X3D",
+              "score": 0.04808
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "100-000000263": "R7-5700G"
+          },
+          "evidence": [
+            "AMD",
+            "RYZEN",
+            "100-000000263",
+            "23275U5",
+            "IN",
+            "2020",
+            "ANCA KOMPUTER",
+            "AMD",
+            "RYZEN",
+            "100-000000263",
+            "EF",
+            "91X7276530505",
+            "MADE",
+            "CHINA",
+            "2020"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R7-5700G"
+        ],
+        "gCoded": [
+          "R7-5700G"
+        ],
+        "gAll": [
+          "R7-5700G"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "R7-5700G"
+        ],
+        "eRaw": [
+          "R7-5700G"
+        ],
+        "eRawCodes": [
+          "R7-5700G"
+        ]
+      },
+      "v3+gemma": {
+        "label": "R7-5700G",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-5700X3D",
+              "score": 0.1146
+            },
+            {
+              "model": "R5-5500",
+              "score": 0.09245
+            },
+            {
+              "model": "R5-5600X",
+              "score": 0.07523
+            },
+            {
+              "model": "R5-4500",
+              "score": 0.05234
+            },
+            {
+              "model": "R7-5800X3D",
+              "score": 0.04808
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "100-000000263": "R7-5700G"
+          },
+          "evidence": [
+            "AMD",
+            "RYZEN",
+            "100-000000263",
+            "23275U5",
+            "IN",
+            "2020",
+            "ANCA KOMPUTER",
+            "AMD",
+            "RYZEN",
+            "100-000000263",
+            "EF",
+            "91X7276530505",
+            "MADE",
+            "CHINA",
+            "2020"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R7-5700G"
+        ],
+        "gCoded": [
+          "R7-5700G"
+        ],
+        "gAll": [
+          "R7-5700G"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "R7-5700G"
+        ],
+        "eRaw": [
+          "R7-5700G"
+        ],
+        "eRawCodes": [
+          "R7-5700G"
+        ]
+      },
+      "strict": {
+        "label": "R7-5700G",
+        "reason": "both_engines",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-5700X3D",
+              "score": 0.1146
+            },
+            {
+              "model": "R5-5500",
+              "score": 0.09245
+            },
+            {
+              "model": "R5-5600X",
+              "score": 0.07523
+            },
+            {
+              "model": "R5-4500",
+              "score": 0.05234
+            },
+            {
+              "model": "R7-5800X3D",
+              "score": 0.04808
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "100-000000263": "R7-5700G"
+          },
+          "evidence": [
+            "AMD",
+            "RYZEN",
+            "100-000000263",
+            "23275U5",
+            "IN",
+            "2020",
+            "ANCA KOMPUTER",
+            "AMD",
+            "RYZEN",
+            "100-000000263",
+            "EF",
+            "91X7276530505",
+            "MADE",
+            "CHINA",
+            "2020"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R7-5700G"
+        ],
+        "gCoded": [
+          "R7-5700G"
+        ],
+        "gAll": [
+          "R7-5700G"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "R7-5700G"
+        ],
+        "eRaw": [
+          "R7-5700G"
+        ],
+        "eRawCodes": [
+          "R7-5700G"
+        ]
+      }
+    },
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": null,
+    "visualTop1": "R7-5700X3D",
+    "topBrand": "AMD",
+    "topBrandScore": 0.9999963045120239,
+    "topFamily": "R7",
+    "topFamilyScore": 0.669762909412384
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-7700X/盒裝/R7-7700X_盒裝_001.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_001.jpg",
+    "sha256": "27659066cf3a8e4895d2d4d9f9a60aca6a4fbf7f7fcd12dd5de13e36dcbf8086",
+    "truth": "R7-7700X",
+    "easyLines": [
+      [
+        "RYZEN",
+        0.9825831490607548
+      ],
+      [
+        "AHD Ryzon 7 7700x",
+        0.3009223684392128
+      ],
+      [
+        "100",
+        0.777168327654746
+      ],
+      [
+        "70000050[",
+        0.40592590696633435
+      ],
+      [
+        "Gtinn",
+        0.03220769627938477
+      ],
+      [
+        "ecn333?",
+        0.019283894675698347
+      ],
+      [
+        "20572",
+        0.4505602203364888
+      ],
+      [
+        "MfFused",
+        0.06376690058244089
+      ],
+      [
+        "Taiwa\"",
+        0.11052227866294155
+      ],
+      [
+        "FADE",
+        0.006679326295852661
+      ],
+      [
+        "L T5n",
+        0.03320822681081985
+      ],
+      [
+        "707 2",
+        0.04131347909104275
+      ],
+      [
+        "AMDA",
+        0.972170889377594
+      ],
+      [
+        "RYZEN",
+        0.9828692226676642
+      ],
+      [
+        "7000 SERIES PROCESSOR",
+        0.6413468980722544
+      ],
+      [
+        "RYZEN",
+        0.9207655970280909
+      ],
+      [
+        "AHD Ryzan 7 7700x",
+        0.4560159383280772
+      ],
+      [
+        "j00",
+        0.17749027660735778
+      ],
+      [
+        "040000s91",
+        0.06898666284215897
+      ],
+      [
+        "eo 22810gy",
+        0.07508759925979207
+      ],
+      [
+        "9Lnjj  20572",
+        0.03007776279401789
+      ],
+      [
+        "FFuse D",
+        0.028595598446164803
+      ],
+      [
+        "Fa",
+        0.013777402209024032
+      ],
+      [
+        "Taiwam",
+        0.03292919289509429
+      ],
+      [
+        "Maoe",
+        0.11765279620885849
+      ],
+      [
+        "U",
+        0.01475806995893253
+      ],
+      [
+        "Malatsta",
+        0.2473434837483048
+      ],
+      [
+        "207 ?",
+        0.14945989612850974
+      ],
+      [
+        "Ard",
+        0.16934245596081465
+      ],
+      [
+        "AMDAI",
+        0.671951185062353
+      ],
+      [
+        "RYZEN",
+        0.8226184326822485
+      ],
+      [
+        "7000 SERIES PROCESSOR",
+        0.994660045419592
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD Ryzen 7 7700X",
+          "legibility": "clear"
+        },
+        {
+          "text": "1010-20000000001",
+          "legibility": "clear"
+        },
+        {
+          "text": "01/2023",
+          "legibility": "clear"
+        },
+        {
+          "text": "9L43994720072",
+          "legibility": "clear"
+        },
+        {
+          "text": "MADE IN TAIWAN",
+          "legibility": "clear"
+        },
+        {
+          "text": "MADE IN MALAYSIA",
+          "legibility": "clear"
+        },
+        {
+          "text": "© 2022 AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "7",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 4375,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-7700X",
+              "score": 0.08257
+            },
+            {
+              "model": "R5-7600X",
+              "score": 0.07499
+            },
+            {
+              "model": "R7-9700X",
+              "score": 0.0731
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.05024
+            },
+            {
+              "model": "R9-9950X3D",
+              "score": 0.04768
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "100",
+            "AMDA",
+            "RYZEN",
+            "7000 SERIES PROCESSOR",
+            "RYZEN",
+            "AMDAI",
+            "RYZEN",
+            "7000 SERIES PROCESSOR"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R7-7700X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R7-7700X"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R7-7700X"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": "R7-7700X",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-7700X",
+              "score": 0.08257
+            },
+            {
+              "model": "R5-7600X",
+              "score": 0.07499
+            },
+            {
+              "model": "R7-9700X",
+              "score": 0.0731
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.05024
+            },
+            {
+              "model": "R9-9950X3D",
+              "score": 0.04768
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "100",
+            "AMDA",
+            "RYZEN",
+            "7000 SERIES PROCESSOR",
+            "RYZEN",
+            "AMDAI",
+            "RYZEN",
+            "7000 SERIES PROCESSOR"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R7-7700X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R7-7700X"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R7-7700X"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "one_engine_unreadable",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "R7-7700X",
+              "score": 0.08257
+            },
+            {
+              "model": "R5-7600X",
+              "score": 0.07499
+            },
+            {
+              "model": "R7-9700X",
+              "score": 0.0731
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.05024
+            },
+            {
+              "model": "R9-9950X3D",
+              "score": 0.04768
+            }
+          ],
+          "ocrModels": [],
+          "codes": {},
+          "evidence": [
+            "RYZEN",
+            "100",
+            "AMDA",
+            "RYZEN",
+            "7000 SERIES PROCESSOR",
+            "RYZEN",
+            "AMDAI",
+            "RYZEN",
+            "7000 SERIES PROCESSOR"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "R7-7700X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R7-7700X"
+        ],
+        "ePrinted": [],
+        "eCoded": [],
+        "eRaw": [
+          "R7-7700X"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "7000 系列"
+    },
+    "reply": null,
+    "visualTop1": "R7-7700X",
+    "topBrand": "AMD",
+    "topBrandScore": 0.9999877214431763,
+    "topFamily": "R7",
+    "topFamilyScore": 0.5669984221458435
+  },
+  {
+    "set": "newClassTest",
+    "image": "Ultra 9 285/散片/web_20261116_a285alt_0.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285\\散片\\web_20261116_a285alt_0.jpg",
+    "sha256": "48a7011b0fb17eb57b461daa8508a595de246f9c2e36b6f6f5bfc8cf6e080144",
+    "truth": "Ultra 9 285",
+    "easyLines": [
+      [
+        "INTEL Core ULTRA",
+        0.7744260030732353
+      ],
+      [
+        "285",
+        0.9999860284334476
+      ],
+      [
+        "SRQd4",
+        0.6482478159362753
+      ],
+      [
+        "L451G685",
+        0.9094442374344548
+      ],
+      [
+        "Eiz",
+        0.021634037590175632
+      ],
+      [
+        "L",
+        0.9724286291067443
+      ],
+      [
+        "Intel",
+        0.42408075535876516
+      ],
+      [
+        "Core ULTRA",
+        0.598162243937636
+      ],
+      [
+        "9",
+        0.9999969005608733
+      ],
+      [
+        "285",
+        0.9999849960527203
+      ],
+      [
+        "SRQD4",
+        0.28381235051465176
+      ],
+      [
+        "L451G685",
+        0.940150710900801
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "INTEL CORE ULTRA 9",
+          "legibility": "clear"
+        },
+        {
+          "text": "285",
+          "legibility": "clear"
+        },
+        {
+          "text": "SRQD4",
+          "legibility": "clear"
+        },
+        {
+          "text": "L451G685",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2437,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": null,
+        "reason": "low_confidence_suffix",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600",
+              "score": 0.0383
+            },
+            {
+              "model": "i3-13100F",
+              "score": 0.03764
+            },
+            {
+              "model": "Ultra 5 245",
+              "score": 0.02273
+            },
+            {
+              "model": "i5-13600K",
+              "score": 0.0202
+            },
+            {
+              "model": "Ultra 5 235",
+              "score": 0.02011
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRQD4": "Ultra 9 285"
+          },
+          "evidence": [
+            "INTEL CORE ULTRA",
+            "285",
+            "SRQD4",
+            "L451G685",
+            "L",
+            "9",
+            "285",
+            "L451G685"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "Ultra 9 285"
+        ],
+        "gCoded": [
+          "Ultra 9 285"
+        ],
+        "gAll": [
+          "Ultra 9 285"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "Ultra 9 285"
+        ],
+        "eRaw": [
+          "Ultra 9 285"
+        ],
+        "eRawCodes": [
+          "Ultra 9 285"
+        ]
+      },
+      "v3+gemma": {
+        "label": "Ultra 9 285",
+        "reason": "gemma_rescue",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600",
+              "score": 0.0383
+            },
+            {
+              "model": "i3-13100F",
+              "score": 0.03764
+            },
+            {
+              "model": "Ultra 5 245",
+              "score": 0.02273
+            },
+            {
+              "model": "i5-13600K",
+              "score": 0.0202
+            },
+            {
+              "model": "Ultra 5 235",
+              "score": 0.02011
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRQD4": "Ultra 9 285"
+          },
+          "evidence": [
+            "INTEL CORE ULTRA",
+            "285",
+            "SRQD4",
+            "L451G685",
+            "L",
+            "9",
+            "285",
+            "L451G685"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "Ultra 9 285"
+        ],
+        "gCoded": [
+          "Ultra 9 285"
+        ],
+        "gAll": [
+          "Ultra 9 285"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "Ultra 9 285"
+        ],
+        "eRaw": [
+          "Ultra 9 285"
+        ],
+        "eRawCodes": [
+          "Ultra 9 285"
+        ]
+      },
+      "strict": {
+        "label": "Ultra 9 285",
+        "reason": "both_engines",
+        "base": {
+          "accepted": false,
+          "label": null,
+          "model": null,
+          "candidates": [
+            {
+              "model": "i5-13600",
+              "score": 0.0383
+            },
+            {
+              "model": "i3-13100F",
+              "score": 0.03764
+            },
+            {
+              "model": "Ultra 5 245",
+              "score": 0.02273
+            },
+            {
+              "model": "i5-13600K",
+              "score": 0.0202
+            },
+            {
+              "model": "Ultra 5 235",
+              "score": 0.02011
+            }
+          ],
+          "ocrModels": [],
+          "codes": {
+            "SRQD4": "Ultra 9 285"
+          },
+          "evidence": [
+            "INTEL CORE ULTRA",
+            "285",
+            "SRQD4",
+            "L451G685",
+            "L",
+            "9",
+            "285",
+            "L451G685"
+          ],
+          "reason": "low_confidence_suffix",
+          "confidence": "low"
+        },
+        "gPrinted": [
+          "Ultra 9 285"
+        ],
+        "gCoded": [
+          "Ultra 9 285"
+        ],
+        "gAll": [
+          "Ultra 9 285"
+        ],
+        "ePrinted": [],
+        "eCoded": [
+          "Ultra 9 285"
+        ],
+        "eRaw": [
+          "Ultra 9 285"
+        ],
+        "eRawCodes": [
+          "Ultra 9 285"
+        ]
+      }
+    },
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core Ultra 9"
+    },
+    "reply": null,
+    "visualTop1": "i5-13600",
+    "topBrand": "Intel",
+    "topBrandScore": 0.9949483871459961,
+    "topFamily": "i7",
+    "topFamilyScore": 0.3039551079273224
+  }
+]

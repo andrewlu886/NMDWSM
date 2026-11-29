@@ -1,0 +1,74 @@
+{
+  "finder": "claude",
+  "date": "2026-11-25",
+  "batch": "claude-r2-batch01b",
+  "rule": "user: box only needs the box to show the model name",
+  "rows": [
+    {
+      "id": "claude20261125:R5-9600:e83e69cbdb",
+      "model": "R5-9600",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e83e69cbdb.jpg",
+      "sha256": "e83e69cbdb27d6bc0d80e3d9a69cc69b55471ea6e7d4f2eab4948389d5ae59df",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/w1222177772",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0203/user/bc2ecc85065aa71e29b1f43c451b2a31c53adbaab2c80143e667772bf7857565/i-img1200x800-17729459880045q8jou657875.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of box label",
+      "reading": {
+        "model": "AMD Ryzen 5 9600 (box label)",
+        "serial": "not in view"
+      },
+      "entityGroup": "claude20261125:R5-9600:box:src-e83e69cbdb",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2019,
+        "hits": [],
+        "nearest": [
+          16,
+          142.4,
+          "新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_583e2cec5d.jpg"
+        ]
+      }
+    },
+    {
+      "id": "claude20261125:R5-9600:e1d89bc3c6",
+      "model": "R5-9600",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e1d89bc3c6.jpg",
+      "sha256": "e1d89bc3c6957b2156a8064872e98c7626541c632f87cb31b0c8387026f447d4",
+      "sourceUrl": "https://store.shopping.yahoo.co.jp/joshin/0730143316934-44-22814.html",
+      "imageUrl": "https://review-shopping.c.yimg.jp/images/joshin_0730143316934-44-22814/d764ea05-ee52-4ce2-adde-ed044ab824d9.JPG",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "shop customer-review real photo of box window",
+      "reading": {
+        "model": "AMD Ryzen 5 9600 (window)",
+        "serial": "small"
+      },
+      "entityGroup": "claude20261125:R5-9600:box:src-e1d89bc3c6",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2019,
+        "hits": [],
+        "nearest": [
+          11,
+          58.3,
+          "cpu訓練\\R3-3200G\\盒裝\\R3-3200G_盒裝_005.jpg"
+        ]
+      }
+    }
+  ]
+}

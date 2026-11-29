@@ -1,0 +1,299 @@
+[
+  {
+    "model": "i5-14500",
+    "appearance": "bare",
+    "sourceUrl": "https://www.phoronix.com/review/intel-14100-14500-amd-ryzen",
+    "imageUrl": "https://www.phoronix.net/image.php?id=intel-14100-14500-amd-ryzen&image=intel_rplr_5",
+    "pageType": "public-review-photo",
+    "reading": {
+      "model": "i5-14500",
+      "sSpec": "SRN3T",
+      "fpo": "X328N709"
+    },
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.phoronix.com",
+        "robotsStatus": 200,
+        "robotsSha256": "518526df308bc103fc61a5b2f896da41b4f600ffe61242a82d1c90e4537cecc2",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://www.phoronix.net",
+        "robotsStatus": 200,
+        "robotsSha256": "9daf0aa0880b67812459b3a166af36302b190a1df1d9bfc548f10b2b477dcd7a",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i5-14500:01b3494a75",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14500\\散片\\codex_20261124_i5-14500_01b3494a75.webp",
+    "sha256": "01b3494a757c18da0470079e2f74d169652c60f5ed3ab6f5bad45c2e658c2b59",
+    "originalFormat": "WEBP",
+    "downloadedSize": [
+      1920,
+      1516
+    ],
+    "bytes": 74234,
+    "finalSourceUrl": "https://www.phoronix.com/review/intel-14100-14500-amd-ryzen",
+    "finalImageUrl": "https://www.phoronix.net/image.php?id=intel-14100-14500-amd-ryzen&image=intel_rplr_5",
+    "downloadedUtc": "2026-11-23T19:35:02.536882+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14500\\pending_01b3494a75.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14500\\散片\\codex_20261124_i5-14500_01b3494a75.webp",
+      "sha256": "01b3494a757c18da0470079e2f74d169652c60f5ed3ab6f5bad45c2e658c2b59",
+      "pixelHash": "73d96426d3b27b3ce7df56dac23f97fb1145f89bf90639ed6ea70834a61910eb",
+      "dhash": "5138215869462643360",
+      "dhashHex": "474e9c1c1e9882a0",
+      "width": 1920,
+      "height": 1516
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 35,
+      "comparisons": 1566,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          15,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\散片\\R9-9950X3D_散片_007.jpg",
+          null
+        ],
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\散片\\i9-13900KS_散片_006.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800XT\\盒裝\\R7-5800XT_盒裝_002.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\散片\\Ultra 5 225F_散片_002.jpg",
+          null
+        ],
+        [
+          18,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600G\\散片\\R5-5600G_散片_004.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "codexAssessment": "candidate; readable full-resolution top photo, fingers do not cover text; please check legacy FPO",
+    "suggestedEntityGroup": "web20261124:i5-14500:X328N709",
+    "suggestedCropBoxXYXY": [
+      745,
+      320,
+      1545,
+      1240
+    ]
+  },
+  {
+    "model": "i9-12900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://www.tweaktown.com/reviews/10088/intel-core-i9-12900ks-alder-lake-cpu/index.html",
+    "imageUrl": "https://static.tweaktown.com/content/1/0/10088_06_intel-core-i9-12900ks-alder-lake-cpu-review.jpg",
+    "pageType": "public-review-photo",
+    "reading": {
+      "model": "i9-12900KS"
+    },
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.tweaktown.com",
+        "robotsStatus": 200,
+        "robotsSha256": "b5f6cb840a8428295af89458da24870e9895e25c50d10ccaa7934b5a4e870297",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://static.tweaktown.com",
+        "robotsStatus": 200,
+        "robotsSha256": "9133ceedd6bece0761cc791489df7a3fdbfaaa32d6316d98b92e6f8ff76e397a",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i9-12900KS:d90093999b",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261124_i9-12900KS_d90093999b.jpg",
+    "sha256": "d90093999b32d1cc683396b1684588bd72779257f1d3e799398208a7a41fc691",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      620,
+      598
+    ],
+    "bytes": 72875,
+    "finalSourceUrl": "https://www.tweaktown.com/reviews/10088/intel-core-i9-12900ks-alder-lake-cpu/index.html",
+    "finalImageUrl": "https://static.tweaktown.com/content/1/0/10088_06_intel-core-i9-12900ks-alder-lake-cpu-review.jpg",
+    "downloadedUtc": "2026-11-23T19:35:06.542113+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\pending_d90093999b.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261124_i9-12900KS_d90093999b.jpg",
+      "sha256": "d90093999b32d1cc683396b1684588bd72779257f1d3e799398208a7a41fc691",
+      "pixelHash": "66ea92b80aa110157057b6093ead1c73980f94bbd297389c18f7baaf62f245e6",
+      "dhash": "8209163317781916913",
+      "dhashHex": "71ecce8b238eecf1",
+      "width": 620,
+      "height": 598
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 35,
+      "comparisons": 1566,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\散片\\R7-7800X3D_散片_005.jpg",
+          null
+        ],
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600\\散片\\web_20261116_i5_14600bare_2.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\散片\\R7-7700_散片_005.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_010.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900K\\散片\\i9-12900K_散片_006.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "codexAssessment": "reject-by-codex: packaging front only; no readable package serial label or box window"
+  },
+  {
+    "model": "i9-14900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://www.tweaktown.com/reviews/10722/intel-core-i9-14900ks-cpu/index.html",
+    "imageUrl": "https://static.tweaktown.com/content/1/0/10722_07_intel-core-i9-14900ks-cpu-review.jpg",
+    "pageType": "public-review-photo",
+    "reading": {
+      "model": "i9-14900KS"
+    },
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.tweaktown.com",
+        "robotsStatus": 200,
+        "robotsSha256": "b5f6cb840a8428295af89458da24870e9895e25c50d10ccaa7934b5a4e870297",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://static.tweaktown.com",
+        "robotsStatus": 200,
+        "robotsSha256": "9133ceedd6bece0761cc791489df7a3fdbfaaa32d6316d98b92e6f8ff76e397a",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i9-14900KS:7359548601",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_20261124_i9-14900KS_7359548601.jpg",
+    "sha256": "7359548601b77e1c35d9b0b9c479747ed17c105e95f520b26816a3272319b0d7",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      620,
+      384
+    ],
+    "bytes": 26539,
+    "finalSourceUrl": "https://www.tweaktown.com/reviews/10722/intel-core-i9-14900ks-cpu/index.html",
+    "finalImageUrl": "https://static.tweaktown.com/content/1/0/10722_07_intel-core-i9-14900ks-cpu-review.jpg",
+    "downloadedUtc": "2026-11-23T19:35:07.605479+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\pending_7359548601.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_20261124_i9-14900KS_7359548601.jpg",
+      "sha256": "7359548601b77e1c35d9b0b9c479747ed17c105e95f520b26816a3272319b0d7",
+      "pixelHash": "9ab25b98cbce290c6be432bcff0d3fc8009a3c7044453afafb21b0089d303f45",
+      "dhash": "14022127428550723331",
+      "dhashHex": "c2989a9a96070703",
+      "width": 620,
+      "height": 384
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 35,
+      "comparisons": 1566,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          14,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\散片\\Ultra 7 265K_散片_005.jpg",
+          null
+        ],
+        [
+          15,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285K\\散片\\Ultra 9 285K_散片_002.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\散片\\R5-4500_散片_003.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\散片\\R5-4500_散片_006.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\盒裝\\R5-5600X_盒裝_003.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "codexAssessment": "reject-by-codex: packaging front only; no readable package serial label or box window"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "claudeReplyMessageId": 110,
+  "qualityPassOriginals": [
+    1,
+    2,
+    3
+  ],
+  "passDerivatives": [
+    "useru9285-03-cpu-crop"
+  ],
+  "readingDisagreements": [],
+  "allSourcesConfirmedByUser": true,
+  "imageToPageMatchVerified": false,
+  "cropPixelsExactlyEqualOriginalRegion": true,
+  "cropUnexpectedDedupMatches": [],
+  "distinctNewFpoGroups": 3,
+  "currentFormalUsableBareGroups": 1,
+  "prospectiveUsableBareGroupsIfAll3OriginalGroupsAdmitted": 4,
+  "historicalKnownBareGroupsIncludingExcluded": 2,
+  "countClarification": "L503F562 has split=null and is not usable. L451G685 has one test image. No current increase before admission; crop is same group as original3.",
+  "formalAdmissionAuthorized": false,
+  "formalAdmissions": 0,
+  "trainingStarted": false,
+  "claudeRawRecordsUnmodified": {
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-ultra9-285-review-20261124\\claude-review.json": "7ee29a33e42354bf4db832bb1d43aaf78ee37d014b140e31e465a98dadd0db5c",
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-ultra9-285-review-20261124\\claude-crop-03.json": "9443839f89af9902caa8b5dca93cdee6efd68ade7ff2e65ec5b339f037ca2189"
+  }
+}

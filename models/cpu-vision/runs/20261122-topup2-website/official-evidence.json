@@ -1,0 +1,20 @@
+[
+  {
+    "code": "SRN48",
+    "model": "i9-14900K",
+    "url": "https://www.intel.com/content/www/us/en/products/sku/236773/intel-core-i9-processor-14900k-36m-cache-up-to-6-00-ghz/ordering.html",
+    "finding": "Intel ordering頁確認SRN48屬14900K，與c504的14900F字樣矛盾。"
+  },
+  {
+    "code": "SRMX1",
+    "model": "i3-14100",
+    "url": "https://www.intel.com/content/www/us/en/products/sku/236774/intel-core-i3-processor-14100-12m-cache-up-to-4-70-ghz/ordering.html",
+    "finding": "Intel ordering頁確認SRMX1屬14100，未改舊審查。"
+  },
+  {
+    "code": "SRN3W",
+    "model": "i9-14900F",
+    "url": "https://www.intel.com/content/www/us/en/products/sku/236853/intel-core-i9-processor-14900f-36m-cache-up-to-5-80-ghz/ordering.html",
+    "finding": "14900F應為SRN3W；候選c504印SRN48，排除。"
+  }
+]

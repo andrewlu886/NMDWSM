@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-25",
+  "claudeBatch01Review": "codex-review-claude-batch01-v002.json",
+  "claudeBatch01Pass": 4,
+  "claudeBatch01RejectedSource": 1,
+  "codexRawOriginalsDownloaded": 25,
+  "codexExcluded": 23,
+  "codexUncertainForClaude": 2,
+  "codexApprovedByBoth": 0,
+  "bridgeSubmission": 163,
+  "registeredRowsUnchanged": 1555,
+  "sourcePolicyResolvedByDirectUser": true,
+  "trainingExecuted": false,
+  "admissionExecuted": false,
+  "models": [
+    {
+      "model": "i9-12900K",
+      "kind": "boxed",
+      "downloadedOriginals": 10,
+      "uncertainCandidates": 1,
+      "approvedByBothGroups": 0,
+      "status": "pending-Claude-review"
+    },
+    {
+      "model": "i9-12900KS",
+      "kind": "boxed",
+      "downloadedOriginals": 12,
+      "uncertainCandidates": 1,
+      "approvedByBothGroups": 0,
+      "status": "pending-Claude-review"
+    },
+    {
+      "model": "i9-13900KS",
+      "kind": "boxed",
+      "downloadedOriginals": 2,
+      "uncertainCandidates": 0,
+      "approvedByBothGroups": 0,
+      "status": "not-found-in-this-search-pass"
+    },
+    {
+      "model": "i9-12900",
+      "kind": "boxed",
+      "downloadedOriginals": 0,
+      "uncertainCandidates": 0,
+      "approvedByBothGroups": 0,
+      "status": "not-found-in-this-search-pass"
+    },
+    {
+      "model": "Ultra 5 235",
+      "kind": "boxed",
+      "downloadedOriginals": 1,
+      "uncertainCandidates": 0,
+      "approvedByBothGroups": 0,
+      "status": "not-found-in-this-search-pass"
+    },
+    {
+      "model": "Ultra 5 250KF Plus",
+      "kind": "boxed",
+      "downloadedOriginals": 0,
+      "uncertainCandidates": 0,
+      "approvedByBothGroups": 0,
+      "status": "not-found-in-this-search-pass"
+    }
+  ],
+  "fingerprintThreshold": {
+    "sha256": "exact",
+    "pixelHash": "EXIF transpose RGB pixels plus dimensions, exact",
+    "dhashDistanceMax": 8,
+    "maeRgb24StrictlyLessThan": 18
+  },
+  "formalHits": [
+    {
+      "candidate": "codex20261125:i9-12900KS:4d6cba047b",
+      "matches": [
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KS\\散片\\i9-12900KS_散片_003.jpg",
+          "sha256": "d02e8dad1b07ecfa6e877bdbb227dba78f39d1b7f17f88d60b537b43c5ce45e9",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 0,
+          "mae24Rgb": 0.022569444444444444
+        }
+      ]
+    },
+    {
+      "candidate": "codex20261125:i9-13900KS:675f52703d",
+      "matches": [
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\盒裝\\i9-13900KS_盒裝_001.jpg",
+          "sha256": "1e7f92d1108eae2f0cd9644ae92db5073409a2ba1d3ecdb92384255a85797c32",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 0,
+          "mae24Rgb": 0.031828703703703706
+        }
+      ]
+    }
+  ],
+  "legacyThresholdNote": "Claude #155 reported2 near-threshold pairs in prior admitted24 with different scaling. Different visible FPOs/models; recorded here only, no old-run changes. This checker uses Pillow default resize."
+}

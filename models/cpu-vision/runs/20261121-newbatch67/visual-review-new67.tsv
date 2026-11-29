@@ -1,0 +1,67 @@
+eb265f_0	Ultra 7 265F	confirmed	box-label	box side label reads Intel(R) Core(TM) Ultra 7 265F, S-spec SRQCV, Product Code BX80768265F, Batch X503L934, MM 99CN98, S/N U5BK34580154 3	entity:box-eb265f
+eb265f_1	Ultra 7 265F	confirmed	box-label	same box label as eb265f_0 (same S/N U5BK34580154 3, batch X503L934), different angle	entity:box-eb265f
+eb265f_2	Ultra 7 265F	album-inferred	none-readable	box back panel; only generic Intel/LGA1851 800-series text; model not readable; side label too oblique; same box/background as eb265f_0/1	entity:box-eb265f
+13600a_gallery_0_hq	i5-13600	confirmed	ihs	IHS reads i5-13600 SRMBS X327L018 e4; substrate 0274	entity:13600-X327L018
+13600a_gallery_1_hq	i5-13600	album-inferred	none-readable	low side angle, IHS text not visible; same white stucco background and wear as 13600a_gallery_0; substrate GD747 fragment only	entity:13600-X327L018
+13600b_gallery_0_hq	i5-13600	confirmed	ihs	IHS reads i5-13600 SRMBS V331H290 e4	entity:13600-V331H290
+13600b_gallery_2_hq	i5-13600	confirmed	ihs	IHS reads i5-13600 SRMBS V331H290 e4; same CPU as 13600b_gallery_0 (same serial, same towel background)	entity:13600-V331H290
+u245a_gallery_0_hq	Ultra 5 245	confirmed	ihs	IHS reads INTEL CORE ULTRA 5 245 SRVFE V517H602 e4; no K/T suffix	entity:245-V517H602
+eb14600_0	i5-14600	confirmed	ihs	IHS reads i5-14600 SRN44 X423P616 e4; substrate 82960(?) ; grey concrete background	entity:14600-X423P616
+eb14600_1	i5-14600	confirmed	ihs	same CPU rotated 180deg: i5-14600 SRN44 X423P616; substrate 05029	entity:14600-X423P616
+14900fbox_album_1	i9-14900F	confirmed-weak	box-front	box front i9 14TH GEN, 'Discrete Graphics Required' (implies F/no iGPU); small model text blurry, zoom reads i9-14900F? LGA1700; same damaged corner box as album_5/6	entity:box-14900f-X343M205
+14900fbox_album_2	i9-14900F	confirmed	ihs-in-box	CPU in box window: i9-14900F SRN3W X343M205; substrate 04935	entity:box-14900f-X343M205
+14900fbox_album_5	i9-14900F	album-inferred	none-readable	box back/side; only i9 + intel core branding and Factory Sealed sticker; model suffix not readable; same box (grey bg, torn white corner) as album_1/6	entity:box-14900f-X343M205
+14900fbox_album_6	i9-14900F	confirmed	box-label	box label i9-14900F 36MB LGA1700, S-spec SRN3W, BX8071514900F, Batch X343M205, S/N U39X0W8204935; batch matches CPU in album_2	entity:box-14900f-X343M205
+14900fspec_0	i9-14900F	confirmed	ihs	studio shot: i9-14900F SRN3W L334E139 e4; substrate 03933; retailer stock photo (may be reused across sites; Codex near-dup with old group 269)	entity:14900f-L334E139
+14900fspec_1	i9-14900F	confirmed	ihs	studio shot: i9-14900F SRN3W L339E342 e4; substrate 05114	entity:14900f-L339E342
+14900spec_0	i9-14900	confirmed	ihs	studio shot: i9-14900 SRN3V X342P543 e4; substrate 01661; no K/F suffix	entity:14900-X342P543
+14900spec_8	i9-14900	confirmed-weak	ihs-faint	very faint engraving; model line reads i9-14?00 (digits unclear), S-spec reads SRN3V (=i9-14900 non-K/F), FPO X335K277; substrate 00763; black grid mat	entity:14900-X335K277
+u285bare_4	Ultra 9 285	confirmed	ihs	low-res stock shot: INTEL CORE ULTRA 9 285 SRQD4 L503F562 e4; substrate 83291(?); Codex near-dup with old group269 and old 'Ultra 7 265KF_散片_002' -> must compare visually	entity:285-L503F562
+265fa_album_0	Ultra 7 265F	confirmed	ihs	INTEL CORE ULTRA 7 265F SRQCV X508P061 e4; substrate 05148; white surface	entity:265f-X508P061
+265fc_album_0	Ultra 7 265F	confirmed	ihs	INTEL CORE ULTRA 7 265F SRQCV L506F599 e4; grey textured mat	entity:265f-L506F599
+gdm285_1	Ultra 9 285	confirmed	box-front	retail box held by store clerk; box sticker reads 285 LGA1851, Ultra 9 Series 2 (no K)	entity:gdm-285-box
+gdm285_2	Ultra 9 285	confirmed-weak	ihs-in-box	CPU through box window, small text ~ INTEL CORE ULTRA / 285 / SRQD4(?); same store article	entity:gdm-285-box
+gdm285_3	Ultra 9 285	confirmed	box-front	box front on store counter, sticker 285 LGA1851; same article as gdm285_1 (likely same/similar box)	entity:gdm-285-box
+watch285_a1	Ultra 9 285	confirmed	box-front	hand-held retail box, sticker reads 285 LGA1851, Ultra 9 Series 2	entity:watch-285-box
+ascii285_0	Ultra 9 285	uncertain	none-readable	box angled on store counter; front shows only Ultra 9 Series 2, model sticker NOT visible -> cannot tell 285 vs 285K from image; label only from article context	entity:ascii-285-box
+box14900image_2	i9-14900	confirmed	box-front	box sticker reads i9-14900 LGA1700, 14TH GEN i9, white background	entity:olx-14900-box
+14900boxesactual_2	i9-14900	confirmed	box-front	box sticker reads i9-14900 LGA1700 on wooden table, curtain background; same ascii article as 14900spec_8	entity:ascii-14900-box
+14900boxesactual_4	i9-14900	confirmed	box-front	box sticker reads i9-14900 LGA1700 on granite counter (ameblo)	entity:ameblo-14900-box
+ts9950_6	R9-9950X3D2	MISLABEL	ihs	zoom: IHS reads AMD Ryzen 9 7950X3D, OPN 100-000000908, BS 2253PGY, 9KR1370M30006, (c)2022 -> this is a 7950X3D, NOT 9950X3D2; box below is generic AMD 3D V-Cache box	entity:7950x3d-9KR1370M30006
+ts9950_7	R9-9950X3D2	MISLABEL	ihs	zoom: IHS reads AMD Ryzen 9 9950X3D (no '2', no Dual Edition line), OPN 100-000000719, CF 2444PGY, F411547X40070, (c)2024 -> plain 9950X3D, NOT 9950X3D2	entity:9950x3d-F411547X40070
+ts9950_13	R9-9950X3D2	confirmed	ihs	IHS reads AMD Ryzen 9 9950X3D2 Dual Edition, OPN 100-000001978, CF 2544PGY, F444895W50111; box behind reads ...9000 SERIES PROCESSOR DUAL EDITION	entity:x3d2-F444895W50111
+ts9950_9	R9-9950X3D2	confirmed	ihs	IHS reads AMD Ryzen 9 9950X3D2 Dual Edition, 100-000001978, CF 2544PGY, F444895W50111; on figurine; same physical CPU as ts9950_13	entity:x3d2-F444895W50111
+ts9950_12	R9-9950X3D2	confirmed	ihs	IHS reads AMD Ryzen 9 9950X3D2 Dual Edition, 100-000001978; held by Lego figure; serial consistent with F444895W50111 (same review unit)	entity:x3d2-F444895W50111
+12600b_bare_0	i5-12600	confirmed	ihs	IHS reads i5-12600 SRL5T X141K029 e4; white background	entity:12600-X141K029
+12600a_bare_1	i5-12600	confirmed	ihs	IHS reads i5-12600 SRL5T X233H930 e4; white background	entity:12600-X233H930
+245qs_bare_0	Ultra 5 245	confirmed	ihs	two CPUs side by side, both read INTEL CORE ULTRA 5 245 SRVFE V448H036 e4; no Confidential marking seen; navy/white fabric	entity:245-V448H036-pair
+14900ff_photo_0	i9-14900F	confirmed	ihs	three CPUs; centre reads i9-14900F SRN3W X335K073 e4, left reads i9-1490? SRN3W X334P02?; right partially hidden; dark background	entity:14900f-X335K073-trio
+n14100B	i3-14100F	confirmed	ihs	IHS reads i3-14100F SRMX2 X340L821 e4; substrate 84639(?); patterned cloth	entity:14100f-X340L821
+a285alt_0	Ultra 9 285	confirmed	ihs	IHS reads INTEL CORE ULTRA 9 285 SRQD4 L451G685 e4; substrate 84266(?); chipped corner top-left; white background	entity:285-L451G685
+a285alt_2	Ultra 9 285	same-entity-inferred	partial	oblique view, model line not readable; FPO fragment 'L45...' visible and same chipped substrate corner as a285alt_0 -> same physical CPU (L451G685); label via physical match, not direct read	entity:285-L451G685
+merc265fa_photo_0	Ultra 7 265F	confirmed	ihs	IHS reads INTEL CORE ULTRA 7 265F SRQCV X530J585 e4; substrate 04782	entity:265f-X530J585
+merc265fb_photo_0	Ultra 7 265F	confirmed	ihs	IHS reads INTEL CORE ULTRA 7 265F SRQCV L508F800 e4; substrate 02098; dark background	entity:265f-L508F800
+cpu_images_i314100f_0	i3-14100F	confirmed	box-front	box sticker reads i3-14100F LGA1700, Discrete Graphics Required; ruler in front	entity:ameblo-14100f-box
+cpu_images_i314100f_1	i3-14100F	confirmed	box-front	box sticker reads i3-14100F LGA1700, Discrete Graphics Required; flat top-down on grey motherboard box	entity:paypay-14100f-box
+cpu_images_i314100f_3	i3-14100F	confirmed	box-front	box sticker reads i3-14100F LGA1700; store SKU QR sticker 115008; plush toy background	entity:songphuong-14100f-box
+cpu_images_i314100f_5	i3-14100F	confirmed	box-front	box sticker reads i3-14100F LGA1700 (small but legible); beige tiled surface	entity:vendora-14100f-box
+cpu_images_i314100f_7	i3-14100F	confirmed	box-front	box sticker reads i3-14100F LGA1700; close-up on beige carpet	entity:yauc-14100f-box
+cpu_images_i512600_box_1	i5-12600	confirmed-watermark	box-front	box sticker reads i5-12600 LGA1700, 12TH GEN; BUT semi-transparent site watermark (power-button logo) over box centre -> conflicts with collection rule 'exclude watermarks'; label itself is fine	entity:tpu-12600-box
+cpu_images_i512600_box_3	i5-12600	confirmed	box-front	box sticker reads i5-12600 LGA1700; pink/purple studio gradient	entity:bacviet-12600-box
+cpu_images_i512600_box_4	i5-12600	CONFLICT	ihs	zoom: IHS reads i5-12600 but S-spec SRL4T, FPO V134J040. SRL4T is (to my knowledge) the i5-12600K S-spec; i5-12600 is SRL5T (as in other new images). Model text vs S-spec disagree -> possible relabelled/edited image or misread; box beside shows no model; quarantine	entity:12600-V134J040
+cpu_images_i512600_box_6	i5-12600	confirmed	box-label	box side label reads i5-12600, 18MB Cache, LGA1700, S-spec SRL5T, BX8071512600; front sticker i5-12600 LGA1700; stock cooler beside	entity:carousell-12600-box
+cpu_images_i512600_box_8	i5-12600	confirmed	box-front	box sticker reads i5-12600 LGA1700; identical pink-purple studio gradient and reflective table as cpu_images_i512600_box_3 (different site hacom vs bacvietpc) -> same photo shoot / likely same box, group together	entity:bacviet-12600-box
+i3bare_1	i3-14100F	confirmed	ihs	studio shot: i3-14100F SRMX2 X347P786 e4; substrate 01670; retailer stock photo	entity:14100f-X347P786
+i3bare_4	i3-14100F	confirmed	ihs	installed in socket: i3-14100F SRMX2 X345Q271 e4	entity:14100f-X345Q271
+i5_12600bare_0	i5-12600	confirmed	ihs	IHS reads i5-12600 SRL5T X343F724 e4; substrate 04221	entity:12600-X343F724
+olx12600	i5-12600	confirmed	ihs	IHS reads i5-12600 SRL5T X233E739 e4; black foam background	entity:12600-X233E739
+i5_13600bare_0	i5-13600	confirmed	ihs	IHS reads i5-13600 SRMBS V322F008 e4; substrate 01271	entity:13600-V322F008
+i5_14600bare_2	i5-14600	confirmed	ihs	IHS (rotated 90deg) reads i5-14600 SRN44 X423P616 e4; substrate 05029 -> SAME physical CPU as eb14600_0/1	entity:14600-X423P616
+i9_14900f_0	i9-14900F	confirmed	box-front	box sticker reads i9-14900F LGA1700, Discrete Graphics Required; same eBay UK listing and same damaged top-right corner as 14900fbox_album_* -> same box	entity:box-14900f-X343M205
+ultra265f_2	Ultra 7 265F	confirmed	box-front	box front sticker reads 265F LGA1851, Ultra 7 Series 2, Discrete Graphics Required; same eBay listing 127449009575 and same wooden table as eb265f_* -> same box	entity:box-eb265f
+ultra265f_7	Ultra 7 265F	confirmed	box-front	box front sticker reads 265F LGA1851 (small, legible); grey carpet background (psauction)	entity:psauction-265f-box
+xf9950_2	R9-9950X3D2	confirmed	ihs-in-box	retail box front 9000 SERIES PROCESSOR DUAL EDITION; CPU in window reads AMD Ryzen 9 9950X3D2 Dual Edition, 100-000001978, F444895W50087; blue studio background	entity:x3d2-F444895W50087
+x3d2_2	R9-9950X3D2	confirmed	ihs-in-box	retail box DUAL EDITION with CPU in window reading AMD Ryzen 9 9950X3D2 Dual Edition (serial too small to read); TechSpot review page, same dark set as ts9950_* -> grouped with TechSpot unit	entity:x3d2-F444895W50111
+xf9950_4	R9-9950X3D2	confirmed	ihs	IHS reads AMD Ryzen 9 9950X3D2 Dual Edition, 100-000001978, CF 2544PGY, F444895W50087; same unit as xf9950_2	entity:x3d2-F444895W50087
+xf9950_7	R9-9950X3D2	confirmed	ihs	installed in Gigabyte X870E Aorus Master X3D ICE; IHS reads AMD Ryzen 9 9950X3D2 Dual Edition, F444895W50087; same unit as xf9950_2/4	entity:x3d2-F444895W50087
+x3d2_10	R9-9950X3D2	confirmed	ihs	hand-held; IHS reads AMD Ryzen 9 9950X3D2 Dual Edition, 100-000001978, CF 2544PGY, F444895W50106 (full '9950X3D2' and 'Dual Edition' clearly visible; URL slug 9950x3d is irrelevant)	entity:x3d2-F444895W50106

@@ -1,0 +1,17 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch06 (3 files)",
+  "method": "Re-hashed all 3 (match). Viewed the i5-14500 candidate and read the 2 old i5-14500 bare photos visually.",
+  "rows": [
+    {"model": "i5-14500", "sha256prefix": "01b3494a75", "reading": {"sSpec": "SRN3T", "fpo": "X328N709"}, "verdict": "pass",
+     "reason": "Phoronix full-size hand-held photo, 1920x1516, chip about 690 px wide, every line sharp. Fingers cover only the PCB edges. No crop needed; the original is admissible as is.",
+     "oldCheck": "Old i5-14500 FPOs X323L230 (SRN38) and X343Q262 (SRN3T). No match.",
+     "entityGroup": "web20261124:i5-14500:X328N709"},
+    {"model": "i9-12900KS", "appearance": "boxed", "sha256prefix": "d90093999b", "verdict": "reject", "reason": "Agree with Codex: outer package only, no readable label or window markings."},
+    {"model": "i9-14900KS", "appearance": "boxed", "sha256prefix": "7359548601", "verdict": "reject", "reason": "Agree with Codex: box front plus bare chip, no readable box label."}
+  ],
+  "summary": {"pass": ["i5-14500"], "reject": ["i9-12900KS box", "i9-14900KS box"]},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. No files created except this review."]
+}

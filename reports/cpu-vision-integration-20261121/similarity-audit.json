@@ -1,0 +1,71 @@
+{
+  "method": "Existing trainer dHash<=8 AND RGB thumbnail MAE<18; similarity candidates only, not proof of physical independence.",
+  "newVsOldPairs": 4,
+  "newVsNewPairs": 0,
+  "pairs": [
+    {
+      "left": {
+        "relative": "i9-14900F\\散片\\web_20261116_14900fspec_0.jpg",
+        "label": "i9-14900F",
+        "split": "new",
+        "group": "https://www.dns-shop.ru/product/8f8d0f40b04eed20/processor-intel-core-i9-14900f-oem/"
+      },
+      "right": {
+        "relative": "i5-14600KF\\散片\\i5-14600KF_散片_001.jpg",
+        "label": "i5-14600KF",
+        "split": null,
+        "group": 269
+      },
+      "dhashDistance": 8,
+      "thumbnailMAE": 15.88368034362793
+    },
+    {
+      "left": {
+        "relative": "i9-14900F\\散片\\web_20261116_14900fspec_0.jpg",
+        "label": "i9-14900F",
+        "split": "new",
+        "group": "https://www.dns-shop.ru/product/8f8d0f40b04eed20/processor-intel-core-i9-14900f-oem/"
+      },
+      "right": {
+        "relative": "i7-14700\\散片\\i7-14700_散片_001.jpg",
+        "label": "i7-14700",
+        "split": null,
+        "group": 269
+      },
+      "dhashDistance": 5,
+      "thumbnailMAE": 16.233217239379883
+    },
+    {
+      "left": {
+        "relative": "Ultra 9 285\\散片\\web_20261116_u285bare_4.jpg",
+        "label": "Ultra 9 285",
+        "split": "new",
+        "group": "https://www.kns.ru/product/processor-intel-core-ultra-9-285-oem/"
+      },
+      "right": {
+        "relative": "i5-12600KF\\散片\\i5-12600KF_散片_005.jpg",
+        "label": "i5-12600KF",
+        "split": null,
+        "group": 269
+      },
+      "dhashDistance": 7,
+      "thumbnailMAE": 10.366898536682129
+    },
+    {
+      "left": {
+        "relative": "Ultra 9 285\\散片\\web_20261116_u285bare_4.jpg",
+        "label": "Ultra 9 285",
+        "split": "new",
+        "group": "https://www.kns.ru/product/processor-intel-core-ultra-9-285-oem/"
+      },
+      "right": {
+        "relative": "Ultra 7 265KF\\散片\\Ultra 7 265KF_散片_002.jpg",
+        "label": "Ultra 7 265KF",
+        "split": "train",
+        "group": 1375
+      },
+      "dhashDistance": 8,
+      "thumbnailMAE": 12.793981552124023
+    }
+  ]
+}

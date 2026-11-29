@@ -1,0 +1,241 @@
+{
+  "rows": [
+    {
+      "id": "claude20261125:R7-8700F:a313d4a299",
+      "model": "R7-8700F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\claude_20261125_R7-8700F_a313d4a299.jpg",
+      "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+      "sourceUrl": "https://jp.mercari.com/item/m20553748442",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-marketplace real photo of retail box window; model text readable",
+      "reading": {
+        "model": "AMD Ryzen 7 8700F",
+        "opn": "100-000001590",
+        "serial": "soft, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R7-8700F:box:src-a313d4a299",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          16,
+          64.2,
+          "cpu訓練\\R5-8500G\\盒裝\\R5-8500G_盒裝_002.jpg"
+        ]
+      }
+    },
+    {
+      "id": "claude20261125:R5-4600G:cbafb20c5b",
+      "model": "R5-4600G",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b.jpg",
+      "sha256": "cbafb20c5bf73a9e878e600824b94bb154f9bf5734eb2b2b08b57c030a5a2b33",
+      "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+      "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+      "robots": {
+        "page": "robots-unavailable",
+        "image": "robots-unavailable"
+      },
+      "pageType": "shop real photo of box label; crop removes shop stickers on the upper box",
+      "reading": {
+        "model": "AMD Ryzen 5 4600G",
+        "serial": "too small, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R5-4600G:box:src-cbafb20c5b",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": "crop",
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+        "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+        "cropBoxXYXY": [
+          90,
+          460,
+          800,
+          800
+        ],
+        "size": [
+          710,
+          340
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          13,
+          62.8,
+          "cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_001.jpg"
+        ]
+      }
+    },
+    {
+      "id": "claude20261125:R5-4600G:cbafb20c5b-label-crop",
+      "model": "R5-4600G",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+      "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+      "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+      "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+      "robots": {
+        "page": "robots-unavailable",
+        "image": "robots-unavailable"
+      },
+      "pageType": "shop real photo of box label; crop removes shop stickers on the upper box",
+      "reading": {
+        "model": "AMD Ryzen 5 4600G",
+        "serial": "too small, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R5-4600G:box:src-cbafb20c5b",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": "crop",
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+        "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+        "cropBoxXYXY": [
+          90,
+          460,
+          800,
+          800
+        ],
+        "size": [
+          710,
+          340
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          13,
+          62.8,
+          "cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_001.jpg"
+        ]
+      },
+      "derivedFrom": "claude20261125:R5-4600G:cbafb20c5b",
+      "mustShareSplitWith": "claude20261125:R5-4600G:cbafb20c5b",
+      "countsAsIndependentCpu": false,
+      "cropVerification": {
+        "pixelEquality": true,
+        "size": [
+          710,
+          340
+        ],
+        "cropBoxXYXY": [
+          90,
+          460,
+          800,
+          800
+        ]
+      }
+    },
+    {
+      "model": "Ultra 5 235",
+      "appearance": "boxed",
+      "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_1.jpg?1739867032",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+        "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_1.jpg?1739867032",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://jp.mercari.com",
+            "robotsStatus": 200,
+            "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+            "error": null
+          },
+          "finalUrl": "https://jp.mercari.com/item/m35758921428",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "4b7026a5195f45af4a7160d23f301130359c5e05e1b91d0de89d93b885ce627b",
+          "bytes": 536928,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://static.mercdn.net",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_1.jpg?1739867032",
+          "contentType": "image/jpeg",
+          "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+          "bytes": 73134,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:Ultra 5 235:da4b85945b",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_20261125_Ultra_5_235_da4b85945b.jpg",
+      "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+      "size": [
+        810,
+        1080
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 73134,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "reject-no-identifier",
+      "claudeVerdict": "not-requested",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_20261125_Ultra_5_235_da4b85945b.jpg",
+        "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+        "pixelHash": "83cb06a0b5f18853461095e5472a16a2daa7f9b00ea4214ac922899f730cc9c5",
+        "dhash": "12537169133260566303",
+        "dhashHex": "adfcf8e6e4fcef1f",
+        "width": 810,
+        "height": 1080
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_20261125_Ultra_5_235_da4b85945b.jpg",
+        "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+        "pixelHash": "83cb06a0b5f18853461095e5472a16a2daa7f9b00ea4214ac922899f730cc9c5",
+        "dhash": "12537169133260566303",
+        "dhashHex": "adfcf8e6e4fcef1f",
+        "width": 810,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 111,
+        "matches": []
+      },
+      "selectionReason": "Ultra5 235 box front only; no FPO/SN visible."
+    }
+  ]
+}

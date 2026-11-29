@@ -1,0 +1,44 @@
+{
+  "eligibleOriginals": [
+    1,
+    3,
+    4,
+    8,
+    9,
+    10
+  ],
+  "completeBareOriginals": [
+    1,
+    3,
+    4,
+    9
+  ],
+  "boxedWindowOriginals": [
+    8,
+    10
+  ],
+  "sameGroup": [
+    8,
+    "8-crop",
+    10,
+    "10-crop"
+  ],
+  "entityGroup": "user13900kf-08:L324E903",
+  "derivativesOnly": [
+    "8-crop",
+    "10-crop"
+  ],
+  "uncertain": [
+    5,
+    7
+  ],
+  "rejected": [
+    2,
+    6
+  ],
+  "conservativeFpoGroupsForEligibleOriginals": 5,
+  "confirmedNewIndependentCpus": 0,
+  "independenceLimit": "Historical FPO/serial readings incomplete; distinct groups are estimates, not proven distinct physical CPUs.",
+  "formalDatasetAdmissions": 0,
+  "trainingStarted": false
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "h6b02-148-i04",
+    "label": "R5-1600X",
+    "stratumHint": "challenge",
+    "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/amd-ryzen-5-1600x-prozessor-6-kerne-12-threads-am4-mit-ovp/3582892153-225-6704",
+    "sourceDomain": "kleinanzeigen.de",
+    "sourceGroup": "kleinanzeigen.de:public-owner:fe7c4b4b4f3360a5",
+    "sourceGroupEvidence": "Public profile plus human photographic-environment review required",
+    "publicProfileLinkSha256": "fe7c4b4b4f3360a57f82047ea4854091b15e64fbb0968f0ab7b23815d166f52e",
+    "previousSourceGroupSeen": false,
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c80fcce4-5c6b-45bc-b15f-66963fbbf664?rule=$_59.JPG",
+    "sourcePageVerified": true,
+    "imageToPageMatchVerified": true,
+    "imageToPageVerification": "Exact immutable asset URL/path present in saved public HTML",
+    "pageSha256": "c6939a980dd2d39e436c49273ff781667bfb9e30ff1e0326acadc73301868bc0",
+    "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\pages\\page-62bd2a3f162230e8.html",
+    "titleHint": "AMD Ryzen 5 1600X Prozessor (6 Kerne / 12 Threads, AM4) mit OVP Bayern - Haldenwang Vorschau 7",
+    "sha256": "11abf7450781fd3fa7168c259b111c42e3dd9672b878d82167f8f5620f4896f2",
+    "pixelHash": "6b276e9f4e10521617690cfd0f3e5e0d9ab2590d8e73e0dc31ebe1eb87150301",
+    "dHash": "70f1431f0f273008",
+    "size": [
+      764,
+      960
+    ],
+    "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\download-cache\\h6b02-148-i04_11abf74507.jpg",
+    "fetchStatus": "downloaded-original",
+    "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c80fcce4-5c6b-45bc-b15f-66963fbbf664?rule=$_59.JPG",
+    "dedup": {
+      "referencesCompared": 22013,
+      "matches": []
+    },
+    "reencoded": false,
+    "visualLabel": "R5-1600X",
+    "category": "盒裝",
+    "stratum": "unsupportedCpu",
+    "legibility": "legible",
+    "reading": {
+      "model": "AMD Ryzen 5 1600X",
+      "serial": "9R79434R70302"
+    },
+    "note": "Physical box SKU label; same unit as148-i02, not independent",
+    "environmentNote": "Physical box SKU label; same unit as148-i02, not independent",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "status": "eligible-pending-identity-and-caps",
+    "reviewBorderline": false,
+    "evaluationBucket": "challenge-unsupportedCpu",
+    "unitGroup": "identity:R5-1600X:serial:9R79434R70302"
+  },
+  {
+    "id": "h6b02-157-i02",
+    "label": "R7-2700X",
+    "stratumHint": "challenge",
+    "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/amd-ryzen-7-2700x-prozessor-in-ovp/3584559927-225-25857",
+    "sourceDomain": "kleinanzeigen.de",
+    "sourceGroup": "kleinanzeigen.de:public-owner:4f5e9496df93c685",
+    "sourceGroupEvidence": "Public profile plus human photographic-environment review required",
+    "publicProfileLinkSha256": "4f5e9496df93c685b952322773576ed2fc2104a08ca57cf4943b8a310e3a01d3",
+    "previousSourceGroupSeen": false,
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/97/978f8b73-f061-4b51-8d04-6baebe38ff38?rule=$_59.JPG",
+    "sourcePageVerified": true,
+    "imageToPageMatchVerified": true,
+    "imageToPageVerification": "Exact immutable asset URL/path present in saved public HTML",
+    "pageSha256": "cb74a565aa5e87f3e95173918e080fbe20676e39f6d194b68922b8f4e01526c6",
+    "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\pages\\page-ed2ce87236f52e2f.html",
+    "titleHint": "AMD Ryzen 7 2700X Prozessor in OVP Dresden - Borsberg Vorschau 8",
+    "sha256": "74bc5c903ece936e7507f9e5911157e1d2a39876bff9d22767cefd7a1179d7f4",
+    "pixelHash": "b9e6eeb348a304dc1b384aed50c80c83d9a13d36488db7a4036e2b64bd890f45",
+    "dHash": "ff7979797b3f3b35",
+    "size": [
+      720,
+      960
+    ],
+    "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\download-cache\\h6b02-157-i02_74bc5c903e.jpg",
+    "fetchStatus": "downloaded-original",
+    "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/97/978f8b73-f061-4b51-8d04-6baebe38ff38?rule=$_59.JPG",
+    "dedup": {
+      "referencesCompared": 22013,
+      "matches": []
+    },
+    "reencoded": false,
+    "visualLabel": "R7-2700X",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "legibility": "legible",
+    "reading": {
+      "model": "AMD Ryzen 7 2700X",
+      "serial": "9HI1961W80429"
+    },
+    "note": "Physical CPU on dark fabric; same unit as157-i03 box label, not independent",
+    "environmentNote": "Physical CPU on dark fabric; same unit as157-i03 box label, not independent",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "status": "eligible-pending-identity-and-caps",
+    "reviewBorderline": false,
+    "evaluationBucket": "challenge-unsupportedCpu",
+    "unitGroup": "identity:R7-2700X:serial:9HI1961W80429"
+  }
+]

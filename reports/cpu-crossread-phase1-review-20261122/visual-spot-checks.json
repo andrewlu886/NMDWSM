@@ -1,0 +1,310 @@
+[
+  {
+    "type": "rescue",
+    "image": "i3-13100/散片/i3-13100_散片_053.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\散片\\i3-13100_散片_053.jpg",
+    "sha256": "c7ab38ce8bb8cedc92d5872b72fd0b1143e063fe80b70cdc73a23869e1540cdd",
+    "set": "validation",
+    "prototypeLabel": "i3-13100",
+    "codexReading": "i3-13100；SRMBU；X322L922。",
+    "verdict": "label-confirmed",
+    "note": "原圖完整型號與救援結果一致。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "rescue",
+    "image": "i3-13100F/盒裝/i3-13100F_盒裝_004.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\盒裝\\i3-13100F_盒裝_004.jpg",
+    "sha256": "4031260367d7862222ed454a14f3c88d0191e5a88514528a1559af7ed7f1efb3",
+    "set": "validation",
+    "prototypeLabel": "i3-13100F",
+    "codexReading": "盒正面 i3-13100F、LGA1700；F 尾碼可讀。",
+    "verdict": "label-confirmed",
+    "note": "原圖完整型號與救援結果一致。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "rescue",
+    "image": "i9-12900/散片/i9-12900_散片_007.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\散片\\i9-12900_散片_007.jpg",
+    "sha256": "0a01593b9f3893eb9ab0f7fc10d47a2f3492141d7832f47b080ff6c5326a4a2e",
+    "set": "fixedComparisonTest",
+    "prototypeLabel": "i9-12900",
+    "codexReading": "i9-12900；SRL4K；V207G380。",
+    "verdict": "label-confirmed",
+    "note": "原圖完整型號與救援結果一致。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "rescue",
+    "image": "R5-3400G/散片/R5-3400G_散片_007.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\散片\\R5-3400G_散片_007.jpg",
+    "sha256": "d3a3c6a7986e9dc9b46e596378c891c4d166996fa20ee6ad62d9005fd7cafc80",
+    "set": "validation",
+    "prototypeLabel": "R5-3400G",
+    "codexReading": "AMD Ryzen 5 3400G；YD3400C5M4MFH。",
+    "verdict": "label-confirmed",
+    "note": "原圖完整型號與救援結果一致。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "rescue",
+    "image": "Ultra 5 225F/散片/Ultra 5 225F_散片_005.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\散片\\Ultra 5 225F_散片_005.jpg",
+    "sha256": "dfd42503c6bcd62c68721f10dc8901486172d3d04efd2cc293a33d7ff03d155e",
+    "set": "validation",
+    "prototypeLabel": "Ultra 5 225F",
+    "codexReading": "INTEL CORE ULTRA 5；225F；SRQD2。",
+    "verdict": "label-confirmed",
+    "note": "原圖完整型號與救援結果一致。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "rescue",
+    "image": "R7-7700X/盒裝/R7-7700X_盒裝_001.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_001.jpg",
+    "sha256": "27659066cf3a8e4895d2d4d9f9a60aca6a4fbf7f7fcd12dd5de13e36dcbf8086",
+    "set": "fixedComparisonTest",
+    "prototypeLabel": "R7-7700X",
+    "codexReading": "盒窗 CPU 印 AMD Ryzen 7 7700X；可讀 100-000000591。",
+    "verdict": "label-confirmed",
+    "note": "原圖完整型號與救援結果一致。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "rescue",
+    "image": "R9-7900X/盒裝/R9-7900X_盒裝_003.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X\\盒裝\\R9-7900X_盒裝_003.jpg",
+    "sha256": "86e400c5f26e7a365aa0891ea27cdf1f646fae5572807071c500c52d159678da",
+    "set": "validation",
+    "prototypeLabel": "R9-7900X",
+    "codexReading": "盒窗 CPU 印 AMD Ryzen 9 7900X；盒正面 9／7000 SERIES。",
+    "verdict": "label-confirmed",
+    "note": "此圖救援結果對，但 EasyOCR raw 同時支持 7900 與 7900X；現行規則沒有處理這項歧義，不能以此圖對就推論規則安全。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "rescue",
+    "image": "i5-14400F/散片/i5-14400F_散片_002.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\散片\\i5-14400F_散片_002.jpg",
+    "sha256": "4734a61fc62e697bab7e9e713e3cac05b81170359a82fdc611fe7910eb606d04",
+    "set": "fixedComparisonTest",
+    "prototypeLabel": "i5-14400F",
+    "codexReading": "i5-14400F；SRN47；X431N887。",
+    "verdict": "label-confirmed",
+    "note": "原圖完整型號與救援結果一致，涵蓋 EasyOCR 只靠低信心碼支援的情況。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "rescue",
+    "image": "Ultra 9 285/散片/web_20261116_a285alt_0.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285\\散片\\web_20261116_a285alt_0.jpg",
+    "sha256": "48a7011b0fb17eb57b461daa8508a595de246f9c2e36b6f6f5bfc8cf6e080144",
+    "set": "newClassTest",
+    "prototypeLabel": "Ultra 9 285",
+    "codexReading": "INTEL CORE ULTRA 9；285；SRQD4；L451G685。",
+    "verdict": "label-confirmed",
+    "note": "是 285，非 285K；救援正確。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "rescue",
+    "image": "R5-5600XT/散片/R5-5600XT_散片_002.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\R5-5600XT_散片_002.jpg",
+    "sha256": "4e9fa32273970c5d8f15f9f6179c4fed83ae01cb5f255521fe619bd7370d878a",
+    "set": "fixedComparisonTest",
+    "prototypeLabel": "R5-5600XT",
+    "codexReading": "CPU 表面 AMD Ryzen 5 5600XT；XT 尾碼可讀。",
+    "verdict": "label-confirmed",
+    "note": "原圖完整型號與救援結果一致。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "R5-5500X3D/盒裝/R5-5500X3D_盒裝_003.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\盒裝\\R5-5500X3D_盒裝_003.jpg",
+    "sha256": "7413f5fd70ae3a8f4ea30bb5ed853b8e72cedb0a6ce50a697c24b6f2727f778f",
+    "set": "validation",
+    "prototypePartial": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "prototypeReply": "目前只能確定是 Ryzen 3，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "reason": "no_readable_sku",
+    "codexReading": "AMD Ryzen 5 5500X3D 在盒貼完整可讀；另有 3.0 GHz Base。",
+    "verdict": "wrong-visible-partial",
+    "note": "原回覆誤稱 Ryzen 3。高信心文字中真正型號行的 5 被低分排除，長距離 regex 取到 3.0 GHz 的 3。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "R5-9600X/盒裝/R5-9600X_盒裝_006.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\盒裝\\R5-9600X_盒裝_006.jpg",
+    "sha256": "c10066cfe68c2af4f1042966e77ff3343d2fbc98e3c11045a513c6bb8891210b",
+    "set": "validation",
+    "prototypePartial": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "9000 系列"
+    },
+    "prototypeReply": "目前只能確定是 Ryzen 9 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "reason": "no_readable_sku",
+    "codexReading": "盒上 Ryzen／大字 5／9000 SERIES；晶片小字不是判定系列所必需。",
+    "verdict": "wrong-visible-partial",
+    "note": "原回覆誤稱 Ryzen 9 9000 系列；Gemma 幻覺 AMD Ryzen 9 5900X，程式還把它與另一行 9000 SERIES 混成新身分。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "R9-9950X3D/盒裝/R9-9950X3D_盒裝_002.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\盒裝\\R9-9950X3D_盒裝_002.jpg",
+    "sha256": "6b1091d3ca608d4f09eb0bc5525072038e0a70ad8af5d4082a97393c2bc16adf",
+    "set": "validation",
+    "prototypePartial": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "9000 系列"
+    },
+    "prototypeReply": "目前只能確定是 Ryzen 5 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "reason": "no_readable_sku",
+    "codexReading": "盒窗 CPU 印 AMD Ryzen 9 9950X3D；盒子大字 9、9000 SERIES。",
+    "verdict": "wrong-visible-partial",
+    "note": "原回覆誤稱 Ryzen 5 9000 系列；EasyOCR 的孤立 5 覆蓋了 Gemma 可讀的 Ryzen 9。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "R3-3200G/盒裝/R3-3200G_盒裝_001.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-3200G\\盒裝\\R3-3200G_盒裝_001.jpg",
+    "sha256": "0b578ae0ad5c36a87721546fb84a49166311a11cca91fb17747addfdb479e07b",
+    "set": "fixedComparisonTest",
+    "prototypePartial": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "2 代"
+    },
+    "prototypeReply": "目前只能確定是 Ryzen 7 2 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "reason": "no_readable_sku",
+    "codexReading": "盒上大字 3；貼紙 AMD Ryzen 3 3200G；盒上確實印 2ND GEN PROCESSOR。",
+    "verdict": "wrong-visible-partial",
+    "note": "原回覆誤稱 Ryzen 7 2 代，Ryzen 7 是 Gemma 誤讀。2 代屬盒上原文，這次不把它誤判為世代錯誤。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "R7-5700X/散片/R7-5700X_散片_001.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X\\散片\\R7-5700X_散片_001.jpg",
+    "sha256": "8c94acaa5c71d902fc1d380385f0d9d7d6cef5ace80bca20aa8595be5a2848e3",
+    "set": "fixedComparisonTest",
+    "prototypePartial": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "prototypeReply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "reason": "low_confidence_suffix",
+    "codexReading": "盒貼 AMD Ryzen 7 5700X，晶片型號也相符。",
+    "verdict": "wrong-hidden-partial",
+    "note": "partialIdentity=Ryzen 3 錯；最終回覆目前只談尾碼，未將此錯誤系列顯示出來，但此結構化欄位不能交網站下游。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "R9-5900X/盒裝/R9-5900X_盒裝_003.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\盒裝\\R9-5900X_盒裝_003.jpg",
+    "sha256": "fd74f0778c429382907d09c640f11a39d58a747e889366f05ebf92f9baee6372",
+    "set": "fixedComparisonTest",
+    "prototypePartial": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "prototypeReply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "reason": "low_confidence_suffix",
+    "codexReading": "盒貼 AMD Ryzen 9 5900X；晶片側轉也可見 5900X；盒貼含 3.7 GHz Base。",
+    "verdict": "wrong-hidden-partial",
+    "note": "partialIdentity=Ryzen 3 錯；目前回覆只談尾碼。長距離 regex 不應把 3.7 GHz 的 3 當系列。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_008.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_008.jpg",
+    "sha256": "609833a7b45aabfaa038f78ab2debd2d0bf0e0099ccca207e72b0955fe6e01ba",
+    "set": "validation",
+    "prototypePartial": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "7000 系列"
+    },
+    "prototypeReply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。",
+    "reason": "gemma_veto",
+    "codexReading": "盒窗 CPU 明確為 AMD Ryzen 9 7950X；盒上 9／7000 SERIES。",
+    "verdict": "false-veto-confirmed",
+    "note": "Gemma 讀成 Ryzen 5 7600X，否決了正確的 v3 答案；不會直接輸出錯 SKU，但會降低涵蓋率。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "i7-14700/散片/i7-14700_散片_004.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\散片\\i7-14700_散片_004.jpg",
+    "sha256": "4f7a241d7f8659841282fb0b54c065d7565614b7487dc3c13ca9b6bb5f27e66f",
+    "set": "validation",
+    "prototypePartial": {},
+    "prototypeReply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。",
+    "reason": "model_text_vs_code_conflict",
+    "codexReading": "晶片印 i7-14700，但 S-spec 是 SRN3Z；官方表對應 i7-14700F。",
+    "verdict": "correct-conflict-rejection",
+    "note": "拒答正確，不選印字或碼其中一方。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "i7-13700KF/盒裝/i7-13700KF_盒裝_003.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_003.jpg",
+    "sha256": "26c30d640bb0a004421abbc8ff3efbc52949f3c595383ab079fa74541f034a09",
+    "set": "validation",
+    "prototypePartial": {
+      "series": "13 代"
+    },
+    "prototypeReply": "目前只能確定是 13 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "reason": "visual_disagrees",
+    "codexReading": "盒上 i7-13700KF、13TH GEN、Discrete Graphics Required，完整型號可讀。",
+    "verdict": "safe-rejection-misleading-reason",
+    "note": "因 visual_disagrees 拒答符合現有政策；但「還讀不到完整型號」不準確，應說文字核對未通過。裸回 13 代缺品牌錨點。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "R5-3600/盒裝/R5-3600_盒裝_007.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3600\\盒裝\\R5-3600_盒裝_007.jpg",
+    "sha256": "c40e88cb04da041d160aab11e296459c8d49e2be2de75d5933f1e291f0e2e480",
+    "set": "validation",
+    "prototypePartial": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "3 代"
+    },
+    "prototypeReply": "目前只能確定是 Ryzen 5 3 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "reason": "no_readable_sku",
+    "codexReading": "盒上 Ryzen、大字 5、3RD GEN PROCESSOR。",
+    "verdict": "partial-reply-confirmed",
+    "note": "Ryzen 5 3 代是有原文支持的部分描述；沒有採用完整 SKU。",
+    "viewMethod": "single original via view_image(detail=original)"
+  },
+  {
+    "type": "retake",
+    "image": "i3-13100F/盒裝/i3-13100F_盒裝_040.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\盒裝\\i3-13100F_盒裝_040.jpg",
+    "sha256": "a484037fb9a755ebb0d97acb5383e46cb61b3e7c8b9d958e58069b40b010936e",
+    "set": "validation",
+    "prototypePartial": {
+      "brand": "Intel",
+      "family": "Core i3"
+    },
+    "prototypeReply": "目前只能確定是 Core i3，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "reason": "no_readable_sku",
+    "codexReading": "盒上 Intel、Core、i3 清楚；右下型號較小。",
+    "verdict": "partial-reply-confirmed",
+    "note": "只回 Core i3、請補拍，沒有猜完整 SKU，恰當。",
+    "viewMethod": "single original via view_image(detail=original)"
+  }
+]

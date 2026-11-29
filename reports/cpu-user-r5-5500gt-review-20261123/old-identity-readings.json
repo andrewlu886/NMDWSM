@@ -1,0 +1,86 @@
+{
+  "reader": "claude",
+  "utc": "2026-11-22T17:38:55.394278+00:00",
+  "note": "只新增讀字，舊審查、圖片和 split 都沒有改。帶「?」的是不確定字元。",
+  "readings": [
+    {
+      "relative": "R5-5500GT/散片/R5-5500GT_散片_001.jpg",
+      "fpo": "2348SUS",
+      "serial": "9ACA348M40070",
+      "status": "readable",
+      "note": "去背商品圖。批碼和 Codex 讀的 2348SUS 一致。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_001.jpg",
+      "fpo": null,
+      "serial": null,
+      "status": "masked",
+      "note": "盒窗中晶片的識別碼區域被遮蓋或模糊處理，讀不到。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_002.jpg",
+      "fpo": null,
+      "serial": "…W3042?",
+      "status": "partial",
+      "note": "只拍到盒外貼紙，SN 只看得到結尾。這張和盒裝_004 的盒子、貼紙看起來相同，可能是同一顆。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_003.jpg",
+      "fpo": null,
+      "serial": null,
+      "status": "none",
+      "note": "盒子外觀渲染圖，沒有識別碼。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_004.jpg",
+      "fpo": "2347SUS?",
+      "serial": "9ABK297?3042?",
+      "status": "partial",
+      "note": "晶片和盒貼紙 SN 都只能部分讀出，不確定。可能和盒裝_002 同一顆。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_005.jpg",
+      "fpo": null,
+      "serial": null,
+      "status": "none",
+      "note": "盒子正面，沒有識別碼。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_006.jpg",
+      "fpo": null,
+      "serial": null,
+      "status": "none",
+      "note": "盒子外觀；盒窗內看不到刻字。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_007.jpg",
+      "fpo": "2347SUS?",
+      "serial": "9ABM336W30016?",
+      "status": "partial",
+      "note": "斜拍，放大後勉強可讀，不保證。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_008.jpg",
+      "fpo": null,
+      "serial": null,
+      "status": "none",
+      "note": "兩個盒子的外觀，沒有識別碼。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_009.jpg",
+      "fpo": null,
+      "serial": null,
+      "status": "unreadable",
+      "note": "晶片太小，讀不出來。"
+    },
+    {
+      "relative": "R5-5500GT/盒裝/R5-5500GT_盒裝_010.jpg",
+      "fpo": "2402SUS?",
+      "serial": null,
+      "status": "partial",
+      "note": "只能部分讀出批碼。"
+    }
+  ],
+  "matchAgainstNewBatch": "新批次的序號（9ABL720X30058、9AMM271R50312、9ACF317M40258、9ABM246X30013）都沒有出現在舊圖可讀的序號裡。批碼方面，新第 1 張的 2347SUS 和舊盒裝_004、_007 的不確定讀字相同；但兩者序號不同（舊_007 的 9ABM336W30016? 和新第 1 張的 9ABL720X30058 不同），所以不是同一顆。",
+  "correction20261123": "更正 matchAgainstNewBatch 的結論：舊盒裝_004、_007 的讀字不確定，不能據此說新第 1 張「不是同一顆」。正確的說法是：目前沒有可證實的匹配，independentUnitVerified=false。只有舊散片_001（2348SUS / 9ACA348M40070）是可靠讀字。"
+}

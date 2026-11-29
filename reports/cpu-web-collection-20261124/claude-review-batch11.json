@@ -1,0 +1,61 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "independentUnitVerified": false,
+  "batch": "web collection batch11 (3 files)",
+  "method": "Re-hashed (match); viewed originals, crops, and zoomed the R5-5500 SN line.",
+  "rows": [
+    {
+      "model": "i5-13600KF",
+      "appearance": "bare",
+      "sha256prefix": "a63b486e22",
+      "reading": {
+        "sSpec": "SRMBE",
+        "fpo": "L305D930"
+      },
+      "verdict": "pass-with-crop",
+      "reason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Sharp.",
+      "oldCheck": "Differs from old groups and from batch10 X329N021.",
+      "crop": "claude-crop-i5-13600KF-a63b486e22.json, SHA 16a1087a…",
+      "entityGroup": "web20261124:i5-13600KF:L305D930"
+    },
+    {
+      "model": "i9-14900F",
+      "appearance": "bare",
+      "sha256prefix": "2a23d8e45f",
+      "reading": {
+        "sSpec": "SRN3W",
+        "fpo": "X431N182"
+      },
+      "verdict": "pass-with-crop",
+      "reason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Sharp.",
+      "oldCheck": "Old X334P0??, X335K073, L334E139, L339E342. No match.",
+      "crop": "claude-crop-i9-14900F-2a23d8e45f.json, SHA 0440cc86…",
+      "entityGroup": "web20261124:i9-14900F:X431N182"
+    },
+    {
+      "model": "R5-5500",
+      "appearance": "boxed",
+      "sha256prefix": "701f4e863f",
+      "reading": {
+        "model": "AMD Ryzen 5 5500",
+        "serial": "unreadable"
+      },
+      "verdict": "reject",
+      "reason": "Model line is clear but the SN# line is blurred at native resolution; 9MV7872X50192 is plausible but several characters are not unambiguous, so the box cannot be grouped. Replace.",
+      "oldCheck": "n/a"
+    }
+  ],
+  "summary": {
+    "pass": [
+      "i5-13600KF L305D930",
+      "i9-14900F"
+    ],
+    "reject": [
+      "R5-5500 box (SN unreadable)"
+    ]
+  },
+  "notes": [
+    "Nothing admitted."
+  ]
+}

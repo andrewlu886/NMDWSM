@@ -1,0 +1,43 @@
+{
+  "e000": {
+    "observedModel": "R9-7900",
+    "readText": "AMD Ryzen 9 7900;100-000000590;box AMD Ryzen9 7900;5.4GHz Max Boost3.7GHz Base",
+    "issue": "single-readable"
+  },
+  "e001": {
+    "observedModel": "R3-3200G",
+    "readText": "AMD Ryzen3 3200G",
+    "issue": "single-readable"
+  },
+  "e002": {
+    "observedModel": "R9-7900",
+    "readText": "AMD Ryzen9 7900 (window)",
+    "issue": "single-readable",
+    "note": "型號可讀，OPN 太小，未用其確認。"
+  },
+  "e003": {
+    "observedModel": "R3-3200G",
+    "readText": "AMD Ryzen3 3200G with Radeon Graphics (box label; needs original crop)",
+    "issue": "needs-crop"
+  },
+  "e004": {
+    "observedModel": "R3-3200G",
+    "readText": "AMD Ryzen3 3200G;YD3200C5M4MFH",
+    "issue": "single-readable"
+  },
+  "e005": {
+    "observedModel": "R9-7900",
+    "readText": "AMD Ryzen9 7900;100-000000590;BQ2245PGY;9K25055W20004",
+    "issue": "single-readable"
+  },
+  "e006": {
+    "observedModel": "R9-7900",
+    "readText": "AMD Ryzen9 7900;100-000000590;BQ2226PGY;Y981055U20004",
+    "issue": "single-readable"
+  },
+  "e007": {
+    "observedModel": "R3-3200G",
+    "readText": "AMD Ryzen3 3200G",
+    "issue": "single-readable"
+  }
+}

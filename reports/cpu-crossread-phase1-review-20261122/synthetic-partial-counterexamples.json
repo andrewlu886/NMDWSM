@@ -1,0 +1,71 @@
+[
+  {
+    "name": "cross_engine_brand_and_family_conflict",
+    "lines": [
+      [
+        "AMD Ryzen 7",
+        0.95
+      ],
+      [
+        "Intel Core Ultra 5",
+        0.95
+      ]
+    ],
+    "identity": {
+      "brand": "AMD",
+      "family": "Core Ultra 5"
+    },
+    "reply": "目前只能確定是 Core Ultra 5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。"
+  },
+  {
+    "name": "two_amd_families_first_wins",
+    "lines": [
+      [
+        "AMD Ryzen 5",
+        0.95
+      ],
+      [
+        "AMD Ryzen 9 9000 SERIES",
+        0.95
+      ]
+    ],
+    "identity": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 5 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。"
+  },
+  {
+    "name": "series_without_brand",
+    "lines": [
+      [
+        "13TH GEN",
+        0.9
+      ]
+    ],
+    "identity": {
+      "series": "13 代"
+    },
+    "reply": "目前只能確定是 13 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。"
+  },
+  {
+    "name": "unrelated_generation_combined_with_ryzen",
+    "lines": [
+      [
+        "AMD Ryzen 7",
+        0.9
+      ],
+      [
+        "2ND GEN AMD 3D V-CACHE TECHNOLOGY",
+        0.9
+      ]
+    ],
+    "identity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "2 代"
+    },
+    "reply": "目前只能確定是 Ryzen 7 2 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。"
+  }
+]

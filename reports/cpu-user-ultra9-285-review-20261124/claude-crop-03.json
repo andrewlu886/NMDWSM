@@ -1,0 +1,37 @@
+{
+  "id": "useru9285-03-cpu-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\Ultra 9 285\\散片\\user_20261124_u9285_03_ee89907db6_cpu-crop.png",
+  "sha256": "d845de80e73707de50bf2a8ca00081453a1fd43258212d30e37444b0bd353983",
+  "pixelHashRgbOnly": "0537f4714df0449356d8dbf4a131e5fb173d31554982703bb2fee590f0dd529c",
+  "width": 225,
+  "height": 246,
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    610,
+    322,
+    835,
+    568
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285\\3.jpg",
+  "parentSha256": "ee89907db6a387a1b822658283d0a1adaabd60068dcb2c0a87b96a1314dfc6ab",
+  "purpose": "使用者（經 Codex 轉達）：第三張可能要裁切出裸片。裁掉大部分散熱器與背景，保留完整 CPU 與少量邊距。",
+  "userInstruction": "第三張圖片可能要裁切出裸片（relayed by Codex bridge #108）",
+  "reading": {
+    "model": "Ultra 9 285",
+    "sspec": "SRQD4",
+    "fpo": "L448G648"
+  },
+  "verdict": "pass-derivative",
+  "reason": "Lossless crop of #3; all markings already legible in the original, crop adds no detail.",
+  "derivedFrom": "useru9285-03",
+  "mustShareSplitWith": "useru9285-03",
+  "independentUnitVerified": false,
+  "entityGroup": "useru9285:L448G648",
+  "countsAsIndependentCpu": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "trainable": false,
+  "split": null,
+  "sourceConfirmation": "pending"
+}

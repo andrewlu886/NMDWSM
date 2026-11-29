@@ -1,0 +1,18 @@
+[
+  {
+    "id": "h4b03-001",
+    "reason": "samePhotoAndSerialAsFormal",
+    "reading": "R5-5600 / 2211PGT / 9KI5749020432",
+    "referencePath": "C:/Users/leo20/Desktop/cpu訓練/R5-5600/散片/R5-5600_散片_008.jpg",
+    "referenceSha256": "b941dc61c7abbd2b73690677ab78f7ff551a7a05f560f86d4b255360fd01fe2c",
+    "note": "逐型號參考圖表發現；雙方原尺寸確認同一底圖不同裁切及相同序號。即使未命中整圖指紋門檻仍排除。"
+  },
+  {
+    "id": "h4b03-026",
+    "reason": "sameFpoAsFormal",
+    "reading": "i5-12600K / SRL4T / V134J088",
+    "referencePath": "C:/Users/leo20/Desktop/cpu訓練/i5-12600K/散片/i5-12600K_散片_021.jpg",
+    "referenceSha256": "ea1854ebbf09a835c4f31084a36a41ccc9d41018c44f5d8f53bb8387e4e5358a",
+    "note": "原尺寸核到相同 FPO；依使用者門檻保守排除，FPO 是批號，並不據此宣稱物理身份已證實。"
+  }
+]

@@ -1,0 +1,927 @@
+{
+ "author": "claude",
+ "date": "2026-11-24",
+ "basis": "models/cpu-vision/runs/20261124-u9285-topup/split-plan.json (1531 rows, 114 labels)",
+ "independentCountCheck": "Recomputed from plan with the same grouping rule; all 114x2 usable/train/formula numbers equal coverage-counts.json (0 diffs). Bare 18 models/21 groups, box 52 models/97 groups before filtering.",
+ "agreeWith": [
+  "首輪門檻 usable>=3 且 train>=2，公式 max(0,3-u,2-t)",
+  "新收 train-only，舊 validation/test/holdout 不動",
+  "5 組作後續目標，不宣稱達標即足夠準確",
+  "i5-14600/i7-13700KF/Ultra 9 285/i9-13900KF/R5-5500GT 散片首輪不補"
+ ],
+ "modifications": [
+  "盒裝首輪不照公式補滿：只補 train=0 的外觀，每型號 +1 組，先讓每個盒裝外觀至少有 1 組訓練訊號；其餘補到公式門檻放第二輪。",
+  "盒裝是否存在以「庫內已有該型號盒裝圖（含 split=null）」為依據，不憑記憶：i9-12900K/KS、i9-13900K/KS、i9-14900KS、Ultra 9 285K、R5-5600XT、R7-5700、Ultra 5 250K Plus 庫內都有盒裝圖但全部 split=null（多數 legacy 判 unreadable），表示盒裝存在、缺的是可讀貼紙照，列 P1。",
+  "R7-8700F 盒裝庫內 0 張，加入暫緩（未經可靠來源確認零售盒裝）。",
+  "散片排序：P1 train=0（i5-13600KF、i5-14400F、i7-14700），P2 usable<3，P3 只差 train（usable>=3 但 train=1）。"
+ ],
+ "gapsInMethod": [
+  "有些外觀的可用群全在 train（例：Ultra 5 225/245、i5-14500、i9-13900、i9-14900 散片 2/2），沒有 validation/test，無法評估該外觀；train-only 補圖不能解決，留待使用者日後決定是否重新切分，現在不動 split。",
+  "同一顆 CPU 若同時有盒裝貼紙與裸片照（同 FPO/序號），必須同 entityGroup 且同 split，否則跨類別洩漏；入庫時要跨散片/盒裝查 FPO。",
+  "盒裝商品圖常被多家店共用，去重要特別注意；同一盒不同角度只算 1 群。",
+  "群數是 FPO/序號分組估計，不是實體證明；Intel 同 FPO 可能多顆，首輪仍以不同 FPO 為新群。",
+  "holdout2 也算 usable（i5-13600KF 那 1 群），與 Codex 一致。"
+ ],
+ "collectionRules": [
+  "盒裝只收貼紙或開窗刻字清楚可讀（型號尾碼 + S-spec/OPN + FPO/序號），正面不收",
+  "不把盒裝圖裁成裸片當新群",
+  "同顆多角度、同原圖裁切只算 1 群",
+  "跨類別同 FPO 同群同 split",
+  "去重：SHA、EXIF 正規化像素、dHash<=8 且 MAE<18"
+ ],
+ "wave1": {
+  "bare": [
+   {
+    "model": "i5-13600KF",
+    "allGroups": 4,
+    "usable": 2,
+    "train": 0,
+    "splits": {
+     "test": 1,
+     "holdout2": 1
+    },
+    "formulaNeed": 2,
+    "priority": "P1",
+    "wave1": 2
+   },
+   {
+    "model": "i5-14400F",
+    "allGroups": 3,
+    "usable": 2,
+    "train": 0,
+    "splits": {
+     "validation": 1,
+     "test": 1
+    },
+    "formulaNeed": 2,
+    "priority": "P1",
+    "wave1": 2
+   },
+   {
+    "model": "i7-14700",
+    "allGroups": 4,
+    "usable": 1,
+    "train": 0,
+    "splits": {
+     "validation": 1
+    },
+    "formulaNeed": 2,
+    "priority": "P1",
+    "wave1": 2
+   },
+   {
+    "model": "Ultra 5 225",
+    "allGroups": 2,
+    "usable": 2,
+    "train": 2,
+    "splits": {
+     "train": 2
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "Ultra 5 245",
+    "allGroups": 2,
+    "usable": 2,
+    "train": 2,
+    "splits": {
+     "train": 2
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "Ultra 7 270K Plus",
+    "allGroups": 4,
+    "usable": 2,
+    "train": 2,
+    "splits": {
+     "train": 2
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "i5-14500",
+    "allGroups": 2,
+    "usable": 2,
+    "train": 2,
+    "splits": {
+     "train": 2
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "i5-14600K",
+    "allGroups": 5,
+    "usable": 2,
+    "train": 2,
+    "splits": {
+     "train": 2
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "i7-13700K",
+    "allGroups": 5,
+    "usable": 2,
+    "train": 1,
+    "splits": {
+     "validation": 1,
+     "train": 1
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "i7-14700F",
+    "allGroups": 4,
+    "usable": 2,
+    "train": 2,
+    "splits": {
+     "train": 2
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "i9-13900",
+    "allGroups": 4,
+    "usable": 2,
+    "train": 2,
+    "splits": {
+     "train": 2
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "i9-14900",
+    "allGroups": 2,
+    "usable": 2,
+    "train": 2,
+    "splits": {
+     "train": 2
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "i9-14900F",
+    "allGroups": 3,
+    "usable": 2,
+    "train": 1,
+    "splits": {
+     "train": 1,
+     "test": 1
+    },
+    "formulaNeed": 1,
+    "priority": "P2",
+    "wave1": 1
+   },
+   {
+    "model": "R5-8600G",
+    "allGroups": 7,
+    "usable": 4,
+    "train": 1,
+    "splits": {
+     "validation": 1,
+     "test": 2,
+     "train": 1
+    },
+    "formulaNeed": 1,
+    "priority": "P3",
+    "wave1": 1
+   },
+   {
+    "model": "i3-14100",
+    "allGroups": 9,
+    "usable": 4,
+    "train": 1,
+    "splits": {
+     "validation": 1,
+     "test": 2,
+     "train": 1
+    },
+    "formulaNeed": 1,
+    "priority": "P3",
+    "wave1": 1
+   },
+   {
+    "model": "i3-14100F",
+    "allGroups": 3,
+    "usable": 3,
+    "train": 1,
+    "splits": {
+     "train": 1,
+     "validation": 1,
+     "test": 1
+    },
+    "formulaNeed": 1,
+    "priority": "P3",
+    "wave1": 1
+   },
+   {
+    "model": "i7-12700F",
+    "allGroups": 6,
+    "usable": 3,
+    "train": 1,
+    "splits": {
+     "train": 1,
+     "test": 1,
+     "validation": 1
+    },
+    "formulaNeed": 1,
+    "priority": "P3",
+    "wave1": 1
+   },
+   {
+    "model": "i7-14700KF",
+    "allGroups": 4,
+    "usable": 3,
+    "train": 1,
+    "splits": {
+     "test": 1,
+     "validation": 1,
+     "train": 1
+    },
+    "formulaNeed": 1,
+    "priority": "P3",
+    "wave1": 1
+   }
+  ],
+  "box": [
+   {
+    "model": "R5-5600XT",
+    "allGroups": 4,
+    "usable": 0,
+    "train": 0,
+    "splits": {},
+    "formulaNeed": 3,
+    "priority": "P1",
+    "wave1": 1,
+    "wave2": 2
+   },
+   {
+    "model": "R7-5700",
+    "allGroups": 1,
+    "usable": 0,
+    "train": 0,
+    "splits": {},
+    "formulaNeed": 3,
+    "priority": "P1",
+    "wave1": 1,
+    "wave2": 2
+   },
+   {
+    "model": "Ultra 5 250K Plus",
+    "allGroups": 1,
+    "usable": 0,
+    "train": 0,
+    "splits": {},
+    "formulaNeed": 3,
+    "priority": "P1",
+    "wave1": 1,
+    "wave2": 2
+   },
+   {
+    "model": "Ultra 9 285K",
+    "allGroups": 5,
+    "usable": 0,
+    "train": 0,
+    "splits": {},
+    "formulaNeed": 3,
+    "priority": "P1",
+    "wave1": 1,
+    "wave2": 2
+   },
+   {
+    "model": "i9-12900K",
+    "allGroups": 9,
+    "usable": 0,
+    "train": 0,
+    "splits": {},
+    "formulaNeed": 3,
+    "priority": "P1",
+    "wave1": 1,
+    "wave2": 2
+   },
+   {
+    "model": "i9-12900KS",
+    "allGroups": 8,
+    "usable": 0,
+    "train": 0,
+    "splits": {},
+    "formulaNeed": 3,
+    "priority": "P1",
+    "wave1": 1,
+    "wave2": 2
+   },
+   {
+    "model": "i9-13900K",
+    "allGroups": 7,
+    "usable": 0,
+    "train": 0,
+    "splits": {},
+    "formulaNeed": 3,
+    "priority": "P1",
+    "wave1": 1,
+    "wave2": 2
+   },
+   {
+    "model": "i9-13900KS",
+    "allGroups": 7,
+    "usable": 0,
+    "train": 0,
+    "splits": {},
+    "formulaNeed": 3,
+    "priority": "P1",
+    "wave1": 1,
+    "wave2": 2
+   },
+   {
+    "model": "i9-14900KS",
+    "allGroups": 8,
+    "usable": 0,
+    "train": 0,
+    "splits": {},
+    "formulaNeed": 3,
+    "priority": "P1",
+    "wave1": 1,
+    "wave2": 2
+   },
+   {
+    "model": "R5-4600G",
+    "allGroups": 5,
+    "usable": 1,
+    "train": 0,
+    "splits": {
+     "validation": 1
+    },
+    "formulaNeed": 2,
+    "priority": "P2",
+    "wave1": 1,
+    "wave2": 1
+   },
+   {
+    "model": "R5-5500",
+    "allGroups": 6,
+    "usable": 2,
+    "train": 0,
+    "splits": {
+     "validation": 1,
+     "test": 1
+    },
+    "formulaNeed": 2,
+    "priority": "P2",
+    "wave1": 1,
+    "wave2": 1
+   },
+   {
+    "model": "R5-5500X3D",
+    "allGroups": 4,
+    "usable": 1,
+    "train": 0,
+    "splits": {
+     "validation": 1
+    },
+    "formulaNeed": 2,
+    "priority": "P2",
+    "wave1": 1,
+    "wave2": 1
+   },
+   {
+    "model": "R7-5800X3D",
+    "allGroups": 9,
+    "usable": 2,
+    "train": 0,
+    "splits": {
+     "validation": 2
+    },
+    "formulaNeed": 2,
+    "priority": "P2",
+    "wave1": 1,
+    "wave2": 1
+   },
+   {
+    "model": "Ultra 5 235",
+    "allGroups": 1,
+    "usable": 1,
+    "train": 0,
+    "splits": {
+     "validation": 1
+    },
+    "formulaNeed": 2,
+    "priority": "P2",
+    "wave1": 1,
+    "wave2": 1
+   },
+   {
+    "model": "Ultra 5 250KF Plus",
+    "allGroups": 2,
+    "usable": 1,
+    "train": 0,
+    "splits": {
+     "test": 1
+    },
+    "formulaNeed": 2,
+    "priority": "P2",
+    "wave1": 1,
+    "wave2": 1
+   },
+   {
+    "model": "i9-12900",
+    "allGroups": 3,
+    "usable": 2,
+    "train": 0,
+    "splits": {
+     "test": 1,
+     "validation": 1
+    },
+    "formulaNeed": 2,
+    "priority": "P2",
+    "wave1": 1,
+    "wave2": 1
+   }
+  ]
+ },
+ "wave2Box": [
+  {
+   "model": "R3-3200G",
+   "allGroups": 8,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "test": 1,
+    "train": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R3-4100",
+   "allGroups": 4,
+   "usable": 1,
+   "train": 1,
+   "splits": {
+    "train": 1
+   },
+   "formulaNeed": 2,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 2
+  },
+  {
+   "model": "R5-3400G",
+   "allGroups": 9,
+   "usable": 3,
+   "train": 1,
+   "splits": {
+    "validation": 2,
+    "train": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R5-3600",
+   "allGroups": 9,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "train": 1,
+    "validation": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R5-5600",
+   "allGroups": 3,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "validation": 1,
+    "train": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R5-5600G",
+   "allGroups": 9,
+   "usable": 2,
+   "train": 2,
+   "splits": {
+    "train": 2
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R5-5600GT",
+   "allGroups": 5,
+   "usable": 1,
+   "train": 1,
+   "splits": {
+    "train": 1
+   },
+   "formulaNeed": 2,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 2
+  },
+  {
+   "model": "R5-7500F",
+   "allGroups": 3,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "train": 1,
+    "validation": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R5-8400F",
+   "allGroups": 3,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "validation": 1,
+    "train": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R5-8500G",
+   "allGroups": 2,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "train": 1,
+    "test": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R5-9600",
+   "allGroups": 4,
+   "usable": 1,
+   "train": 1,
+   "splits": {
+    "train": 1
+   },
+   "formulaNeed": 2,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 2
+  },
+  {
+   "model": "R7-5700G",
+   "allGroups": 10,
+   "usable": 3,
+   "train": 1,
+   "splits": {
+    "train": 1,
+    "validation": 1,
+    "test": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R7-5700X",
+   "allGroups": 10,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "test": 1,
+    "train": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R7-5700X3D",
+   "allGroups": 9,
+   "usable": 2,
+   "train": 2,
+   "splits": {
+    "train": 2
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R7-5800X",
+   "allGroups": 10,
+   "usable": 2,
+   "train": 2,
+   "splits": {
+    "train": 2
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R7-5800XT",
+   "allGroups": 6,
+   "usable": 1,
+   "train": 1,
+   "splits": {
+    "train": 1
+   },
+   "formulaNeed": 2,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 2
+  },
+  {
+   "model": "R7-7700",
+   "allGroups": 7,
+   "usable": 3,
+   "train": 1,
+   "splits": {
+    "test": 2,
+    "train": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R7-9850X3D",
+   "allGroups": 5,
+   "usable": 3,
+   "train": 1,
+   "splits": {
+    "validation": 2,
+    "train": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "R9-9950X3D2",
+   "allGroups": 4,
+   "usable": 2,
+   "train": 2,
+   "splits": {
+    "train": 2
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "Ultra 5 225",
+   "allGroups": 4,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "train": 1,
+    "test": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "Ultra 5 245K",
+   "allGroups": 2,
+   "usable": 2,
+   "train": 2,
+   "splits": {
+    "train": 2
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "Ultra 7 265F",
+   "allGroups": 2,
+   "usable": 2,
+   "train": 2,
+   "splits": {
+    "train": 2
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "Ultra 7 270K Plus",
+   "allGroups": 3,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "train": 1,
+    "validation": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "Ultra 9 285",
+   "allGroups": 3,
+   "usable": 2,
+   "train": 2,
+   "splits": {
+    "train": 2
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "i5-12600",
+   "allGroups": 4,
+   "usable": 2,
+   "train": 2,
+   "splits": {
+    "train": 2
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "i5-14400",
+   "allGroups": 3,
+   "usable": 2,
+   "train": 1,
+   "splits": {
+    "train": 1,
+    "test": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "i9-12900F",
+   "allGroups": 7,
+   "usable": 4,
+   "train": 1,
+   "splits": {
+    "test": 2,
+    "train": 1,
+    "validation": 1
+   },
+   "formulaNeed": 1,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 1
+  },
+  {
+   "model": "i9-14900F",
+   "allGroups": 1,
+   "usable": 1,
+   "train": 1,
+   "splits": {
+    "train": 1
+   },
+   "formulaNeed": 2,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 2
+  },
+  {
+   "model": "i9-14900K",
+   "allGroups": 4,
+   "usable": 1,
+   "train": 1,
+   "splits": {
+    "train": 1
+   },
+   "formulaNeed": 2,
+   "priority": "P3",
+   "wave1": 0,
+   "wave2": 2
+  }
+ ],
+ "deferredBox": [
+  {
+   "model": "R3-4350G-PRO",
+   "allGroups": 0,
+   "usable": 0,
+   "train": 0,
+   "splits": {},
+   "formulaNeed": 3,
+   "deferReason": "PRO/OEM，先前未列優先盒裝"
+  },
+  {
+   "model": "R5-9500F",
+   "allGroups": 0,
+   "usable": 0,
+   "train": 0,
+   "splits": {},
+   "formulaNeed": 3,
+   "deferReason": "先前未列優先盒裝；庫內無任何盒裝圖"
+  },
+  {
+   "model": "R7-4750G-PRO",
+   "allGroups": 0,
+   "usable": 0,
+   "train": 0,
+   "splits": {},
+   "formulaNeed": 3,
+   "deferReason": "PRO/OEM，先前未列優先盒裝"
+  },
+  {
+   "model": "R7-8700F",
+   "allGroups": 0,
+   "usable": 0,
+   "train": 0,
+   "splits": {},
+   "formulaNeed": 3,
+   "deferReason": "庫內無任何盒裝圖，零售盒裝未經可靠來源確認，暫緩"
+  },
+  {
+   "model": "Ultra 5 245",
+   "allGroups": 0,
+   "usable": 0,
+   "train": 0,
+   "splits": {},
+   "formulaNeed": 3,
+   "deferReason": "使用者指定盒裝不找"
+  },
+  {
+   "model": "i5-13600",
+   "allGroups": 0,
+   "usable": 0,
+   "train": 0,
+   "splits": {},
+   "formulaNeed": 3,
+   "deferReason": "使用者指定盒裝不找"
+  },
+  {
+   "model": "i5-14600",
+   "allGroups": 0,
+   "usable": 0,
+   "train": 0,
+   "splits": {},
+   "formulaNeed": 3,
+   "deferReason": "使用者指定盒裝不找"
+  }
+ ],
+ "totals": {
+  "bareWave1": 21,
+  "boxWave1": 16,
+  "boxWave2": 60,
+  "deferredBoxFormulaGroups": 21
+ }
+}

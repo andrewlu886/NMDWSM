@@ -1,0 +1,29 @@
+{
+  "id": "user13900kf-10-cpu-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i9-13900KF\\user_20261123_13900kf_10_7bfa2ec7b0_cpu-crop.png",
+  "sha256": "827def8ce6cbd009fb139ba7d47cb5613ed11243e2e467f2b0228e01b2971110",
+  "pixelHash": "18ecbce2491845fb615d17c498aad8b5ef6a98cfc1682fb896f6499cdbc00aac",
+  "dhashHex": "1380a8b8acb8d0d0",
+  "width": 330,
+  "height": 330,
+  "kind": "盒裝開窗裁切／待定",
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    285,
+    295,
+    615,
+    625
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i9-13900KF\\user_20261123_13900kf_10_7bfa2ec7b0_original.png",
+  "parentSha256": "7bfa2ec7b022b8fc0d712fa5497a14e6a62e795cff14cd81576ab4a53667f0c2",
+  "entityGroup": "user13900kf-08:L324E903",
+  "countsAsIndependentCpu": false,
+  "pixelEqualityVerified": true,
+  "madeBy": "claude",
+  "userInstruction": "有一張圖可能需要你裁切出裸片",
+  "claudeVerdict": "pass-derivative",
+  "trainable": false,
+  "split": null,
+  "note": "盒窗圓角遮住頂蓋四角，右側有盒內塑膠托；四行刻字可讀，但第 10 張本來就是斜拍，裁切後解析度仍偏低。dHash 用 9×8 灰階 LANCZOS，和 Codex 的實作可能不同；請 Codex 用自己的流程重算並去重。"
+}

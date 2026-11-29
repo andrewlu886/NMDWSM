@@ -1,0 +1,774 @@
+{
+  "method": {
+    "sha256": true,
+    "pixelHash": "EXIF transpose RGB bytes + str(size)",
+    "dHash": "9x8 RGB resized then L; right > left; LSB64",
+    "nearDuplicate": "dHash <= 8 AND mean absolute difference of 24x24 RGB < 18"
+  },
+  "referencePaths": 2265,
+  "candidateChecks": [
+    {
+      "id": "h4b01-p03-i01",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-012",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-050",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-015",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b02-001",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_031.jpg",
+          "sha256": "4573320eb360a48292b049e8afe49def8d407046ab7948e3fed2768eb1813403",
+          "dHashDistance": 8,
+          "rgb24Mae": 40.41550925925926,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b08-006",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b03-011",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b10-p01-i06",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_008.jpg",
+          "sha256": "27f45916c3780d93a315c842b74abdf95c2a61d0462757b0cdf2b1183ee07726",
+          "dHashDistance": 8,
+          "rgb24Mae": 35.851273148148145,
+          "shaEqual": false,
+          "pixelEqual": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\散片\\Ultra 7 265K_散片_003.jpg",
+          "sha256": "3214fc99c2d3b5948c69940a99d6e647e256345b65d8ec2eb15e443fb6a0a322",
+          "dHashDistance": 4,
+          "rgb24Mae": 39.789351851851855,
+          "shaEqual": false,
+          "pixelEqual": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\散片\\web_20261122_batch2_b297.jpg",
+          "sha256": "4d7d6e46ef3fbd5d19808b21eb1975595ba3a43a74a84edb92546b3f736303e8",
+          "dHashDistance": 6,
+          "rgb24Mae": 43.02893518518518,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b08-007",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-059",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b05-p01-i01",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b02-008",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-055",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-026",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-019",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700\\散片\\web_20261121_topup8_r5700b.jpg",
+          "sha256": "f9bc45fcd5b4d4e269af1c44f3c3e1b8d195c8e668d36a4f0ddc447bde4b07ca",
+          "dHashDistance": 8,
+          "rgb24Mae": 22.384837962962962,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b08-054",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_f09c16b82e.jpg",
+          "sha256": "f09c16b82e0a9462bdee609aa4147995e53b7a6ea58e43417946537fd12fbc2e",
+          "dHashDistance": 6,
+          "rgb24Mae": 32.738425925925924,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b02-007",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b01-p08-i01",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b09-p03-i01",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b09-p03-i07",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b03-035",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-045",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-014",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-044",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-074",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-013",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b02-005",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b09-p01-i07",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b06-p03-i03",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b02-004",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-018",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-048",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-028",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-022",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b10-p02-i01",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-004",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-064",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b03-029",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-041",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b05-p05-i03",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-032",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-001",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-047",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-058",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-035",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-008",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-009",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b03-010",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b07-1-11",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-037",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9500F\\散片\\R5-9500F_散片_001.jpg",
+          "sha256": "e5ec79f00a4aa2882b580c06fcfeba5c61e96b73f74d0974a3723717cdd6a385",
+          "dHashDistance": 8,
+          "rgb24Mae": 59.80324074074074,
+          "shaEqual": false,
+          "pixelEqual": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\散片\\R9-9950X3D_散片_003.jpg",
+          "sha256": "f388c9fc7857002e3208c3b136648f70d7d2c46773b64a5f2600c755b1eaa34b",
+          "dHashDistance": 8,
+          "rgb24Mae": 42.480324074074076,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b08-046",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900K\\散片\\i9-14900K_散片_004.jpg",
+          "sha256": "5f0d0fbddad8b393284569240daf86855ca0d22a89ed38ee770e660d1acd3424",
+          "dHashDistance": 8,
+          "rgb24Mae": 67.31712962962963,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b08-071",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b01-p02-i01",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b09-p04-i04",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-042",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b04-3-03",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-011",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b03-039",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-033",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-052",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-003",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b04-1-10",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-049",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-051",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-056",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-020",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-070",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-067",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b01-p04-i01",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-016",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-073",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-005",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b04-1-08",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b02-002",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b07-1-06",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b03-007",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b04-1-09",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-010",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b02-003",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600\\散片\\R5-5600_散片_004.jpg",
+          "sha256": "e5d4f14a3943750c789114369df9845b2d51f5f1ea939b68773a7d43917a294c",
+          "dHashDistance": 7,
+          "rgb24Mae": 40.58101851851852,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b09-p01-i05",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b06-p03-i07",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b09-p02-i03",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_001.jpg",
+          "sha256": "166c99fa8385784c7c138d4c2b97b307e5ccd7eb1ed963954fccd75e5c25ff1c",
+          "dHashDistance": 7,
+          "rgb24Mae": 47.298611111111114,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b08-066",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-002",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-027",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b05-p03-i03",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-031",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_f09c16b82e.jpg",
+          "sha256": "f09c16b82e0a9462bdee609aa4147995e53b7a6ea58e43417946537fd12fbc2e",
+          "dHashDistance": 6,
+          "rgb24Mae": 37.489004629629626,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b08-024",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b01-p07-i03",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_008.jpg",
+          "sha256": "27f45916c3780d93a315c842b74abdf95c2a61d0462757b0cdf2b1183ee07726",
+          "dHashDistance": 8,
+          "rgb24Mae": 32.488425925925924,
+          "shaEqual": false,
+          "pixelEqual": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\散片\\web_20261122_batch2_b297.jpg",
+          "sha256": "4d7d6e46ef3fbd5d19808b21eb1975595ba3a43a74a84edb92546b3f736303e8",
+          "dHashDistance": 8,
+          "rgb24Mae": 40.19965277777778,
+          "shaEqual": false,
+          "pixelEqual": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225\\散片\\Ultra 5 225_散片_001.png",
+          "sha256": "23fa415bafb0350908ba4f2fbdcd9a1d0fd3bda73b66941bb4e14dee3ecf3ef0",
+          "dHashDistance": 6,
+          "rgb24Mae": 34.401041666666664,
+          "shaEqual": false,
+          "pixelEqual": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\Ultra 5 225\\散片\\codex_20261124_Ultra_5_225_fb846261ea_cpu-crop.png",
+          "sha256": "23fa415bafb0350908ba4f2fbdcd9a1d0fd3bda73b66941bb4e14dee3ecf3ef0",
+          "dHashDistance": 6,
+          "rgb24Mae": 34.401041666666664,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b08-072",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-021",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b07-4-06",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-025",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b04-3-08",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-057",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b03-009",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-069",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9850X3D\\散片\\web_20261121_topup8_r9850b.jpg",
+          "sha256": "44b13a498948bc1a4aa72f9ba368295818f709d73ab1d71c2dfbacc0ef1f15f7",
+          "dHashDistance": 6,
+          "rgb24Mae": 19.691550925925927,
+          "shaEqual": false,
+          "pixelEqual": false
+        }
+      ]
+    },
+    {
+      "id": "h4b07-1-02",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b10-p01-i02",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b10-p03-i01",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-061",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    },
+    {
+      "id": "h4b08-017",
+      "referencesCompared": 2265,
+      "matches": [],
+      "dHashWithin8Candidates": []
+    }
+  ],
+  "selectedMutualMatches": [],
+  "mutualPairsCompared": 5151,
+  "manualAdditionalExclusionsRecord": "manual-rejected-04.json",
+  "trainingOrOcrExecuted": false
+}

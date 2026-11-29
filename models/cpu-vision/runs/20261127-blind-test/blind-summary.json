@@ -1,0 +1,44 @@
+{
+  "blindSetSha256": "94dfa869a274f40cbb46dd61dedb1ea1d7144981047731a8efc0a551f8ac71ed",
+  "legible": {
+    "n": 56,
+    "A": {
+      "answered": 15,
+      "correct": 15,
+      "wrong": 0
+    },
+    "B": {
+      "answered": 32,
+      "correct": 32,
+      "wrong": 0
+    }
+  },
+  "notLegible": {
+    "n": 138,
+    "A": {
+      "answered": 2,
+      "correct": 2,
+      "wrong": 0
+    },
+    "B": {
+      "answered": 6,
+      "correct": 6,
+      "wrong": 0
+    },
+    "note": "All 6 B answers on images labelled notLegible matched the folder label; the human thumbnail judgement under-called legibility."
+  },
+  "avgSeconds": {
+    "A": 3.5,
+    "B": 3.4
+  },
+  "wrongAccepted": {
+    "A": 0,
+    "B": 0
+  },
+  "limitations": [
+    "Mostly box photos (53/56 legible are box-folder images).",
+    "Labels are folder models fixed before running; legible/notLegible judged by Claude from thumbnails.",
+    "0 wrong in 38 B answers here; across all B answers so far (about 240) there were 0 wrong, which bounds the error rate only roughly (about 1% at 95% by the rule of three), not to zero."
+  ],
+  "recommendation": "Adopt B on the website after user approval."
+}

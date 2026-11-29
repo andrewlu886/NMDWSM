@@ -1,0 +1,16 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch06 (5 files)",
+  "method": "Re-hashed all 5 (match). Viewed each original; compared readable FPOs with same-model formal and admitted photos.",
+  "rows": [
+    {"model": "Ultra 5 250K Plus", "sha256prefix": "27ca46f358", "reading": {"model": "250K Plus / LGA1851 on box"}, "verdict": "pass", "reason": "Real photo of retail box; model clear; group by source photo.", "entityGroup": "box:src-27ca46f358"},
+    {"model": "Ultra 5 250K Plus", "sha256prefix": "e28c3f63cb", "reading": {"model": "250K Plus / LGA1851 on box", "fpo": "V622E243 (supporting label photo)"}, "verdict": "pass", "reason": "Real photo, different source. V622E243 is not among the formal bare FPOs (V602G036, V552G556, L547G159, V552G541, V612J507, V627G521). 250K Plus box gap of 2 filled.", "entityGroup": "box:V622E243"},
+    {"model": "Ultra 7 270K Plus", "sha256prefix": "134ef34609", "reading": {"model": "270K Plus / LGA1851 on box"}, "verdict": "pass", "reason": "Used-shop real photo of box, tray and manual; no watermark; group by source photo.", "entityGroup": "box:src-134ef34609"},
+    {"model": "Ultra 5 225", "sha256prefix": "18a52838e5", "reading": {"sSpec": "SRQCZ", "fpo": "L433G337"}, "verdict": "pass", "reason": "Real photo of the outer box window; markings readable. FPO differs from old L442F012, V512I604 and admitted V434H707.", "entityGroup": "box:L433G337"},
+    {"model": "i9-14900KS", "sha256prefix": "7f12fbc76b", "reading": {"sSpec": "SRN7R", "fpo": "L417F285"}, "verdict": "pass", "reason": "Real photo of box back window. FPO differs from L346F489, X351P550, X352N876, L350E654 and L335E982. 14900KS box gap filled.", "entityGroup": "box:L417F285"}
+  ],
+  "summary": {"pass": 5},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. Agreed with Codex on claude-r2-batch01: 9600 f797f0e025 and e83e69cbdb pass, 250KF Plus crop pass, e1d89bc3c6 reserve-not-counted, aa90cffbd6 excluded."]
+}

@@ -1,0 +1,68 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-23",
+  "image": "C:\\Users\\leo20\\AppData\\Local\\Temp\\codex-clipboard-b509ca4f-c3e3-487c-ad3c-1973ce5e0228.png",
+  "sha256": "32eec3e0e7d23941dbd22323ca0b2396d74ce27c8780f673dd53fa9f530620bb",
+  "sha256VerifiedByClaude": true,
+  "size": [
+    1024,
+    1024
+  ],
+  "category": "散片 (bare chip in clear blister tray)",
+  "readings": {
+    "modelLine": {
+      "text": "AMD Ryzen 5 5500GT",
+      "legibility": "faint; '5500GT' readable, 'Ryzen 5' partly worn"
+    },
+    "opn": {
+      "text": "100-000001489",
+      "legibility": "clear"
+    },
+    "fpo": {
+      "text": "2402SUS",
+      "legibility": "clear",
+      "prefix": "EF"
+    },
+    "serial": {
+      "text": "9ACH809M40291",
+      "legibility": "clear",
+      "note": "5th character read as digit 8 (AMD serial pattern 9+3 letters+3 digits+letter+5 digits), not B"
+    }
+  },
+  "agreesWithCodexInitialRead": true,
+  "qualityVerdict": "pass",
+  "overallVerdict": "pass",
+  "overallReason": "Full serial readable and quality good; user confirmed source (Bahamut artwork 5956251) and that it is a self-downloaded original (2026-11-23). Still pending Codex full 1510 dedupe before admission.",
+  "imageNotes": [
+    "1024x1024 square with plain side padding; looks like a platform-resized listing image, not a camera original. No content edits seen.",
+    "No account name or watermark seen."
+  ],
+  "dedupe": {
+    "scope": "18 images: old R5-5500GT (散片 + 盒裝) and the current _待審_FB/R5-5500GT batch. Not the full 1510 set.",
+    "nearestDHash": 14,
+    "nearestMae24": 46.98,
+    "nearDuplicateFound": false,
+    "serialMatchesKnown": false,
+    "knownSerials": [
+      "9ABL720X30058",
+      "9AMM271R50312",
+      "9ACF317M40258",
+      "9ABM246X30013",
+      "9ACA348M40070"
+    ],
+    "oldBox010": "Shares FPO 2402SUS. Low-res serial looks like 9ACH446M40012 (uncertain), which differs from 9ACH809M40291, and the scene differs (box window vs blister tray). Probably a different CPU, but not verified."
+  },
+  "sufficientForEntityDedupe": true,
+  "proposedGroup": "user5500gt:9ACH809M40291",
+  "independentUnitVerified": false,
+  "admitted": false,
+  "source": {
+    "url": "https://home.gamer.com.tw/artwork.php?sn=5956251",
+    "platform": "bahamut",
+    "userStatedMapping": true,
+    "userConfirmedSelfDownloadedOriginal": true,
+    "imageToPageMatchVerified": false,
+    "pageOpenedByClaude": false,
+    "otherUrlFromUser": "https://shopee.tw/product/11892404/42183560106 (not mapped to this image)"
+  }
+}

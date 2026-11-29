@@ -1,0 +1,170 @@
+{
+  "m002": {
+    "status": "conflict",
+    "action": "維持隔離",
+    "evidenceKeys": [
+      "SRMX2"
+    ],
+    "reason": "圖上印 i3-14100，但 SRMX2 官方對應 i3-14100F；不可只採型號字或改成 F 後投入。"
+  },
+  "m005": {
+    "status": "conflict",
+    "action": "維持隔離",
+    "evidenceKeys": [
+      "SRN3Y"
+    ],
+    "reason": "圖上印 i7-14700，但 SRN3Y 官方對應 i7-14700KF，圖片內部身分矛盾。"
+  },
+  "m009": {
+    "status": "confirmed-candidate",
+    "action": "建議解除 S-spec 衝突標記；先交 Claude 對齊，暫未納入訓練",
+    "difference": "trainability",
+    "evidenceKeys": [
+      "SRN3Y"
+    ],
+    "reason": "完整 i7-14700KF 與 SRN3Y 相符，不能因另一張 14700 圖用了相同碼就兩張一起判衝突。官方碼只確認產品型號，不證明照片真偽。"
+  },
+  "m013": {
+    "status": "conflict",
+    "action": "維持隔離",
+    "evidenceKeys": [
+      "SRQD5"
+    ],
+    "reason": "圖上印 Ultra 9 285，SRQD5 官方對應 Ultra 9 285K；資料夾即使是 285K 也不能消除圖片內部衝突。"
+  },
+  "m007": {
+    "status": "integrity-unverified",
+    "action": "維持暫不訓練，待來源／原檔核實",
+    "difference": "evidence-strength",
+    "reason": "可以讀到 i3-14100；缺 S-spec/FPO 只支持疑似修圖或來源不明，沒有直接證據可斷言數位修圖。"
+  },
+  "m011": {
+    "status": "identity-by-sspec-integrity-unverified",
+    "action": "維持隔離，補上 S-spec 所指型號，避免只寫 unknown",
+    "difference": "classification-and-evidence",
+    "evidenceKeys": [
+      "SRL4T"
+    ],
+    "mappedModel": "i5-12600K",
+    "reason": "型號行空白，但 SRL4T 可讀，Intel 官方對應 i5-12600K，與 i5-13500 標籤不同。空白本身不證明修圖，不能直接投入。"
+  },
+  "m020": {
+    "status": "multi",
+    "action": "維持隔離；右側後綴留待確認",
+    "difference": "reading-uncertain",
+    "reason": "左側 5800XT 可讀；右側可辨 3800X…，本次不足以確定是否帶 T。首次盲讀 3800X，不能獨立確認 Claude 的 3800XT。多型號隔離結論一致。"
+  },
+  "m026": {
+    "status": "integrity-unverified",
+    "action": "維持暫不訓練，待來源／原檔核實",
+    "difference": "evidence-strength",
+    "reason": "i9-14900KF 可讀，S-spec/FPO 缺字；無法單憑空白證實數位修圖。"
+  },
+  "m027": {
+    "status": "integrity-unverified",
+    "action": "維持暫不訓練，待來源／原檔核實",
+    "difference": "evidence-strength",
+    "evidenceKeys": [
+      "SRMBB"
+    ],
+    "reason": "i7-13700F 與 SRMBB 官方對應一致；FPO 未顯示是完整性疑慮，不是型號衝突或修圖的確證。"
+  },
+  "m028": {
+    "status": "multi-background-unreadable-watermark",
+    "action": "維持隔離，記錄主體可讀／背景多 CPU 及浮水印",
+    "difference": "evidence-description",
+    "reason": "主體 i5-13400F、SRMBN 可讀；背景 Intel 與 AMD CPU 失焦，不能聲稱逐顆完整 SKU 都已辨識。依多 CPU／浮水印規則仍不訓練。"
+  },
+  "m029": {
+    "status": "unreadable",
+    "action": "建議改列讀不出並維持不訓練",
+    "difference": "classification-and-evidence",
+    "reason": "只有 AMD Ryzen 7，讀不到數字型號；無法證明一定修圖，應以完整型號讀不出記錄。"
+  },
+  "m030": {
+    "status": "conflict",
+    "action": "維持隔離",
+    "evidenceKeys": [
+      "SRL4P",
+      "FPO-vs-ATPO"
+    ],
+    "reason": "印 i7-12700F，SRL4P 官方對應 i7-12700KF，足以確認內部矛盾；FPO 是批號，單靠相同 FPO 不能斷定同一顆實體 CPU。"
+  },
+  "m032": {
+    "status": "conflict",
+    "action": "維持隔離",
+    "evidenceKeys": [
+      "SRL4H",
+      "FPO-vs-ATPO"
+    ],
+    "reason": "印 i9-13900KF，但 SRL4H 官方對應 i9-12900K；身分矛盾確定，實際實體型號和修圖機制不能只憑 FPO 斷言。"
+  },
+  "m034": {
+    "status": "conflict",
+    "action": "維持隔離",
+    "evidenceKeys": [
+      "SRL4H",
+      "FPO-vs-ATPO"
+    ],
+    "reason": "印 i9-13900KF，但 SRL4H 官方對應 i9-12900K；身分矛盾確定，實際實體型號和修圖機制不能只憑 FPO 斷言。"
+  },
+  "m035": {
+    "status": "integrity-unverified",
+    "action": "維持暫不訓練，待來源／原檔核實",
+    "difference": "evidence-strength",
+    "reason": "i5-14400 可讀，S-spec/FPO 未顯示；空白不是已修圖的充分證據。"
+  },
+  "m036": {
+    "status": "integrity-unverified",
+    "action": "維持暫不訓練，待來源／原檔核實",
+    "difference": "evidence-strength",
+    "reason": "i5-12400 可讀，S-spec/FPO 未顯示；空白不是已修圖的充分證據。"
+  },
+  "m038": {
+    "status": "conflict",
+    "action": "維持隔離",
+    "evidenceKeys": [
+      "SRL4H",
+      "FPO-vs-ATPO"
+    ],
+    "reason": "印 i9-13900，但 SRL4H 官方對應 i9-12900K；身分矛盾確定，實際實體型號和修圖機制不能只憑 FPO 斷言。"
+  },
+  "c001": {
+    "status": "policy-review",
+    "action": "型號判斷一致；非型號遮碼是否允許，待使用者決定",
+    "difference": "policy-consistency",
+    "reason": "5800X3D 及 OPN 可讀，序號／矩陣有馬賽克。若採所有數位修改一律排除，不能仍列可訓練；建議將序號遮蔽與型號篡改分開。"
+  },
+  "c053": {
+    "status": "confirmed",
+    "action": "與 Claude 型號一致，補官方命名依據",
+    "evidenceKeys": [
+      "270K-Plus"
+    ],
+    "mappedModel": "Ultra 7 270K Plus",
+    "reason": "先盲讀到 270K PLUS，系列數字不清，Intel 原廠頁明確把該完整型號歸於 Ultra 7。"
+  },
+  "c060": {
+    "status": "conflict",
+    "action": "建議由確認／可訓練改為身分衝突隔離；不得逕改標 7950X",
+    "difference": "identity-conflict",
+    "evidenceKeys": [
+      "AMD-514",
+      "AMD-590"
+    ],
+    "reason": "原圖清楚是 100-000000514，不是 Claude 記的 100-000000590；圖上印 7900，AMD 官方 514 是 7950X、590 才是 7900。建議隔離，不能用印字或 OPN 任一側直接改標。"
+  },
+  "c093": {
+    "status": "unreadable-pending",
+    "action": "建議暫不訓練，請 Claude 單張原圖／來源確認",
+    "difference": "reading-uncertain",
+    "finalObservedModel": "unknown (3200G plausible, not independently certain)",
+    "reason": "首次盲讀為 3100；解盲後重看 3200G 也可能。原檔僅 300×400，型號區約 100px 寬，本次不把受提示後的可能讀法當獨立確認，也不宣稱確定標錯。保留原始盲讀和裁切。該類其餘 4 張擴查均讀為 3200G。"
+  },
+  "c100": {
+    "status": "policy-review",
+    "action": "型號判斷一致；非型號遮碼是否允許，待使用者決定",
+    "difference": "policy-consistency",
+    "reason": "盒貼 9600X 清楚，其他識別欄被覆蓋；與 c001 同屬遮蔽非型號資料的規則一致性問題，沒有證據顯示型號被改。"
+  }
+}

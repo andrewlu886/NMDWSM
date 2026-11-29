@@ -1,0 +1,52 @@
+{
+  "id": "h5b05-223-i03",
+  "label": "i9-13900K",
+  "stratumHint": "main",
+  "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/-tausch-intel-i9-13900k-z790-32gb-ddr5-fuer-amd-ryzen-x3d-am5/3578898051-225-2593",
+  "sourceDomain": "kleinanzeigen.de",
+  "sourceGroup": "kleinanzeigen.de:public-owner:66e0c4d5e40cfede",
+  "sourceGroupEvidence": "Public profile link plus human environment review required",
+  "publicProfileLinkSha256": "66e0c4d5e40cfedeedd080e4e545cd51b29eb52b5a806eea175970536babd9da",
+  "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/103baeeb-9ab4-4131-841d-cdc3d85bae0e?rule=$_59.JPG",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable image asset URL/path present in saved public HTML",
+  "pageSha256": "1c574b8bbf2844bda1ff501fb494f183cf4a2bbbec56125651d21fff64657dcd",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pages\\page-129a45984a4cec57.html",
+  "sha256": "b07a2b262724c4d8e9fe6c53265da2e747b14582e0215d255af09dcf72ba6513",
+  "pixelHash": "fd3ad86c7a9aeb82038081721014fd7cdd14d891b5eb9b678608f3572fa8b1ea",
+  "dHash": "dcc4c4d8d0d4d4d4",
+  "size": [
+    960,
+    720
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-223-i03_b07a2b2627.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/103baeeb-9ab4-4131-841d-cdc3d85bae0e?rule=$_59.JPG",
+  "dedup": {
+    "referencesCompared": 2599,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\散片\\i7-13700K_散片_005.jpg",
+        "label": "i7-13700K",
+        "sha256": "6ffe85b5d8d411f51c36d00acc15f53bbce6c1eae87d0a0e6740566a7accf340",
+        "dHashDistance": 6,
+        "rgb24Mae": 10.444444444444445,
+        "scopes": [
+          "formal"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\i7-13700KF\\1.jpg",
+        "label": "i7-13700KF",
+        "sha256": "1c0d22855a7439fb9345bc058d1a48371d8f749942faf7c6a6660f0403f208af",
+        "dHashDistance": 7,
+        "rgb24Mae": 10.394097222222221,
+        "scopes": [
+          "cpu-all"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

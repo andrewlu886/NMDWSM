@@ -1,0 +1,310 @@
+[
+  {
+    "model": "i9-13900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://news.mynavi.jp/article/20230224-2601169/",
+    "imageUrl": "https://news.mynavi.jp/article/20230224-2601169/images/002l.jpg",
+    "pageType": "public-review-photo",
+    "reading": {
+      "model": "i9-13900KS"
+    },
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://news.mynavi.jp",
+        "robotsStatus": 200,
+        "robotsSha256": "f165396c393cd9747cfaa9da282dc6143d5bdd8c1970b29b5b252a81b54e83c9",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://news.mynavi.jp",
+        "robotsStatus": 200,
+        "robotsSha256": "f165396c393cd9747cfaa9da282dc6143d5bdd8c1970b29b5b252a81b54e83c9",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i9-13900KS:f162f8f546",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261124_i9-13900KS_f162f8f546.jpg",
+    "sha256": "f162f8f546d49a546b5c00d17cbc78e3cf36a69f7ff0ae57ba2237d0263bef29",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      1200,
+      900
+    ],
+    "bytes": 209034,
+    "finalSourceUrl": "https://news.mynavi.jp/article/20230224-2601169/",
+    "finalImageUrl": "https://news.mynavi.jp/article/20230224-2601169/images/002l.jpg",
+    "downloadedUtc": "2026-11-23T19:37:56.798264+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\pending_f162f8f546.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261124_i9-13900KS_f162f8f546.jpg",
+      "sha256": "f162f8f546d49a546b5c00d17cbc78e3cf36a69f7ff0ae57ba2237d0263bef29",
+      "pixelHash": "db4de5d955ebb3fb14bd6b90ecf32a3979907c7a90e416607d026626a91f9a0a",
+      "dhash": "15338377410047155356",
+      "dhashHex": "d4dcdcfcfcbc9c9c",
+      "width": 1200,
+      "height": 900
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 38,
+      "comparisons": 1569,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          6,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_009.jpg",
+          86.81481481481481
+        ],
+        [
+          7,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KF\\散片\\i9-14900KF_散片_006.jpg",
+          93.73900462962963
+        ],
+        [
+          8,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\散片\\i3-14100_散片_025.jpg",
+          87.39293981481481
+        ],
+        [
+          9,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\散片\\i7-13700F_散片_004.jpg",
+          null
+        ],
+        [
+          9,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\散片\\i9-12900KF_散片_002.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "codexAssessment": "reject-by-codex for boxed quota: actual image is bare CPU top only, not a label or box window"
+  },
+  {
+    "model": "i9-14900F",
+    "appearance": "bare",
+    "sourceUrl": "https://kaspi.kz/shop/p/intel-core-i9-14900f-oem-117222044/",
+    "imageUrl": "https://resources.cdn-kaspi.kz/img/m/p/h88/hbb/85364019265566.jpg?format=gallery-large",
+    "pageType": "public-product-photo-needs-template-check",
+    "reading": {
+      "model": "i9-14900F",
+      "sSpec": "SRN3W",
+      "fpo": "L339E342"
+    },
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://kaspi.kz",
+        "robotsStatus": 200,
+        "robotsSha256": "2d4932e67dcb56ff8323fd05c40684c52484fc882649df15fe83074216e14ae5",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://resources.cdn-kaspi.kz",
+        "robotsStatus": 404,
+        "robotsSha256": null,
+        "error": null
+      }
+    ],
+    "id": "web20261124:i9-14900F:0af7dda381",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\散片\\codex_20261124_i9-14900F_0af7dda381.jpg",
+    "sha256": "0af7dda38164ff1ecea20c4721db947546566bfdbd77c0df1d17d4730ec8f877",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      1065,
+      1224
+    ],
+    "bytes": 476527,
+    "finalSourceUrl": "https://kaspi.kz/shop/p/intel-core-i9-14900f-oem-117222044/",
+    "finalImageUrl": "https://resources.cdn-kaspi.kz/img/m/p/h88/hbb/85364019265566.jpg?format=gallery-large",
+    "downloadedUtc": "2026-11-23T19:38:04.793242+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\pending_0af7dda381.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\散片\\codex_20261124_i9-14900F_0af7dda381.jpg",
+      "sha256": "0af7dda38164ff1ecea20c4721db947546566bfdbd77c0df1d17d4730ec8f877",
+      "pixelHash": "ff3d7394ab788095020cf98692b440cdec8869b26fff27d9675208ac1921d83c",
+      "dhash": "18160214197931841408",
+      "dhashHex": "fc060a9898bb9780",
+      "width": 1065,
+      "height": 1224
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 38,
+      "comparisons": 1569,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900F\\散片\\web_20261116_14900fspec_1.jpg",
+          "shaMatch": true,
+          "pixelMatch": true,
+          "dhashDistance": 0,
+          "mae24": 0.0
+        }
+      ],
+      "nearestDhash": [
+        [
+          0,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900F\\散片\\web_20261116_14900fspec_1.jpg",
+          0.0
+        ],
+        [
+          13,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\散片\\i5-12400F_散片_019.jpg",
+          null
+        ],
+        [
+          13,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900\\散片\\i9-13900_散片_001.jpg",
+          null
+        ],
+        [
+          14,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245K\\散片\\Ultra 5 245K_散片_004.jpg",
+          null
+        ],
+        [
+          15,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\散片\\i5-12400F_散片_009.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "codexAssessment": "reject-by-codex: formal fingerprint duplicate; cannot count as new group"
+  },
+  {
+    "model": "R7-5800X3D",
+    "appearance": "boxed",
+    "sourceUrl": "https://www.computerbase.de/forum/threads/beschaedigte-packung-bei-mindfactory-bestellung.2117313/",
+    "imageUrl": "https://www.computerbase.de/forum/attachments/img_20221203_130542-jpg.1291685/",
+    "pageType": "public-user-box-photo",
+    "reading": {
+      "model": "R7-5800X3D",
+      "opn": "100-100000651WOF",
+      "serial": "9KP7114W20331"
+    },
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.computerbase.de",
+        "robotsStatus": 200,
+        "robotsSha256": "e6a37ff9d382bc09f4fec58700f41f39bef7476819c083a237e5c5521ba33198",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://www.computerbase.de",
+        "robotsStatus": 200,
+        "robotsSha256": "e6a37ff9d382bc09f4fec58700f41f39bef7476819c083a237e5c5521ba33198",
+        "error": null
+      }
+    ],
+    "id": "web20261124:R7-5800X3D:d7c9b85c95",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_20261124_R7-5800X3D_d7c9b85c95.jpg",
+    "sha256": "d7c9b85c95b72ee83ed3af44b664393bf45a95d60218083392157ad34ed2344c",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      2976,
+      3968
+    ],
+    "bytes": 3227554,
+    "finalSourceUrl": "https://www.computerbase.de/forum/threads/beschaedigte-packung-bei-mindfactory-bestellung.2117313/",
+    "finalImageUrl": "https://www.computerbase.de/forum/attachments/img_20221203_130542-jpg.1291685/",
+    "downloadedUtc": "2026-11-23T19:38:11.456065+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X3D\\pending_d7c9b85c95.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_20261124_R7-5800X3D_d7c9b85c95.jpg",
+      "sha256": "d7c9b85c95b72ee83ed3af44b664393bf45a95d60218083392157ad34ed2344c",
+      "pixelHash": "1b8226ba8da38d39f945fad6c891f1d8a06a39e779e10d0a24ac3ee50413374d",
+      "dhash": "4331352391109381380",
+      "dhashHex": "3c1c0e0d1d1d0d04",
+      "width": 2976,
+      "height": 3968
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 38,
+      "comparisons": 1569,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          15,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\盒裝\\R5-5600X_盒裝_002.jpg",
+          null
+        ],
+        [
+          15,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\散片\\i5-12600KF_散片_0019.jpg",
+          null
+        ],
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\散片\\R5-4500_散片_009.jpg",
+          null
+        ],
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\散片\\i3-13100_散片_016.jpg",
+          null
+        ],
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KF\\盒裝\\i9-13900KF_盒裝_009.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "codexAssessment": "candidate; readable actual box label, proposed crop excludes green store stock sticker; please verify serial at native resolution",
+    "suggestedEntityGroup": "web20261124:R7-5800X3D:9KP7114W20331",
+    "suggestedCropBoxXYXY": [
+      1080,
+      2280,
+      2040,
+      3210
+    ],
+    "cropNeeded": true
+  }
+]

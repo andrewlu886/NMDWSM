@@ -1,0 +1,71 @@
+{
+  "copied": {
+    "models/cpu-vision/model.pt": {
+      "sha256": "19af836a437c64939c7c6caf530cdd91d6e72edc8d99130e41ecbdbfa7bdbc6c",
+      "bytes": 12539068,
+      "snapshot": "models__cpu-vision__model.pt"
+    },
+    "models/cpu-vision/metadata.json": {
+      "sha256": "9261586167ed1b96d1f1d24bdb3a2fa46d21ca83dfe3f8eea7282fdd50fa54a6",
+      "bytes": 11717,
+      "snapshot": "models__cpu-vision__metadata.json"
+    },
+    "models/cpu-vision/report.json": {
+      "sha256": "109aca5a13cc2ce8391c8147146d0549dea87e9340859676ab1e95f02f90d522",
+      "bytes": 906459,
+      "snapshot": "models__cpu-vision__report.json"
+    },
+    "models/cpu-vision/report.md": {
+      "sha256": "90eb9f636c1b34c5dbdc5a45bfb1f20e232b2f87ca5c156c0264b1975a052035",
+      "bytes": 2618,
+      "snapshot": "models__cpu-vision__report.md"
+    },
+    "models/cpu-vision/report-web-upload.json": {
+      "sha256": "cdcaaa04a08a692cf27ec2e36460b6d041c3df2a73edf57602f6999635116f2d",
+      "bytes": 83855,
+      "snapshot": "models__cpu-vision__report-web-upload.json"
+    },
+    "models/cpu-vision/label-review.json": {
+      "sha256": "4b06e0c394a01181371c31115dab4febd99dab0193001731551925cdd40f7194",
+      "bytes": 477,
+      "snapshot": "models__cpu-vision__label-review.json"
+    },
+    "models/cpu-vision/live-verification.json": {
+      "sha256": "2cd7c7da0450d77338585dc2fa27a054b58d1178a238b46d82b67cfab0de2ea7",
+      "bytes": 274,
+      "snapshot": "models__cpu-vision__live-verification.json"
+    },
+    ".cache/cpu-vision/dataset.json": {
+      "sha256": "d05a86148b8044037981ba301058339e899ddd24cd356eb069f4e81bfc26450d",
+      "bytes": 658031,
+      "snapshot": ".cache__cpu-vision__dataset.json"
+    },
+    ".cache/cpu-vision/ocr.json": {
+      "sha256": "8f67557206cf467a6211562da275fe6e898f72852734869784508062fe7517cc",
+      "bytes": 370315,
+      "snapshot": ".cache__cpu-vision__ocr.json"
+    }
+  },
+  "hashOnly": {
+    ".cache/cpu-vision/features.pt": {
+      "sha256": "4e7b962220ca9496009c4c209c4b7408d9985b1603cfb794276ebcb4af09f939",
+      "bytes": 4897313
+    },
+    ".cache/cpu-vision/baseline.db": {
+      "sha256": "45fc7ddf22bd491cac35a652287b41d031d427047fa20d79df7b37ab243b978c",
+      "bytes": 446464
+    },
+    "models/cpu-vision/ocr/craft_mlt_25k.pth": {
+      "sha256": "4a5efbfb48b4081100544e75e1e2b57f8de3d84f213004b14b85fd4b3748db17",
+      "bytes": 83152330
+    },
+    "models/cpu-vision/ocr/english_g2.pth": {
+      "sha256": "e2272681d9d67a04e2dff396b6e95077bc19001f8f6d3593c307b9852e1c29e8",
+      "bytes": 15143997
+    },
+    ".cache/cpu-vision/torch/hub/checkpoints/mobilenet_v3_large-5c1a4163.pth": {
+      "sha256": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+      "bytes": 22132113
+    }
+  }
+}

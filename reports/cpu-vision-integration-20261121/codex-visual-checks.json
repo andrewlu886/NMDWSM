@@ -1,0 +1,64 @@
+[
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D2\\散片\\web_20261116_x3d2_10.webp",
+    "codexJudgment": "R9-9950X3D2",
+    "visibleText": "AMD Ryzen 9 9950X3D2; Dual Edition",
+    "reason": "原圖完整SKU清楚；來源頁URL簡寫不構成照片錯標。",
+    "method": "Codex directly viewed original local image",
+    "claudeJudgment": "pending independent Claude review"
+  },
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285\\散片\\web_20261116_u285bare_4.jpg",
+    "codexJudgment": "Ultra 9 285",
+    "visibleText": "INTEL CORE ULTRA 9; 285; SRQD4; L503F562",
+    "reason": "照片可讀285，不是265KF；相似度命中只表示相似構圖，分割前仍保守處理。",
+    "method": "Codex directly viewed original local image",
+    "claudeJudgment": "pending independent Claude review"
+  },
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265KF\\散片\\Ultra 7 265KF_散片_002.jpg",
+    "codexJudgment": "Ultra 7 265KF",
+    "visibleText": "INTEL CORE ULTRA 7; 265KF; SRQCU; L441E713",
+    "reason": "型號、識別碼、批號及二維碼均與285圖不同。",
+    "method": "Codex directly viewed original local image",
+    "claudeJudgment": "pending independent Claude review"
+  },
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900F\\散片\\web_20261116_14900fspec_0.jpg",
+    "codexJudgment": "i9-14900F",
+    "visibleText": "INTEL CORE i9; i9-14900F; SRN3W; L334E139",
+    "reason": "原圖完整SKU與F尾碼清楚。",
+    "method": "Codex directly viewed original local image",
+    "claudeJudgment": "pending independent Claude review"
+  },
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\散片\\i7-12700_散片_008.jpg",
+    "folderLabel": "i7-12700",
+    "codexJudgment": "i7-12700K",
+    "visibleText": "i7-12700K; SRL4N; V130J002",
+    "reason": "原圖K清楚，與資料夾衝突，先隔離不自動改標。",
+    "method": "Codex directly viewed original local image",
+    "claudeJudgment": "pending independent Claude review",
+    "trainingStatus": "quarantine"
+  },
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_005.jpg",
+    "folderLabel": "i5-13400F",
+    "codexJudgment": "i5-13400",
+    "visibleText": "i5-13400; SRMBP; X246K594",
+    "reason": "原圖沒有F，與資料夾衝突，先隔離不自動改標。",
+    "method": "Codex directly viewed original local image",
+    "claudeJudgment": "pending independent Claude review",
+    "trainingStatus": "quarantine"
+  },
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\散片\\R7-7700X_散片_001.jpg",
+    "folderLabel": "R7-7700X",
+    "codexJudgment": "unknown",
+    "visibleText": "AMD Ryzen 7 7700; suffix faint",
+    "reason": "尾碼較淡，舊OCR讀無X，交Claude獨立確認；未確認不訓練。",
+    "method": "Codex directly viewed original local image",
+    "claudeJudgment": "pending independent Claude review",
+    "trainingStatus": "quarantine"
+  }
+]

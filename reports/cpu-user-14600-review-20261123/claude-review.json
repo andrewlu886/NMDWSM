@@ -1,0 +1,53 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-23",
+  "batch": "user i5-14600 bare chips",
+  "method": "Re-hashed all 5 originals and pending copies (all match the request). Viewed every original (converted to PNG in scratchpad for viewing only) and zoomed the marking areas of #4 and #5.",
+  "rows": [
+    {
+      "number": 1, "file": "1.webp", "sha256": "c260234392ae9a0bf42ad43392f214b07dbc89c298daa46809657bd8aa88d1f2",
+      "reading": {"model": "i5-14600", "sspec": "SRN44", "fpo": "L544F676"},
+      "realPhoto": true, "photoType": "shop product photo on white",
+      "verdict": "pass",
+      "reason": "Clean studio product shot, but natural heat-spreader texture, PCB print and contacts look like a real unit; no signs of a shared template or altered text (unlike the 13700KF #1 case). Stock photos can be reused across shops; the dedupe found no hit.",
+      "privacy": "none", "framing": "full chip in frame"
+    },
+    {
+      "number": 2, "file": "2.jpg", "sha256": "19f83b4556e12f14071c7b017237ef525b254cc64832208cdb2ca138d712e2ee",
+      "reading": {"model": "i5-14600", "sspec": "SRN44", "fpo": "L341E237"},
+      "realPhoto": true, "photoType": "seller photo on white sheet",
+      "verdict": "pass",
+      "reason": "All lines clear; small surface marks consistent with a used unit.",
+      "privacy": "none", "framing": "full chip in frame"
+    },
+    {
+      "number": 3, "file": "3.jpg", "sha256": "d54684c813315204c61a78a2ff655798a19e124db6b1e248c679f0495446c464",
+      "reading": {"model": "i5-14600", "sspec": "SRN44", "fpo": "L339E634"},
+      "realPhoto": true, "photoType": "seller photo on cardboard",
+      "verdict": "pass",
+      "reason": "All lines clear. Heavy scuffing on the lower heat spreader (wear), does not touch the markings.",
+      "privacy": "none", "framing": "full chip in frame"
+    },
+    {
+      "number": 4, "file": "4.jpg", "sha256": "a3e3de6d7396a47bd957c3c852365933ff71890cff3557d625e619c64f5126eb",
+      "reading": {"model": "i5-14600", "sspec": "SRN44", "fpo": "X405Q336"},
+      "realPhoto": true, "photoType": "in clear blister tray",
+      "verdict": "pass",
+      "reason": "919x518 and the chip is small, but zoomed markings are clear. The 5th character is Q: it has a tail at lower right, while the zero in '405' is a slashed zero in the same font. Glare only on the top-right corner of the heat spreader. The whole chip is inside the frame; only the tray extends past the edges.",
+      "privacy": "none", "framing": "full chip in frame"
+    },
+    {
+      "number": 5, "file": "5.jpg", "sha256": "ec43b6580655499fe58726450819bbc3496ad65f0ac980206d0a5ff3c06ee62c",
+      "reading": {"model": "i5-14600", "sspec": "SRN44", "fpo": "X530F152"},
+      "realPhoto": true, "photoType": "on black foam over printed packaging",
+      "verdict": "pass",
+      "reason": "415x739, low resolution, but zoomed markings are fully legible. Background text is printed packaging/label text; I see no personal name, phone, address or account name (not transcribed). The right PCB edge is slightly cut but the heat spreader and all markings are complete. A fingertip at the bottom edge does not cover the chip.",
+      "privacy": "no personal data seen", "framing": "right PCB edge slightly cut; markings complete"
+    }
+  ],
+  "disagreementsWithCodexInitialRead": [],
+  "summary": {"pass": [1, 2, 3, 4, 5], "uncertain": [], "reject": [], "distinctFpoGroups": 5},
+  "oldSameLabel": "Old formal images are one group (FPO X423P616); none of the 5 new FPOs match it.",
+  "independentUnitVerified": false,
+  "notes": ["No crops, masking or file changes made.", "Formal admission not authorized; nothing admitted."]
+}

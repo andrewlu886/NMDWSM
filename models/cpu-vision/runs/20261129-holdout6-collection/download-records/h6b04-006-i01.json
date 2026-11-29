@@ -1,0 +1,64 @@
+{
+  "id": "h6b04-006-i01",
+  "label": "i9-13900K",
+  "stratumHint": "main",
+  "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/intel-i9-13900k/3540763860-225-7748",
+  "sourceDomain": "kleinanzeigen.de",
+  "sourceGroup": "kleinanzeigen.de:public-owner:fafc5356b0f9abe5",
+  "sourceGroupEvidence": "Public profile plus human photographic-environment review required",
+  "publicProfileLinkSha256": "fafc5356b0f9abe58ccbba5618fcb741a1e9a4dce46f73e2daffbb3567e18367",
+  "previousSourceGroupSeen": false,
+  "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/22/2280d826-807d-47c5-8950-6db25f4a00a8?rule=$_59.JPG",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable asset URL/path present in saved public HTML",
+  "pageSha256": "34491674a5cc7a03ad08012eb6201ebc2f1dc2fcff88a6666e0f32ae2150dfeb",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\pages\\page-cf3499b5394f9431.html",
+  "titleHint": "Intel i9-13900K Brandenburg - Cottbus Vorschau",
+  "sha256": "b231bc08747610564ce2a9bba6c98e58e5fc280e7f154d64a4c0d94611f2d6da",
+  "pixelHash": "9f324f60cdd755d429b9d4c2faf92d35d9566d86d3219db90f2233ed650afb85",
+  "dHash": "808e074f470d9c98",
+  "size": [
+    782,
+    960
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\download-cache\\h6b04-006-i01_b231bc0874.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/22/2280d826-807d-47c5-8950-6db25f4a00a8?rule=$_59.JPG",
+  "dedup": {
+    "referencesCompared": 22013,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation\\extracted\\i9-13900\\散片\\i9-13900_散片_005.jpg",
+        "label": null,
+        "sha256": "1e0b2773e33ecea4e93efbbb9caac792eab68d8b8ee2b7829499a30527dc9844",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.22106481481481483,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation\\extracted\\i9-13900K\\散片\\i9-13900K_散片_031.jpg",
+        "label": null,
+        "sha256": "1e0b2773e33ecea4e93efbbb9caac792eab68d8b8ee2b7829499a30527dc9844",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.22106481481481483,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation\\extracted\\i9-14900K\\散片\\i9-14900K_散片_035.jpg",
+        "label": null,
+        "sha256": "1e0b2773e33ecea4e93efbbb9caac792eab68d8b8ee2b7829499a30527dc9844",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.22106481481481483,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

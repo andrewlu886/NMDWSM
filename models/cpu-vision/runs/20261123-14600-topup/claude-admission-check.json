@@ -1,0 +1,143 @@
+{
+  "reviewer": "claude",
+  "checkedAt": "2026-11-23",
+  "run": "20261123-14600-topup",
+  "result": "pass",
+  "method": "Independent script: re-hashed 5 copies and their _待審 sources, compared split-plan prefix to 13700kf-topup baseline row by row, matched every plan path to disk (path-based, since 12 unregistered originals are byte-identical to some admitted copies), re-hashed all protected-before entries, re-ran perceptual dedupe of the 5 candidates vs every root image except their own formal copies, plus 10 intra pairs.",
+  "baselineSha": "f79bf9c8e5c16393e7eee9ecfea1be9ac699fe0ce4d159a5306071323a9e63d8",
+  "baseRows": 1522,
+  "newRows": 1527,
+  "prefixIdentical": true,
+  "added": [
+    {
+      "dest": "i5-14600_散片_001.webp",
+      "sha": "c260234392ae9a0bf42ad43392f214b07dbc89c298daa46809657bd8aa88d1f2",
+      "shaRowOk": true,
+      "shaExpOk": true,
+      "srcShaOk": true,
+      "destOk": true,
+      "groupOk": true,
+      "labelOk": true,
+      "trainOk": true,
+      "indepFalseOk": true,
+      "srcConfirmedOk": true,
+      "matchFalseOk": true,
+      "fpoOk": true
+    },
+    {
+      "dest": "i5-14600_散片_002.jpg",
+      "sha": "19f83b4556e12f14071c7b017237ef525b254cc64832208cdb2ca138d712e2ee",
+      "shaRowOk": true,
+      "shaExpOk": true,
+      "srcShaOk": true,
+      "destOk": true,
+      "groupOk": true,
+      "labelOk": true,
+      "trainOk": true,
+      "indepFalseOk": true,
+      "srcConfirmedOk": true,
+      "matchFalseOk": true,
+      "fpoOk": true
+    },
+    {
+      "dest": "i5-14600_散片_003.jpg",
+      "sha": "d54684c813315204c61a78a2ff655798a19e124db6b1e248c679f0495446c464",
+      "shaRowOk": true,
+      "shaExpOk": true,
+      "srcShaOk": true,
+      "destOk": true,
+      "groupOk": true,
+      "labelOk": true,
+      "trainOk": true,
+      "indepFalseOk": true,
+      "srcConfirmedOk": true,
+      "matchFalseOk": true,
+      "fpoOk": true
+    },
+    {
+      "dest": "i5-14600_散片_004.jpg",
+      "sha": "a3e3de6d7396a47bd957c3c852365933ff71890cff3557d625e619c64f5126eb",
+      "shaRowOk": true,
+      "shaExpOk": true,
+      "srcShaOk": true,
+      "destOk": true,
+      "groupOk": true,
+      "labelOk": true,
+      "trainOk": true,
+      "indepFalseOk": true,
+      "srcConfirmedOk": true,
+      "matchFalseOk": true,
+      "fpoOk": true
+    },
+    {
+      "dest": "i5-14600_散片_005.jpg",
+      "sha": "ec43b6580655499fe58726450819bbc3496ad65f0ac980206d0a5ff3c06ee62c",
+      "shaRowOk": true,
+      "shaExpOk": true,
+      "srcShaOk": true,
+      "destOk": true,
+      "groupOk": true,
+      "labelOk": true,
+      "trainOk": true,
+      "indepFalseOk": true,
+      "srcConfirmedOk": true,
+      "matchFalseOk": true,
+      "fpoOk": true
+    }
+  ],
+  "allAddedOk": true,
+  "old14600": [
+    [
+      "web_20261116_eb14600_0.webp",
+      "train"
+    ],
+    [
+      "web_20261116_eb14600_1.webp",
+      "train"
+    ],
+    [
+      "web_20261116_i5_14600bare_2.jpg",
+      "train"
+    ]
+  ],
+  "rootScan": 1539,
+  "formalOnDisk": 1527,
+  "extra": [
+    "i7-13700KF\\1.jpg",
+    "i7-13700KF\\2.jpg",
+    "i7-13700KF\\3.webp",
+    "i7-13700KF\\4.webp",
+    "i7-13700KF\\5.webp",
+    "i7-13700KF\\6.webp",
+    "R5 5500GT\\MIsUh76.jpg",
+    "R5 5500GT\\s-l1600.webp",
+    "R5 5500GT\\s-l1601.webp",
+    "R5 5500GT\\s-l1602.webp",
+    "R5 5500GT\\s-l1603.webp",
+    "R5 5500GT\\s-l1604.webp"
+  ],
+  "protectedChecked": 4844,
+  "protectedChanged": 0,
+  "protectedChangedList": [],
+  "perceptualComparisons": 7670,
+  "intraPairs": 10,
+  "perceptualHits": [],
+  "nearest": [
+    3,
+    60.99305555555556,
+    "i5-14600_散片_001.webp vs i9-13900KF\\散片\\i9-13900KF_散片_005.jpg"
+  ],
+  "formalShaMismatch": 0,
+  "planPathsMissing": 0,
+  "notes": [
+    "Perceptual dedupe re-run by Claude: 7670 comparisons + 10 intra pairs, 0 hits. Nearest dHash 3 but MAE 61 (i5-14600_散片_001 vs i9-13900KF_散片_005), not a duplicate.",
+    "Old web_20261116_* three images unchanged, still train.",
+    "12 unregistered originals left in place, not in plan."
+  ],
+  "notDone": [
+    "no training",
+    "no install",
+    "no commit/push",
+    "no deletion or moves"
+  ]
+}

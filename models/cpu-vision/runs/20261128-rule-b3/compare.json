@@ -1,0 +1,207 @@
+{
+ "summary": {
+  "holdout4": {
+   "n": 101,
+   "before": {
+    "correct": 46,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 53,
+    "wrong": 0
+   }
+  },
+  "holdout4-borderline": {
+   "n": 1,
+   "before": {
+    "correct": 0,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 0,
+    "wrong": 0
+   }
+  },
+  "distractor": {
+   "n": 231,
+   "before": {
+    "correct": 2,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 4,
+    "wrong": 0
+   }
+  },
+  "fixedTest": {
+   "n": 138,
+   "before": {
+    "correct": 68,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 71,
+    "wrong": 0
+   }
+  },
+  "blind-legible": {
+   "n": 56,
+   "before": {
+    "correct": 31,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 34,
+    "wrong": 0
+   }
+  },
+  "blind-notLegible": {
+   "n": 138,
+   "before": {
+    "correct": 6,
+    "wrong": 0
+   },
+   "after": {
+    "correct": 6,
+    "wrong": 0
+   }
+  }
+ },
+ "changes": [
+  {
+   "set": "holdout4",
+   "id": "h4b08-050",
+   "truth": "i9-14900KF",
+   "before": null,
+   "after": "i9-14900KF",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "holdout4",
+   "id": "h4b10-p01-i06",
+   "truth": "Ultra 7 265K",
+   "before": null,
+   "after": "Ultra 7 265K",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "holdout4",
+   "id": "h4b07-1-11",
+   "truth": "i5-14500",
+   "before": null,
+   "after": "i5-14500",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "holdout4",
+   "id": "h4b04-1-10",
+   "truth": "i5-13400F",
+   "before": null,
+   "after": "i5-13400F",
+   "reasonAfter": "accepted",
+   "region": "label-0"
+  },
+  {
+   "set": "holdout4",
+   "id": "h4b08-005",
+   "truth": "i7-14700KF",
+   "before": null,
+   "after": "i7-14700KF",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "holdout4",
+   "id": "h4b04-1-09",
+   "truth": "i5-13400F",
+   "before": null,
+   "after": "i5-13400F",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "holdout4",
+   "id": "h4b08-010",
+   "truth": "Ryzen 7 5700G",
+   "before": null,
+   "after": "Ryzen 7 5700G",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "distractor",
+   "id": "unreadable:80c56c25d2",
+   "truth": "Ryzen 9 5900X",
+   "before": null,
+   "after": "Ryzen 9 5900X",
+   "reasonAfter": "accepted",
+   "region": "label-1"
+  },
+  {
+   "set": "distractor",
+   "id": "holdout3:94",
+   "truth": "i9-12900K",
+   "before": null,
+   "after": "i9-12900K",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "fixedTest",
+   "id": "be924093216f",
+   "truth": "i5-13400F",
+   "before": null,
+   "after": "i5-13400F",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "fixedTest",
+   "id": "73c6f34e9158",
+   "truth": "i7-12700KF",
+   "before": null,
+   "after": "i7-12700KF",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "fixedTest",
+   "id": "43567a013be6",
+   "truth": "i9-13900F",
+   "before": null,
+   "after": "i9-13900F",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "blind-legible",
+   "id": "1854a09dd7b1",
+   "truth": "Ryzen 7 5700X",
+   "before": null,
+   "after": "Ryzen 7 5700X",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "blind-legible",
+   "id": "408bbb8b665f",
+   "truth": "Ultra 5 250K Plus",
+   "before": null,
+   "after": "Ultra 5 250K Plus",
+   "reasonAfter": "accepted",
+   "region": "code-0"
+  },
+  {
+   "set": "blind-legible",
+   "id": "7e301e3e66dc",
+   "truth": "i9-12900K",
+   "before": null,
+   "after": "i9-12900K",
+   "reasonAfter": "accepted",
+   "region": "label-0"
+  }
+ ]
+}

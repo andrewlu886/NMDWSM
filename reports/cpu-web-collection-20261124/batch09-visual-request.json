@@ -1,0 +1,206 @@
+[
+  {
+    "model": "i5-14600K",
+    "appearance": "bare",
+    "sourceUrl": "https://kakaku.com/item/K0001577325/",
+    "imageUrl": "https://revimg03.kakaku.k-img.com/images/smartphone/icv/review_788534_l.jpg",
+    "pageType": "public-user-review-photo",
+    "reading": {
+      "model": "i5-14600K",
+      "sSpec": "SRN43",
+      "fpo": "X334P426"
+    },
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://kakaku.com",
+        "robotsStatus": 200,
+        "robotsSha256": "7373e2a7c5c2162ac8bd8ab359181b8e87ac599910571882c9acfa06f630e9c6",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://revimg03.kakaku.k-img.com",
+        "robotsStatus": 200,
+        "robotsSha256": "725e66384b26f0549548b63f26ccb6c99fc56fa3c4d3ae1c0dc5c5cfdef36b18",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i5-14600K:29818eb5fc",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600K\\散片\\codex_20261124_i5-14600K_29818eb5fc.jpg",
+    "sha256": "29818eb5fc370d1b89cdcb2a165ef707fc4a65babc1db9efb26756aea08d516a",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      596,
+      596
+    ],
+    "bytes": 68477,
+    "finalSourceUrl": "https://kakaku.com/item/K0001577325/",
+    "finalImageUrl": "https://revimg03.kakaku.k-img.com/images/smartphone/icv/review_788534_l.jpg",
+    "downloadedUtc": "2026-11-23T19:43:52.730827+00:00",
+    "imageToPageMatchVerified": false,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600K\\pending_29818eb5fc.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14600K\\散片\\codex_20261124_i5-14600K_29818eb5fc.jpg",
+      "sha256": "29818eb5fc370d1b89cdcb2a165ef707fc4a65babc1db9efb26756aea08d516a",
+      "pixelHash": "ff96d98c70577a42e27014edae365376392fa077344623a7deb850a63477a5f2",
+      "dhash": "4557430871551590166",
+      "dhashHex": "3f3f3f3b3b3b3f16",
+      "width": 596,
+      "height": 596
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 46,
+      "comparisons": 1577,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          8,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285\\散片\\Ultra 9 285_散片_004.png",
+          42.56539351851852
+        ],
+        [
+          10,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\散片\\Ultra 7 265K_散片_003.jpg",
+          null
+        ],
+        [
+          10,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_008.jpg",
+          null
+        ],
+        [
+          10,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\散片\\web_20261122_batch2_b297.jpg",
+          null
+        ],
+        [
+          10,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\散片\\i7-12700KF_散片_003.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "codexAssessment": "candidate; user review 596px photo, about 450px CPU short side, slightly soft but letters readable; different from known legacy X334P191/L334E036 and weak L337D922",
+    "suggestedEntityGroup": "web20261124:i5-14600K:X334P426"
+  },
+  {
+    "model": "i5-13600KF",
+    "appearance": "bare",
+    "sourceUrl": "https://uk.webuy.com/product-detail/?id=SCPUINTI513600KF",
+    "imageUrl": "https://uk.static.webuy.com/product_images/Computing/Processors%20-%20Intel/SCPUINTI513600KF_l.jpg",
+    "pageType": "catalog-photo-needs-authenticity-check",
+    "reading": {
+      "model": "i5-13600KF",
+      "sSpec": "SRMBE",
+      "fpo": "X233K601"
+    },
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://uk.webuy.com",
+        "robotsStatus": 200,
+        "robotsSha256": "d76291411bb00232b226b9735ce21d96639ae70ba382b839df7e1a5b01d1434c",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://uk.static.webuy.com",
+        "robotsStatus": 404,
+        "robotsSha256": null,
+        "error": null
+      }
+    ],
+    "id": "web20261124:i5-13600KF:5b53f2d0b8",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-13600KF\\散片\\codex_20261124_i5-13600KF_5b53f2d0b8.jpg",
+    "sha256": "5b53f2d0b82184b0d8b40cf62ea653c7b88c0f164cc0deb5d3cf36ed081359ac",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      402,
+      480
+    ],
+    "bytes": 112420,
+    "finalSourceUrl": "https://uk.webuy.com/product-detail/?id=SCPUINTI513600KF",
+    "finalImageUrl": "https://uk.static.webuy.com/product_images/Computing/Processors%20-%20Intel/SCPUINTI513600KF_l.jpg",
+    "downloadedUtc": "2026-11-23T19:43:57.144697+00:00",
+    "imageToPageMatchVerified": false,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-13600KF\\pending_5b53f2d0b8.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-13600KF\\散片\\codex_20261124_i5-13600KF_5b53f2d0b8.jpg",
+      "sha256": "5b53f2d0b82184b0d8b40cf62ea653c7b88c0f164cc0deb5d3cf36ed081359ac",
+      "pixelHash": "e523aa82b9b143f9f99e733e6e82389c563b4d1f42ff0450bc52f23382087d5c",
+      "dhash": "3967424127370341683",
+      "dhashHex": "370f1f3939392d33",
+      "width": 402,
+      "height": 480
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 46,
+      "comparisons": 1577,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          7,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\散片\\i7-13700F_散片_002.jpg",
+          29.07175925925926
+        ],
+        [
+          9,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700K\\散片\\i7-12700K_散片_001.jpg",
+          null
+        ],
+        [
+          9,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\散片\\i9-12900F_散片_001.jpg",
+          null
+        ],
+        [
+          10,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\散片\\i7-12700_散片_004.jpg",
+          null
+        ],
+        [
+          10,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\散片\\i9-12900KF_散片_001.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "codexAssessment": "authenticity uncertain: catalog photo has red smudge/PCB00380; compare same base image for i5-13600K, possible altered catalog image; do not pass on legibility alone",
+    "knownLegacySameModelIdentifiers": [
+      "L234E517",
+      "X235K048 (wrong K model legacy photo)",
+      "X413H335",
+      "X313L534"
+    ],
+    "suggestedEntityGroup": "web20261124:i5-13600KF:X233K601"
+  }
+]

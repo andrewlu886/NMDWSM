@@ -1,0 +1,95 @@
+{
+  "reading": {
+    "model": "i3-12100",
+    "sSpec": "SRL62",
+    "fpo": "X145L615"
+  },
+  "blockedKnownFpos": [
+    "V136J789",
+    "V145H587",
+    "V203H456",
+    "V216J149",
+    "X145L783",
+    "X210K567",
+    "X211G866",
+    "X213P213",
+    "X238J634"
+  ],
+  "matches": [],
+  "sameModelFormalCount": 21,
+  "originalDimensionBareImagesViewedThisAdmission": [
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_001.jpg",
+      "sha256": "c2f0bf1cdd70cfe28a31c87e17c037ddacd083d1f48df057da7fb11fa99d2788",
+      "readingFpo": "X211G866",
+      "split": "train"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_005.png",
+      "sha256": "47289255fd8dd9f25442a97eb3d12650bca9ad33e1ee3c9f9393558f4b4305d6",
+      "readingFpo": "X145L783",
+      "split": null
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_006.jpg",
+      "sha256": "bec674c5604af582d984b99dbcc896565b071cd8bfc3efe74ece5cde8a4fd2a6",
+      "readingFpo": "V145H587",
+      "split": "train"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_007.jpg",
+      "sha256": "1de2d7ab1f4ab32215fc6467c7da4151a1a97ef6f278faf52b27ce1047ead719",
+      "readingFpo": "X210K567",
+      "split": "train"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_011.png",
+      "sha256": "fa919a438d62fae4cde3ab119a43cc4d1b7511a46c9cd89a680a2cf44b5bd4cd",
+      "readingFpo": "X213P213",
+      "split": null
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_012.jpg",
+      "sha256": "bc20a41cc202d94dd49dd61bf1df38f89f97845ee7af8dea21d4b960b2bf4ee9",
+      "readingFpo": "V216J149",
+      "split": null
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_016.jpg",
+      "sha256": "fb0c90d441edeacdd5a4b7c5dea3696878f057935eea009b838e2e90532e1d25",
+      "readingFpo": "V203H456",
+      "split": "test"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_017.jpg",
+      "sha256": "94409e9f83cfc564f2cb16389537472a91f0bd7d8284aa71a57c7a9b6672c21b",
+      "readingFpo": "V136J789",
+      "split": "train"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_018.jpg",
+      "sha256": "a191149abdfaf4ee5abd4261f98752c8379eb2f18aab40e45744473c27350cca",
+      "readingFpo": "X210K567",
+      "split": null
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_029.jpg",
+      "sha256": "1f278cc27c5971c4f4fe3b3e0026fbc26f190c077ae2080b5088984deab6fbe4",
+      "readingFpo": "V216J149",
+      "split": null
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_038.jpg",
+      "sha256": "76fa37f6dce02cf6f39ab0cefed72acfc8661d4b43c05e828ce27c686ab08289",
+      "readingFpo": "X238J634",
+      "split": "test"
+    }
+  ],
+  "newSourceViewedAtOriginalDimensions": true,
+  "newSourceDimensions": [
+    650,
+    567
+  ],
+  "candidateNoVisibleWatermarkOrDigitalRedaction": true,
+  "independentUnitVerified": false
+}

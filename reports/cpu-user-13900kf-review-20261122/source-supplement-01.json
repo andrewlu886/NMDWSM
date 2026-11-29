@@ -1,0 +1,68 @@
+{
+  "batch": "20261122-user-i9-13900KF",
+  "providedBy": "user",
+  "sourceCount": 6,
+  "mappingStatus": "inferred-from-user-supplied-order; attachments 5 and 6 share identical SHA256",
+  "mappingExplicitlyConfirmedByUser": false,
+  "trackingParametersRemovedFromEbayAndAmazon": true,
+  "noPosterNamesRecorded": true,
+  "pageAccessNote": "Public web retrieval attempted without logging in, uploading images, or operating Chrome. Most pages could not be retrieved. No challenge or access restriction was bypassed. A supplied URL is not a verified image-to-page match.",
+  "rows": [
+    {
+      "attachmentNumbers": [1],
+      "url": "https://www.ebay.com/itm/366820284789",
+      "platform": "ebay",
+      "postDate": null,
+      "dateStatus": "not supplied or verified",
+      "pageAccess": "web-tool-unavailable",
+      "imageToPageMatchVerified": false
+    },
+    {
+      "attachmentNumbers": [2],
+      "url": "https://www.ebay.com/itm/405647873961",
+      "platform": "ebay",
+      "postDate": null,
+      "dateStatus": "original publication date unknown; listing update date is not publication date",
+      "pageAccess": "retrieved; listing identifies i9-13900KF",
+      "imageToPageMatchVerified": false,
+      "reviewEligibility": "remains rejected for account watermark"
+    },
+    {
+      "attachmentNumbers": [3],
+      "url": "https://www.ebay.com/itm/336892291308",
+      "platform": "ebay",
+      "postDate": null,
+      "dateStatus": "not supplied or verified",
+      "pageAccess": "web-tool-unavailable",
+      "imageToPageMatchVerified": false
+    },
+    {
+      "attachmentNumbers": [4],
+      "url": "https://shopee.tw/I9-13900KF-%E6%AD%A3%E5%BC%8F%E7%89%88-%E4%BF%9D%E5%9B%BA%E5%88%B02027-i.1372221795.43733961121",
+      "platform": "shopee",
+      "postDate": null,
+      "dateStatus": "not supplied or verified",
+      "pageAccess": "web-tool-unavailable",
+      "imageToPageMatchVerified": false
+    },
+    {
+      "attachmentNumbers": [5, 6],
+      "url": "https://feebee.com.tw/rd/3UzR4s7bnTM1ab8y-FrV8Buz41FsnfXAz02unbkz5M1mJUNWtKzDN8-w3AaFpbNAgLzUCHRAGA6hgoox64WTuKdADfjU1lfj6rP9uqMqIIec8wTvfDEzRhPuKB07vl6eN_jL_5jtJr-x5MHaqeESESCXTqvuK0hOKXhaDVRk008tOfl61Qx9ViQTl54rbwjOdJrLzGJitLKlbTdYecU_HpeUDcHrV7Q6xTSMLlfNA1ehkJn34BSEeCx63fuh_8j-XRQj4G9r6PoOHfO_HhP3vklZemvFCM4-MEqMVwfsi4brTy28YNRlnG9ZbChHwvH6xPGFPmRO2mTmqKiPvc_uTRBprdtKICcOetjLb6ApA4qC7kF7t-DBj9_TwFi0LO9Y960_fAbrLcWOjgtsf1ffODE3dY7DDBuEMSf_OypUvFPvU5Y8GSMO9h-bUuGTaXNn61xCgCKblK1-mEZPOpBEvm-I5RsG5Iou23EBA018zLRIJ-rZ7Ajw4EwkEfGsoZj7ix8",
+      "platform": "feebee-redirect",
+      "postDate": null,
+      "dateStatus": "not supplied or verified",
+      "pageAccess": "web-tool-unavailable; final merchant URL unknown",
+      "imageToPageMatchVerified": false
+    },
+    {
+      "attachmentNumbers": [7],
+      "url": "https://www.amazon.com/dp/B0FDH167D6",
+      "platform": "amazon",
+      "postDate": null,
+      "dateStatus": "not supplied or verified",
+      "pageAccess": "web-tool-unavailable; subsequent search reports non-retryable robots restriction",
+      "imageToPageMatchVerified": false
+    }
+  ],
+  "admissionStatus": "review supplement only; no formal dataset admission or training authorization"
+}

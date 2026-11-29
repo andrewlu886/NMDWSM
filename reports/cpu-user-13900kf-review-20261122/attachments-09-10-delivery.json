@@ -1,0 +1,37 @@
+{
+  "bridgeRequestId": 66,
+  "bridgeReplyId": 67,
+  "newAttachments": [
+    9,
+    10
+  ],
+  "rows": [
+    {
+      "number": 9,
+      "verdict": "pass",
+      "reading": {
+        "sku": "i9-13900KF",
+        "sSpec": "SRMBJ",
+        "fpo": "X310K988",
+        "fpoStatus": "confirmed"
+      },
+      "formallyIncludable": false
+    },
+    {
+      "number": 10,
+      "verdict": "pass-same-group",
+      "reading": {
+        "sku": "i9-13900KF",
+        "sSpec": "SRMBJ",
+        "fpo": "L324E903",
+        "fpoStatus": "confirmed"
+      },
+      "formallyIncludable": false
+    }
+  ],
+  "baselineImagesUnchanged": 1502,
+  "formalAdmissions": 0,
+  "trainingStarted": false,
+  "sourceJson": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i9-13900KF\\source_20261123_user13900kf_09_10_reviewed_v6.json",
+  "report": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-13900kf-review-20261122\\claude-review-v6.md"
+}

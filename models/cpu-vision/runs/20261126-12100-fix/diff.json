@@ -1,0 +1,32 @@
+{
+  "baselinePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261126-14700f-fix\\split-plan.json",
+  "baselineSha256": "8347aa6ae261c752615e283ea3f535b96054972d55cc6d3029b257e028345a6a",
+  "oldRows": 1636,
+  "newRows": 1637,
+  "modifiedExistingRows": 1,
+  "addedRows": 1,
+  "unchangedExistingRows": 1635,
+  "changedRowIndexZeroBased": 7,
+  "changedRowPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_017.jpg",
+  "changedFields": {
+    "split": {
+      "before": "train",
+      "after": null
+    },
+    "excludedReason": {
+      "beforeFieldPresent": false,
+      "after": "S-spec SRL63 belongs to i3-12100F; label/S-spec mismatch, likely relabelled"
+    },
+    "excludedBy": {
+      "beforeFieldPresent": false,
+      "after": "user-decision-20261126"
+    }
+  },
+  "unchangedOtherFieldsInChangedRow": true,
+  "allOtherRowsExactlyEqual": true,
+  "appendedRowIndexZeroBased": 1636,
+  "appendedPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_039.png",
+  "appendedSplit": "train",
+  "excludedImageFileUnchanged": true,
+  "frozen016RowAndFileUnchanged": true
+}

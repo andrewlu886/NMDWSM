@@ -1,0 +1,73 @@
+{
+  "selected": 199,
+  "main": {
+    "images": 107,
+    "core": 100,
+    "borderline": 7,
+    "unitGroups": 105,
+    "sourceGroups": 105,
+    "byCategory": {
+      "盒裝": 50,
+      "散片": 57
+    },
+    "byStratum": {
+      "main": 107
+    },
+    "kleinanzeigen": 92,
+    "otherDomains": 15
+  },
+  "mainCore": {
+    "images": 100,
+    "core": 100,
+    "borderline": 0,
+    "unitGroups": 98,
+    "sourceGroups": 98,
+    "byCategory": {
+      "盒裝": 49,
+      "散片": 51
+    },
+    "byStratum": {
+      "main": 100
+    },
+    "kleinanzeigen": 86,
+    "otherDomains": 14
+  },
+  "challenge": {
+    "images": 92,
+    "core": 90,
+    "borderline": 2,
+    "unitGroups": 90,
+    "sourceGroups": 89,
+    "byCategory": {
+      "nonCpu": 30,
+      "散片": 48,
+      "盒裝": 14
+    },
+    "byStratum": {
+      "nonCpu": 30,
+      "notLegibleSupportedCpu": 31,
+      "unsupportedCpu": 31
+    },
+    "kleinanzeigen": 88,
+    "otherDomains": 4
+  },
+  "buckets": {
+    "main-core": 100,
+    "challenge-nonCpu": 30,
+    "challenge-notLegibleSupportedCpu": 30,
+    "challenge-unsupportedCpu": 30,
+    "main-borderline": 7,
+    "challenge-borderline": 2
+  },
+  "allUnitGroups": 178,
+  "sharedChallengeImagesWithMain": 17,
+  "mainLabels": 66,
+  "selectedReuseImages": 76,
+  "maximumSourceGroupImages": 2,
+  "remainingMainCore": 0,
+  "remainingChallengeCore": {
+    "nonCpu": 0,
+    "notLegibleSupportedCpu": 0,
+    "unsupportedCpu": 0
+  }
+}

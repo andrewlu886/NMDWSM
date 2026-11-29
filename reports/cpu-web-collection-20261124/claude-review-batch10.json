@@ -1,0 +1,62 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "independentUnitVerified": false,
+  "batch": "web collection batch10 (3 files)",
+  "method": "Re-hashed (match); viewed originals and crops; compared old same-model bare photos visually.",
+  "rows": [
+    {
+      "model": "Ultra 7 270K Plus",
+      "appearance": "bare",
+      "sha256prefix": "b934ae0443",
+      "reading": {
+        "sSpec": "SA4V6",
+        "fpo": "L601L426"
+      },
+      "verdict": "pass-with-crop",
+      "reason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Sharp.",
+      "oldCheck": "Old V611G791, V552G523, V552G521. No match.",
+      "crop": "claude-crop-Ultra 7 270K Plus-b934ae0443.json, SHA e6147039…",
+      "entityGroup": "web20261124:Ultra 7 270K Plus:L601L426"
+    },
+    {
+      "model": "i5-13600KF",
+      "appearance": "bare",
+      "sha256prefix": "fe0db00ddf",
+      "reading": {
+        "sSpec": "SRMBE",
+        "fpo": "X329N021"
+      },
+      "verdict": "pass-with-crop",
+      "reason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Sharp.",
+      "oldCheck": "Old L234E517, X413H335, X313L534 (and 002 is actually a 13600K X235K048). No match.",
+      "crop": "claude-crop-i5-13600KF-fe0db00ddf.json, SHA e09a8634…",
+      "entityGroup": "web20261124:i5-13600KF:X329N021"
+    },
+    {
+      "model": "i7-14700F",
+      "appearance": "bare",
+      "sha256prefix": "46418d7698",
+      "reading": {
+        "sSpec": "SRN3Z",
+        "fpo": "X416L577"
+      },
+      "verdict": "pass-with-crop",
+      "reason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Slightly soft but chip about 640 px and every line unambiguous.",
+      "oldCheck": "Old L416E083 (SRN3Z), X346N090 (SRN3Z), X327F365 (SRN26, see note). No match. SRN3Z matches the old real 14700F photos.",
+      "crop": "claude-crop-i7-14700F-46418d7698.json, SHA 3d29382d…",
+      "entityGroup": "web20261124:i7-14700F:X416L577"
+    }
+  ],
+  "summary": {
+    "pass": [
+      "Ultra 7 270K Plus",
+      "i5-13600KF X329N021",
+      "i7-14700F"
+    ]
+  },
+  "sideFinding": "Old formal i7-14700F photo with SRN26 X327F365: SRN26 and X327F365 are the S-spec/FPO seen on old i3-14100 photos, so that old 14700F image is likely a relabelled template. Reported only; not changed.",
+  "notes": [
+    "Nothing admitted."
+  ]
+}

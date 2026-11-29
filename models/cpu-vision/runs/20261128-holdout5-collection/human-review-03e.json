@@ -1,0 +1,331 @@
+{
+  "reviewedRange": "snapshot-03-early05, through h5b03-121",
+  "method": "Visual review; native CPU and sticker views inspected. All provisional pending identity and mutual dedup.",
+  "eligible": [
+    {
+      "id": "h5b03-097-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9ALS388Q50246",
+      "reading": {},
+      "environmentNote": "Back of CPU in same hand/clamshell"
+    },
+    {
+      "id": "h5b03-099-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:099",
+      "reading": {},
+      "environmentNote": "Overexposed distant CPU in clamshell, complete SKU not legible"
+    },
+    {
+      "id": "h5b03-101-i04",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:101-ssd",
+      "reading": {
+        "object": "Corsair MP510 SSD installed on motherboard"
+      },
+      "environmentNote": "Close M.2 SSD and RAM, no CPU visible"
+    },
+    {
+      "id": "h5b03-102-i01",
+      "label": "i5-14400F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X429N144",
+      "reading": {
+        "model": "Intel Core i5-14400F",
+        "sSpec": "SRN47",
+        "fpo": "X429N144"
+      },
+      "environmentNote": "Blue physical box on dark PC top, purple wall; paired CPU in gallery"
+    },
+    {
+      "id": "h5b03-102-i02",
+      "label": "i5-14400F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X429N144",
+      "reading": {
+        "model": "Intel Core i5-14400F",
+        "sSpec": "SRN47",
+        "fpo": "X429N144"
+      },
+      "environmentNote": "CPU installed in open LGA socket, close native photo"
+    },
+    {
+      "id": "h5b03-103-i01",
+      "label": "i5-14400F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X429N174",
+      "reading": {
+        "model": "Intel Core i5-14400F",
+        "sSpec": "SRN47",
+        "fpo": "X429N174"
+      },
+      "environmentNote": "Blue box on orange/blue swirl fabric, paired CPU same gallery"
+    },
+    {
+      "id": "h5b03-103-i02",
+      "label": "i5-14400F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X429N174",
+      "reading": {
+        "model": "Intel Core i5-14400F",
+        "sSpec": "SRN47",
+        "fpo": "X429N174"
+      },
+      "environmentNote": "Clamshell on orange/blue swirl fabric"
+    },
+    {
+      "id": "h5b03-104-i01",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:104-cooler",
+      "reading": {
+        "object": "Intel stock CPU cooler"
+      },
+      "environmentNote": "Real fan on dark wood without CPU"
+    },
+    {
+      "id": "h5b03-107-i04",
+      "label": "i9-13900K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X402M551",
+      "reading": {
+        "model": "Intel Core i9-13900K",
+        "sSpec": "SRMBH",
+        "fpo": "X402M551",
+        "serial": "U48G23E401226",
+        "partNumber": "BX8071513900K"
+      },
+      "environmentNote": "Physical box sticker over dark desk mat next to blue keyboard"
+    },
+    {
+      "id": "h5b03-109-i01",
+      "label": "i9-13900K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X235K434",
+      "reading": {
+        "model": "Intel Core i9-13900K",
+        "sSpec": "SRMBH",
+        "fpo": "X235K434"
+      },
+      "environmentNote": "CPU centered on diagonal dark woodgrain"
+    },
+    {
+      "id": "h5b03-109-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:X235K434",
+      "reading": {},
+      "environmentNote": "Back of same CPU"
+    },
+    {
+      "id": "h5b03-110-i01",
+      "label": "i9-13900",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X345N922",
+      "reading": {
+        "model": "Intel Core i9-13900",
+        "sSpec": "SRMB6",
+        "fpo": "X345N922"
+      },
+      "environmentNote": "Close CPU on gray woven fabric"
+    },
+    {
+      "id": "h5b03-112-i02",
+      "label": "i9-13900KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X347Q580",
+      "reading": {
+        "model": "Intel Core i9-13900KF",
+        "sSpec": "SRMBJ",
+        "fpo": "X347Q580"
+      },
+      "environmentNote": "Box and CPU clamshell over ASUS motherboard box, complete KF printed on box"
+    },
+    {
+      "id": "h5b03-112-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:X347Q580",
+      "reading": {
+        "sSpec": "SRMBJ",
+        "fpo": "X347Q580"
+      },
+      "environmentNote": "CPU through clamshell with hotspot over final suffix; insufficient complete model by itself"
+    },
+    {
+      "id": "h5b03-113-i01",
+      "label": "R9-9900X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9ANL031T50288",
+      "reading": {
+        "model": "AMD Ryzen 9 9900X",
+        "opn": "100-000000662",
+        "batch": "2534SUY",
+        "serial": "9ANL031T50288"
+      },
+      "environmentNote": "Clamshell closeup against dark surface"
+    },
+    {
+      "id": "h5b03-113-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9ANL031T50288",
+      "reading": {},
+      "environmentNote": "Back of same CPU in clamshell"
+    },
+    {
+      "id": "h5b03-114-i01",
+      "label": "R9-9900X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9MN9253Q50345",
+      "reading": {
+        "model": "AMD Ryzen 9 9900X3D",
+        "opn": "100-000001368",
+        "batch": "2520PGE",
+        "serial": "9MN9253Q50345"
+      },
+      "environmentNote": "CPU on AM5 clamshell and orange retail box"
+    },
+    {
+      "id": "h5b03-114-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9MN9253Q50345",
+      "reading": {},
+      "environmentNote": "Back of same CPU"
+    },
+    {
+      "id": "h5b03-115-i03",
+      "label": "R9-9900X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:115",
+      "reading": {
+        "model": "AMD Ryzen 9 9900X3D",
+        "serial": null
+      },
+      "environmentNote": "Gray box side label on cream desk"
+    },
+    {
+      "id": "h5b03-118-i02",
+      "label": "R9-9900X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:118",
+      "reading": {
+        "model": "AMD Ryzen 9 9900X3D",
+        "serial": null
+      },
+      "environmentNote": "Box held in front of Aorus motherboard package against red furniture"
+    },
+    {
+      "id": "h5b03-119-i03",
+      "label": "i9-14900KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X510M141",
+      "reading": {
+        "model": "Intel Core i9-14900KF",
+        "sSpec": "SRN49",
+        "fpo": "X510M141",
+        "serial": "U5971LE001678",
+        "partNumber": "BX8071514900KF"
+      },
+      "environmentNote": "Box SKU sticker sideways on white tabletop"
+    },
+    {
+      "id": "h5b03-120-i01",
+      "label": "i9-14900KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:120",
+      "reading": {
+        "model": "Intel Core i9-14900KF",
+        "serial": null
+      },
+      "environmentNote": "Box front on amber varnished wood"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b03-098-",
+      "reason": "Retail advertisement/catalog and software screen"
+    },
+    {
+      "idPrefix": "h5b03-100-",
+      "reason": "Generic rendered i9 box image framed in screenshot"
+    },
+    {
+      "idPrefix": "h5b03-105-",
+      "reason": "Repeated digital seller/location watermark across photos"
+    },
+    {
+      "idPrefix": "h5b03-106-",
+      "reason": "Strong AI/upscaling/retouch artifacts: malformed logo/data-matrix and manufacturing characters; not a clean unmodified photograph"
+    },
+    {
+      "idPrefix": "h5b03-108-",
+      "reason": "Assembled PC with CPU hidden"
+    },
+    {
+      "idPrefix": "h5b03-111-",
+      "reason": "Task-manager screen and hidden CPU PC internals"
+    },
+    {
+      "idPrefix": "h5b03-116-",
+      "reason": "Software screen photo and built PC"
+    },
+    {
+      "idPrefix": "h5b03-117-",
+      "reason": "Built PC without exposed CPU label"
+    },
+    {
+      "idPrefix": "h5b03-121-",
+      "reason": "Multiple CPUs/models in same frame; no single-image truth, do not make new crops"
+    }
+  ],
+  "notRetainedReason": "Other inspected files are extra same-unit views, unreadable SKU angles, or screenshots; not eligible."
+}

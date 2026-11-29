@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "protectedFilesChecked": 191,
+  "changed": [],
+  "missing": [],
+  "replayedImages": 351,
+  "modelModeCombinations": 6,
+  "decisionsReplayed": 2106,
+  "publishedMetricsReproduced": true,
+  "retakeCasesReplayed": 145,
+  "visualSpotChecks": {
+    "rescue": 10,
+    "retake": 11,
+    "visibleWrongPartialReplies": 4,
+    "wrongPartialMetadataOnly": 2
+  },
+  "syntheticDecisionCounterexamples": 6,
+  "schemaCounterexamples": 5,
+  "newOllamaCalls": 0,
+  "newOcrCalls": 0,
+  "training": false,
+  "packageInstallation": false,
+  "commitPush": false,
+  "outputsScope": "reports/cpu-crossread-phase1-review-20261122 only",
+  "readyForPhase2": false
+}

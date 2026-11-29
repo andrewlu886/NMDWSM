@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "id": "claude20261125:i9-14900F:35e6e681c0",
+      "model": "i9-14900F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\claude_20261125_i9-14900F_35e6e681c0.jpg",
+      "sha256": "35e6e681c0416ed8024600b8d568843d1690969d34aad66301d6c11029b43cd8",
+      "sourceUrl": "https://jp.mercari.com/item/m20215336867",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m20215336867_1.jpg?1748336182",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-marketplace real photo of retail box",
+      "reading": {
+        "model": "i9-14900F / LGA1700 on box front"
+      },
+      "entityGroup": "claude20261125:i9-14900F:box:src-35e6e681c0",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2144,
+        "hits": [],
+        "nearest": [
+          9,
+          48.4,
+          "新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_bad0962dd4.jpg"
+        ]
+      },
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "cleanPhysicalPhoto": true,
+        "modelVisibleOnBoxOrWindow": true
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\claude_20261125_i9-14900F_35e6e681c0.jpg",
+        "sha256": "35e6e681c0416ed8024600b8d568843d1690969d34aad66301d6c11029b43cd8",
+        "pixelHash": "917ce4a173ca339ed5565577a723adcf99b12b0d12a6ee3e5151e33c418f46f3",
+        "dhash": "15056884608319778816",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2177,
+        "matches": []
+      }
+    },
+    {
+      "id": "claude20261125:i9-14900F:83cc9e73c4",
+      "model": "i9-14900F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\claude_20261125_i9-14900F_83cc9e73c4.jpg",
+      "sha256": "83cc9e73c40d3e60ae0d8083ac7d2fe49f4f18a2be4ed6d5a6975245d9ec7147",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/x1135953927",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0505/users/7aad0636c2f9d48cbe42ea76035c396a07d7e410/i-img1200x1200-1715392299lzfps7568192.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of retail box",
+      "reading": {
+        "model": "i9-14900F / LGA1700 on box front"
+      },
+      "entityGroup": "claude20261125:i9-14900F:box:src-83cc9e73c4",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2144,
+        "hits": [],
+        "nearest": [
+          17,
+          40.1,
+          "cpu訓練\\R5-7600\\散片\\R5-7600_散片_001.jpg"
+        ]
+      },
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "cleanPhysicalPhoto": true,
+        "modelVisibleOnBoxOrWindow": true
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\claude_20261125_i9-14900F_83cc9e73c4.jpg",
+        "sha256": "83cc9e73c40d3e60ae0d8083ac7d2fe49f4f18a2be4ed6d5a6975245d9ec7147",
+        "pixelHash": "2ed2483ae6200530e2c08f585eead4830f6aedb9482099aa6bc28b66941d8e43",
+        "dhash": "7886751200036463419",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2177,
+        "matches": []
+      }
+    },
+    {
+      "id": "claude20261125:Ultra 7 265F:8b5432b571",
+      "model": "Ultra 7 265F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 265F\\盒裝\\claude_20261125_Ultra 7 265F_8b5432b571.jpg",
+      "sha256": "8b5432b571735bf2db71a13539e9f890ad9e3a6f4f185eb07225f35341f40b01",
+      "sourceUrl": "https://www.gdm.or.jp/crew/2025/0228/577294",
+      "imageUrl": "https://www.gdm.or.jp/wp-content/uploads/2025/02/28/Core_Ultra7_265F_akb_01.jpg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "media shop-floor real photo of retail box held in hand (physical store price signs behind)",
+      "reading": {
+        "model": "265F / LGA1851 on box"
+      },
+      "entityGroup": "claude20261125:Ultra 7 265F:box:src-8b5432b571",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2144,
+        "hits": [],
+        "nearest": [
+          9,
+          44.9,
+          "cpu訓練\\i5-12600\\盒裝\\web_20261116_cpu_images_i512600_box_1.jpg"
+        ]
+      },
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "cleanPhysicalPhoto": true,
+        "modelVisibleOnBoxOrWindow": true
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 265F\\盒裝\\claude_20261125_Ultra 7 265F_8b5432b571.jpg",
+        "sha256": "8b5432b571735bf2db71a13539e9f890ad9e3a6f4f185eb07225f35341f40b01",
+        "pixelHash": "634d3b1053ba8eb19c71d6860cacb57efeb68e1c448d269c41b2bc43367bea8f",
+        "dhash": "17976251406297430284",
+        "width": 1024,
+        "height": 768
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2177,
+        "matches": []
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

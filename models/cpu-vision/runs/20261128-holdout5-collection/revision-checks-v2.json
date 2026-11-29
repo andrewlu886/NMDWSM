@@ -1,0 +1,64 @@
+{
+  "selectionPath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\selection-v2.json",
+  "selectionSha256": "0ac9134329db3b5dca28691417a0fa8fe970de6344ff013aed8c5a2d64214b8f",
+  "stats": {
+    "selected": 273,
+    "main": {
+      "images": 176,
+      "unitGroups": 165,
+      "borderline": 4,
+      "core": 172,
+      "sourceGroups": 139,
+      "byCategory": {
+        "盒裝": 87,
+        "散片": 89
+      },
+      "byStratum": {
+        "main": 176
+      },
+      "kleinanzeigen": 111,
+      "otherDomains": 65
+    },
+    "challenge": {
+      "images": 97,
+      "unitGroups": 97,
+      "borderline": 4,
+      "core": 93,
+      "sourceGroups": 91,
+      "byCategory": {
+        "null": 13,
+        "散片": 47,
+        "盒裝": 20,
+        "非CPU": 17
+      },
+      "byStratum": {
+        "nonCpu": 30,
+        "notLegibleSupportedCpu": 37,
+        "unsupportedCpu": 30
+      },
+      "kleinanzeigen": 80,
+      "otherDomains": 17
+    },
+    "allUnitGroups": 250,
+    "sharedChallengeUnitGroupsWithMain": 12,
+    "sharedChallengeImagesWithMain": 12,
+    "mainLabels": 94,
+    "mainMissing": 124,
+    "challengeMissing": 3
+  },
+  "v1Unchanged": true,
+  "allRetainedImageHashesVerified": true,
+  "retainedImagePathsUnchanged": true,
+  "maxPerUnit": 2,
+  "fixedLabelCategoryQuotasPassed": true,
+  "sourceCapsPassed": true,
+  "borderlineMain": 4,
+  "borderlineChallenge": 4,
+  "sharedChallengeViews": 12,
+  "protectedFilesChecked": 11520,
+  "protectedChangedCount": 0,
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "recognitionExecuted": false,
+  "trainingExecuted": false
+}

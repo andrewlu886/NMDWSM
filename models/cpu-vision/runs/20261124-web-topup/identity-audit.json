@@ -1,0 +1,404 @@
+{
+  "utc": "2026-11-23T21:02:59.809201+00:00",
+  "candidateEntityGroups": 24,
+  "distinctCandidateEntityGroups": 24,
+  "knownIdentityMatches": [],
+  "legacyVisualEvidence": "claude-review-batch01 through batch13",
+  "limitation": "Some old images have unreadable FPO/serial. No new claim of verified physical independence; all independentUnitVerified remain false. Old suspect labels remain unchanged.",
+  "rows": [
+    {
+      "id": "web20261124:i5-14400F:77ea7ba76a",
+      "identifiersCompared": [
+        "X341N976"
+      ],
+      "sameModelFormalImages": 13,
+      "knownLegacyVisualReadings": [
+        "X336F168",
+        "X431N887",
+        "X335J503"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch01.json",
+      "claudeLegacyCheck": null,
+      "claudeReason": "Review hand-held real photo, 1200x800, chip large and all lines sharp. Moderate perspective but characters clear. Thumb covers the lower heat-spreader corner, not the markings. No watermark. FPO differs from old groups.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:R5-8600G:f9f18628b8",
+      "identifiersCompared": [
+        "9KY0228V30015"
+      ],
+      "sameModelFormalImages": 15,
+      "knownLegacyVisualReadings": [
+        "9KY0228V30058",
+        "9KX8083V30033"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch02.json",
+      "claudeLegacyCheck": "Old R5-8600G_散片_004 has the same OPN, lot 2340SUY and serial prefix but full serial 9KY0228V30058; another old one is 9KX8083V30033. Different full serial, so a different chip under the AMD full-serial rule.",
+      "claudeReason": "Review hand-held photo, 2520x1080, all lines sharp. Note the serial reads 9KY0228V30015 with a zero after Y (same glyph as the other zeros), not Q as in Codex's read.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i7-12700F:27deae478f",
+      "identifiersCompared": [
+        "V206G921"
+      ],
+      "sameModelFormalImages": 11,
+      "knownLegacyVisualReadings": [
+        "V202J179",
+        "V211H173",
+        "V138J753",
+        "X218L965"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch02.json",
+      "claudeLegacyCheck": "Old FPOs V202J179 (two photos), V211H173, V138J753, X218L965; one old photo has no FPO visible. No match.",
+      "claudeReason": "Seller photo on plastic sheet, 768x1024. Chip about 350 px wide, slightly below the 400 px target, but text height about 14 px and every line clear. Frontal, no watermark or personal data.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i5-14400F:293febe405",
+      "identifiersCompared": [
+        "X334P634"
+      ],
+      "sameModelFormalImages": 13,
+      "knownLegacyVisualReadings": [
+        "X336F168",
+        "X431N887",
+        "X335J503"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch03.json",
+      "claudeLegacyCheck": null,
+      "claudeReason": "Full-size 1920x1412 version of the Phoronix photo; chip about 520 px wide, every line sharp. Replaces the small 6a3da9d067 version (which stays uncertain/not admitted). FPO differs from old groups (checked in batch01).",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i3-14100:b62a630ef8",
+      "identifiersCompared": [
+        "X341N944"
+      ],
+      "sameModelFormalImages": 14,
+      "knownLegacyVisualReadings": [
+        "X348P706",
+        "X327F365",
+        "X331M203",
+        "X339N874",
+        "V421J607"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch03.json",
+      "claudeLegacyCheck": "Old i3-14100 bare FPOs: X348P706, X327F365 (two photos), X331M203 (two photos), X339N874, V421J607; three old photos show no FPO. No match.",
+      "claudeReason": "Review photo on the retail box, 1920x1298, chip about 590 px wide, all lines sharp. The box print around it is Intel packaging, not a watermark.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i7-14700:0cd15467f6",
+      "identifiersCompared": [
+        "X450G735"
+      ],
+      "sameModelFormalImages": 14,
+      "knownLegacyVisualReadings": [
+        "L345E932",
+        "X338Q965",
+        "L347E937"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch03.json",
+      "claudeLegacyCheck": null,
+      "claudeReason": "1500x1500 original of the PayMore photo already passed at 520 px. Same photo, same group: admit only this larger version and not b6351d903b. Still counts as 1 group; i7-14700 still needs 1 more group.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i7-13700K:dbc3808287",
+      "identifiersCompared": [
+        "X250M427"
+      ],
+      "sameModelFormalImages": 15,
+      "knownLegacyVisualReadings": [
+        "L234E045",
+        "X233K566",
+        "X244G785"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch04.json",
+      "claudeLegacyCheck": "Old FPOs L234E045, X233K566 (two photos), X244G785 (two photos). No match.",
+      "claudeReason": "Review hand-held photo, 2000x1125, chip about 470 px wide, all lines sharp. No watermark.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i9-13900:f0c8156ee9",
+      "identifiersCompared": [
+        "X211N039"
+      ],
+      "sameModelFormalImages": 9,
+      "knownLegacyVisualReadings": [
+        "X248L082",
+        "V134I690"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch04.json",
+      "claudeLegacyCheck": "Old FPOs X248L082, V134I690 (two photos, SRL4H), one tray photo unreadable at thumbnail. No match.",
+      "claudeReason": "Shop photo of a real unit on white, 700x700, chip about 500 px wide; slightly soft but every line clear. Shop photos may be reused by other stores; no library hit.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i9-14900:0b70600cc2",
+      "identifiersCompared": [
+        "L334D990"
+      ],
+      "sameModelFormalImages": 5,
+      "knownLegacyVisualReadings": [
+        "X342P543",
+        "X335K277"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch04.json",
+      "claudeLegacyCheck": "Old FPOs X342P543, X335K277. No match.",
+      "claudeReason": "Shop photo of a real unit, 1200x1200, chip large and sharp.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i5-14500:01b3494a75",
+      "identifiersCompared": [
+        "X328N709"
+      ],
+      "sameModelFormalImages": 10,
+      "knownLegacyVisualReadings": [
+        "X323L230",
+        "X343Q262"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch06.json",
+      "claudeLegacyCheck": "Old i5-14500 FPOs X323L230 (SRN38) and X343Q262 (SRN3T). No match.",
+      "claudeReason": "Phoronix full-size hand-held photo, 1920x1516, chip about 690 px wide, every line sharp. Fingers cover only the PCB edges. No crop needed; the original is admissible as is.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i5-14600K:29818eb5fc",
+      "identifiersCompared": [
+        "X334P426"
+      ],
+      "sameModelFormalImages": 9,
+      "knownLegacyVisualReadings": [
+        "X334P191",
+        "L334E036",
+        "L337D922"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch09.json",
+      "claudeLegacyCheck": "Old i5-14600K FPOs X334P191 (three photos), L334E036, one angled photo about L337D922. No match.",
+      "claudeReason": "Kakaku user's real photo in a tray, 596x596, chip about 450 px; text slightly soft but every line unambiguous. No watermark.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:Ultra 5 250K Plus:20574a7eb8",
+      "identifiersCompared": [
+        "V621H877"
+      ],
+      "sameModelFormalImages": 8,
+      "knownLegacyVisualReadings": [],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch12.json",
+      "claudeLegacyCheck": "Codex listed 7 formal bare FPOs; V621H877 is not among them. The one old box photo is split=null (legacy conflict).",
+      "claudeReason": "Real retail box window close-up; all lines sharp; no shop mark. Admit the original as is (no crop). Replaces the not-counted media box 408bbb8b66.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i5-13600KF:a63b486e22-cpu-crop",
+      "identifiersCompared": [
+        "L305D930"
+      ],
+      "sameModelFormalImages": 12,
+      "knownLegacyVisualReadings": [
+        "L234E517",
+        "X413H335",
+        "X313L534",
+        "X235K048"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch11.json",
+      "claudeLegacyCheck": "Differs from old groups and from batch10 X329N021.",
+      "claudeReason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Sharp.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i5-13600KF:fe0db00ddf-cpu-crop",
+      "identifiersCompared": [
+        "X329N021"
+      ],
+      "sameModelFormalImages": 12,
+      "knownLegacyVisualReadings": [
+        "L234E517",
+        "X413H335",
+        "X313L534",
+        "X235K048"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch10.json",
+      "claudeLegacyCheck": "Old L234E517, X413H335, X313L534 (and 002 is actually a 13600K X235K048). No match.",
+      "claudeReason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Sharp.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i7-14700:2f51d11552-cpu-crop",
+      "identifiersCompared": [
+        "L432G103"
+      ],
+      "sameModelFormalImages": 14,
+      "knownLegacyVisualReadings": [
+        "L345E932",
+        "X338Q965",
+        "L347E937"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch08.json",
+      "claudeLegacyCheck": "Old i7-14700 FPOs L345E932, X338Q965, L347E937; earlier web pass X450G735. No match.",
+      "claudeReason": "Forum user's photo of a CPU installed in a motherboard. In the original the chip is about 400 px and every line is sharp. Crop [1380,795,1870,1335] (490x540) keeps the CPU and drops the board and the papers in the background, which carry printed text; pixel-verified. Admit the crop only.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i7-14700F:46418d7698-cpu-crop",
+      "identifiersCompared": [
+        "X416L577"
+      ],
+      "sameModelFormalImages": 9,
+      "knownLegacyVisualReadings": [
+        "L416E083",
+        "X346N090",
+        "X327F365"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch10.json",
+      "claudeLegacyCheck": "Old L416E083 (SRN3Z), X346N090 (SRN3Z), X327F365 (SRN26, see note). No match. SRN3Z matches the old real 14700F photos.",
+      "claudeReason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Slightly soft but chip about 640 px and every line unambiguous.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i7-14700KF:2f989b0ff7-cpu-crop",
+      "identifiersCompared": [
+        "L335E813"
+      ],
+      "sameModelFormalImages": 13,
+      "knownLegacyVisualReadings": [
+        "X338Q431",
+        "X334N890",
+        "L337D814",
+        "X346P829",
+        "L404B671"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch02.json",
+      "claudeLegacyCheck": "Old FPOs X338Q431, X334N890, L337D814 and two small ones (about X346P829 and L404B671). No match.",
+      "claudeReason": "Review hand-held photo, sharp. Original carries the Tech4Gamers site mark at bottom right, so the original is not admissible; Claude made the lossless crop [735,420,1630,1480] (895x1060), pixel equality verified, mark excluded. Use the crop only; it is the sole usable image of this group (countsAsIndependentCpu=false as derivative, but the group counts once).",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i9-13900K:9a2a20f377-label-crop",
+      "identifiersCompared": [
+        "X233K597",
+        "U2X581V800409"
+      ],
+      "sameModelFormalImages": 13,
+      "knownLegacyVisualReadings": [],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch03.json",
+      "claudeLegacyCheck": null,
+      "claudeReason": "Marketplace real photo of the box side label, every field sharp. Codex's crop [15,320,1065,820] still included part of another box's barcode label at the left edge, so Claude used [35,328,1062,775] (1027x447), pixel-verified. A thin sliver of a neighbouring box remains at the right edge, no text from it.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i9-14900F:2a23d8e45f-cpu-crop",
+      "identifiersCompared": [
+        "X431N182"
+      ],
+      "sameModelFormalImages": 8,
+      "knownLegacyVisualReadings": [
+        "X335K073",
+        "L334E139",
+        "L339E342"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch11.json",
+      "claudeLegacyCheck": "Old X334P0??, X335K073, L334E139, L339E342. No match.",
+      "claudeReason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Sharp.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:i9-14900KS:b8f08781fe-label-crop",
+      "identifiersCompared": [
+        "L350E654",
+        "M3KN425401020"
+      ],
+      "sameModelFormalImages": 14,
+      "knownLegacyVisualReadings": [],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch08.json",
+      "claudeLegacyCheck": "All old i9-14900KS box photos are split=null (legacy unreadable); no visual cross-check possible; fingerprint 0 hits.",
+      "claudeReason": "Marketplace real photo of the box label. Label crop is 620x275, short side under 400, but every field including Batch# and S/N is sharp and unambiguous, so I accept it under the 'readable when zoomed' exception. Crop [60,355,680,630], pixel-verified.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:R7-5800X3D:d7c9b85c95-label-crop",
+      "identifiersCompared": [
+        "9KP7114W20331"
+      ],
+      "sameModelFormalImages": 17,
+      "knownLegacyVisualReadings": [],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch07.json",
+      "claudeLegacyCheck": "9 old R7-5800X3D box photos are mostly box fronts; one shows a different label scene with the S/N partly hidden; none is this photo.",
+      "claudeReason": "Forum user's real photo of the box label. At full resolution the model line, part number (upside-down flap) and SN#:9KP7114W20331 are all legible; I agree with Codex's reading. Codex's box [1080,2280,2040,3210] keeps the whole label and excludes the green retailer stock sticker, hand and sofa; used as is (960x930), pixel-verified.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:Ultra 5 225:fb846261ea-cpu-crop",
+      "identifiersCompared": [
+        "V434H707"
+      ],
+      "sameModelFormalImages": 6,
+      "knownLegacyVisualReadings": [
+        "L442F012",
+        "L447F052",
+        "V512I604"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch05.json",
+      "claudeLegacyCheck": null,
+      "claudeReason": "Real tray photo; two chips with the same FPO, counted as 1 group. Right chip cropped losslessly [980,60,1795,1035] (815x975), pixel-verified; all lines sharp. Old Ultra 5 225 bare photos read SRQCZ L442F012(weak) and SRVF7 V512I604, so FPO is new. S-spec SRQCG differs from both old ones (several steppings/variants exist for this SKU); I cannot confirm SRQCG against an official list here, but the marking is clearly printed and consistent with the model line.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:Ultra 7 270K Plus:b934ae0443-cpu-crop",
+      "identifiersCompared": [
+        "L601L426"
+      ],
+      "sameModelFormalImages": 7,
+      "knownLegacyVisualReadings": [
+        "V611G791",
+        "V552G523",
+        "V552G521"
+      ],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch10.json",
+      "claudeLegacyCheck": "Old V611G791, V552G523, V552G521. No match.",
+      "claudeReason": "PayMore used-retailer photo of the actual unit, 1500x1500. Crop removes the PayMore logo; admit the crop only, pixel-verified. Sharp.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    },
+    {
+      "id": "web20261124:Ultra 9 285K:52f761b058-label-crop",
+      "identifiersCompared": [
+        "X517J390",
+        "U56N8R6202440"
+      ],
+      "sameModelFormalImages": 12,
+      "knownLegacyVisualReadings": [],
+      "knownMatches": [],
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261124\\claude-review-batch03.json",
+      "claudeLegacyCheck": null,
+      "claudeReason": "Forum real photo of the bottom box label. Model, product code, S-spec and S/N are clear. The Batch# line is the smallest and soft at zoom; X517J390 is my reading and matches Codex, but it is the weakest field. Use the label crop [240,1515,1220,1940] (980x425), pixel-verified; group by S/N.",
+      "sameModelVisualCheckReusedAfterVerifyingAll1531ImageShas": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+[
+  {
+    "model": "Ultra 5 250K Plus",
+    "appearance": "boxed",
+    "sourceUrl": "https://paymore.com/shop/product/10425193955624/",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0931/2832/7464/files/17885514311639thz9pp.jpg?v=1788551481",
+    "resolutionVariantOf": "https://cdn.shopify.com/s/files/1/0931/2832/7464/files/17885514311639thz9pp.jpg?v=1788551481&height=520&width=520",
+    "pageType": "public-actual-box-window-closeup",
+    "reading": {
+      "model": "Ultra 5 250K Plus",
+      "sSpec": "SA4UZ",
+      "fpo": "V621H877"
+    },
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://paymore.com",
+        "robotsStatus": 200,
+        "robotsSha256": "69803964aad892267c00cf8457df7d361280ed5ce316c8ef93a60730edc765ce",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://cdn.shopify.com",
+        "robotsStatus": 200,
+        "robotsSha256": "32f8963c261642b3b55a13f5c1524867a3fd4d6ac987122a302b66e7fd7e9d05",
+        "error": null
+      }
+    ],
+    "id": "web20261124:Ultra 5 250K Plus:20574a7eb8",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_20261124_Ultra_5_250K_Plus_20574a7eb8.jpg",
+    "sha256": "20574a7eb8235092edc35261475b1d9e5f7b8e9c96cee02cd4f6f1b5a3d77e50",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      1500,
+      1500
+    ],
+    "bytes": 248271,
+    "finalSourceUrl": "https://paymore.com/shop/product/10425193955624/",
+    "finalImageUrl": "https://cdn.shopify.com/s/files/1/0931/2832/7464/files/17885514311639thz9pp.jpg?v=1788551481",
+    "downloadedUtc": "2026-11-23T19:54:18.454034+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\pending_20574a7eb8.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_20261124_Ultra_5_250K_Plus_20574a7eb8.jpg",
+      "sha256": "20574a7eb8235092edc35261475b1d9e5f7b8e9c96cee02cd4f6f1b5a3d77e50",
+      "pixelHash": "77b4fc40de5a50187c407e2cb2b039591d1cd81e54e06ad3d4c777c668038b56",
+      "dhash": "16132110222319077104",
+      "dhashHex": "dfe0c4c68ec6c6f0",
+      "width": 1500,
+      "height": 1500
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 53,
+      "comparisons": 1584,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          12,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4600G\\盒裝\\R5-4600G_盒裝_005.jpg",
+          null
+        ],
+        [
+          14,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\盒裝\\i5-12400_盒裝_018.jpg",
+          null
+        ],
+        [
+          14,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600\\散片\\web_20261116_eb14600_0.webp",
+          null
+        ],
+        [
+          15,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500\\散片\\R5-5500_散片_003.jpg",
+          null
+        ],
+        [
+          15,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900\\盒裝\\R9-7900_盒裝_004.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "V621H877",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "codexAssessment": "candidate; sharp actual boxed window closeup SA4UZ V621H877, clean original without store watermark",
+    "suggestedEntityGroup": "web20261124:Ultra 5 250K Plus:V621H877",
+    "cropNeeded": false
+  }
+]

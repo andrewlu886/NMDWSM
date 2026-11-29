@@ -1,0 +1,12 @@
+{
+  "checkedClientDate": "2026-11-27",
+  "method": "Official Intel ordering pages inspected using web tool",
+  "models": [
+    {"model": "i3-12100", "specCode": "SRL62", "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/134584/intel-core-i312100-processor-12m-cache-up-to-4-30-ghz/ordering.html"},
+    {"model": "i3-12100F", "specCode": "SRL63", "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/132223/intel-core-i312100f-processor-12m-cache-up-to-4-30-ghz/ordering.html"}
+  ],
+  "candidateReading": "i3-12100 / SRL62 / X145L615",
+  "excludedImageReading": "i3-12100 / SRL63 / V136J789",
+  "conclusion": "Excluded image model text and S-spec disagree; candidate model and S-spec agree.",
+  "limitation": "Mismatch supports exclusion. Actual digital relabelling is an inference, not independently proven."
+}

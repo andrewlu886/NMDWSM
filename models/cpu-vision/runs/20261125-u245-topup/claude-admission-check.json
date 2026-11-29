@@ -1,0 +1,41 @@
+{
+  "reviewer": "claude",
+  "checkedAt": "2026-11-25",
+  "run": "20261125-u245-topup",
+  "result": "pass",
+  "method": "Independent script: re-hashed the new formal copy and its pending source, checked row fields, compared the 1572-row prefix to 20261125-web2-topup, matched every plan path to disk, re-hashed protected-before, re-ran perceptual dedupe vs all other formal images (LANCZOS).",
+  "baselineSha": "48db2369f6c42dac168ddc42730cca2b3882529fc2d95070bd6e3fa93e1efd04",
+  "newPlanSha": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "baseRows": 1572,
+  "newRows": 1573,
+  "prefixIdentical": true,
+  "row": {
+    "dest": "Ultra 5 245\\散片\\Ultra 5 245_散片_001.png",
+    "shaOk": true,
+    "srcShaOk": true,
+    "labelOk": true,
+    "folderOk": true,
+    "groupOk": true,
+    "readingOk": true,
+    "trainOk": true,
+    "indepFalseOk": true,
+    "derivedOk": true
+  },
+  "groupNotInOld": true,
+  "rootScan": 1573,
+  "formalOnDisk": 1573,
+  "formalShaMismatch": 0,
+  "planPathsMissing": 0,
+  "extra": [],
+  "protectedChecked": 6031,
+  "protectedChanged": 0,
+  "perceptualComparisons": 1572,
+  "perceptualHits": [],
+  "allOk": true,
+  "notDone": [
+    "no training",
+    "no install",
+    "no commit/push",
+    "no deletion or moves"
+  ]
+}

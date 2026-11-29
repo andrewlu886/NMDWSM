@@ -1,0 +1,33 @@
+{
+  "id": "web20261124:i9-14900F:2a23d8e45f-cpu-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\散片\\codex_20261124_i9-14900F_2a23d8e45f_cpu-crop.png",
+  "sha256": "0440cc86febe5ba32aa62515dc67730084dc745540438e38f64c2b2a740cdd77",
+  "width": 480,
+  "height": 565,
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    485,
+    415,
+    965,
+    980
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\散片\\codex_20261124_i9-14900F_2a23d8e45f.jpg",
+  "parentSha256": "2a23d8e45fa6fe2a135585a71c31aadba3044b74cb07673bb75500352ca661b1",
+  "purpose": "Remove the PayMore green logo under the stand; keep the full CPU.",
+  "reading": {
+    "sSpec": "SRN3W",
+    "fpo": "X431N182"
+  },
+  "verdict": "pass-derivative",
+  "derivedFrom": "web20261124:i9-14900F:2a23d8e45f",
+  "mustShareSplitWith": "web20261124:i9-14900F:2a23d8e45f",
+  "entityGroup": "web20261124:i9-14900F:X431N182",
+  "countsAsIndependentCpu": false,
+  "independentUnitVerified": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "note": "Admit the crop only; the original carries the shop logo.",
+  "trainable": false,
+  "split": null
+}

@@ -1,0 +1,419 @@
+0	i5-12600KF	i5-12600KF LGA1700 box sticker (CPU IHS too blurry)	clear	box + CPU in tray; model from box sticker
+1	i7-12700	i7-12700 SRL4Q V212J307	clear	IHS studio shot
+2	i7-13700F	i7-13700F LGA1700, 13TH GEN	clear	box sticker
+3	i7-12700KF	i7-12700KF LGA1700, 12TH GEN UNLOCKED	clear	box sticker
+4	R7-7700X	AMD Ryzen 7 7700X	clear-zoom	CPU in 7000 series box window
+5	Ultra 5 250KF Plus	box sticker '250KF Plus LGA1851', Ultra 5 UNLOCKED	clear	promotional/staged product scene; box sticker legible
+6	R5-9600X	AMD Ryzen 5 9600X, 100-000001405	clear	IHS studio shot
+7	R5-5500	box label 'AMD Ryzen 5 5500 6 Core 12 Thread'	clear	AMD label on box top
+8	i7-13700K	i7-13700K LGA1700 box sticker + IHS i7-13700K SRMB8	clear-zoom	box + CPU
+9	unknown	i3-14100 with S-spec SRMX1, V421J607	conflict-sspec	SRMX1 is the 14100 S-spec? 14100 seen as SRN26 at train #84; needs official lookup
+10	i9-13900KS	i9-13900KS SRMBX X306L078	clear	hand-held IHS over trays
+11	R7-5700	AMD Ryzen 7 5700, 100-000000743	clear	CPU in tray
+12	i5-12400	i5-12400 LGA1700, 12TH GEN i5	clear	box sticker
+13	unknown	AMD RYZEN 5, RADEON GRAPHICS BUILT-IN box side	unreadable	no model label in view
+14	Ultra 7 265KF	265KF LGA1851, Ultra 7 UNLOCKED	clear	box sticker
+15	R5-3400G	box label 'AMD Ryzen 5 3400G with Radeon Vega 11 Graphics'	clear-zoom	AMD label on box top
+16	i7-14700	i7-14700 SRN40 ?438N902 (left edge cut)	clear-zoom	CPU in box window; model line '?7-14700' legible after 'i' cut by window edge
+17	unknown	two AMD RYZEN 5 5000 RADEON boxes	unreadable	box fronts only
+18	R9-5900X	box label 'AMD Ryzen 9 5900X 12 Core 24 Thread' + IHS 'AMD Ryzen 9 5900X'	clear	box + CPU in tray
+19	R7-9850X3D	AMD Ryzen 7 9850X3D, 100-000001973, 9MW2058X50289	clear-zoom	CPU in 9000 series 3D V-cache box window
+20	R9-7900	AMD Ryzen 9 7900, 100-000000590, Y981055U20146	clear	IHS studio shot
+21	i5-12600K	i5-12600K SRL4T V134J040	clear	IHS in tray; SAME FPO V134J040 as legacy-train #629 (i5-12600K) and new-batch quarantined box_4 -> likely same unit across train and val/test
+22	i9-12900KF	i9-12900KF LGA1700, 12TH GEN UNLOCKED	clear	box sticker, hand-held (native 300x400)
+23	i5-12600KF	i5-12600KF SRL4U X329M400	clear	IHS in tray
+24	R7-9700X	AMD Ryzen 7 9700X, 100-000001404	clear-zoom	CPU in 9000 series box window
+25	R5-3400G	box label 'AMD Ryzen 5 3400G with Radeon Vega 11 Graphics'	clear-zoom	AMD label on box + CPU + cooler
+26	R7-4750G-PRO	AMD Ryzen 7 PRO 4750G, 100-000000145	clear	CPU in tray
+27	R7-7800X3D	AMD Ryzen 7 7800X3D, 100-000000910, 9LX9420R30034	clear	CPU in tray
+28	R5-8500G	AMD Ryzen 5 8500G, 100-000000931	clear-zoom	CPU in tray (native 443x590)
+29	R3-4350G-PRO	AMD Ryzen 3 PRO 4350G, 100-000000148	clear	IHS
+30	i9-13900KS	i9-13900KS SRMBX X249G831	clear	hand-held IHS; SAME FPO X249G831 as legacy-train #99 -> possible same unit across train and val/test
+31	R5-9500F	AMD Ryzen 5 9500F, 100-000001406	clear	hand-held IHS
+32	unknown	AMD Ryzen 5 (model line too faint), OPN 100-0000006?? blurred	unreadable	zoom native 933x863: model line not legible
+33	R5-5600	AMD Ryzen 5 5600	clear	CPU in tray
+34	unknown	AMD RYZEN 5, 5000 SERIES RADEON box in shipping carton	unreadable	box front only
+35	i5-12600KF	i5-12600KF SRL4U X139K857 (IHS) + box end '...600KF'	clear	CPU in box window
+36	i5-12400F	i5-12400F SRL5Z V220K645	clear	IHS studio shot
+37	R7-7800X3D	AMD Ryzen 7 7800X3D	clear-zoom	CPU in 7000 series 3D V-cache box window
+38	R5-7500F	AMD Ryzen 5 7500F, 100-000000597	clear-zoom	CPU in Ryzen 5 7000 box window (China retail)
+39	R7-5700X3D	AMD Ryzen 7 5700X3D, 100-000001503	clear	CPU on heatsink fins
+40	R7-5700X	AMD Ryzen 7 5700X, 100-000000926	clear	IHS studio shot
+41	R7-5700X	box label 'AMD Ryzen 7 5700X 8 Core 16 Thread'; label SN partly covered by white digital block	clear	box + CPU; possible digital mask over SN -> check with OCR rule
+42	unknown	i9 12TH GEN SPECIAL EDITION UNLOCKED wafer box	unreadable	no model text
+43	i7-13700K	i7-13700K SRMB8 X236F933	clear	CPU in box window
+44	unknown	AMD RYZEN 5, 2ND GEN PROCESSOR WITH RADEON GRAPHICS	unreadable	box front only
+45	unknown	AMD RYZEN 7, 5000 SERIES, 3D V-CACHE	unreadable	box front only
+46	unknown	AMD RYZEN 5, 3RD GEN PROCESSOR, PCIe 4 READY	unreadable	box front only
+47	i7-13700	i7-13700 LGA1700, 13TH GEN i7	clear	box sticker
+48	R9-7900X3D	AMD Ryzen 9 7900X3D, 100-000000909	clear-zoom	CPU in 7000 series 3D V-cache box window
+49	unknown	Intel i5 box side, no model text	unreadable	box only
+50	i5-13600K	box sticker i5-13600K LGA1700; IHS i5-13600K with S-spec/FPO lines digitally blanked	digital-mask	model readable on box and IHS; S-spec/FPO erased -> OCR rule
+51	i3-13100F	i3-13100F SRMBV X242H787	clear	hand-held CPU in tray
+52	R7-5700G	box label 'AMD Ryzen 7 5700G with Radeon Graphics', Part# 100-100000263BOX	clear-zoom	AMD label on box (upside down)
+53	R7-5800X	IHS '...5800X' (glare over 'AMD Ryzen 7'), OPN 100-000000063	clear-zoom	model number + X suffix legible; no T
+54	R5-3600	AMD Ryzen 5 3600, 100-000000031	clear	IHS on mat
+55	unknown	AMD RYZEN 5, 3RD GEN PROCESSOR, PCIe 4 READY	unreadable	box front only
+56	i3-13100F	i3-13100F LGA1700, 13TH GEN i3	clear	box render sticker
+57	unknown	i9 13TH GEN UNLOCKED SPECIAL EDITION	unreadable	box only (13900KS implied, not printed)
+58	R5-5600G	AMD Ryzen 5 5600G, 100-000000252, last serial digits blurred out	digital-mask	model readable; serial digits digitally blurred -> OCR rule
+59	i3-13100	i3-13100 LGA1700, 13TH GEN i3	clear	box render sticker
+60	i9-14900KF	i9-14900KF LGA1700, 14TH GEN UNLOCKED	clear	box sticker
+61	R5-9600X	AMD Ryzen 5 9600X (rotated, glare)	clear-zoom	CPU in 9000 series Ryzen 5 box window
+62	R3-4350G-PRO	AMD Ryzen 3 PRO 4350G, 100-000000148	clear	CPU in tray
+63	R5-4500	box label 'AMD Ryzen 5 4500 6 Core 12 Thread'	clear	AMD label on box top
+64	i9-14900KF	i9-14900KF LGA1700, 14TH GEN UNLOCKED	clear	box sticker
+65	R5-9600X	AMD Ryzen 5 9600X, 100-000001405	clear	CPU in 9000 series Ryzen 5 box window (sheet read; zoom crop missed window)
+66	R5-8500G	AMD Ryzen 5 8500G, 100-000000931, YB03233X30497; TechPowerUp watermark over IHS	clear-zoom	installed in AM5 socket; semi-transparent site watermark on IHS -> watermark
+67	i9-12900F	i9-12900F SRL4L V207G490	clear	IHS on black mat
+68	unknown	AMD Ryzen 9 99?0X (blurred) in 9000 series box	unreadable	zoom native 711x400: 9900X vs 9950X not legible
+69	unknown	AMD RYZEN 7, 5000 SERIES PROCESSOR	unreadable	box front only
+70	R9-7950X3D	AMD Ryzen 9 7950X3D (blurred but '7950X3D' legible)	clear-zoom	CPU in 7000 series 3D V-cache box window
+71	i5-12600K	i5-12600K LGA1700, 12TH GEN UNLOCKED	clear	box sticker
+72	i3-12100	i3-12100 SRL62 V203H456; cellphoneS watermark corner	clear	studio shot on shelf; corner store watermark
+73	i9-13900F	i9-13900F SRMB7 L302E733	clear-zoom	CPU in tray (rotated)
+74	R5-7600	AMD Ryzen 5 7600, 100-000001015	clear	CPU in 7000 series Ryzen 5 box window
+75	R5-8400F	box label 'AMD Ryzen 5 8400F 6 Core 12 Thread'	clear-zoom	AMD label on box top
+76	unknown	i9 12TH GEN UNLOCKED, tape across front	unreadable	box front only
+77	R7-9800X3D	AMD Ryzen 7 9800X3D, 100-000001084	clear	CPU in 9000 series 3D V-cache box window
+78	i5-13500	i5-13500 LGA1700 box sticker + CPU + cooler	clear	box + contents
+79	i5-12500	i5-12500 SRL5V V140I597	clear	IHS studio shot
+80	unknown	IHS 'i5-13500' with S-spec SRMBD and FPO X233K601	conflict-edited	SRMBD + FPO X233K601 match the i5-13600K seen at train #41/#464 -> model line edited
+81	i5-13600KF	i5-13600KF LGA1700, 13TH GEN UNLOCKED	clear	box sticker + CPU in tray
+82	i5-14400	i5-14400 SRN46 L410F052 with Chinese company-name text overlaid on IHS	watermark	digital text overlay on IHS; same FPO L410F052 as train #95
+83	R9-9950X3D	retailer label 'AMD Ryzen 9 9950X3D BOX' + IHS 'AMD Ryzen 9 9950X3D'; receipt fields digitally blanked	digital-mask	model readable; non-model receipt area masked -> OCR rule
+84	i9-13900F	i9-13900F SRMB7 X229K223	clear	IHS in tray
+85	i7-13700F	i7-13700F SRMBB X413M984	clear	small studio shot, text legible
+86	unknown	AMD RYZEN 5, 5000 SERIES PROCESSOR	unreadable	box front only
+87	unknown	Intel Core Ultra 5 Series 2 box side	unreadable	no model sticker
+88	R5-4500	box label 'AMD Ryzen 5 4500 6 Core 12 Thread' + CPU	clear	AMD label on box
+89	i3-13100F	i3-13100F LGA1700, 13TH GEN i3	clear	box sticker, hand-held
+90	i5-12500	i5-12500 SRL5V X250K021	clear	IHS studio shot
+91	unknown	IHS 'AMD Ryzen 9 9900X' with QR code but no OPN/serial lines	conflict-edited	OPN and serial lines absent -> rendered/edited image
+92	R9-7950X	AMD Ryzen 9 7950X	clear	CPU in 7000 series Ryzen 9 box window
+93	R9-9950X3D	AMD Ryzen 9 9950X3D, 100-000000719, F411549X40006	clear	IHS studio shot
+94	unknown	Ryzen 5 5000 box + CPU in tray, model line too small	unreadable	no legible SKU
+95	i7-12700KF	i7-12700KF SRL4P V137J917	clear	IHS studio shot
+96	unknown	AMD RYZEN 7, 5000 SERIES, 3D V-CACHE, AM4 10 YEAR ANNIVERSARY EDITION	unreadable	box front only
+97	i9-13900K	i9-13900K SRMBH X331F623	clear	IHS on striped cloth
+98	R5-7500F	AMD Ryzen 5 7500F, 100-000000597, 9LU9367030111	clear	IHS studio shot
+99	unknown	AMD Ryzen 9 79?0X3D in 7000 series 3D V-cache box	unreadable	zoom native 443x590: 7900X3D vs 7950X3D not legible
+100	i9-13900KF	i9-13900KF LGA1700, 13TH GEN UNLOCKED	clear-zoom	box sticker in video frame
+101	unknown	i9 13TH GEN UNLOCKED box	unreadable	no model sticker
+102	unknown	AMD Ryzen 9 99?0X (very blurred)	unreadable	zoom native 1080x1033: model digits not legible
+103	i7-14700	i7-14700 LGA1700, 14TH GEN i7	clear	box sticker
+104	R9-9900X	AMD Ryzen 9 9900X, 100-000000662	clear-zoom	CPU in 9000 series Ryzen 9 box window
+105	i5-13400	i5-13400 SRMBP X314K042	clear	IHS on green cloth
+106	i9-13900KF	i9-13900KF LGA1700, 13TH GEN UNLOCKED	clear	box sticker
+107	i5-12600KF	i5-12600KF LGA1700 box sticker (China retail) + CPU	clear	box + CPU
+108	R5-5500X3D	AMD Ryzen 5 5500X3D, 100-000001504	clear	CPU in tray
+109	unknown	box label 'AMD Ryzen 7 5800?' (suffix blurred)	unreadable	zoom native 480x640: 5800X vs 5800X3D/XT not legible
+110	i7-12700K	i7-12700K LGA1700, 12TH GEN UNLOCKED	clear	box sticker
+111	R7-7700	AMD Ryzen 7 7700, 100-000000592, 9KX0052T30164	clear	IHS on beige
+112	R5-7500F	AMD Ryzen 5 7500F, 100-000000597, 9LU7675030351	clear-zoom	CPU in tray
+113	unknown	box side label 'Intel(R) Core(TM) i9-13900F', S-spec SRMB7 (oblique)	unreadable	label too oblique to read reliably at native 1200x1600; model inferred from partial text only
+114	Ultra 5 245K	INTEL CORE ULTRA 5 245K SRQCT L434G499	clear	IHS studio shot; SAME FPO L434G499 as legacy-train #102 -> same unit across train and val/test
+115	unknown	IHS 'AMD Ryzen 9 7900' with logo/model line partly erased (glare + rendering artifacts), OPN ...0590	conflict-edited	model text area appears overwritten; not reliable
+116	R5-7600X	AMD Ryzen 5 7600X	clear-zoom	CPU in 7000 series Ryzen 5 box window
+117	i5-12600K	i5-12600K SRL4T V134J040; 'El Chapuzas Informatico' watermark	watermark	SAME FPO V134J040 as val/test #21 and train #629 -> same unit; site watermark
+118	R7-5700X3D	AMD Ryzen 7 5700X3D, 100-000001503	clear	CPU in tray
+119	i5-14500	i5-14500 LGA1700, 14TH GEN i5	clear	box sticker (box front damaged)
+120	unknown	Ryzen 7 7000 box + CPU in tray, CPU text not legible	unreadable	no legible SKU
+121	i7-13700	i7-13700 SRMBA X247K407	clear	IHS studio shot; SAME FPO X247K407 as legacy-train #189 -> same unit
+122	Ultra 5 245KF	box sticker '245KF LGA1851', Ultra 5 UNLOCKED	clear	box render
+123	R9-5900X	AMD Ryzen 9 5900X, 100-000000061	clear	CPU in tray
+124	i9-14900KF	i9-14900KF LGA1700, 14TH GEN UNLOCKED	clear	box sticker
+125	R3-4100	AMD Ryzen 3 4100	clear	CPU in tray
+126	R7-9850X3D	AMD Ryzen 7 9850X3D, 100-000001973	clear-zoom	CPU in 9000 series 3D V-cache box window (native 526x701)
+127	unknown	Ryzen 5 9000 series box in store, CPU window glare	unreadable	no legible SKU
+128	i5-12600KF	i5-12600KF LGA1700, 12TH GEN UNLOCKED	clear	box sticker
+129	R9-7950X3D	AMD Ryzen 9 7950X3D, 100-000000908, 9KR9720N30102	clear	CPU in tray
+130	R7-9800X3D	AMD Ryzen 7 9800X3D, 100-000001084	clear-zoom	CPU in 9000 series 3D V-cache box window
+131	i5-14400F	box sticker 'i5-14400F LGA1700' (slightly blurred but legible)	clear-zoom	box, 14TH GEN Discrete Graphics Required
+132	R7-9700X	AMD Ryzen 7 9700X, 100-000001404	clear-zoom	CPU in 9000 series Ryzen 7 box window
+133	R5-3400G	AMD Ryzen 5 3400G, YD3400C5M4MFH	clear	IHS close-up
+134	i5-14600KF	i5-14600KF LGA1700, 14TH GEN UNLOCKED	clear	box sticker
+135	R7-4750G-PRO	AMD Ryzen 7 PRO 4750G, 100-000000145	clear	CPU in tray
+136	Ultra 7 265KF	265KF LGA1851, Ultra 7 UNLOCKED	clear	box sticker
+137	R5-5600XT	AMD Ryzen 5 5600XT, 100-000001585	clear-zoom	CPU in tray (native 526x701)
+138	R7-5700X	AMD Ryzen 7 5700X	clear	IHS on white
+139	unknown	AMD RYZEN 5, 5000 SERIES PROCESSOR	unreadable	box front only
+140	unknown	AMD Ryzen 7 97?0X with digit erased and OPN line blanked	conflict-edited	model digit and OPN digits look digitally removed -> edited
+141	i7-13700KF	i7-13700KF LGA1700, 13TH GEN UNLOCKED	clear	box sticker
+142	i3-13100	i3-13100 LGA1700, 13TH GEN i3	clear	box sticker
+143	i5-14600K	i5-14600K SRN43 X334P191	clear	hand-held IHS; SAME FPO X334P191 as legacy-train #354/#453 (mismatch pair) -> same unit across train and val/test
+144	unknown	box sticker 'i5-13400' (no F visible) but 13400 vs 13400F suffix partially in shadow	unreadable	sticker at angle; F suffix cannot be excluded reliably
+145	R5-7600X	AMD Ryzen 5 7600X, 100-000000593, 9KN1264521084	clear	IHS studio shot
+146	R9-7900X3D	AMD Ryzen 9 7900X3D, 100-000000909, Y984493M30006	clear	CPU in tray, oblique
+147	R9-9950X	AMD Ryzen 9 9950X, 100-000001277	clear	IHS studio shot
+148	R9-7950X	AMD Ryzen 9 7950X, 100-000000514	clear-zoom	CPU in 7000 series Ryzen 9 box window
+149	R9-7950X	AMD Ryzen 9 7950X, 100-000000514, 9KN1070S20022	clear	IHS on teal fabric
+150	i5-13600K	i5-13600K SRMBD X233K714	clear	IHS on grey
+151	i3-13100	i3-13100 LGA1700, 13TH GEN i3	clear	box sticker
+152	R9-7900	AMD Ryzen 9 7900, 100-000000590	clear-zoom	CPU in 7000 series Ryzen 9 box window
+153	i7-14700K	i7-14700K SRN3X X337P327	clear	IHS oblique
+154	unknown	Intel Core Ultra 9 box, side label not legible	unreadable	no legible model
+155	unknown	Ryzen 5 7000 box, CPU model line too faint	unreadable	zoom native 900x1200: model line not legible
+156	Ultra 5 225F	225F LGA1851, Ultra 5 Series 2	clear	box sticker
+157	R7-9700X	AMD Ryzen 7 9700X, 100-000001404	clear	CPU in 9000 series Ryzen 7 box window
+158	unknown	Ryzen 9 7000 3D V-cache box, window shows manual not CPU	unreadable	no CPU visible
+159	i9-13900F	i9-13900F SRMB7 X247K082	clear	IHS studio shot
+160	R7-8700F	AMD Ryzen 7 8700F, 100-000001590	clear-zoom	hand-held CPU in tray
+161	R5-8600G	AMD Ryzen 5 8600G (OPN/serial too faint)	clear-zoom	CPU on floral cloth (native 443x590)
+162	unknown	AMD RYZEN 7, 5000 SERIES, 3D V-CACHE	unreadable	box only
+163	i7-14700KF	i7-14700KF SRN3Y X346P029	clear-zoom	installed in socket (native 310x310)
+164	i9-12900K	i9-12900K SRL4H X141J925	clear	IHS in anti-static bag
+165	i7-12700KF	i7-12700KF LGA1700, 12TH GEN UNLOCKED	clear	box render
+166	i5-13500	i5-13500 LGA1700, 13TH GEN i5	clear	box sticker
+167	R5-5500GT	AMD Ryzen 5 5500GT, 100-000001489	clear-zoom	CPU in box window
+168	R5-5600	AMD Ryzen 5 5600, 100-000000927	clear	IHS on blue studio background
+169	R5-8600G	AMD Ryzen 5 8600G	clear	hand-held CPU in tray
+170	unknown	AMD RYZEN 9, 5000 SERIES PROCESSOR	unreadable	box front only
+171	unknown	AMD RYZEN 5, 4000 SERIES, RADEON GRAPHICS	unreadable	box render only
+172	R9-9900X	AMD Ryzen 9 9900X (faint, rotated)	clear-zoom	CPU in 9000 series Ryzen 9 box window + Taiwan distributor sticker
+173	i5-13600K	i5-13600K SRMBD L310E188	clear	CPU in tray
+174	unknown	AMD RYZEN 7, 5000 SERIES, 3D V-CACHE	unreadable	box front only
+175	i9-12900KF	i9-12900KF SRL4J X247E496	clear	CPU in tray
+176	R5-7600	AMD Ryzen 5 7600; OPN/serial area covered by solid white digital block	digital-mask	model readable; serial digitally blanked -> OCR rule
+177	i7-12700KF	i7-12700KF LGA1700, 12TH GEN UNLOCKED	clear	box sticker
+178	unknown	Intel Core Ultra 9 Series 2 box, no model sticker visible	unreadable	box front only
+179	unknown	i9 13TH GEN UNLOCKED SPECIAL EDITION	unreadable	box only (13900KS implied, not printed)
+180	R5-5600	retailer label 'AMD Ryzen 5 5600 (含風扇)' + CPU in tray; AMD P/N label digitally greyed out	digital-mask	retailer label gives full SKU; part of box label masked -> OCR rule
+181	i7-14700K	i7-14700K LGA1700, 14TH GEN UNLOCKED	clear	box sticker, hand-held (video frame)
+182	i7-14700K	i7-14700K LGA1700 (oblique)	clear	box sticker, hand-held
+183	i7-13700K	box sticker 'i7-13700K LGA1700' + IHS 'i7-13700K SRMB8'	clear-zoom	box + CPU
+184	i7-13700F	i7-13700F LGA1700, 第十三代	clear	box sticker (China retail)
+185	i7-14700	i7-14700 LGA1700, 14TH GEN	clear	box sticker
+186	R5-3600	AMD Ryzen 5 3600, 100-000000031, 9HY7496N00076	clear	CPU in tray
+187	R3-3200G	AMD Ryzen 3 3200G	clear	IHS on mesh mat
+188	i9-12900	i9-12900 SRL4K V207G380	clear	CPU in tray
+189	R7-5800X3D	AMD Ryzen 7 5800X3D (faint)	clear	CPU in Ryzen 7 box window
+190	i9-12900KF	i9-12900KF LGA1700, 12TH GEN UNLOCKED	clear	box sticker
+191	R9-9950X	AMD Ryzen 9 9950X, 100-000001277	clear	IHS on wood
+192	R3-4350G-PRO	AMD Ryzen 3 PRO 4350G, 100-000000148	clear	IHS on white
+193	R5-5600X	'...5 5600X' (AMD Ryzen partly worn), OPN 100-000000065	clear-zoom	hand-held CPU in tray; OPN 065 matches 5600X elsewhere
+194	R7-5700X	box label 'AMD Ryzen 7 5700X' (oblique, blurred but legible)	clear-zoom	AMD label on box top + Japan distributor sticker
+195	unknown	AMD RYZEN 7, 5000 系列, 3D V-CACHE	unreadable	box render only
+196	R7-7700X	AMD Ryzen 7 7700X, 100-000000591	clear-zoom	CPU in front of 7000 series box
+197	i5-12400F	i5-12400F LGA1700, 12TH GEN i5	clear	box sticker
+198	Ultra 5 245KF	INTEL CORE ULTRA 5 245KF SRQCY L444F865	clear-zoom	installed in Gigabyte B860M socket
+199	i9-12900	i9-12900 LGA1700, 12TH GEN	clear	box sticker
+200	i7-13700F	i7-13700F LGA1700, 13TH GEN	clear	box sticker
+201	unknown	AMD RYZEN 9, 5000 SERIES PROCESSOR	unreadable	box front only
+202	Ultra 7 265K	265K LGA1851, Ultra 7 UNLOCKED SERIES 2	clear	box sticker
+203	unknown	Ryzen 9 9000 3D V-cache box (native 300x300)	unreadable	CPU text not legible
+204	R7-7700	AMD Ryzen 7 7700, 100-000000592	clear-zoom	CPU in 7000 series Ryzen 7 box window
+205	i3-12100	i3-12100 LGA1700, 12TH GEN (oblique)	clear	box sticker
+206	i7-12700K	i7-12700K LGA1700, 12TH GEN UNLOCKED	clear	box sticker
+207	unknown	Ryzen 7 7000 box hand-held, CPU text not visible	unreadable	no legible SKU
+208	Ultra 9 285K	INTEL CORE ULTRA 9 285K SRQD5 L433G072	clear	IHS studio shot
+209	Ultra 7 265K	265K LGA1851, Ultra 7 UNLOCKED SERIES 2	clear	box sticker
+210	Ultra 7 265K	265K LGA1851 (oblique)	clear	box sticker
+211	i5-13400F	i5-13400F LGA1700, 13TH GEN	clear	box sticker
+212	i7-13700	i7-13700 LGA1700, 13TH GEN	clear	box sticker
+213	unknown	AMD RYZEN 5, 5000 SERIES, RADEON GRAPHICS BUILT-IN	unreadable	box front only
+214	unknown	i9 14TH GEN UNLOCKED, sticker area cropped	unreadable	box front, no model sticker in frame
+215	i9-13900F	i9-13900F SRMB7 X249L734	clear	IHS studio shot
+216	unknown	AMD RYZEN 3, 2ND GEN WITH RADEON GRAPHICS	unreadable	box front only
+217	unknown	Intel Core i7 box side	unreadable	no model text
+218	i7-14700KF	i7-14700KF LGA1700, 14TH GEN UNLOCKED	clear	box sticker
+219	i9-12900KS	i9-12900KS SRLDD X207N484	clear	IHS on wood
+220	unknown	Ryzen 9 7000 3D V-cache box, empty window	unreadable	no CPU visible
+221	R9-9950X3D	AMD Ryzen 9 9950X3D, 100-000000719; serial lines digitally blurred	digital-mask	model readable; serial blurred -> OCR rule
+222	unknown	i9-13900, S-spec SRL4H, FPO V134I690	conflict-edited	FOURTH image of FPO V134I690 (train #240/#355/#546); SRL4H = 12900K -> model line edited
+223	R7-7700X	AMD Ryzen 7 7700X	clear	CPU in 7000 series Ryzen 7 box window
+224	R7-7700X	AMD Ryzen 7 7700X	clear	CPU in 7000 series Ryzen 7 box window
+225	R5-5600GT	AMD Ryzen 5 5600GT, 100-000001488	clear	IHS in holder
+226	unknown	Intel 12TH GEN i5 UNLOCKED box render, sticker not visible	unreadable	no model sticker in view
+227	unknown	box sticker 'i5-13500 LGA1700' rotated, readable only at sheet scale; zoom crop missed	unreadable	sticker too oblique for reliable read at native resolution
+228	R9-7950X3D	AMD Ryzen 9 7950X3D, 100-000000908, 9KR1369M30022	clear	IHS close-up
+229	unknown	AMD RYZEN 7, 5000 SERIES PROCESSOR	unreadable	box front only
+230	R5-5600X	AMD Ryzen 5 5600X (faint) in box window, OPN 100-000000065	clear-zoom	CPU in Ryzen 5000 box window
+231	i5-13600K	i5-13600K SRMBD X233K601	clear-zoom	installed in socket; SAME FPO X233K601 as train #41/#464 and val/test #80 (edited copy)
+232	i5-14600KF	i5-14600KF SRN42 L446E315	clear-zoom	CPU in tray (native 300x300)
+233	Ultra 5 235	box sticker '235 LGA1851', Ultra 5 Series 2	clear	box hand-held on mat
+234	i9-13900	i9-13900 LGA1700 box sticker	clear-zoom	box + CPU + manual + cooler
+235	R5-5600GT	AMD Ryzen 5 5600GT, 100-000001488	clear	IHS studio shot
+236	R5-8500G	AMD Ryzen 5 8500G, 100-000000931, 9ABP521X30415	clear	IHS studio shot
+237	i7-12700KF	i7-12700KF SRL4P V204I447	clear	IHS studio shot
+238	R3-4100	AMD Ryzen 3 4100, 100-000000510	clear	CPU in tray; another CPU partially visible above (model not visible)
+239	unknown	box sticker 'i5-124??' partially legible	unreadable	zoom: suffix not legible (12400 vs 12400F)
+240	R5-4600G	AMD Ryzen 5 4600G, 100-000000147	clear	hand-held CPU in holder
+241	R7-7800X3D	AMD Ryzen 7 7800X3D, 100-000000910	clear	CPU in 7000 3D V-cache box window
+242	R9-5900X	AMD Ryzen 9 5900X, 100-000000061	clear-zoom	CPU in tray, gloved hands
+243	i7-12700	i7-12700 LGA1700, 12TH GEN	clear	box sticker
+244	i7-13700	i7-13700 LGA1700, 13TH GEN	clear	box sticker
+245	i9-14900K	i9-14900K SRN48 X338Q001	clear-zoom	CPU in tray (native 500x500)
+246	i7-13700KF	i7-13700KF LGA1700, 13TH GEN UNLOCKED	clear	box sticker
+247	i7-13700	i7-13700 LGA1700, 13TH GEN	clear	box sticker
+248	i3-13100F	i3-13100F LGA1700 (China retail)	clear	box render
+249	R5-3600	box label 'AMD Ryzen 5 3600 6 Core 12 Thread' (blurred but legible)	clear-zoom	AMD label on box top
+250	i9-14900KS	i9-14900KS SRN7R L346F489	clear	hand-held IHS; SAME FPO L346F489 as legacy-train #85 -> same unit across train and val/test
+251	i5-14600KF	i5-14600KF LGA1700, 14TH GEN UNLOCKED	clear	box sticker
+252	R7-9800X3D	AMD Ryzen 7 9800X3D	clear-zoom	CPU in 9000 series 3D V-cache box window (native 640x618)
+253	unknown	AMD Ryzen 7 7800X3D, 100-000000910	conflict-multi	CPU in tray (sticker reads 9000 SERIES, CPU is 7800X3D -> box/sticker mismatch noted); case badge says 9000 SERIES while CPU is 7000-series -> package/CPU conflict
+254	unknown	AMD RYZEN 5, 5000 SERIES PROCESSOR	unreadable	box front only
+255	unknown	two boxes: i3-12100 LGA1700 and i5-13400 LGA1700	conflict-multi	two different SKUs in one image
+256	Ultra 5 250K Plus	INTEL CORE ULTRA 5 250K PLUS SA4UZ V552G541	clear	IHS on wood
+257	R7-5700G	box label 'AMD Ryzen 7 5700G with Radeon Graphics'	clear-zoom	AMD label on box top + CPU + cooler
+258	unknown	i9 12TH GEN UNLOCKED box, no model sticker visible	unreadable	box front only
+259	R7-7700	AMD Ryzen 7 7700, 100-000000592	clear-zoom	CPU in 7000 series Ryzen 7 box window
+260	i3-12100	i3-12100 LGA1700, 12TH GEN	clear	box sticker
+261	R5-5600X	AMD Ryzen 5 5600X, 100-000000065	clear-zoom	CPU in front of Ryzen 5 box + cooler
+262	unknown	two boxes: Ultra 5 250K Plus and Ultra 5 250KF Plus	conflict-multi	two different SKUs in one image (store shelf)
+263	R7-5800X3D	box label 'AMD Ryzen 7 5800X3D 8 Core 16 Thread'	clear-zoom	AMD label on box top
+264	i5-12600K	i5-12600K LGA1700, 第十二代 UNLOCKED	clear	box render (China retail)
+265	unknown	i5 14TH GEN box + CPU in tray, model line '?5-1440?' blurred	unreadable	zoom: suffix not legible
+266	R7-9800X3D	AMD Ryzen 7 9800X3D, 100-000001084	clear	CPU in tray
+267	i5-12500	i5-12500 SRL5V V148I601 (IHS) + box sticker i5-12500 LGA1700	clear	CPU in front of box
+268	i5-14600KF	i5-14600KF LGA1700, 14TH GEN UNLOCKED	clear	box sticker
+269	R9-9950X	AMD Ryzen 9 9950X, 100-000001277	clear-zoom	CPU in 9000 series Ryzen 9 box window
+270	i5-13400F	i5-13400F LGA1700, 13TH GEN	clear	box sticker
+271	i9-12900KF	i9-12900KF SRL4J V144J326	clear	IHS studio shot
+272	unknown	box sticker 'i9-13900' (native 500x500, last digits blurred; K/F suffix cannot be excluded)	unreadable	zoom: sticker too small to confirm no suffix
+273	i5-12500	i5-12500 LGA1700, 12TH GEN; Avito watermark	watermark	box sticker legible; marketplace watermark overlaid
+274	R5-8600G	box label 'AMD Ryzen 5 8600G with Radeon Graphics'; barcode/SN area covered by black digital block	digital-mask	model readable; SN digitally blacked out -> OCR rule
+275	i7-12700K	i7-12700K SRL4N V135I283 (IHS) + box sticker i7-12700K	clear	CPU + box; SAME FPO V135I283 as legacy-train #250 -> same unit across train and val/test
+276	i5-14600K	i5-14600K LGA1700, 14TH GEN UNLOCKED	clear	box sticker
+277	i5-14400	i5-14400 LGA1700, 14TH GEN	clear	box sticker (Thai distributor sticker)
+278	R9-9900X3D	box back label 'AMD Ryzen 9 9900X3D with Radeon Graphics', Part# 100-100001368WOF	clear	AMD label on box back
+279	R9-7900X3D	AMD Ryzen 9 7900X3D, 100-000000909	clear	CPU in 7000 3D V-cache box window
+280	R9-9900X3D	AMD Ryzen 9 9900X3D, serial F411259U4000 but OPN and lot lines absent	conflict-edited	IHS missing OPN/date lines that AMD always prints -> edited/rendered image
+281	unknown	Ryzen 5 7000 box window, model line '...5 7?00?' blurred	unreadable	zoom native 1025x1080: model digits/suffix not legible
+282	i5-12400F	i5-12400F LGA1700, 12TH GEN	clear	box sticker
+283	R7-7800X3D	AMD Ryzen 7 7800X3D, 100-000000910	clear	CPU in tray
+284	unknown	box sticker 'i3-13100F' at native 320x320	unreadable	sticker too small to read reliably at native resolution
+285	unknown	Ryzen 9 7000 3D V-cache box, CPU model line not legible	unreadable	zoom: model line too small/blurred
+286	R3-3200G	box label 'AMD Ryzen 3 3200G with Radeon Vega 8 Graphics'	clear-zoom	AMD label on box top + CPU + cooler
+287	R7-5800XT	AMD Ryzen 7 5800XT, 100-000001582	clear	IHS studio shot
+288	i7-12700K	i7-12700K SRL4N V134J935	clear	installed in socket
+289	R5-7500X	AMD Ryzen 5 7500X (read at sheet scale; zoom crop missed window)	clear	CPU in 7000 series Ryzen 5 box window; record observed SKU for mismatch check
+290	i9-13900KF	i9-13900KF LGA1700, 13TH GEN UNLOCKED	clear	box sticker on cutting mat
+291	i3-13100	i3-13100 LGA1700, 13TH GEN	clear	box sticker
+292	R7-5700X3D	AMD Ryzen 7 5700X3D, 100-000001503	clear	CPU in tray
+293	i5-13600K	i5-13600K SRMBD X332M341	clear	CPU in box window
+294	i9-12900F	i9-12900F LGA1700, 12TH GEN	clear	box sticker
+295	unknown	AMD RYZEN 5, 5000 SERIES, RADEON GRAPHICS BUILT-IN	unreadable	box front only
+296	unknown	AMD RYZEN 3, 2ND GEN WITH RADEON GRAPHICS	unreadable	box front only, hand-held in store
+297	i9-12900F	i9-12900F SRL4L X131J928	clear	CPU in tray
+298	unknown	AMD Ryzen 9 79?0X in 7000 series box window	unreadable	zoom native 900x1200: 7900X vs 7950X not legible
+299	R5-3400G	AMD Ryzen 5 3400G, YD3400C5M4MFH	clear	hand-held IHS
+300	R9-7900X	AMD Ryzen 9 7900X	clear-zoom	installed in ASRock AM5 socket (native 266x590)
+301	R7-5800X	AMD Ryzen 7 5800X, 100-000000063	clear-zoom	CPU in tray
+302	unknown	i3-13100 with S-spec SRL63 (SRL63 read on i3-12100 at train #551) and FPO X137M553	conflict-sspec	SKU vs S-spec conflict -> needs official lookup
+303	unknown	i9 12TH GEN UNLOCKED box	unreadable	no model sticker
+304	R5-4500	AMD Ryzen 5 4500, 100-000000644	clear	CPU in bag
+305	Ultra 7 265K	265K LGA1851, Ultra 7 UNLOCKED SERIES 2	clear	box sticker among figurines
+306	R5-5500X3D	box label 'AMD Ryzen 5 5500X3D 6 Core 12 Thread'	clear	AMD label on box
+307	unknown	multiple boxes: i5-13400F and i5-13400	conflict-multi	different SKUs in one image
+308	i9-12900F	i9-12900F LGA1700 box sticker	clear	box render
+309	R5-5600X	AMD Ryzen 5 5600X (faint, behind tape)	clear-zoom	CPU in tray (native 443x590)
+310	i7-14700F	i7-14700F LGA1700, 14TH GEN	clear	box sticker
+311	i5-14400F	i5-14400F SRN47 X431N887	clear	CPU in tray
+312	unknown	AMD Ryzen 7 57??X faint in tray	unreadable	zoom: model digits not reliable
+313	R5-5500GT	AMD Ryzen 5 5500GT	clear-zoom	CPU in tray with box and cooler
+314	unknown	AMD RYZEN 7, 5000 SERIES box with store price label	unreadable	no model text
+315	unknown	i5 14TH GEN box hand-held, sticker blurred	unreadable	no legible SKU
+316	i5-12400F	i5-12400F SRL4X V224H395 + Chinese caption text added under image	watermark	digital caption overlay
+317	i5-13500	box sticker i5-13500 LGA1700 + CPU in tray	clear	box + CPU + cooler
+318	unknown	AMD Ryzen 7 9?00X faint in 9000 box window	unreadable	zoom native 517x690: not legible
+319	i5-13400	box sticker 'i5-13400 LGA1700' (read at sheet scale)	clear	box on desk
+320	R7-7800X3D	AMD Ryzen 7 7800X3D, 100-000000910	clear	IHS on desk
+321	R5-4600G	two boxes, both labels 'AMD Ryzen 5 4600G'	clear-zoom	two boxes of the same SKU; distributor 'Original Product' stickers
+322	unknown	i3-14100 with S-spec SRMX1, X331M203	conflict-sspec	same SKU/S-spec pair as val/test #9; needs official lookup (train #84 shows i3-14100 SRN26)
+323	Ultra 5 225F	INTEL CORE ULTRA 5 225F SRQD2 L442F205	clear	CPU in tray; SAME FPO L442F205 as legacy-train #16 -> same unit across train and val/test
+324	i5-14500	i5-14500 LGA1700, 14TH GEN	clear	box sticker
+325	R9-7950X	AMD Ryzen 9 7950X	clear-zoom	CPU in 7000 series Ryzen 9 box window
+326	i7-13700F	i7-13700F LGA1700 box sticker + CPU + cooler	clear	box contents laid out
+327	i9-12900K	i9-12900K SRL4H X139L765	clear	IHS studio shot
+328	i5-14400F	i5-14400F LGA1700, 14TH GEN	clear	box sticker
+329	i7-12700F	i7-12700F LGA1700 box sticker + CPU + cooler	clear	box contents
+330	R5-8500G	AMD Ryzen 5 8500G, 100-000000931	clear-zoom	CPU in 8000 series box window
+331	R5-8400F	AMD Ryzen 5 8400F	clear	CPU in bag
+332	unknown	AMD Ryzen 5 9?00X installed (native 443x590)	unreadable	zoom: 9600X vs 9500X not legible
+333	i5-12400	i5-12400 LGA1700, 12TH GEN	clear	box render
+334	R9-7950X	AMD Ryzen 9 7950X	clear	CPU in 7000 series Ryzen 9 box window
+335	unknown	AMD RYZEN 3, 4000 SERIES PROCESSOR	unreadable	box front only
+336	unknown	Ryzen 5 8000 box, CPU window covered by recycle sticker	unreadable	no legible SKU
+337	Ultra 7 270K Plus	INTEL CORE ULTRA 7 270K PLUS SA4V6 V611G791	clear	CPU in box window; SAME FPO V611G791 as legacy-train #21 -> same unit across train and val/test
+338	unknown	IHS 'AMD Ryzen 9 9950X 3D' but OPN 100-000000910 (7800X3D OPN) and date/serial digits blanked	conflict-edited	OPN does not match SKU, digits erased -> edited image
+339	unknown	Ryzen 5 5000 box + CPU in tray, text too small	unreadable	no legible SKU
+340	R5-9600X	AMD Ryzen 5 9600X, 100-000001405	clear	CPU in 9000 series box window
+341	i5-13400F	i5-13400F LGA1700, 13TH GEN	clear	box sticker
+342	unknown	AMD RYZEN 9, 5000 SERIES box	unreadable	box only
+343	unknown	AMD Ryzen 9 79?0X in 7000 box window (native 640x640)	unreadable	zoom: digits not legible
+344	Ultra 5 225F	225F LGA1851, Ultra 5 SERIES 2	clear	box sticker
+345	unknown	i9 12TH GEN box, tiny sticker (native 600x600)	unreadable	zoom: sticker not legible
+346	R9-5900X	AMD Ryzen 9 5900X; OPN/serial lines digitally blurred	digital-mask	model readable -> OCR rule
+347	i5-12400F	i5-12400F; S-spec/FPO lines digitally blurred	digital-mask	model readable -> OCR rule
+348	unknown	i9 14TH GEN UNLOCKED SPECIAL EDITION	unreadable	box only (14900KS implied, not printed)
+349	Ultra 7 270K Plus	270K Plus LGA1851, Ultra 7 UNLOCKED	clear	box sticker with promo sticker
+350	i3-14100	i3-14100 SRN26 X327F365	clear	IHS; SAME FPO X327F365 as legacy-train #84 -> same unit across train and val/test
+351	R7-5800X	AMD Ryzen 7 5800X, 100-000000063	clear-zoom	CPU in tray
+352	R7-5800XT	AMD Ryzen 7 5800XT; OPN/lot lines partly blanked	digital-mask	model readable; OPN area appears erased -> OCR rule
+353	unknown	AMD 3D V-cache box label overlaid with text 'S/N↓50'	unreadable	model name covered by digital overlay
+354	Ultra 5 245K	INTEL CORE ULTRA 5 245K SRQCT L434G500	clear-zoom	hand-held CPU
+355	i5-12400F	i5-12400F SRL4W V139I763	clear	IHS studio shot
+356	R7-5700G	AMD Ryzen 7 5700G, 100-000000263; 'anca komputer' watermark	watermark	store watermark
+357	i5-12500	i5-12500 SRL5V; FPO/serial digitally blurred	digital-mask	model readable -> OCR rule
+358	unknown	AMD RYZEN 5, 5000 SERIES, 3D V-CACHE	unreadable	box front only
+359	unknown	AMD RYZEN 3, 2ND GEN WITH RADEON GRAPHICS	unreadable	box front only
+360	i7-12700F	i7-12700F SRL4R X218L965	clear	CPU in tray
+361	R5-7600	AMD Ryzen 5 7600, 100-000001015	clear-zoom	CPU in 7000 series box window
+362	Ultra 7 265K	INTEL CORE ULTRA 7 265K SRQCW X440K318	clear	installed in ROG STRIX B860-F
+363	i9-12900	i9-12900 LGA1700, 12TH GEN	clear	box sticker
+364	Ultra 5 225	INTEL CORE ULTRA 5 225 SRQCZ X510N294	clear	CPU in box window (oblique)
+365	R9-7900X	AMD Ryzen 9 7900X	clear	CPU in 7000 series Ryzen 9 box window
+366	i7-12700F	i7-12700F LGA1700, 12TH GEN	clear	box sticker
+367	unknown	hand-held CPU in tray, no text visible	unreadable	IHS text not visible
+368	R9-7950X	AMD Ryzen 9 7950X, 100-000000514, 9KN6647T20026	clear-zoom	CPU in 7000 series box window
+369	i5-12400F	i5-12400F SRL4W X144L799	clear	IHS studio shot
+370	unknown	Ryzen 7 7000 3D V-cache box (China), CPU IHS with no model line	unreadable	box render; no SKU printed
+371	R7-5700G	AMD Ryzen 7 5700G, 100-000000263	clear	IHS studio shot
+372	i5-12600K	i5-12600K SRL4T V136I823	clear	IHS studio shot
+373	i9-13900F	i9-13900F LGA1700, 13TH GEN	clear	box sticker
+374	R3-4350G-PRO	AMD Ryzen 3 PRO 4350G, 100-000000148	clear	IHS studio shot
+375	i3-12100	i3-12100 LGA1700, 12TH GEN	clear	box sticker, hand-held
+376	unknown	AMD RYZEN 7, 5000 SERIES RADEON box	unreadable	box front only
+377	Ultra 7 265KF	265KF LGA1851, Ultra 7 UNLOCKED	clear	box sticker
+378	unknown	i9 13TH GEN UNLOCKED SPECIAL EDITION	unreadable	box only (13900KS implied, not printed)
+379	unknown	i7-12700 with S-spec SRL4P (SRL4P = 12700KF per train #231/#386), V135I202	conflict-sspec	SKU vs S-spec conflict -> isolate
+380	unknown	i9 12TH GEN SPECIAL EDITION wafer box + CPU	unreadable	no model sticker; CPU text not legible
+381	i5-12400	i5-12400 SRL5Y X244J376 + store logo and red frame overlay	watermark	retailer logo/frame overlay
+382	unknown	Ryzen 5 3000 box (China), blurry	unreadable	no legible SKU
+383	R5-5500X3D	AMD Ryzen 5 5500X3D, 100-000001504	clear-zoom	hand-held CPU in tray
+384	i5-13400F	i5-13400F SRMBN X241L679	clear	CPU in tray
+385	unknown	i9 14TH GEN UNLOCKED box (native small)	unreadable	no model sticker visible
+386	i7-12700K	i7-12700K LGA1700, 12TH GEN UNLOCKED	clear	box sticker
+387	i9-14900KF	i9-14900KF LGA1700 box sticker + CPU	clear	box contents
+388	R5-4500	box label 'AMD Ryzen 5 4500 6 Core 12 Thread'	clear	AMD label on box (Japan distributor sticker)
+389	Ultra 7 265K	INTEL CORE ULTRA 7 265K SRQCW X440K543	clear	CPU in tray
+390	R9-9900X	AMD Ryzen 9 9900X, 100-000000662	clear	IHS studio shot
+391	i7-13700KF	i7-13700KF LGA1700, 13TH GEN UNLOCKED	clear	box sticker
+392	R5-7600	AMD Ryzen 5 7600, 100-000001015	clear-zoom	CPU in 7000 series box window
+393	i5-12500	i5-12500 LGA1700, 12TH GEN	clear	box sticker
+394	R7-9800X3D	AMD Ryzen 7 9800X3D, 100-000001084	clear	IHS studio shot
+395	unknown	i9-14900KF with S-spec SRN48 (SRN48 = 14900K per train #203/#622/#674), X333P762	conflict-sspec	SKU vs S-spec conflict -> isolate
+396	i7-13700KF	i7-13700KF LGA1700 box sticker; CPU pin side only	clear	box sticker gives SKU
+397	unknown	i5 14TH GEN box, sticker not visible	unreadable	no model sticker
+398	R9-9950X3D	AMD Ryzen 9 9950X3D, 100-000000719	clear-zoom	CPU in 9000 3D V-cache box window
+399	i7-12700	i7-12700 SRL4Q V146J468	clear	IHS studio shot
+400	unknown	AMD RYZEN 7, 5000 SERIES box render	unreadable	box only
+401	i5-12400	i5-12400 LGA1700, 12TH GEN	clear	box sticker, hand-held
+402	i5-13400F	i5-13400F SRMBN X316M038	clear	installed in Biostar socket; SAME FPO X316M038 as legacy-train #585 -> same unit across train and val/test
+403	unknown	Ryzen 7 5000 box with window, CPU text not legible	unreadable	no legible SKU
+404	unknown	Ryzen 9 7000 3D V-cache box, CPU model line small	unreadable	7900X3D vs 7950X3D not legible
+405	R5-3600	AMD Ryzen 5 3600, 100-000000031	clear	IHS studio shot
+406	R5-7600X	AMD Ryzen 5 7600X	clear	CPU in tray over 7000 box
+407	i7-13700F	i7-13700F LGA1700, 13TH GEN	clear	box sticker
+408	unknown	Ryzen 5 8000? CPU in tray, model line '8?00G' small	unreadable	8500G vs 8600G not legible
+409	i3-12100	i3-12100 LGA1700, 12TH GEN	clear	box sticker
+410	i5-13600KF	i5-13600KF LGA1700, 13TH GEN UNLOCKED	clear	box sticker
+411	i9-12900F	i9-12900F SRL4L V226D686	clear	IHS studio shot
+412	unknown	i9 13TH GEN UNLOCKED box, sticker not visible	unreadable	no model sticker
+413	i5-13400F	i5-13400F SRMBN V417D754	clear	IHS on concrete
+414	i5-13600K	i5-13600K SRMBD X233K601	clear	hand-held IHS; SAME FPO X233K601 as train #41/#464 and val/test #80/#231 -> same unit
+415	R9-9900X3D	box back label 'AMD Ryzen 9 9900X3D, Socket AM5, 12 Core 24 Thread'	clear	AMD label on box back
+416	i7-14700F	i7-14700F SRN3Z X337R030 (IHS) + box sticker i7-14700F	clear	CPU + box
+417	unknown	AMD RYZEN 5, 3RD GEN PROCESSOR	unreadable	box only
+418	unknown	box sticker 'i5-1?600KF' partly obscured by glare	unreadable	13600KF suffix area glared; CPU text too small

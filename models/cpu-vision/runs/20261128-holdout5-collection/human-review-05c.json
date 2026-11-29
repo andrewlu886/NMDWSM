@@ -1,0 +1,268 @@
+{
+  "reviewedRange": "snapshot-all-next14 all five contact pages and selected native follow-ups",
+  "eligible": [
+    {
+      "id": "h5b05-047-i01",
+      "label": "Ultra 5 250K Plus",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:047",
+      "reading": {
+        "model": "Ultra 5 250K Plus",
+        "sSpec": "SA4UZ",
+        "fpo": "V552G541"
+      },
+      "environmentNote": "Warm-lit clamshell CPU on dark fabric; actual 250K Plus, query was 250KF Plus"
+    },
+    {
+      "id": "h5b05-049-i01",
+      "label": "R7-5700G",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:049",
+      "reading": {
+        "model": "R7-5700G",
+        "serial": "9LY4357S30246"
+      },
+      "environmentNote": "Worn physical retail box, complete SKU on top sticker"
+    },
+    {
+      "id": "h5b05-050-i01",
+      "label": "R7-5700G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:050",
+      "reading": {
+        "model": "R7-5700G",
+        "opn": "100-000000263",
+        "batch": "2505SUS",
+        "serialTentative": "9AK5128RN322"
+      },
+      "environmentNote": "Clamshell CPU on dark marble-pattern surface"
+    },
+    {
+      "id": "h5b05-053-i02",
+      "label": "R7-5700G",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:053",
+      "reading": {
+        "model": "R7-5700G"
+      },
+      "environmentNote": "Physical box on pale wood, complete SKU on factory label"
+    },
+    {
+      "id": "h5b05-054-i02",
+      "label": "R7-5800X",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:054",
+      "reading": {
+        "model": "R7-5800X",
+        "serial": "9JD3731T10532"
+      },
+      "environmentNote": "Physical top sticker sideways on dark wood"
+    },
+    {
+      "id": "h5b05-059-i01",
+      "label": "R7-5800X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:059",
+      "reading": {
+        "model": "R7-5800X",
+        "opn": "100-000000063"
+      },
+      "environmentNote": "Loose CPU on dark shipping foam, complete X model"
+    },
+    {
+      "id": "h5b05-060-i02",
+      "label": "Ultra 7 265KF",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:Ultra7265KF:L433G293",
+      "reading": {
+        "model": "Ultra 7 265KF",
+        "sSpec": "SRQCU",
+        "fpo": "L433G293"
+      },
+      "environmentNote": "Physical CPU on white surface; actual KF, page query265F"
+    },
+    {
+      "id": "h5b05-060-i04",
+      "label": "Ultra 7 265F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:Ultra7265F:L447E443",
+      "reading": {
+        "model": "Ultra 7 265F",
+        "sSpec": "SRQCV",
+        "fpo": "L447E443"
+      },
+      "environmentNote": "Different physical CPU from same gallery on white surface, complete F model"
+    },
+    {
+      "id": "h5b05-061-i01",
+      "label": "Ultra 5 225",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:061",
+      "reading": {
+        "model": "Ultra 5 225"
+      },
+      "environmentNote": "Physical box on pale table in front of black PC"
+    },
+    {
+      "id": "h5b05-065-i01",
+      "label": "Ultra 5 225",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:065",
+      "reading": {
+        "model": "Ultra 5 225",
+        "fpo": "X441L217"
+      },
+      "environmentNote": "Physical purple retail box on white desk"
+    },
+    {
+      "id": "h5b05-065-i03",
+      "label": "Ultra 5 225",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:065",
+      "reading": {
+        "model": "Ultra 5 225",
+        "sSpec": "SRQCZ",
+        "fpo": "X441L217"
+      },
+      "environmentNote": "Same unit handheld close-up, complete non-F model"
+    },
+    {
+      "id": "h5b05-068-i04",
+      "label": "Ultra 5 235",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:068",
+      "reading": {
+        "model": "Ultra 5 235",
+        "sSpec": "SRQAS",
+        "fpo": "X639J933",
+        "serial": "U5EQ642401032"
+      },
+      "environmentNote": "Physical package sticker on cream fabric, full model"
+    },
+    {
+      "id": "h5b05-067-i01",
+      "label": "Ultra 5 235T",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:067",
+      "reading": {
+        "model": "Ultra 5 235T",
+        "sSpec": "SRQES",
+        "fpo": "X620P856"
+      },
+      "environmentNote": "Physical OEM CPU on antistatic bag; actual unsupported T model, query235"
+    },
+    {
+      "id": "h5b05-070-i01",
+      "label": "Ultra 5 235T",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:070",
+      "reading": {
+        "model": "Ultra 5 235T",
+        "sSpec": "SRQES",
+        "fpo": "X604H571"
+      },
+      "environmentNote": "Physical OEM CPU close-up on dark fabric; actual unsupported T model"
+    },
+    {
+      "id": "h5b05-049-i02",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:049",
+      "reading": {},
+      "environmentNote": "Physical bequiet cooler retail box on white paper over wood"
+    },
+    {
+      "id": "h5b05-062-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page05:062",
+      "reading": {},
+      "environmentNote": "Physical CPU on pale wood; full model too faint to distinguish confidently"
+    },
+    {
+      "id": "h5b05-064-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page05:064",
+      "reading": {},
+      "environmentNote": "Small dark CPU in clamshell over glossy wood; full model not robustly readable"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b05-044-",
+      "reason": "Generic 8000-series render"
+    },
+    {
+      "idPrefix": "h5b05-048-",
+      "reason": "Digital collage and software screenshots"
+    },
+    {
+      "idPrefix": "h5b05-051-",
+      "reason": "Catalog renders and digitally blacked out serial on package"
+    },
+    {
+      "idPrefix": "h5b05-052-",
+      "reason": "Computer-screen photographs"
+    },
+    {
+      "idPrefix": "h5b05-057-",
+      "reason": "Advertising/illustration"
+    },
+    {
+      "idPrefix": "h5b05-058-",
+      "reason": "Amazon screen photograph"
+    },
+    {
+      "idPrefix": "h5b05-066-",
+      "reason": "Catalog case render"
+    },
+    {
+      "idPrefix": "h5b05-060-i01",
+      "reason": "Only logo graphic"
+    },
+    {
+      "idPrefix": "h5b05-060-i03",
+      "reason": "Software screen"
+    },
+    {
+      "idPrefix": "h5b05-061-i02",
+      "reason": "Software/calendar screen"
+    }
+  ],
+  "otherUnselectedReason": "Auxiliary/soft views, stock renders, or extra same-model pool coverage"
+}

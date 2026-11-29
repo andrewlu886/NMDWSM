@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "id": "claude20261125:i9-13900K:e2669ad7fd",
+      "model": "i9-13900K",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\claude_20261125_i9-13900K_e2669ad7fd.jpg",
+      "sha256": "e2669ad7fd4c98f16d759fcd020bbde41f73cfeb35cabc36671e91dca4477559",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/p1122447009",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0501/users/af0ef35113c632f33b3793b2a84afcf7f276b069/i-img1200x986-1706065259ueodgn139363.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used real photo of retail box with side label",
+      "reading": {
+        "model": "i9-13900K side label",
+        "sSpec": "SRMBH"
+      },
+      "entityGroup": "claude20261125:i9-13900K:box:src-e2669ad7fd",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2188,
+        "hits": [],
+        "nearest": [
+          13,
+          77.2,
+          "新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_27ec027896.webp"
+        ]
+      },
+      "codexVerdict": "pass-pending-finder-review",
+      "countsTowardQuota": false,
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\claude_20261125_i9-13900K_e2669ad7fd.jpg",
+        "sha256": "e2669ad7fd4c98f16d759fcd020bbde41f73cfeb35cabc36671e91dca4477559",
+        "pixelHash": "ed2fff7849cfff0ed4e9e3a7bd7fcf2a23763a8004424495e8c13035fe27732d",
+        "dhash": "16059413484255984700",
+        "width": 1200,
+        "height": 986
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2190,
+        "matches": []
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

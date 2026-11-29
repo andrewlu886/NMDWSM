@@ -1,0 +1,104 @@
+{
+  "finder": "claude",
+  "date": "2026-11-25",
+  "batch": "claude-r2-batch02",
+  "rule": "user: box only needs the box to show the model name",
+  "rows": [
+    {
+      "id": "claude20261125:i9-14900F:35e6e681c0",
+      "model": "i9-14900F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\claude_20261125_i9-14900F_35e6e681c0.jpg",
+      "sha256": "35e6e681c0416ed8024600b8d568843d1690969d34aad66301d6c11029b43cd8",
+      "sourceUrl": "https://jp.mercari.com/item/m20215336867",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m20215336867_1.jpg?1748336182",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-marketplace real photo of retail box",
+      "reading": {
+        "model": "i9-14900F / LGA1700 on box front"
+      },
+      "entityGroup": "claude20261125:i9-14900F:box:src-35e6e681c0",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2144,
+        "hits": [],
+        "nearest": [
+          9,
+          48.4,
+          "新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_bad0962dd4.jpg"
+        ]
+      }
+    },
+    {
+      "id": "claude20261125:i9-14900F:83cc9e73c4",
+      "model": "i9-14900F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\claude_20261125_i9-14900F_83cc9e73c4.jpg",
+      "sha256": "83cc9e73c40d3e60ae0d8083ac7d2fe49f4f18a2be4ed6d5a6975245d9ec7147",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/x1135953927",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0505/users/7aad0636c2f9d48cbe42ea76035c396a07d7e410/i-img1200x1200-1715392299lzfps7568192.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of retail box",
+      "reading": {
+        "model": "i9-14900F / LGA1700 on box front"
+      },
+      "entityGroup": "claude20261125:i9-14900F:box:src-83cc9e73c4",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2144,
+        "hits": [],
+        "nearest": [
+          17,
+          40.1,
+          "cpu訓練\\R5-7600\\散片\\R5-7600_散片_001.jpg"
+        ]
+      }
+    },
+    {
+      "id": "claude20261125:Ultra 7 265F:8b5432b571",
+      "model": "Ultra 7 265F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 265F\\盒裝\\claude_20261125_Ultra 7 265F_8b5432b571.jpg",
+      "sha256": "8b5432b571735bf2db71a13539e9f890ad9e3a6f4f185eb07225f35341f40b01",
+      "sourceUrl": "https://www.gdm.or.jp/crew/2025/0228/577294",
+      "imageUrl": "https://www.gdm.or.jp/wp-content/uploads/2025/02/28/Core_Ultra7_265F_akb_01.jpg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "media shop-floor real photo of retail box held in hand (physical store price signs behind)",
+      "reading": {
+        "model": "265F / LGA1851 on box"
+      },
+      "entityGroup": "claude20261125:Ultra 7 265F:box:src-8b5432b571",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2144,
+        "hits": [],
+        "nearest": [
+          9,
+          44.9,
+          "cpu訓練\\i5-12600\\盒裝\\web_20261116_cpu_images_i512600_box_1.jpg"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1430 @@
+[
+  {
+    "code": "100-000000010",
+    "observedClaims": {
+      "R5-7600": 1
+    },
+    "official": {
+      "sku": "Threadripper-3960X",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper/ryzen-threadripper-3000-series/amd-ryzen-threadripper-3960x.html"
+    },
+    "status": "conflict",
+    "supportedBy114Classes": false
+  },
+  {
+    "code": "100-000000031",
+    "observedClaims": {
+      "R5-3600": 7
+    },
+    "official": {
+      "sku": "R5-3600",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-5-3600.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000061",
+    "observedClaims": {
+      "R9-5900X": 7
+    },
+    "official": {
+      "sku": "R9-5900X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-9-5900x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000063",
+    "observedClaims": {
+      "R7-5800X": 5
+    },
+    "official": {
+      "sku": "R7-5800X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-7-5800x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000065",
+    "observedClaims": {
+      "R5-5600X": 6
+    },
+    "official": {
+      "sku": "R5-5600X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000145",
+    "observedClaims": {
+      "R7-4750G-PRO": 5
+    },
+    "official": {
+      "sku": "R7-4750G-PRO",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-4000-series/amd-ryzen-7-pro-4750g.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000147",
+    "observedClaims": {
+      "R5-4600G": 3
+    },
+    "official": {
+      "sku": "R5-4600G",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-5-4600g.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000148",
+    "observedClaims": {
+      "R3-4350G-PRO": 5
+    },
+    "official": {
+      "sku": "R3-4350G-PRO",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-4000-series/amd-ryzen-3-pro-4350g.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000252",
+    "observedClaims": {
+      "R5-5600G": 7
+    },
+    "official": {
+      "sku": "R5-5600G",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600g.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000263",
+    "observedClaims": {
+      "R7-5700G": 5
+    },
+    "official": {
+      "sku": "R7-5700G",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5700g.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000457",
+    "observedClaims": {
+      "R5-5500": 6
+    },
+    "official": {
+      "sku": "R5-5500",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5500.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000510",
+    "observedClaims": {
+      "R3-4100": 6
+    },
+    "official": {
+      "sku": "R3-4100",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-3-4100.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000514",
+    "observedClaims": {
+      "R9-7950X": 8
+    },
+    "official": {
+      "sku": "R9-7950X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7950x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000589",
+    "observedClaims": {
+      "R9-7900X": 5
+    },
+    "official": {
+      "sku": "R9-7900X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7900x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000590",
+    "observedClaims": {
+      "R9-7900": 6
+    },
+    "official": {
+      "sku": "R9-7900",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7900.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000591",
+    "observedClaims": {
+      "R7-7700X": 5
+    },
+    "official": {
+      "sku": "R7-7700X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000592",
+    "observedClaims": {
+      "R7-7700": 4
+    },
+    "official": {
+      "sku": "R7-7700",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000593",
+    "observedClaims": {
+      "R5-7600X": 3
+    },
+    "official": {
+      "sku": "R5-7600X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000597",
+    "observedClaims": {
+      "R5-7500F": 7
+    },
+    "official": {
+      "sku": "R5-7500F",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500F.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000644",
+    "observedClaims": {
+      "R5-4500": 7
+    },
+    "official": {
+      "sku": "R5-4500",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-5-4500.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000651",
+    "observedClaims": {
+      "R7-5800X3D": 6
+    },
+    "official": {
+      "sku": "R7-5800X3D",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-7-5800x3d.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000662",
+    "observedClaims": {
+      "R9-9900X": 5
+    },
+    "official": {
+      "sku": "R9-9900X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9900x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000718",
+    "observedClaims": {
+      "R5-9600": 3
+    },
+    "official": {
+      "sku": "R5-9600",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9600.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000719",
+    "observedClaims": {
+      "R9-9950X3D": 8
+    },
+    "official": {
+      "sku": "R9-9950X3D",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000743",
+    "observedClaims": {
+      "R7-5700": 3
+    },
+    "official": {
+      "sku": "R7-5700",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5700.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000908",
+    "observedClaims": {
+      "R9-7950X3D": 8
+    },
+    "official": {
+      "sku": "R9-7950X3D",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7950x3d.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000909",
+    "observedClaims": {
+      "R9-7900X3D": 8
+    },
+    "official": {
+      "sku": "R9-7900X3D",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7900x3d.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000910",
+    "observedClaims": {
+      "R7-7800X3D": 13
+    },
+    "official": {
+      "sku": "R7-7800X3D",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800X3d.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000926",
+    "observedClaims": {
+      "R7-5700X": 3
+    },
+    "official": {
+      "sku": "R7-5700X",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5700x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000927",
+    "observedClaims": {
+      "R5-5600": 4
+    },
+    "official": {
+      "sku": "R5-5600",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000000931",
+    "observedClaims": {
+      "R5-8500G": 7
+    },
+    "official": {
+      "sku": "R5-8500G",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-8000-series/amd-ryzen-5-8500G.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001015",
+    "observedClaims": {
+      "R5-7600": 10
+    },
+    "official": {
+      "sku": "R5-7600",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001084",
+    "observedClaims": {
+      "R7-9800X3D": 13
+    },
+    "official": {
+      "sku": "R7-9800X3D",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001277",
+    "observedClaims": {
+      "R9-9950X": 8
+    },
+    "official": {
+      "sku": "R9-9950X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001368",
+    "observedClaims": {
+      "R9-9900X3D": 4
+    },
+    "official": {
+      "sku": "R9-9900X3D",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9900X3D.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001404",
+    "observedClaims": {
+      "R7-9700X": 9
+    },
+    "official": {
+      "sku": "R7-9700X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700X.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001405",
+    "observedClaims": {
+      "R5-9600X": 8
+    },
+    "official": {
+      "sku": "R5-9600X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9600x.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001406",
+    "observedClaims": {
+      "R5-9500F": 3
+    },
+    "official": {
+      "sku": "R5-9500F",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500F.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001488",
+    "observedClaims": {
+      "R5-5600GT": 6
+    },
+    "official": {
+      "sku": "R5-5600GT",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600gt.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001489",
+    "observedClaims": {
+      "R5-5500GT": 2
+    },
+    "official": {
+      "sku": "R5-5500GT",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5500gt.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001503",
+    "observedClaims": {
+      "R7-5700X3D": 6
+    },
+    "official": {
+      "sku": "R7-5700X3D",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5700x3d.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001504",
+    "observedClaims": {
+      "R5-5500X3D": 4
+    },
+    "official": {
+      "sku": "R5-5500X3D",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5500x3d.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001582",
+    "observedClaims": {
+      "R7-5800XT": 2
+    },
+    "official": {
+      "sku": "R7-5800XT",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5800xt.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001585",
+    "observedClaims": {
+      "R5-5600XT": 2
+    },
+    "official": {
+      "sku": "R5-5600XT",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600xt.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001590",
+    "observedClaims": {
+      "R7-8700F": 4
+    },
+    "official": {
+      "sku": "R7-8700F",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8700f.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001591",
+    "observedClaims": {
+      "R5-8400F": 3
+    },
+    "official": {
+      "sku": "R5-8400F",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8400f.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001973",
+    "observedClaims": {
+      "R7-9850X3D": 7
+    },
+    "official": {
+      "sku": "R7-9850X3D",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9850x3d.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "100-000001978",
+    "observedClaims": {
+      "R9-9950X3D2": 6
+    },
+    "official": {
+      "sku": "R9-9950X3D2",
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-9000-series/amd-ryzen-9-9950x3d2-dual-edition.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SA4UZ",
+    "observedClaims": {
+      "Ultra 5 250K Plus": 5
+    },
+    "official": {
+      "sku": "Ultra 5 250K Plus",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SA4V3",
+    "observedClaims": {
+      "Ultra 5 250KF Plus": 2
+    },
+    "official": {
+      "sku": "Ultra 5 250KF Plus",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SA4V6",
+    "observedClaims": {
+      "Ultra 7 270K Plus": 3
+    },
+    "official": {
+      "sku": "Ultra 7 270K Plus",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4E",
+    "observedClaims": {
+      "i9-12900": 1
+    },
+    "status": "unverified",
+    "reason": "未找到 Intel ARK ordering / AMD 官方產品規格的明確對照；不得以圖片、二手資料或記憶補入。",
+    "officialCodesForObservedSku": {
+      "i9-12900": [
+        "SRL4K"
+      ]
+    },
+    "queries": [
+      "site:intel.com \"SRL4E\" ordering",
+      "Intel SRL4E S spec"
+    ],
+    "evidenceFile": "reports/cpu-vision-official-codes-20261122/suspect-code-searches.json"
+  },
+  {
+    "code": "SRL4H",
+    "observedClaims": {
+      "i9-12900K": 7
+    },
+    "official": {
+      "sku": "i9-12900K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134599/intel-core-i912900k-processor-30m-cache-up-to-5-20-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4J",
+    "observedClaims": {
+      "i9-12900KF": 5
+    },
+    "official": {
+      "sku": "i9-12900KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134600/intel-core-i912900kf-processor-30m-cache-up-to-5-20-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4K",
+    "observedClaims": {
+      "i9-12900": 4
+    },
+    "official": {
+      "sku": "i9-12900",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134597/intel-core-i912900-processor-30m-cache-up-to-5-10-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4L",
+    "observedClaims": {
+      "i9-12900F": 6
+    },
+    "official": {
+      "sku": "i9-12900F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134598/intel-core-i912900f-processor-30m-cache-up-to-5-10-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4N",
+    "observedClaims": {
+      "i7-12700K": 6
+    },
+    "official": {
+      "sku": "i7-12700K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134594/intel-core-i712700k-processor-25m-cache-up-to-5-00-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4P",
+    "observedClaims": {
+      "i7-12700KF": 6
+    },
+    "official": {
+      "sku": "i7-12700KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134595/intel-core-i712700kf-processor-25m-cache-up-to-5-00-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4Q",
+    "observedClaims": {
+      "i7-12700": 4
+    },
+    "official": {
+      "sku": "i7-12700",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134591/intel-core-i712700-processor-25m-cache-up-to-4-90-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4R",
+    "observedClaims": {
+      "i7-12700F": 3
+    },
+    "official": {
+      "sku": "i7-12700F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134592/intel-core-i712700f-processor-25m-cache-up-to-4-90-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4T",
+    "observedClaims": {
+      "i5-12600K": 6
+    },
+    "official": {
+      "sku": "i5-12600K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134589/intel-core-i512600k-processor-20m-cache-up-to-4-90-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4U",
+    "observedClaims": {
+      "i5-12600KF": 8
+    },
+    "official": {
+      "sku": "i5-12600KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134590/intel-core-i512600kf-processor-20m-cache-up-to-4-90-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4V",
+    "observedClaims": {
+      "i5-12400": 1
+    },
+    "official": {
+      "sku": "i5-12400",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4W",
+    "observedClaims": {
+      "i5-12400F": 4
+    },
+    "official": {
+      "sku": "i5-12400F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134587/intel-core-i512400f-processor-18m-cache-up-to-4-40-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL4X",
+    "observedClaims": {
+      "i5-12400F": 1
+    },
+    "official": {
+      "sku": "i5-12490F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134588/intel-core-i512490f-processor-20m-cache-up-to-4-60-ghz/ordering.html"
+    },
+    "status": "conflict",
+    "supportedBy114Classes": false
+  },
+  {
+    "code": "SRL5T",
+    "observedClaims": {
+      "i5-12600": 5
+    },
+    "official": {
+      "sku": "i5-12600",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/96149/intel-core-i512600-processor-18m-cache-up-to-4-80-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL5V",
+    "observedClaims": {
+      "i5-12500": 8
+    },
+    "official": {
+      "sku": "i5-12500",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/96144/intel-core-i512500-processor-18m-cache-up-to-4-60-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL5Y",
+    "observedClaims": {
+      "i5-12400": 5
+    },
+    "official": {
+      "sku": "i5-12400",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL5Z",
+    "observedClaims": {
+      "i5-12400F": 2
+    },
+    "official": {
+      "sku": "i5-12400F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134587/intel-core-i512400f-processor-18m-cache-up-to-4-40-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL62",
+    "observedClaims": {
+      "i3-12100": 5
+    },
+    "official": {
+      "sku": "i3-12100",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/134584/intel-core-i312100-processor-12m-cache-up-to-4-30-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRL63",
+    "observedClaims": {
+      "i3-12100": 1
+    },
+    "official": {
+      "sku": "i3-12100F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/132223/intel-core-i312100f-processor-12m-cache-up-to-4-30-ghz/ordering.html"
+    },
+    "status": "conflict",
+    "supportedBy114Classes": false
+  },
+  {
+    "code": "SRLDD",
+    "observedClaims": {
+      "i9-12900KS": 6
+    },
+    "official": {
+      "sku": "i9-12900KS",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/225916/intel-core-i912900ks-processor-30m-cache-up-to-5-50-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMB6",
+    "observedClaims": {
+      "i9-13900": 2
+    },
+    "official": {
+      "sku": "i9-13900",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230499/intel-core-i913900-processor-36m-cache-up-to-5-60-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMB7",
+    "observedClaims": {
+      "i9-13900F": 7
+    },
+    "official": {
+      "sku": "i9-13900F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230502/intel-core-i913900f-processor-36m-cache-up-to-5-60-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMB8",
+    "observedClaims": {
+      "i7-13700K": 5
+    },
+    "official": {
+      "sku": "i7-13700K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230500/intel-core-i713700k-processor-30m-cache-up-to-5-40-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMB9",
+    "observedClaims": {
+      "i7-13700KF": 1
+    },
+    "official": {
+      "sku": "i7-13700KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230489/intel-core-i713700kf-processor-30m-cache-up-to-5-40-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBA",
+    "observedClaims": {
+      "i7-13700": 5
+    },
+    "official": {
+      "sku": "i7-13700",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230490/intel-core-i713700-processor-30m-cache-up-to-5-20-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBB",
+    "observedClaims": {
+      "i7-13700F": 2
+    },
+    "official": {
+      "sku": "i7-13700F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230491/intel-core-i713700f-processor-30m-cache-up-to-5-20-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBD",
+    "observedClaims": {
+      "i5-13600K": 10
+    },
+    "official": {
+      "sku": "i5-13600K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230493/intel-core-i513600k-processor-24m-cache-up-to-5-10-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBE",
+    "observedClaims": {
+      "i5-13600KF": 2
+    },
+    "official": {
+      "sku": "i5-13600KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230494/intel-core-i513600kf-processor-24m-cache-up-to-5-10-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBH",
+    "observedClaims": {
+      "i9-13900K": 4
+    },
+    "official": {
+      "sku": "i9-13900K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230496/intel-core-i913900k-processor-36m-cache-up-to-5-80-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBM",
+    "observedClaims": {
+      "i5-13500": 5
+    },
+    "official": {
+      "sku": "i5-13500",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230580/intel-core-i513500-processor-24m-cache-up-to-4-80-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBN",
+    "observedClaims": {
+      "i5-13400F": 7
+    },
+    "official": {
+      "sku": "i5-13400F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230501/intel-core-i513400f-processor-20m-cache-up-to-4-60-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBP",
+    "observedClaims": {
+      "i5-13400": 4
+    },
+    "official": {
+      "sku": "i5-13400",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230495/intel-core-i513400-processor-20m-cache-up-to-4-60-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBS",
+    "observedClaims": {
+      "i5-13600": 4
+    },
+    "official": {
+      "sku": "i5-13600",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230574/intel-core-i513600-processor-24m-cache-up-to-5-00-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBU",
+    "observedClaims": {
+      "i3-13100": 3
+    },
+    "official": {
+      "sku": "i3-13100",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230575/intel-core-i313100-processor-12m-cache-up-to-4-50-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBV",
+    "observedClaims": {
+      "i3-13100F": 6
+    },
+    "official": {
+      "sku": "i3-13100F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/230576/intel-core-i313100f-processor-12m-cache-up-to-4-50-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMBX",
+    "observedClaims": {
+      "i9-13900KS": 8
+    },
+    "official": {
+      "sku": "i9-13900KS",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/232167/intel-core-i913900ks-processor-36m-cache-up-to-6-00-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRMX2",
+    "observedClaims": {
+      "i3-14100F": 3
+    },
+    "official": {
+      "sku": "i3-14100F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236786/intel-core-i3-processor-14100f-12m-cache-up-to-4-70-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN26",
+    "observedClaims": {
+      "i3-14100": 2
+    },
+    "status": "unverified",
+    "reason": "未找到 Intel ARK ordering / AMD 官方產品規格的明確對照；不得以圖片、二手資料或記憶補入。",
+    "officialCodesForObservedSku": {
+      "i3-14100": [
+        "SRMX1"
+      ]
+    },
+    "queries": [
+      "site:intel.com \"SRN26\" ordering",
+      "Intel SRN26 S spec"
+    ],
+    "evidenceFile": "reports/cpu-vision-official-codes-20261122/suspect-code-searches.json"
+  },
+  {
+    "code": "SRN3Q",
+    "observedClaims": {
+      "i5-14400": 1
+    },
+    "official": {
+      "sku": "i5-14400",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN3T",
+    "observedClaims": {
+      "i5-14500": 1
+    },
+    "official": {
+      "sku": "i5-14500",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236784/intel-core-i5-processor-14500-24m-cache-up-to-5-00-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN3V",
+    "observedClaims": {
+      "i9-14900": 2
+    },
+    "official": {
+      "sku": "i9-14900",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236793/intel-core-i9-processor-14900-36m-cache-up-to-5-80-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN3W",
+    "observedClaims": {
+      "i9-14900F": 6
+    },
+    "official": {
+      "sku": "i9-14900F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236853/intel-core-i9-processor-14900f-36m-cache-up-to-5-80-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN3X",
+    "observedClaims": {
+      "i7-14700K": 4
+    },
+    "official": {
+      "sku": "i7-14700K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236783/intel-core-i7-processor-14700k-33m-cache-up-to-5-60-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN3Y",
+    "observedClaims": {
+      "i7-14700KF": 2
+    },
+    "official": {
+      "sku": "i7-14700KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236789/intel-core-i7-processor-14700kf-33m-cache-up-to-5-60-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN3Z",
+    "observedClaims": {
+      "i7-14700F": 2
+    },
+    "official": {
+      "sku": "i7-14700F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236854/intel-core-i7-processor-14700f-33m-cache-up-to-5-40-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN40",
+    "observedClaims": {
+      "i7-14700": 1
+    },
+    "official": {
+      "sku": "i7-14700",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236781/intel-core-i7-processor-14700-33m-cache-up-to-5-40-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN42",
+    "observedClaims": {
+      "i5-14600KF": 2
+    },
+    "official": {
+      "sku": "i5-14600KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236778/intel-core-i5-processor-14600kf-24m-cache-up-to-5-30-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN43",
+    "observedClaims": {
+      "i5-14600K": 3
+    },
+    "official": {
+      "sku": "i5-14600K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236799/intel-core-i5-processor-14600k-24m-cache-up-to-5-30-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN44",
+    "observedClaims": {
+      "i5-14600": 3
+    },
+    "official": {
+      "sku": "i5-14600",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236845/intel-core-i5-processor-14600-24m-cache-up-to-5-20-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN46",
+    "observedClaims": {
+      "i5-14400": 2
+    },
+    "official": {
+      "sku": "i5-14400",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN47",
+    "observedClaims": {
+      "i5-14400F": 1
+    },
+    "official": {
+      "sku": "i5-14400F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236777/intel-core-i5-processor-14400f-20m-cache-up-to-4-70-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN48",
+    "observedClaims": {
+      "i9-14900K": 6
+    },
+    "official": {
+      "sku": "i9-14900K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236773/intel-core-i9-processor-14900k-36m-cache-up-to-6-00-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN49",
+    "observedClaims": {
+      "i9-14900KF": 5
+    },
+    "official": {
+      "sku": "i9-14900KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236787/intel-core-i9-processor-14900kf-36m-cache-up-to-6-00-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRN7R",
+    "observedClaims": {
+      "i9-14900KS": 4
+    },
+    "official": {
+      "sku": "i9-14900KS",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/237504/intel-core-i9-processor-14900ks-36m-cache-up-to-6-20-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQAS",
+    "observedClaims": {
+      "Ultra 5 235": 4
+    },
+    "official": {
+      "sku": "Ultra 5 235",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241674/intel-core-ultra-5-processor-235-24m-cache-up-to-5-00-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQCT",
+    "observedClaims": {
+      "Ultra 5 245K": 3
+    },
+    "official": {
+      "sku": "Ultra 5 245K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241067/intel-core-ultra-5-processor-245k-24m-cache-up-to-5-20-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQCU",
+    "observedClaims": {
+      "Ultra 7 265KF": 3
+    },
+    "official": {
+      "sku": "Ultra 7 265KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241062/intel-core-ultra-7-processor-265kf-30m-cache-up-to-5-50-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQCV",
+    "observedClaims": {
+      "Ultra 7 265F": 5
+    },
+    "official": {
+      "sku": "Ultra 7 265F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241064/intel-core-ultra-7-processor-265f-30m-cache-up-to-5-30-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQCW",
+    "observedClaims": {
+      "Ultra 7 265K": 4
+    },
+    "official": {
+      "sku": "Ultra 7 265K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241063/intel-core-ultra-7-processor-265k-30m-cache-up-to-5-50-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQCY",
+    "observedClaims": {
+      "Ultra 5 245KF": 3
+    },
+    "official": {
+      "sku": "Ultra 5 245KF",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241066/intel-core-ultra-5-processor-245kf-24m-cache-up-to-5-20-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQCZ",
+    "observedClaims": {
+      "Ultra 5 225": 2
+    },
+    "official": {
+      "sku": "Ultra 5 225",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241070/intel-core-ultra-5-processor-225-20m-cache-up-to-4-90-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQD2",
+    "observedClaims": {
+      "Ultra 5 225F": 5
+    },
+    "official": {
+      "sku": "Ultra 5 225F",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241069/intel-core-ultra-5-processor-225f-20m-cache-up-to-4-90-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQD4",
+    "observedClaims": {
+      "Ultra 9 285": 2
+    },
+    "official": {
+      "sku": "Ultra 9 285",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241061/intel-core-ultra-9-processor-285-36m-cache-up-to-5-60-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRQD5",
+    "observedClaims": {
+      "Ultra 9 285K": 5
+    },
+    "official": {
+      "sku": "Ultra 9 285K",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241060/intel-core-ultra-9-processor-285k-36m-cache-up-to-5-70-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRVF7",
+    "observedClaims": {
+      "Ultra 5 225": 1
+    },
+    "official": {
+      "sku": "Ultra 5 225",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241070/intel-core-ultra-5-processor-225-20m-cache-up-to-4-90-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  },
+  {
+    "code": "SRVFE",
+    "observedClaims": {
+      "Ultra 5 245": 2
+    },
+    "official": {
+      "sku": "Ultra 5 245",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241876/intel-core-ultra-5-processor-245-24m-cache-up-to-5-10-ghz/ordering.html"
+    },
+    "status": "verified",
+    "supportedBy114Classes": true
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch02 (4 candidates)",
+  "method": "Re-hashed all 7 listed files (match). Viewed the 4 candidates, zoomed the R5-8600G marking, and visually read same-model formal bare photos for cross-check (R5-8600G 7, i7-12700F 6, i7-14700KF 5, Ultra 7 270K Plus 4). Zoomed old R5-8600G_散片_004 and web_20261122_batch2_c078.",
+  "rows": [
+    {"model": "R5-8600G", "sha256prefix": "f9f18628b8", "reading": {"opn": "100-000001237", "lot": "2340SUY", "serial": "9KY0228V30015"}, "verdict": "pass",
+     "reason": "Review hand-held photo, 2520x1080, all lines sharp. Note the serial reads 9KY0228V30015 with a zero after Y (same glyph as the other zeros), not Q as in Codex's read.",
+     "oldCheck": "Old R5-8600G_散片_004 has the same OPN, lot 2340SUY and serial prefix but full serial 9KY0228V30058; another old one is 9KX8083V30033. Different full serial, so a different chip under the AMD full-serial rule.",
+     "entityGroup": "web20261124:R5-8600G:9KY0228V30015"},
+    {"model": "i7-12700F", "sha256prefix": "27deae478f", "reading": {"sSpec": "SRL4R", "fpo": "V206G921"}, "verdict": "pass",
+     "reason": "Seller photo on plastic sheet, 768x1024. Chip about 350 px wide, slightly below the 400 px target, but text height about 14 px and every line clear. Frontal, no watermark or personal data.",
+     "oldCheck": "Old FPOs V202J179 (two photos), V211H173, V138J753, X218L965; one old photo has no FPO visible. No match.",
+     "entityGroup": "web20261124:i7-12700F:V206G921"},
+    {"model": "i7-14700KF", "sha256prefix": "2f989b0ff7", "reading": {"sSpec": "SRN3Y", "fpo": "L335E813"}, "verdict": "pass-with-crop",
+     "reason": "Review hand-held photo, sharp. Original carries the Tech4Gamers site mark at bottom right, so the original is not admissible; Claude made the lossless crop [735,420,1630,1480] (895x1060), pixel equality verified, mark excluded. Use the crop only; it is the sole usable image of this group (countsAsIndependentCpu=false as derivative, but the group counts once).",
+     "crop": "claude-crop-i7-14700KF-2f989b0ff7.json, SHA 7151c5a18aabb7eeb70b31d3eb2f08a4888870994dc10d46971e000cedcdb99f",
+     "oldCheck": "Old FPOs X338Q431, X334N890, L337D814 and two small ones (about X346P829 and L404B671). No match.",
+     "entityGroup": "web20261124:i7-14700KF:L335E813"},
+    {"model": "Ultra 7 270K Plus", "sha256prefix": "9a13ea2ffd", "reading": {"sSpec": "SA4V6", "fpo": "V552G523"}, "verdict": "uncertain-not-counted",
+     "reason": "Image quality is good, but the FPO V552G523 is the same as old formal Ultra 7 270K Plus_散片_003, which is split=null with legacy reason 'confirmed possible-same-unit-as-train'. Likely the same review sample. It must share that old group and does not add a new usable group. Please find a different 270K Plus FPO for the quota.",
+     "oldCheck": "Old V611G791, V552G523 (003, quarantined), V552G521 (c078, train; zoom confirms 521).",
+     "entityGroup": "same as old Ultra 7 270K Plus_散片_003 (V552G523)"}
+  ],
+  "notCandidatesAcknowledged": {"i7-13700K d1e4717d3a": "near-duplicate of formal library per Codex; agree it must be replaced", "i3-14100F fbbcfbaaea": "blank/erased S-spec/FPO; agree unusable", "i3-14100 7db926032f": "650 px; waiting for full-size version"},
+  "summary": {"pass": ["R5-8600G", "i7-12700F", "i7-14700KF (crop only)"], "uncertainNotCounted": ["Ultra 7 270K Plus"]},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. Only file created outside reports: the lossless crop PNG next to the 14700KF original (exclusive create)."]
+}

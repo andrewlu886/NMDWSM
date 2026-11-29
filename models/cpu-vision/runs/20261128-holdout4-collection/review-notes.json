@@ -1,0 +1,33 @@
+{
+  "status": "pendingClaudeReview",
+  "notFrozen": true,
+  "humanReferenceReview": {
+    "contactAtlasPagesViewed": 39,
+    "referenceImagesInAtlas": 931,
+    "scope": "All reference paths whose label matches one of the 50 provisionally selected labels; formal/all splits, blind, auto, holdout3, and old cpu collection included through the unified reference index.",
+    "nativeSizeFollowUpAtlasIndices": [31,77,130,131,252,254,319,399,452,584,682,704,885,886,887],
+    "additionalExclusions": "manual-rejected-04.json",
+    "limitation": "Contact sheets cannot establish every faint/hidden serial or missing URL. Do not treat the absence of a visible conflict as proof of physical independence."
+  },
+  "protectionException": {
+    "path": "C:/Users/leo20/Documents/GitHub/NMDWSM/public/nmdwsm.db",
+    "beforeSha256": "ef52c88b3490a3b92a5dc2759379c8ba11855d9329a503b2cb97839ba43c32f0",
+    "afterSha256": "3c3d49a6b89d045f85ea5479ff1b67bc26642fabc986a285b316b9081d38a1e4",
+    "explanation": "Hash changed during the task. This collection's tool calls did not write to this file. Cause not established; the file was not restored or modified. All other 6228 protected paths matched the before snapshot.",
+    "doNotReportAllProtectedUnchanged": true
+  },
+  "randomization": {
+    "protocol": "randomization-protocol.json",
+    "finalRecord": "randomization-final-record.json",
+    "scope": "Within a human-qualified convenience sample, capped by model/category and CPU group; not probability sampling of the web or model deployment population."
+  },
+  "reviewPriorities": [
+    "逐張原尺寸複核完整型號含尾碼，不能依資料夾或商品標題補真值。",
+    "核對實物照、P圖、數位浮水印、LOGO-only、渲染與示意圖；實體CPU/盒裝原生商標及展示架貼紙另辨別，不要裁圖去除。",
+    "95個暫定unitGroup中，72組有讀到身份欄位；其餘需補核。同一CPU或拍攝批次須合併，不能把暫定組數當已證實獨立CPU數。",
+    "正式1637張有1403張無URL，來源獨立性不能宣稱全面證實；已知網址中的newSource只能作初篩。",
+    "小字疑點在各列note保留，包括R5-5600的數字序號、部分AMD序號字形和9850X3D的細小型號。",
+    "未收集到的64個型號見missing-labels.json；沒有放寬規則湊數，也沒有宣稱已窮盡所有網站。",
+    "使用者最新指令只收可讀，散片與盒裝皆收，並允許合格池內加入隨機性。凍結及模型執行仍需使用者另行決定。"
+  ]
+}

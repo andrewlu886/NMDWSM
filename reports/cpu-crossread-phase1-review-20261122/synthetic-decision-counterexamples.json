@@ -1,0 +1,419 @@
+[
+  {
+    "name": "rescue_overrides_conflicting_raw_models",
+    "easy": [
+      [
+        "i5-12400",
+        0.99
+      ],
+      [
+        "i5-12400F",
+        0.01
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "i5-12400F",
+          "legibility": "clear"
+        }
+      ]
+    },
+    "policy": {
+      "topK": 1,
+      "ocrMinConfidence": 0.3,
+      "allowFamily": false,
+      "allowBrand": false,
+      "enabled": true
+    },
+    "mode": "v3+gemma",
+    "actual": {
+      "label": "i5-12400F",
+      "reason": "gemma_rescue",
+      "base": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "candidates": [
+          {
+            "model": "i5-12400F",
+            "score": 0.99
+          },
+          {
+            "model": "i5-12400",
+            "score": 0.01
+          }
+        ],
+        "ocrModels": [],
+        "codes": {},
+        "evidence": [
+          "I5-12400"
+        ],
+        "reason": "low_confidence_suffix",
+        "confidence": "low"
+      },
+      "gPrinted": [
+        "i5-12400F"
+      ],
+      "gCoded": [],
+      "gAll": [
+        "i5-12400F"
+      ],
+      "ePrinted": [],
+      "eCoded": [],
+      "eRaw": [
+        "i5-12400",
+        "i5-12400F"
+      ],
+      "eRawCodes": []
+    },
+    "expected": "reject rather than adopt an exact SKU"
+  },
+  {
+    "name": "rescue_ignores_conflicting_official_code",
+    "easy": [
+      [
+        "i5-12400F",
+        0.01
+      ],
+      [
+        "SRL4X",
+        0.99
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "i5-12400F",
+          "legibility": "clear"
+        }
+      ]
+    },
+    "policy": {
+      "topK": 1,
+      "ocrMinConfidence": 0.3,
+      "allowFamily": false,
+      "allowBrand": false,
+      "enabled": true
+    },
+    "mode": "v3+gemma",
+    "actual": {
+      "label": "i5-12400F",
+      "reason": "gemma_rescue",
+      "base": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "candidates": [
+          {
+            "model": "i5-12400F",
+            "score": 0.99
+          },
+          {
+            "model": "i5-12400",
+            "score": 0.01
+          }
+        ],
+        "ocrModels": [],
+        "codes": {
+          "SRL4X": "i5-12490F"
+        },
+        "evidence": [
+          "SRL4X"
+        ],
+        "reason": "low_confidence_suffix",
+        "confidence": "low"
+      },
+      "gPrinted": [
+        "i5-12400F"
+      ],
+      "gCoded": [],
+      "gAll": [
+        "i5-12400F"
+      ],
+      "ePrinted": [],
+      "eCoded": [
+        "i5-12490F"
+      ],
+      "eRaw": [
+        "i5-12400F"
+      ],
+      "eRawCodes": [
+        "i5-12490F"
+      ]
+    },
+    "expected": "reject rather than adopt an exact SKU"
+  },
+  {
+    "name": "gemma_outside_class_printed_model_not_vetoed",
+    "easy": [
+      [
+        "i5-12400F",
+        0.99
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "i5-12490F",
+          "legibility": "clear"
+        }
+      ]
+    },
+    "policy": {
+      "topK": 1,
+      "ocrMinConfidence": 0.3,
+      "allowFamily": false,
+      "allowBrand": false,
+      "enabled": true
+    },
+    "mode": "v3+gemma",
+    "actual": {
+      "label": "i5-12400F",
+      "reason": "accepted",
+      "base": {
+        "accepted": true,
+        "label": "i5-12400F",
+        "model": "i5-12400F",
+        "candidates": [
+          {
+            "model": "i5-12400F",
+            "score": 0.99
+          },
+          {
+            "model": "i5-12400",
+            "score": 0.01
+          }
+        ],
+        "ocrModels": [
+          "i5-12400F"
+        ],
+        "codes": {},
+        "evidence": [
+          "I5-12400F"
+        ],
+        "reason": "accepted",
+        "confidence": "medium"
+      },
+      "gPrinted": [],
+      "gCoded": [],
+      "gAll": [],
+      "ePrinted": [
+        "i5-12400F"
+      ],
+      "eCoded": [],
+      "eRaw": [
+        "i5-12400F"
+      ],
+      "eRawCodes": []
+    },
+    "expected": "reject rather than adopt an exact SKU"
+  },
+  {
+    "name": "gemma_partial_character_becomes_complete_base",
+    "easy": [
+      [
+        "i5-12400",
+        0.01
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "i5-12400?",
+          "legibility": "clear"
+        }
+      ]
+    },
+    "policy": {
+      "topK": 1,
+      "ocrMinConfidence": 0.3,
+      "allowFamily": false,
+      "allowBrand": false,
+      "enabled": true
+    },
+    "mode": "v3+gemma",
+    "actual": {
+      "label": "i5-12400",
+      "reason": "gemma_rescue",
+      "base": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "candidates": [
+          {
+            "model": "i5-12400",
+            "score": 0.99
+          },
+          {
+            "model": "i5-12400F",
+            "score": 0.01
+          }
+        ],
+        "ocrModels": [],
+        "codes": {},
+        "evidence": [],
+        "reason": "low_confidence_suffix",
+        "confidence": "low"
+      },
+      "gPrinted": [
+        "i5-12400"
+      ],
+      "gCoded": [],
+      "gAll": [
+        "i5-12400"
+      ],
+      "ePrinted": [],
+      "eCoded": [],
+      "eRaw": [
+        "i5-12400"
+      ],
+      "eRawCodes": []
+    },
+    "expected": "reject rather than adopt an exact SKU"
+  },
+  {
+    "name": "disabled_policy_rescue",
+    "easy": [
+      [
+        "i5-12400F",
+        0.01
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "i5-12400F",
+          "legibility": "clear"
+        }
+      ]
+    },
+    "policy": {
+      "topK": 1,
+      "ocrMinConfidence": 0.3,
+      "allowFamily": false,
+      "allowBrand": false,
+      "enabled": false
+    },
+    "mode": "v3+gemma",
+    "actual": {
+      "label": "i5-12400F",
+      "reason": "gemma_rescue",
+      "base": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "candidates": [
+          {
+            "model": "i5-12400F",
+            "score": 0.99
+          },
+          {
+            "model": "i5-12400",
+            "score": 0.01
+          }
+        ],
+        "ocrModels": [],
+        "codes": {},
+        "evidence": [],
+        "reason": "low_confidence_suffix",
+        "confidence": "low"
+      },
+      "gPrinted": [
+        "i5-12400F"
+      ],
+      "gCoded": [],
+      "gAll": [
+        "i5-12400F"
+      ],
+      "ePrinted": [],
+      "eCoded": [],
+      "eRaw": [
+        "i5-12400F"
+      ],
+      "eRawCodes": []
+    },
+    "expected": "reject rather than adopt an exact SKU"
+  },
+  {
+    "name": "strict_drops_conflicting_raw_suffix",
+    "easy": [
+      [
+        "SRL5Y",
+        0.99
+      ],
+      [
+        "i5-12400F",
+        0.01
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "SRL5Y",
+          "legibility": "clear"
+        }
+      ]
+    },
+    "policy": {
+      "topK": 1,
+      "ocrMinConfidence": 0.3,
+      "allowFamily": false,
+      "allowBrand": false,
+      "enabled": true
+    },
+    "mode": "strict",
+    "actual": {
+      "label": "i5-12400",
+      "reason": "both_engines",
+      "base": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "candidates": [
+          {
+            "model": "i5-12400",
+            "score": 0.99
+          },
+          {
+            "model": "i5-12400F",
+            "score": 0.01
+          }
+        ],
+        "ocrModels": [],
+        "codes": {
+          "SRL5Y": "i5-12400"
+        },
+        "evidence": [
+          "SRL5Y"
+        ],
+        "reason": "low_confidence_suffix",
+        "confidence": "low"
+      },
+      "gPrinted": [],
+      "gCoded": [
+        "i5-12400"
+      ],
+      "gAll": [
+        "i5-12400"
+      ],
+      "ePrinted": [],
+      "eCoded": [
+        "i5-12400"
+      ],
+      "eRaw": [
+        "i5-12400F"
+      ],
+      "eRawCodes": [
+        "i5-12400"
+      ]
+    },
+    "expected": "reject rather than adopt an exact SKU"
+  }
+]

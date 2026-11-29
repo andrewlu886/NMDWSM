@@ -1,0 +1,57 @@
+{
+  "reviewer": "claude",
+  "checkedAt": "2026-11-26",
+  "run": "20261126-13900ks-topup",
+  "result": "pass",
+  "method": "Independent script: re-hashed both new formal copies and their pending sources, checked row fields and quota roles, compared the 1633-row prefix, matched plan to disk, re-hashed protected snapshot, re-ran perceptual dedupe (LANCZOS) vs all other formal images.",
+  "baselineSha": "815d74115cdbc4956e5d60dc916cb602bd93c00069ee81b5783ee9286942ca46",
+  "newPlanSha": "6d42cd5c1b57fd5279f744301ecef3a5e7c457521cf5336aa62009e9a844980b",
+  "baseRows": 1633,
+  "newRows": 1635,
+  "prefixIdentical": true,
+  "added": 2,
+  "rows": [
+    {
+      "file": "i9-13900KS_盒裝_011.webp",
+      "inExpected": true,
+      "shaRow": true,
+      "srcSha": true,
+      "label": true,
+      "folder": true,
+      "train": true,
+      "indep": true,
+      "quotaRole": "quota",
+      "expectedRole": "quota",
+      "group": "user20261126:i9-13900KS:sn:U2FG358703605"
+    },
+    {
+      "file": "i9-13900KS_盒裝_012.jpg",
+      "inExpected": true,
+      "shaRow": true,
+      "srcSha": true,
+      "label": true,
+      "folder": true,
+      "train": true,
+      "indep": true,
+      "quotaRole": "extra",
+      "expectedRole": "extra",
+      "group": "user20261126:i9-13900KS:photo:club386-13900KS-Title"
+    }
+  ],
+  "groupsDistinctNew": true,
+  "formalOnDisk": 1635,
+  "formalShaMismatch": 0,
+  "planPathsMissing": 0,
+  "extra": [],
+  "protectedFile": "protected-before-current.json",
+  "protectedChecked": 7010,
+  "protectedChanged": 0,
+  "perceptualComparisons": 3266,
+  "perceptualHits": [],
+  "notDone": [
+    "no training",
+    "no install",
+    "no commit/push",
+    "no deletion or moves"
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "model": "R7-5800XT",
+      "sourceUrl": "https://jp.mercari.com/item/m15465460259",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m15465460259_2.jpg?1752652098",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "method": "public-browser rendered DOM",
+        "imageUrlObservedInDom": true
+      },
+      "id": "codexr2:R7-5800XT:f3aa8d9d9f",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_f3aa8d9d9f.jpg",
+      "sha256": "f3aa8d9d9f157758e2588f3e9247542e85e5d8abcd0047f2a562a5cb705477e4",
+      "size": [
+        600,
+        800
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 42020,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m15465460259_2.jpg?1752652098",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-5800XT",
+        "serial": null,
+        "serialNote": "Tiny serial printed; exact transcription needs reviewer confirmation."
+      },
+      "entityGroup": "codexr2:R7-5800XT:source:f3aa8d9d9f",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "sameSourceSupportingViews": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_c1d341f31e.jpg",
+          "sha256": "c1d341f31eef716b005871b748558fdc83e3146e37cd4f2855b04a355a09b1b5",
+          "countedAsAdditionalGroup": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_e2473a5d6b.jpg",
+          "sha256": "e2473a5d6b370bf93aaca91a7d8b7e37163b1e607ec0f38b1f02f39d04b4385f",
+          "countedAsAdditionalGroup": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_473edba39d.jpg",
+          "sha256": "473edba39d941f917ed02637c3e5e0337fb73776a92cc605fe069196ae914dec",
+          "countedAsAdditionalGroup": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_d22f2416b0.jpg",
+          "sha256": "d22f2416b0554894fe6526830e10d4644723cb0430470cd5db62059b1bee75ff",
+          "countedAsAdditionalGroup": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_59f5840fe0.jpg",
+          "sha256": "59f5840fe0c12e343ecc9f329e55bc98642ee87026d1b31259cef9c806550f83",
+          "countedAsAdditionalGroup": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_b72d43d5ed.jpg",
+          "sha256": "b72d43d5ed89bfc5ae6a4b674472842d49cd3955cb0f5da6bfd8dd3dd0087f46",
+          "countedAsAdditionalGroup": false
+        }
+      ],
+      "identityLimitation": "No readable serial means source-photo grouping only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_f3aa8d9d9f.jpg",
+        "sha256": "f3aa8d9d9f157758e2588f3e9247542e85e5d8abcd0047f2a562a5cb705477e4",
+        "pixelHash": "79758ebaacc8778b7811d3b5792fb6d40e90843aea8159180c97b6e4d3d08bda",
+        "dhash": "9489279679645664551",
+        "width": 600,
+        "height": 800
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1902,
+        "matches": []
+      }
+    },
+    {
+      "model": "Ultra 5 235",
+      "sourceUrl": "https://www.1-s.jp/used/detail/317650",
+      "imageUrl": "https://www.1-s.jp/upload/save_image/1/7/6/317650_l.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "image search result; linked page unavailable"
+      },
+      "id": "codexr2:Ultra 5 235:724b3dc7eb",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_r2_20261125_Ultra_5_235_724b3dc7eb.jpg",
+      "sha256": "724b3dc7ebfea075dc59cd718efd41661219e919bde79d616ee6e58bb999a072",
+      "size": [
+        800,
+        600
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 240499,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://www.1-s.jp/upload/save_image/1/7/6/317650_l.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 5 235"
+      },
+      "entityGroup": "codexr2:Ultra 5 235:source:724b3dc7eb",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "sameSourceSupportingViews": [],
+      "identityLimitation": "No readable serial means source-photo grouping only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_r2_20261125_Ultra_5_235_724b3dc7eb.jpg",
+        "sha256": "724b3dc7ebfea075dc59cd718efd41661219e919bde79d616ee6e58bb999a072",
+        "pixelHash": "7290ac081cf1002de25f53793fc92c389cc32e8eb8790c9c5a87a4193c887ba3",
+        "dhash": "2333270745014694194",
+        "width": 800,
+        "height": 600
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1902,
+        "matches": [
+          {
+            "scope": "formal",
+            "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_039.jpg",
+            "sha256": "3591304d81a7e25d0b3665c0475a1d364f510110350ead495c0e0a9979b3b971",
+            "shaMatch": false,
+            "pixelMatch": false,
+            "dhashDistance": 6,
+            "mae24Rgb": 17.67534722222222
+          }
+        ]
+      }
+    },
+    {
+      "model": "i9-14900F",
+      "sourceUrl": "https://www.ebay.co.uk/itm/126627067936",
+      "imageUrl": "https://i.ebayimg.com/images/g/zXkAAOSw3fJmvei4/s-l1200.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "image search result; linked page unavailable"
+      },
+      "id": "codexr2:i9-14900F:acef69b8aa",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\codex_r2_20261125_i9-14900F_acef69b8aa.jpg",
+      "sha256": "acef69b8aa94f7547a7967fb8dc8f8705264d61f3ef9b7065a1e47390c7a9a96",
+      "size": [
+        1080,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 154846,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.ebayimg.com/images/g/zXkAAOSw3fJmvei4/s-l1200.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-14900F"
+      },
+      "entityGroup": "codexr2:i9-14900F:source:acef69b8aa",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "sameSourceSupportingViews": [],
+      "identityLimitation": "No readable serial means source-photo grouping only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\codex_r2_20261125_i9-14900F_acef69b8aa.jpg",
+        "sha256": "acef69b8aa94f7547a7967fb8dc8f8705264d61f3ef9b7065a1e47390c7a9a96",
+        "pixelHash": "b145520044eb5ff5dbca0b4fe9ae90e3793c108ddbd64297cdd0a89967b79ba2",
+        "dhash": "16493532914107867360",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1902,
+        "matches": [
+          {
+            "scope": "formal",
+            "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900F\\盒裝\\web_20261116_i9_14900f_0.jpg",
+            "sha256": "acef69b8aa94f7547a7967fb8dc8f8705264d61f3ef9b7065a1e47390c7a9a96",
+            "shaMatch": true,
+            "pixelMatch": true,
+            "dhashDistance": 0,
+            "mae24Rgb": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "model": "R7-5800X",
+      "sourceUrl": "https://store.shopping.yahoo.co.jp/janpara/127301407-127.html",
+      "imageUrl": "https://item-shopping.c.yimg.jp/i/n/janpara_127301407-127_3_d_20250408114953",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "image search result; linked page unavailable"
+      },
+      "id": "codexr2:R7-5800X:22ecddc096",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_22ecddc096.jpg",
+      "sha256": "22ecddc0964b34723d02e297e87252e00d13296ecc8c953003e6ad4a1fe54f05",
+      "size": [
+        640,
+        640
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 52681,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://item-shopping.c.yimg.jp/i/n/janpara_127301407-127_3_d_20250408114953",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-5800X",
+        "serial": "9JK5720O10050"
+      },
+      "entityGroup": "codexr2:R7-5800X:9JK5720O10050",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "sameSourceSupportingViews": [],
+      "identityLimitation": "No readable serial means source-photo grouping only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_22ecddc096.jpg",
+        "sha256": "22ecddc0964b34723d02e297e87252e00d13296ecc8c953003e6ad4a1fe54f05",
+        "pixelHash": "ee0018968699803cf4f532b2b9b23501ad026a80f410a3b4a969299ad14ace61",
+        "dhash": "15634315630586581760",
+        "width": 640,
+        "height": 640
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1902,
+        "matches": []
+      }
+    },
+    {
+      "model": "i5-12600",
+      "sourceUrl": "https://hacom.vn/cpu-intel-core-i5-12600",
+      "imageUrl": "https://hanoicomputercdn.com/media/product/64503_cpu_intel_core_i5_12600_2.JPG",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery07.json",
+        "pageSha256": "a63d074116c539ad6cb766923be2edfbde54b8be62ab49970e164564735fdd48",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:i5-12600:9dd10297e2",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-12600\\盒裝\\codex_r2_20261125_i5-12600_9dd10297e2.jpg",
+      "sha256": "9dd10297e285fc499f27ee7a235028ae6cd19e7207dcbb46dd7f33b90e6f901b",
+      "size": [
+        2048,
+        1365
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 330399,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://hanoicomputercdn.com/media/product/64503_cpu_intel_core_i5_12600_2.JPG",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i5-12600"
+      },
+      "entityGroup": "codexr2:i5-12600:source:9dd10297e2",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "sameSourceSupportingViews": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-12600\\盒裝\\codex_r2_20261125_i5-12600_0e55e4a552.jpg",
+          "sha256": "0e55e4a552ef142a41c7c7ae30e582cc289c74d0318b27d372af394d4ae36323",
+          "countedAsAdditionalGroup": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-12600\\盒裝\\codex_r2_20261125_i5-12600_2ecb66145e.jpg",
+          "sha256": "2ecb66145e8fd5a7bad42957fc6fa25b6428e8aee4ef0ac995241163a26dc8f7",
+          "countedAsAdditionalGroup": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-12600\\盒裝\\codex_r2_20261125_i5-12600_c2820298a2.jpg",
+          "sha256": "c2820298a2fe1a504c5f6d28fbcc495b3f7f87af150edea935131896f2c688c9",
+          "countedAsAdditionalGroup": false
+        }
+      ],
+      "identityLimitation": "No readable serial means source-photo grouping only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-12600\\盒裝\\codex_r2_20261125_i5-12600_9dd10297e2.jpg",
+        "sha256": "9dd10297e285fc499f27ee7a235028ae6cd19e7207dcbb46dd7f33b90e6f901b",
+        "pixelHash": "7c884ac9dc60a21725209de92b9c9d49615296578dbdec9cbae8bfdecc271c33",
+        "dhash": "3130399117461240583",
+        "width": 2048,
+        "height": 1365
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1902,
+        "matches": [
+          {
+            "scope": "formal",
+            "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600\\盒裝\\web_20261116_cpu_images_i512600_box_8.jpg",
+            "sha256": "9dd10297e285fc499f27ee7a235028ae6cd19e7207dcbb46dd7f33b90e6f901b",
+            "shaMatch": true,
+            "pixelMatch": true,
+            "dhashDistance": 0,
+            "mae24Rgb": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "model": "Ultra 7 265F",
+      "sourceUrl": "https://www.ebay.com/itm/127449009575",
+      "imageUrl": "https://i.ebayimg.com/images/g/wysAAeSwvwxo-rtm/s-l1200.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only; direct page HTTP403"
+      },
+      "id": "codexr2:Ultra 7 265F:2f4bbf67ed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 265F\\盒裝\\codex_r2_20261125_Ultra_7_265F_2f4bbf67ed.jpg",
+      "sha256": "2f4bbf67ed58ab4c8baba25b8ad881d45ff6c20e0aee9ae6d798c22c4132b3b4",
+      "size": [
+        900,
+        1200
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 197501,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.ebayimg.com/images/g/wysAAeSwvwxo-rtm/s-l1200.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 7 265F"
+      },
+      "entityGroup": "codexr2:Ultra 7 265F:source:2f4bbf67ed",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "sameSourceSupportingViews": [],
+      "identityLimitation": "No readable serial means source-photo grouping only; physical independence remains unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 265F\\盒裝\\codex_r2_20261125_Ultra_7_265F_2f4bbf67ed.jpg",
+        "sha256": "2f4bbf67ed58ab4c8baba25b8ad881d45ff6c20e0aee9ae6d798c22c4132b3b4",
+        "pixelHash": "23e841321967ca7f44389009d13c6ecf9f174b02e61a94c5c688efcf7c13846a",
+        "dhash": "17938675638796713550",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1902,
+        "matches": [
+          {
+            "scope": "formal",
+            "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265F\\盒裝\\web_20261116_ultra265f_2.jpg",
+            "sha256": "2f4bbf67ed58ab4c8baba25b8ad881d45ff6c20e0aee9ae6d798c22c4132b3b4",
+            "shaMatch": true,
+            "pixelMatch": true,
+            "dhashDistance": 0,
+            "mae24Rgb": 0.0
+          }
+        ]
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

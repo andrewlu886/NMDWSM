@@ -1,0 +1,2970 @@
+{
+ "report": {
+  "b": {
+   "images": {
+    "main:core": {
+     "n": 172,
+     "answered": 63,
+     "correct": 63,
+     "wrong": 0
+    },
+    "main:core:other": {
+     "n": 64,
+     "answered": 25,
+     "correct": 25,
+     "wrong": 0
+    },
+    "main:core:盒裝": {
+     "n": 85,
+     "answered": 35,
+     "correct": 35,
+     "wrong": 0
+    },
+    "main:core:kleinanzeigen": {
+     "n": 108,
+     "answered": 38,
+     "correct": 38,
+     "wrong": 0
+    },
+    "main:core:散片": {
+     "n": 87,
+     "answered": 28,
+     "correct": 28,
+     "wrong": 0
+    },
+    "main:borderline": {
+     "n": 4,
+     "answered": 0,
+     "correct": 0,
+     "wrong": 0
+    },
+    "challenge:nonCpu": {
+     "n": 30,
+     "answered": 0,
+     "correct": 0,
+     "wrong": 0
+    },
+    "challenge:notLegibleSupportedCpu": {
+     "n": 37,
+     "answered": 0,
+     "correct": 0,
+     "wrong": 0
+    },
+    "challenge:unsupportedCpu": {
+     "n": 30,
+     "answered": 0,
+     "correct": 0,
+     "wrong": 0
+    }
+   },
+   "units": {
+    "units": 162,
+    "answered": 60,
+    "correct": 60,
+    "wrong": 0
+   },
+   "wrong": [],
+   "answeredChallenge": []
+  },
+  "b3": {
+   "images": {
+    "main:core": {
+     "n": 172,
+     "answered": 73,
+     "correct": 73,
+     "wrong": 0
+    },
+    "main:core:other": {
+     "n": 64,
+     "answered": 26,
+     "correct": 26,
+     "wrong": 0
+    },
+    "main:core:盒裝": {
+     "n": 85,
+     "answered": 36,
+     "correct": 36,
+     "wrong": 0
+    },
+    "main:core:kleinanzeigen": {
+     "n": 108,
+     "answered": 47,
+     "correct": 47,
+     "wrong": 0
+    },
+    "main:core:散片": {
+     "n": 87,
+     "answered": 37,
+     "correct": 37,
+     "wrong": 0
+    },
+    "main:borderline": {
+     "n": 4,
+     "answered": 0,
+     "correct": 0,
+     "wrong": 0
+    },
+    "challenge:nonCpu": {
+     "n": 30,
+     "answered": 0,
+     "correct": 0,
+     "wrong": 0
+    },
+    "challenge:notLegibleSupportedCpu": {
+     "n": 37,
+     "answered": 0,
+     "correct": 0,
+     "wrong": 0
+    },
+    "challenge:unsupportedCpu": {
+     "n": 30,
+     "answered": 0,
+     "correct": 0,
+     "wrong": 0
+    }
+   },
+   "units": {
+    "units": 162,
+    "answered": 69,
+    "correct": 69,
+    "wrong": 0
+   },
+   "wrong": [],
+   "answeredChallenge": []
+  }
+ },
+ "changes": [
+  {
+   "id": "h5b05-089-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13400F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i5-13400F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-133-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13600K",
+   "b": null,
+   "bStatus": "conflict",
+   "b3": "i5-13600K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-130-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13600KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i5-13600KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-025-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "Ryzen 5 5600G",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-024-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12600KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i5-12600KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-065-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 225",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": "Ultra 5 225",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-047-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 250K Plus",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "Ultra 5 250K Plus",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-075-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-13700KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i7-13700KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-060-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "Ultra 7 265F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-167-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-13700",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i7-13700",
+   "b3Status": "verified"
+  }
+ ],
+ "perImage": [
+  {
+   "id": "h5b04-340-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5800X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-061-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 4750G PRO",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-081-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9950X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-161-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265K",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-035-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7950X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-102-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9900X",
+   "b": "Ryzen 9 9900X",
+   "bStatus": "verified",
+   "b3": "Ryzen 9 9900X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-029-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i3-13100F",
+   "b": "i3-13100F",
+   "bStatus": "verified",
+   "b3": "i3-13100F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-030-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-13700KF",
+   "b": "i7-13700KF",
+   "bStatus": "verified",
+   "b3": "i7-13700KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-038-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-12700K",
+   "b": "i7-12700K",
+   "bStatus": "verified",
+   "b3": "i7-12700K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-426-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8500G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-318-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 3600",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-089-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13400F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i5-13400F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-106-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 3400G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-174-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i3-13100F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-045-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8600G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-127-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13600KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-365-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9900X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-290-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 5900X",
+   "b": "Ryzen 9 5900X",
+   "bStatus": "verified",
+   "b3": "Ryzen 9 5900X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-070-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13500",
+   "b": "i5-13500",
+   "bStatus": "verified",
+   "b3": "i5-13500",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-010-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600X",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-060-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-227-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-12900K",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b04-380-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 270K Plus",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-143-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7900X",
+   "b": "Ryzen 9 7900X",
+   "bStatus": "verified",
+   "b3": "Ryzen 9 7900X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-133-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13600K",
+   "b": null,
+   "bStatus": "conflict",
+   "b3": "i5-13600K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-405-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9800X3D",
+   "b": null,
+   "bStatus": "conflict",
+   "b3": null,
+   "b3Status": "conflict"
+  },
+  {
+   "id": "h5b03-056-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 3 3200G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-109-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-13900K",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-006-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 9 285K",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-093-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7900",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-283-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12400",
+   "b": "i5-12400",
+   "bStatus": "verified",
+   "b3": "i5-12400",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-064-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5700X3D",
+   "b": "Ryzen 7 5700X3D",
+   "bStatus": "verified",
+   "b3": "Ryzen 7 5700X3D",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-059-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5800X",
+   "b": "Ryzen 7 5800X",
+   "bStatus": "verified",
+   "b3": "Ryzen 7 5800X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-101-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 3400G",
+   "b": null,
+   "bStatus": "conflict",
+   "b3": null,
+   "b3Status": "conflict"
+  },
+  {
+   "id": "h5b04-340-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5800X3D",
+   "b": "Ryzen 7 5800X3D",
+   "bStatus": "verified",
+   "b3": "Ryzen 7 5800X3D",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-190-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9850X3D",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-135-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13600K",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-130-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13600KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i5-13600KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-236-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-14900K",
+   "b": "i9-14900K",
+   "bStatus": "verified",
+   "b3": "i9-14900K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-016-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-13700K",
+   "b": "i7-13700K",
+   "bStatus": "verified",
+   "b3": "i7-13700K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-018-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13500",
+   "b": "i5-13500",
+   "bStatus": "verified",
+   "b3": "i5-13500",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b01-04-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-12700K",
+   "b": "i7-12700K",
+   "bStatus": "verified",
+   "b3": "i7-12700K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-129-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 250K Plus",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b04-208-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265KF",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b04-333-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12400F",
+   "b": "i5-12400F",
+   "bStatus": "verified",
+   "b3": "i5-12400F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-008-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-14900KS",
+   "b": "i9-14900KS",
+   "bStatus": "verified",
+   "b3": "i9-14900KS",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-051-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-14700K",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-206-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5800X",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-198-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i3-12100",
+   "b": "i3-12100",
+   "bStatus": "verified",
+   "b3": "i3-12100",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-107-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7950X",
+   "b": "Ryzen 9 7950X",
+   "bStatus": "verified",
+   "b3": "Ryzen 9 7950X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-113-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-14900KF",
+   "b": "i9-14900KF",
+   "bStatus": "verified",
+   "b3": "i9-14900KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-178-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5500X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-268-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-14700",
+   "b": "i7-14700",
+   "bStatus": "verified",
+   "b3": "i7-14700",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b02-006-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7600",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-049-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5700G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-025-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "Ryzen 5 5600G",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-169-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7900X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-009-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5700X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-396-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13400",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-247-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-12700KF",
+   "b": "i7-12700KF",
+   "bStatus": "verified",
+   "b3": "i7-12700KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-024-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12600KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i5-12600KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-209-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7600X",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-408-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 4500",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-241-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-13900KS",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-114-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9900X3D",
+   "b": "Ryzen 9 9900X3D",
+   "bStatus": "verified",
+   "b3": "Ryzen 9 9900X3D",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-131-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 7800X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-018-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 7700X",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-169-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9700X",
+   "b": "Ryzen 7 9700X",
+   "bStatus": "verified",
+   "b3": "Ryzen 7 9700X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-149-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-14900KS",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-065-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 225",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": "Ultra 5 225",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-387-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 270K Plus",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-146-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 225F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-307-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12600K",
+   "b": "i5-12600K",
+   "bStatus": "verified",
+   "b3": "i5-12600K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-038-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9950X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-046-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7600X",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-047-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 250K Plus",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "Ultra 5 250K Plus",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-113-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12400F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-039-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-14400F",
+   "b": "i5-14400F",
+   "bStatus": "verified",
+   "b3": "i5-14400F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-348-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9700X",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-028-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i3-13100",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-102-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-14400F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-112-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-13900KF",
+   "b": "i9-13900KF",
+   "bStatus": "verified",
+   "b3": "i9-13900KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-181-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-14900K",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-073-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-14600K",
+   "b": "i5-14600K",
+   "bStatus": "verified",
+   "b3": "i5-14600K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b01-15-i06",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12400F",
+   "b": null,
+   "bStatus": "conflict",
+   "b3": null,
+   "b3Status": "conflict"
+  },
+  {
+   "id": "h5b03-075-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-13700KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i7-13700KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-097-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 3 4100",
+   "b": "Ryzen 3 4100",
+   "bStatus": "verified",
+   "b3": "Ryzen 3 4100",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-132-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-14700F",
+   "b": "i7-14700F",
+   "bStatus": "verified",
+   "b3": "i7-14700F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-080-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 9600X",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-218-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 4500",
+   "b": "Ryzen 5 4500",
+   "bStatus": "verified",
+   "b3": "Ryzen 5 4500",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-163-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265K",
+   "b": "Ultra 7 265K",
+   "bStatus": "verified",
+   "b3": "Ultra 7 265K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-060-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-13900KF",
+   "b": "i9-13900KF",
+   "bStatus": "verified",
+   "b3": "i9-13900KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-192-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7500F",
+   "b": "Ryzen 5 7500F",
+   "bStatus": "verified",
+   "b3": "Ryzen 5 7500F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-312-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 225F",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b04-454-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12500",
+   "b": "i5-12500",
+   "bStatus": "verified",
+   "b3": "i5-12500",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-222-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600GT",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-186-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12600KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-392-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13400",
+   "b": "i5-13400",
+   "bStatus": "verified",
+   "b3": "i5-13400",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-415-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600GT",
+   "b": null,
+   "bStatus": "conflict",
+   "b3": null,
+   "b3Status": "conflict"
+  },
+  {
+   "id": "h5b05-244-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 3 4350G PRO",
+   "b": "Ryzen 3 4350G PRO",
+   "bStatus": "verified",
+   "b3": "Ryzen 3 4350G PRO",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-456-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12500",
+   "b": "i5-12500",
+   "bStatus": "verified",
+   "b3": "i5-12500",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-156-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-12900KF",
+   "b": "i9-12900KF",
+   "bStatus": "verified",
+   "b3": "i9-12900KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-244-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600X",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-425-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8500G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-060-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "Ultra 7 265F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-115-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9900X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-076-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-14700KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-208-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-208-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-167-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-13700",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": "i7-13700",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-230-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-14700KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-068-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 7700X",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-090-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 9950X",
+   "b": null,
+   "bStatus": "conflict",
+   "b3": null,
+   "b3Status": "conflict"
+  },
+  {
+   "id": "h5b05-061-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 225",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-220-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 4500",
+   "b": "Ryzen 5 4500",
+   "bStatus": "verified",
+   "b3": "Ryzen 5 4500",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-201-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5700G",
+   "b": null,
+   "bStatus": "conflict",
+   "b3": null,
+   "b3Status": "conflict"
+  },
+  {
+   "id": "h5b03-222-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-14700K",
+   "b": "i7-14700K",
+   "bStatus": "verified",
+   "b3": "i7-14700K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-079-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-12700",
+   "b": "i7-12700",
+   "bStatus": "verified",
+   "b3": "i7-12700",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-155-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-12900KF",
+   "b": "i9-12900KF",
+   "bStatus": "verified",
+   "b3": "i9-12900KF",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-095-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5700",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-132-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-14700F",
+   "b": "i7-14700F",
+   "bStatus": "verified",
+   "b3": "i7-14700F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-088-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8600G",
+   "b": "Ryzen 5 8600G",
+   "bStatus": "verified",
+   "b3": "Ryzen 5 8600G",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-068-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 235",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b02-006-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7600",
+   "b": "Ryzen 5 7600",
+   "bStatus": "verified",
+   "b3": "Ryzen 5 7600",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-173-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9700X",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-039-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 245K",
+   "b": "Ultra 5 245K",
+   "bStatus": "verified",
+   "b3": "Ultra 5 245K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-137-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5500",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-036-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5800XT",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-120-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8400F",
+   "b": "Ryzen 5 8400F",
+   "bStatus": "verified",
+   "b3": "Ryzen 5 8400F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-089-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-13400F",
+   "b": "i5-13400F",
+   "bStatus": "verified",
+   "b3": "i5-13400F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-082-i01",
+   "stratum": "main",
+   "bucket": "main-borderline",
+   "truth": "Ryzen 9 9950X3D2",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b04-337-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-14600KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-103-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-14400F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-174-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-195-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5500GT",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-230-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8500G",
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b05-254-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12500",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-035-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 5800XT",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-123-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-14900KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-154-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 245KF",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-177-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-13900KF",
+   "b": null,
+   "bStatus": "conflict",
+   "b3": null,
+   "b3Status": "conflict"
+  },
+  {
+   "id": "h5b04-413-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 5600GT",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-139-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-13700F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-316-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 3600",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-040-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 245K",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-107-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7950X",
+   "b": "Ryzen 9 7950X",
+   "bStatus": "verified",
+   "b3": "Ryzen 9 7950X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-290-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 5900X",
+   "b": "Ryzen 9 5900X",
+   "bStatus": "verified",
+   "b3": "Ryzen 9 5900X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-256-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-14900F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-074-i01",
+   "stratum": "main",
+   "bucket": "main-borderline",
+   "truth": "i5-14400",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-298-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 7800X3D",
+   "b": "Ryzen 7 7800X3D",
+   "bStatus": "verified",
+   "b3": "Ryzen 7 7800X3D",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-242-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-13900KS",
+   "b": "i9-13900KS",
+   "bStatus": "verified",
+   "b3": "i9-13900KS",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-231-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 8500G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-224-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-13900K",
+   "b": "i9-13900K",
+   "bStatus": "verified",
+   "b3": "i9-13900K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-187-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 7500F",
+   "b": "Ryzen 5 7500F",
+   "bStatus": "verified",
+   "b3": "Ryzen 5 7500F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-216-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 5 4500",
+   "b": "Ryzen 5 4500",
+   "bStatus": "verified",
+   "b3": "Ryzen 5 4500",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-156-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-12900KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-186-i02",
+   "stratum": "main",
+   "bucket": "main-borderline",
+   "truth": "Ryzen 5 4600G",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-172-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9700X",
+   "b": "Ryzen 7 9700X",
+   "bStatus": "verified",
+   "b3": "Ryzen 7 9700X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b03-037-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7950X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-042-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 8700F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-110-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-13900",
+   "b": "i9-13900",
+   "bStatus": "verified",
+   "b3": "i9-13900",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-374-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i3-12100",
+   "b": "i3-12100",
+   "bStatus": "verified",
+   "b3": "i3-12100",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-166-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-14600KF",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-016-i03",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-13700K",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-120-i02",
+   "stratum": "main",
+   "bucket": "main-borderline",
+   "truth": "Ryzen 5 8400F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-160-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 7 265K",
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-100-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 3 4100",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-107-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i7-12700F",
+   "b": "i7-12700F",
+   "bStatus": "verified",
+   "b3": "i7-12700F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-213-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9800X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-102-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-14400F",
+   "b": "i5-14400F",
+   "bStatus": "verified",
+   "b3": "i5-14400F",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-212-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9800X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-107-i04",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i9-13900K",
+   "b": "i9-13900K",
+   "bStatus": "verified",
+   "b3": "i9-13900K",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b05-143-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "i5-12600K",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-013-i02",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 9 7900X",
+   "b": "Ryzen 9 7900X",
+   "bStatus": "verified",
+   "b3": "Ryzen 9 7900X",
+   "b3Status": "verified"
+  },
+  {
+   "id": "h5b04-400-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ryzen 7 9800X3D",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-069-i03",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-142-i04",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-006-i03",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-079-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-borderline",
+   "truth": null,
+   "b": null,
+   "bStatus": "conflict",
+   "b3": null,
+   "b3Status": "conflict"
+  },
+  {
+   "id": "h5b03-154-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-067-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-095-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b05-029-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-109-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-328-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-012-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-129-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-308-i04",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-323-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b05-199-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-009-i03",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-159-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b04-040-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-202-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-062-i01",
+   "stratum": "main",
+   "bucket": "main-core",
+   "truth": "Ultra 5 225F",
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-060-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b05-305-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-099-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-borderline",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-270-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-079-i02",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b02-004-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-093-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-020-i03",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-003-i04",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b05-196-i02",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b03-019-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b03-024-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-borderline",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-048-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-029-i03",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-299-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-152-i02",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b03-036-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-borderline",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-306-i03",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-146-i03",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-006-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-133-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-202-i02",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-070-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-280-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-059-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-315-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b05-319-i02",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b03-010-i03",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-113-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-116-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b05-049-i02",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b04-189-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-007-i02",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b03-018-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-156-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-221-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-324-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b03-163-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-271-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "conflict",
+   "b3": null,
+   "b3Status": "conflict"
+  },
+  {
+   "id": "h5b04-122-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b04-219-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-046-i03",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-268-i02",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-321-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b03-074-i02",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-070-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-057-i03",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-083-i04",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-101-i04",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b04-096-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-114-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-088-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b03-123-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-320-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b04-097-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-005-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-012-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-294-i03",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-069-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-024-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b03-025-i03",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-279-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-066-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-151-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-298-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-056-i02",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-286-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b01-05-i01",
+   "stratum": "notLegibleSupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-325-i01",
+   "stratum": "nonCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b05-094-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b03-030-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-260-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-145-i04",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "unreadable",
+   "b3": null,
+   "b3Status": "unreadable"
+  },
+  {
+   "id": "h5b05-296-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-261-i02",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-263-i02",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": null,
+   "b3": null,
+   "b3Status": null
+  },
+  {
+   "id": "h5b05-253-i01",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  },
+  {
+   "id": "h5b05-292-i03",
+   "stratum": "unsupportedCpu",
+   "bucket": "challenge-core",
+   "truth": null,
+   "b": null,
+   "bStatus": "candidate",
+   "b3": null,
+   "b3Status": "candidate"
+  }
+ ]
+}

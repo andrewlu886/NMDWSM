@@ -1,0 +1,33 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch04 (7 files)",
+  "method": "Re-hashed all 7 (match). Viewed each image and read same-model formal bare photos visually (i5-13600KF 4, i7-13700K 5, i9-13900 4, i9-14900 2, i9-14900F 3).",
+  "rows": [
+    {"model": "i5-13600KF", "sha256prefix": "ae8138b96b", "reading": {"sSpec": "SRMBE", "fpo": "L234E517"}, "verdict": "reject",
+     "reason": "Same FPO L234E517 and same PCB number 01666 and pose as old formal i5-13600KF_散片_001, which is split=null (legacy quarantined). Almost certainly the same shop stock photo of the same unit, re-encoded or cropped differently, so the fingerprint dedupe missed it. Not a new group; do not admit.",
+     "oldCheck": "Old FPOs: L234E517 (001, quarantined), X413H335, X313L534 (holdout2); one old photo is an i5-13600K (X235K048)."},
+    {"model": "i7-13700K", "sha256prefix": "dbc3808287", "reading": {"sSpec": "SRMB8", "fpo": "X250M427"}, "verdict": "pass",
+     "reason": "Review hand-held photo, 2000x1125, chip about 470 px wide, all lines sharp. No watermark.",
+     "oldCheck": "Old FPOs L234E045, X233K566 (two photos), X244G785 (two photos). No match.",
+     "entityGroup": "web20261124:i7-13700K:X250M427"},
+    {"model": "i9-13900", "sha256prefix": "f0c8156ee9", "reading": {"sSpec": "SRMB6", "fpo": "X211N039"}, "verdict": "pass",
+     "reason": "Shop photo of a real unit on white, 700x700, chip about 500 px wide; slightly soft but every line clear. Shop photos may be reused by other stores; no library hit.",
+     "oldCheck": "Old FPOs X248L082, V134I690 (two photos, SRL4H), one tray photo unreadable at thumbnail. No match.",
+     "entityGroup": "web20261124:i9-13900:X211N039"},
+    {"model": "i9-14900", "sha256prefix": "0b70600cc2", "reading": {"sSpec": "SRN3V", "fpo": "L334D990"}, "verdict": "pass",
+     "reason": "Shop photo of a real unit, 1200x1200, chip large and sharp.",
+     "oldCheck": "Old FPOs X342P543, X335K277. No match.",
+     "entityGroup": "web20261124:i9-14900:L334D990"},
+    {"model": "i5-14600K", "sha256prefix": "4003e4d21e", "reading": {"sSpec": "SRN43", "fpo": "X334P191"}, "verdict": "uncertain-replace",
+     "reason": "650x388; chip about 270 px and text about 8 px, below the bar. Readable but soft. Use the full-size original if found; otherwise replace."},
+    {"model": "i9-14900F", "sha256prefix": "48ce15c827", "reading": {"sSpec": "SRN48 (as printed)", "fpo": "X335J264"}, "verdict": "reject",
+     "reason": "CeX catalogue image, not a photo of the listed unit. All 3 old i9-14900F groups read SRN3W; SRN48 on an F part is inconsistent, supporting Codex's suspicion of a reused or altered template. Reject; find a real-unit photo."},
+    {"model": "R5-5500X3D", "appearance": "boxed", "sha256prefix": "87690deaee", "reading": {"opn": "100-000001504", "lot": "2512PGS", "serial": "unclear"}, "verdict": "reject",
+     "reason": "Window CPU about 250 px; the serial line cannot be read unambiguously, so the group cannot be identified and the markings are below the bar. Replace with a sharper window or sticker photo."}
+  ],
+  "summary": {"pass": ["i7-13700K", "i9-13900", "i9-14900"], "uncertainReplace": ["i5-14600K"], "reject": ["i5-13600KF (same unit as quarantined old 001)", "i9-14900F (catalogue/S-spec inconsistent)", "R5-5500X3D box (serial unreadable)"]},
+  "dedupeGap": "The i5-13600KF case shows the fingerprint rule can miss the same stock photo after resize or crop. Please also compare FPO/serial readings against same-model formal photos before submitting.",
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. No files created or modified except this review."]
+}

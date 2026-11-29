@@ -1,0 +1,3232 @@
+[
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i3-12100/盒裝/i3-12100_盒裝_026.jpg",
+    "truth": "i3-12100",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i3-13100/盒裝/i3-13100_盒裝_53.png",
+    "truth": "i3-13100",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i3-13100F/盒裝/i3-13100F_盒裝_040.jpg",
+    "truth": "i3-13100F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-12400F/盒裝/i5-12400F_盒裝_026.jpg",
+    "truth": "i5-12400F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-13400/盒裝/i5-13400_盒裝_006.jpg",
+    "truth": "i5-13400",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-13500/盒裝/i5-13500_盒裝_003.jpg",
+    "truth": "i5-13500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-13500/盒裝/i5-13500_盒裝_006.jpg",
+    "truth": "i5-13500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-14400F/盒裝/i5-14400F_盒裝_006.jpg",
+    "truth": "i5-14400F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-14600KF/盒裝/i5-14600KF_盒裝_005.jpg",
+    "truth": "i5-14600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-12700F/散片/i7-12700F_散片_006.jpg",
+    "truth": "i7-12700F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-12700K/散片/i7-12700K_散片_001.jpg",
+    "truth": "i7-12700K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-12700K/散片/i7-12700K_散片_004.jpg",
+    "truth": "i7-12700K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-13700KF/盒裝/i7-13700KF_盒裝_003.jpg",
+    "truth": "i7-13700KF",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-14700/散片/i7-14700_散片_004.jpg",
+    "truth": "i7-14700",
+    "reason": "conflict",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-14700/盒裝/i7-14700_盒裝_007.jpg",
+    "truth": "i7-14700",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-14700K/散片/i7-14700K_散片_006.jpg",
+    "truth": "i7-14700K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-14700KF/散片/i7-14700KF_散片_004.jpg",
+    "truth": "i7-14700KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-12900/散片/i9-12900_散片_006.jpg",
+    "truth": "i9-12900",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-12900K/散片/i9-12900K_散片_004.jpg",
+    "truth": "i9-12900K",
+    "reason": "conflict",
+    "partialIdentity": {},
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-12900K/散片/i9-12900K_散片_005.jpg",
+    "truth": "i9-12900K",
+    "reason": "conflict",
+    "partialIdentity": {},
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-12900KF/盒裝/i9-12900KF_盒裝_002.jpg",
+    "truth": "i9-12900KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-13900F/散片/i9-13900F_散片_003.jpg",
+    "truth": "i9-13900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-13900F/散片/i9-13900F_散片_008.jpg",
+    "truth": "i9-13900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-14900K/散片/i9-14900K_散片_003.jpg",
+    "truth": "i9-14900K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R3-3200G/散片/R3-3200G_散片_001.jpg",
+    "truth": "R3-3200G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R3-3200G/散片/R3-3200G_散片_005.jpg",
+    "truth": "R3-3200G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "reply": "目前只能確定是 Ryzen 3，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R3-4100/散片/R3-4100_散片_001.jpg",
+    "truth": "R3-4100",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R3-4100/散片/R3-4100_散片_006.jpg",
+    "truth": "R3-4100",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R3-4350G-PRO/散片/R3-4350G-PRO_散片_003.jpg",
+    "truth": "R3-4350G-PRO",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-3400G/盒裝/R5-3400G_盒裝_002.jpg",
+    "truth": "R5-3400G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-3400G/盒裝/R5-3400G_盒裝_006.jpg",
+    "truth": "R5-3400G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-3600/盒裝/R5-3600_盒裝_007.jpg",
+    "truth": "R5-3600",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-4600G/盒裝/R5-4600G_盒裝_002.jpg",
+    "truth": "R5-4600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5500/盒裝/R5-5500_盒裝_003.jpg",
+    "truth": "R5-5500",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5500GT/盒裝/R5-5500GT_盒裝_010.jpg",
+    "truth": "R5-5500GT",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5500X3D/盒裝/R5-5500X3D_盒裝_003.jpg",
+    "truth": "R5-5500X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5600GT/散片/R5-5600GT_散片_004.jpg",
+    "truth": "R5-5600GT",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5600X/散片/R5-5600X_散片_004.jpg",
+    "truth": "R5-5600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-7500F/盒裝/R5-7500F_盒裝_003.jpg",
+    "truth": "R5-7500F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-7600/盒裝/R5-7600_盒裝_006.jpg",
+    "truth": "R5-7600",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-7600X/散片/R5-7600X_散片_004.jpg",
+    "truth": "R5-7600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-8400F/盒裝/R5-8400F_盒裝_001.jpg",
+    "truth": "R5-8400F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-8600G/散片/R5-8600G_散片_001.jpg",
+    "truth": "R5-8600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-9600X/盒裝/R5-9600X_盒裝_006.jpg",
+    "truth": "R5-9600X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-5700G/盒裝/R7-5700G_盒裝_008.jpg",
+    "truth": "R7-5700G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-5700X3D/散片/R7-5700X3D_散片_006.jpg",
+    "truth": "R7-5700X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-5800X3D/盒裝/R7-5800X3D_盒裝_007.jpg",
+    "truth": "R7-5800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-5800X3D/盒裝/R7-5800X3D_盒裝_009.jpg",
+    "truth": "R7-5800X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-7700X/盒裝/R7-7700X_盒裝_005.jpg",
+    "truth": "R7-7700X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-7800X3D/散片/R7-7800X3D_散片_001.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-7800X3D/散片/R7-7800X3D_散片_003.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-7800X3D/盒裝/R7-7800X3D_盒裝_005.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9700X/盒裝/R7-9700X_盒裝_002.jpg",
+    "truth": "R7-9700X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9700X/盒裝/R7-9700X_盒裝_004.jpg",
+    "truth": "R7-9700X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9800X3D/盒裝/R7-9800X3D_盒裝_001.jpg",
+    "truth": "R7-9800X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9850X3D/盒裝/R7-9850X3D_盒裝_001.jpg",
+    "truth": "R7-9850X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 7 9000 系列，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9850X3D/盒裝/R7-9850X3D_盒裝_005.jpg",
+    "truth": "R7-9850X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7900/盒裝/R9-7900_盒裝_002.jpg",
+    "truth": "R9-7900",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7900X/散片/R9-7900X_散片_001.jpg",
+    "truth": "R9-7900X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7900X/盒裝/R9-7900X_盒裝_003.jpg",
+    "truth": "R9-7900X",
+    "reason": "conflict",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7900X3D/盒裝/R9-7900X3D_盒裝_007.jpg",
+    "truth": "R9-7900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_009.jpg",
+    "truth": "R9-7950X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7950X3D/盒裝/R9-7950X3D_盒裝_001.jpg",
+    "truth": "R9-7950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-9900X/盒裝/R9-9900X_盒裝_009.jpg",
+    "truth": "R9-9900X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-9900X3D/盒裝/R9-9900X3D_盒裝_003.jpg",
+    "truth": "R9-9900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-9950X/盒裝/R9-9950X_盒裝_001.jpg",
+    "truth": "R9-9950X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-9950X3D/盒裝/R9-9950X3D_盒裝_002.jpg",
+    "truth": "R9-9950X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 5 235/盒裝/Ultra 5 235_盒裝_001.jpg",
+    "truth": "Ultra 5 235",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 5 245K/散片/Ultra 5 245K_散片_005.jpg",
+    "truth": "Ultra 5 245K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 5 245KF/散片/Ultra 5 245KF_散片_003.jpg",
+    "truth": "Ultra 5 245KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_009.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 265KF/盒裝/Ultra 7 265KF_盒裝_004.jpg",
+    "truth": "Ultra 7 265KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 265KF/盒裝/Ultra 7 265KF_盒裝_007.jpg",
+    "truth": "Ultra 7 265KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 270K Plus/盒裝/Ultra 7 270K Plus_盒裝_002.jpg",
+    "truth": "Ultra 7 270K Plus",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 9 285K/散片/Ultra 9 285K_散片_004.jpg",
+    "truth": "Ultra 9 285K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 265F/散片/web_20261116_265fc_album_0.jpg",
+    "truth": "Ultra 7 265F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-12600/散片/web_20261116_12600a_bare_1.jpg",
+    "truth": "i5-12600",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i3-14100F/盒裝/web_20261116_cpu_images_i314100f_1.jpg",
+    "truth": "i3-14100F",
+    "reason": "sku_not_supported",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "照片上的型號文字可讀，但目前辨識流程尚未支援此型號。可直接輸入完整型號繼續。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "validation",
+    "image": "i3-14100F/散片/web_20261116_i3bare_1.jpg",
+    "truth": "i3-14100F",
+    "reason": "sku_not_supported",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3"
+    },
+    "reply": "照片上的型號文字可讀，但目前辨識流程尚未支援此型號。可直接輸入完整型號繼續。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i3-12100/散片/i3-12100_散片_016.jpg",
+    "truth": "i3-12100",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i3-14100/散片/i3-14100_盒裝_028.jpg",
+    "truth": "i3-14100",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12400/盒裝/i5-12400_盒裝_008.jpg",
+    "truth": "i5-12400",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12400/盒裝/i5-12400_盒裝_011.jpg",
+    "truth": "i5-12400",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12500/散片/i5-12500_散片_009.png",
+    "truth": "i5-12500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12500/盒裝/i5-12500_散片_043.jpg",
+    "truth": "i5-12500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12600K/盒裝/i5-12600K_盒裝_014.jpg",
+    "truth": "i5-12600K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12600K/盒裝/i5-12600K_盒裝_016.jpg",
+    "truth": "i5-12600K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12600KF/散片/i5-12600KF_散片_001.jpg",
+    "truth": "i5-12600KF",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-13400/散片/i5-13400_散片_002.jpg",
+    "truth": "i5-13400",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-14400/盒裝/i5-14400_盒裝_002.jpg",
+    "truth": "i5-14400",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-14500/盒裝/i5-14500_盒裝_001.jpg",
+    "truth": "i5-14500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-14600KF/散片/i5-14600KF_散片_005.jpg",
+    "truth": "i5-14600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-14600KF/盒裝/i5-14600KF_盒裝_004.jpg",
+    "truth": "i5-14600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i7-12700K/盒裝/i7-12700K_盒裝_003.jpg",
+    "truth": "i7-12700K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i7-13700K/盒裝/i7-13700K_盒裝_005.jpg",
+    "truth": "i7-13700K",
+    "reason": "conflict",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i7-14700/盒裝/i7-14700_盒裝_002.jpg",
+    "truth": "i7-14700",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i7-14700K/盒裝/i7-14700K_盒裝_007.jpg",
+    "truth": "i7-14700K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i9-12900F/盒裝/i9-12900F_盒裝_006.jpg",
+    "truth": "i9-12900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i9-13900/盒裝/i9-13900_盒裝_004.jpg",
+    "truth": "i9-13900",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i9-13900F/散片/i9-13900F_散片_004.jpg",
+    "truth": "i9-13900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R3-3200G/盒裝/R3-3200G_盒裝_001.jpg",
+    "truth": "R3-3200G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-3400G/散片/R5-3400G_散片_004.jpg",
+    "truth": "R5-3400G",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-4600G/散片/R5-4600G_散片_001.jpg",
+    "truth": "R5-4600G",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-5500GT/盒裝/R5-5500GT_盒裝_009.jpg",
+    "truth": "R5-5500GT",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-5500X3D/散片/R5-5500X3D_散片_003.jpg",
+    "truth": "R5-5500X3D",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-5500X3D/散片/R5-5500X3D_散片_004.jpg",
+    "truth": "R5-5500X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-5600/散片/R5-5600_散片_005.jpg",
+    "truth": "R5-5600",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-5600X/散片/R5-5600X_散片_006.jpg",
+    "truth": "R5-5600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-7600X/盒裝/R5-7600X_盒裝_008.jpg",
+    "truth": "R5-7600X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8400F/散片/R5-8400F_散片_007.jpg",
+    "truth": "R5-8400F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8500G/散片/R5-8500G_散片_001.jpg",
+    "truth": "R5-8500G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8500G/盒裝/R5-8500G_盒裝_002.jpg",
+    "truth": "R5-8500G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8600G/散片/R5-8600G_散片_002.jpg",
+    "truth": "R5-8600G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8600G/散片/R5-8600G_散片_006.jpg",
+    "truth": "R5-8600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-9600X/盒裝/R5-9600X_盒裝_004.jpg",
+    "truth": "R5-9600X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5700G/盒裝/R7-5700G_盒裝_009.jpg",
+    "truth": "R7-5700G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5700X/散片/R7-5700X_散片_001.jpg",
+    "truth": "R7-5700X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5700X/盒裝/R7-5700X_盒裝_004.jpg",
+    "truth": "R7-5700X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5700X3D/散片/R7-5700X3D_散片_005.jpg",
+    "truth": "R7-5700X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5800X/散片/R7-5800X_散片_003.jpg",
+    "truth": "R7-5800X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5800X/散片/R7-5800X_散片_004.jpg",
+    "truth": "R7-5800X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5800X/散片/R7-5800X_散片_005.jpg",
+    "truth": "R7-5800X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-7700/盒裝/R7-7700_盒裝_005.jpg",
+    "truth": "R7-7700",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-7700X/盒裝/R7-7700X_盒裝_004.jpg",
+    "truth": "R7-7700X",
+    "reason": "conflict",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-7800X3D/散片/R7-7800X3D_散片_009.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-8700F/散片/R7-8700F_散片_003.jpg",
+    "truth": "R7-8700F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-9800X3D/散片/R7-9800X3D_散片_008.jpg",
+    "truth": "R7-9800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-9800X3D/盒裝/R7-9800X3D_盒裝_003.jpg",
+    "truth": "R7-9800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-5900X/盒裝/R9-5900X_盒裝_003.jpg",
+    "truth": "R9-5900X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7900X3D/散片/R9-7900X3D_散片_006.jpg",
+    "truth": "R9-7900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_001.jpg",
+    "truth": "R9-7950X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_002.jpg",
+    "truth": "R9-7950X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X3D/散片/R9-7950X3D_散片_003.jpg",
+    "truth": "R9-7950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9"
+    },
+    "reply": "目前只能確定是 Ryzen 9，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X3D/散片/R9-7950X3D_散片_006.jpg",
+    "truth": "R9-7950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-9900X3D/盒裝/R9-9900X3D_盒裝_006.jpg",
+    "truth": "R9-9900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-9950X3D/散片/R9-9950X3D_散片_007.jpg",
+    "truth": "R9-9950X3D",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 225F/盒裝/Ultra 5 225F_盒裝_001.jpg",
+    "truth": "Ultra 5 225F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 225F/盒裝/Ultra 5 225F_盒裝_002.jpg",
+    "truth": "Ultra 5 225F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 245KF/盒裝/Ultra 5 245KF_盒裝_002.jpg",
+    "truth": "Ultra 5 245KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 250KF Plus/盒裝/Ultra 5 250KF Plus_盒裝_001.jpg",
+    "truth": "Ultra 5 250KF Plus",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_001.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_002.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_004.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265KF/盒裝/Ultra 7 265KF_盒裝_002.jpg",
+    "truth": "Ultra 7 265KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "i9-14900/盒裝/web_20261116_box14900image_2.jpg",
+    "truth": "i9-14900",
+    "reason": "sku_not_supported",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9"
+    },
+    "reply": "照片上的型號文字可讀，但目前辨識流程尚未支援此型號。可直接輸入完整型號繼續。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "i9-14900F/散片/web_20261116_14900ff_photo_0.jpg",
+    "truth": "i9-14900F",
+    "reason": "sku_not_supported",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9"
+    },
+    "reply": "照片上的型號文字可讀，但目前辨識流程尚未支援此型號。可直接輸入完整型號繼續。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "Ultra 9 285/散片/web_20261116_a285alt_0.jpg",
+    "truth": "Ultra 9 285",
+    "reason": "sku_not_supported",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "照片上的型號文字可讀，但目前辨識流程尚未支援此型號。可直接輸入完整型號繼續。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "Ultra 7 265F/散片/web_20261116_merc265fa_photo_0.jpg",
+    "truth": "Ultra 7 265F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "i3-14100F/盒裝/web_20261116_cpu_images_i314100f_5.jpg",
+    "truth": "i3-14100F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "i3-14100F/散片/web_20261116_i3bare_4.png",
+    "truth": "i3-14100F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "i5-12600/散片/web_20261116_olx12600.jpg",
+    "truth": "i5-12600",
+    "reason": "sku_not_supported",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": "照片上的型號文字可讀，但目前辨識流程尚未支援此型號。可直接輸入完整型號繼續。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "i5-13600/散片/web_20261116_i5_13600bare_0.jpg",
+    "truth": "i5-13600",
+    "reason": "sku_not_supported",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": "照片上的型號文字可讀，但目前辨識流程尚未支援此型號。可直接輸入完整型號繼續。"
+  },
+  {
+    "config": "live|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "R9-9950X3D2/散片/web_20261116_x3d2_10.webp",
+    "truth": "R9-9950X3D2",
+    "reason": "sku_not_supported",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9"
+    },
+    "reply": "照片上的型號文字可讀，但目前辨識流程尚未支援此型號。可直接輸入完整型號繼續。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i3-12100/盒裝/i3-12100_盒裝_026.jpg",
+    "truth": "i3-12100",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i3-13100/盒裝/i3-13100_盒裝_53.png",
+    "truth": "i3-13100",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i3-13100F/盒裝/i3-13100F_盒裝_040.jpg",
+    "truth": "i3-13100F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-12400F/盒裝/i5-12400F_盒裝_026.jpg",
+    "truth": "i5-12400F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-13400/盒裝/i5-13400_盒裝_006.jpg",
+    "truth": "i5-13400",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-13500/盒裝/i5-13500_盒裝_003.jpg",
+    "truth": "i5-13500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-13500/盒裝/i5-13500_盒裝_006.jpg",
+    "truth": "i5-13500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-14400F/盒裝/i5-14400F_盒裝_006.jpg",
+    "truth": "i5-14400F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-14600KF/盒裝/i5-14600KF_盒裝_005.jpg",
+    "truth": "i5-14600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-12700F/散片/i7-12700F_散片_006.jpg",
+    "truth": "i7-12700F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-12700K/散片/i7-12700K_散片_001.jpg",
+    "truth": "i7-12700K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-12700K/散片/i7-12700K_散片_004.jpg",
+    "truth": "i7-12700K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-13700KF/盒裝/i7-13700KF_盒裝_003.jpg",
+    "truth": "i7-13700KF",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-14700/散片/i7-14700_散片_004.jpg",
+    "truth": "i7-14700",
+    "reason": "conflict",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-14700/盒裝/i7-14700_盒裝_007.jpg",
+    "truth": "i7-14700",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-14700K/散片/i7-14700K_散片_006.jpg",
+    "truth": "i7-14700K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i7-14700KF/散片/i7-14700KF_散片_004.jpg",
+    "truth": "i7-14700KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-12900/散片/i9-12900_散片_006.jpg",
+    "truth": "i9-12900",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-12900K/散片/i9-12900K_散片_004.jpg",
+    "truth": "i9-12900K",
+    "reason": "conflict",
+    "partialIdentity": {},
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-12900K/散片/i9-12900K_散片_005.jpg",
+    "truth": "i9-12900K",
+    "reason": "conflict",
+    "partialIdentity": {},
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-12900KF/盒裝/i9-12900KF_盒裝_002.jpg",
+    "truth": "i9-12900KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-13900F/散片/i9-13900F_散片_003.jpg",
+    "truth": "i9-13900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-13900F/散片/i9-13900F_散片_008.jpg",
+    "truth": "i9-13900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i9-14900K/散片/i9-14900K_散片_003.jpg",
+    "truth": "i9-14900K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R3-3200G/散片/R3-3200G_散片_001.jpg",
+    "truth": "R3-3200G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R3-3200G/散片/R3-3200G_散片_005.jpg",
+    "truth": "R3-3200G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "reply": "目前只能確定是 Ryzen 3，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R3-4100/散片/R3-4100_散片_001.jpg",
+    "truth": "R3-4100",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R3-4350G-PRO/散片/R3-4350G-PRO_散片_003.jpg",
+    "truth": "R3-4350G-PRO",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-3400G/盒裝/R5-3400G_盒裝_002.jpg",
+    "truth": "R5-3400G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-3400G/盒裝/R5-3400G_盒裝_006.jpg",
+    "truth": "R5-3400G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-3600/盒裝/R5-3600_盒裝_007.jpg",
+    "truth": "R5-3600",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-4600G/盒裝/R5-4600G_盒裝_002.jpg",
+    "truth": "R5-4600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5500/盒裝/R5-5500_盒裝_003.jpg",
+    "truth": "R5-5500",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5500GT/盒裝/R5-5500GT_盒裝_010.jpg",
+    "truth": "R5-5500GT",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5500X3D/盒裝/R5-5500X3D_盒裝_003.jpg",
+    "truth": "R5-5500X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5600GT/散片/R5-5600GT_散片_004.jpg",
+    "truth": "R5-5600GT",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-5600X/散片/R5-5600X_散片_004.jpg",
+    "truth": "R5-5600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-7500F/盒裝/R5-7500F_盒裝_003.jpg",
+    "truth": "R5-7500F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-7600/盒裝/R5-7600_盒裝_006.jpg",
+    "truth": "R5-7600",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-7600X/散片/R5-7600X_散片_004.jpg",
+    "truth": "R5-7600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-8400F/盒裝/R5-8400F_盒裝_001.jpg",
+    "truth": "R5-8400F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-8500G/散片/R5-8500G_散片_007.jpg",
+    "truth": "R5-8500G",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-8600G/散片/R5-8600G_散片_001.jpg",
+    "truth": "R5-8600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R5-9600X/盒裝/R5-9600X_盒裝_006.jpg",
+    "truth": "R5-9600X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-5700G/盒裝/R7-5700G_盒裝_008.jpg",
+    "truth": "R7-5700G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-5700X3D/散片/R7-5700X3D_散片_006.jpg",
+    "truth": "R7-5700X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-5800X3D/盒裝/R7-5800X3D_盒裝_007.jpg",
+    "truth": "R7-5800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-5800X3D/盒裝/R7-5800X3D_盒裝_009.jpg",
+    "truth": "R7-5800X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-7700X/盒裝/R7-7700X_盒裝_005.jpg",
+    "truth": "R7-7700X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-7800X3D/散片/R7-7800X3D_散片_001.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-7800X3D/散片/R7-7800X3D_散片_003.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-7800X3D/盒裝/R7-7800X3D_盒裝_005.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9700X/盒裝/R7-9700X_盒裝_002.jpg",
+    "truth": "R7-9700X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9700X/盒裝/R7-9700X_盒裝_004.jpg",
+    "truth": "R7-9700X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9800X3D/盒裝/R7-9800X3D_盒裝_001.jpg",
+    "truth": "R7-9800X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9850X3D/盒裝/R7-9850X3D_盒裝_001.jpg",
+    "truth": "R7-9850X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 7 9000 系列，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R7-9850X3D/盒裝/R7-9850X3D_盒裝_005.jpg",
+    "truth": "R7-9850X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7900/盒裝/R9-7900_盒裝_002.jpg",
+    "truth": "R9-7900",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7900X/散片/R9-7900X_散片_001.jpg",
+    "truth": "R9-7900X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7900X/盒裝/R9-7900X_盒裝_003.jpg",
+    "truth": "R9-7900X",
+    "reason": "conflict",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7900X3D/盒裝/R9-7900X3D_盒裝_007.jpg",
+    "truth": "R9-7900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_009.jpg",
+    "truth": "R9-7950X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-7950X3D/盒裝/R9-7950X3D_盒裝_001.jpg",
+    "truth": "R9-7950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-9900X/盒裝/R9-9900X_盒裝_009.jpg",
+    "truth": "R9-9900X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-9900X3D/散片/R9-9900X3D_散片_007.jpg",
+    "truth": "R9-9900X3D",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-9900X3D/盒裝/R9-9900X3D_盒裝_003.jpg",
+    "truth": "R9-9900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-9950X/盒裝/R9-9950X_盒裝_001.jpg",
+    "truth": "R9-9950X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "R9-9950X3D/盒裝/R9-9950X3D_盒裝_002.jpg",
+    "truth": "R9-9950X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 5 235/盒裝/Ultra 5 235_盒裝_001.jpg",
+    "truth": "Ultra 5 235",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 5 245K/散片/Ultra 5 245K_散片_005.jpg",
+    "truth": "Ultra 5 245K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 5 245KF/散片/Ultra 5 245KF_散片_003.jpg",
+    "truth": "Ultra 5 245KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_009.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 265KF/盒裝/Ultra 7 265KF_盒裝_004.jpg",
+    "truth": "Ultra 7 265KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 265KF/盒裝/Ultra 7 265KF_盒裝_007.jpg",
+    "truth": "Ultra 7 265KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 270K Plus/盒裝/Ultra 7 270K Plus_盒裝_002.jpg",
+    "truth": "Ultra 7 270K Plus",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 9 285K/散片/Ultra 9 285K_散片_004.jpg",
+    "truth": "Ultra 9 285K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "Ultra 7 265F/散片/web_20261116_265fc_album_0.jpg",
+    "truth": "Ultra 7 265F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "validation",
+    "image": "i5-12600/散片/web_20261116_12600a_bare_1.jpg",
+    "truth": "i5-12600",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i3-12100/散片/i3-12100_散片_016.jpg",
+    "truth": "i3-12100",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i3-14100/散片/i3-14100_盒裝_028.jpg",
+    "truth": "i3-14100",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12400/盒裝/i5-12400_盒裝_008.jpg",
+    "truth": "i5-12400",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12400/盒裝/i5-12400_盒裝_011.jpg",
+    "truth": "i5-12400",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12500/散片/i5-12500_散片_009.png",
+    "truth": "i5-12500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12500/盒裝/i5-12500_散片_043.jpg",
+    "truth": "i5-12500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12600K/盒裝/i5-12600K_盒裝_014.jpg",
+    "truth": "i5-12600K",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12600K/盒裝/i5-12600K_盒裝_016.jpg",
+    "truth": "i5-12600K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-12600KF/散片/i5-12600KF_散片_001.jpg",
+    "truth": "i5-12600KF",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-13400/散片/i5-13400_散片_002.jpg",
+    "truth": "i5-13400",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-14400/盒裝/i5-14400_盒裝_002.jpg",
+    "truth": "i5-14400",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-14500/盒裝/i5-14500_盒裝_001.jpg",
+    "truth": "i5-14500",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-14600KF/散片/i5-14600KF_散片_005.jpg",
+    "truth": "i5-14600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i5-14600KF/盒裝/i5-14600KF_盒裝_004.jpg",
+    "truth": "i5-14600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i7-12700K/盒裝/i7-12700K_盒裝_003.jpg",
+    "truth": "i7-12700K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i7-13700K/盒裝/i7-13700K_盒裝_005.jpg",
+    "truth": "i7-13700K",
+    "reason": "conflict",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i7-14700/盒裝/i7-14700_盒裝_002.jpg",
+    "truth": "i7-14700",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i7-14700K/盒裝/i7-14700K_盒裝_007.jpg",
+    "truth": "i7-14700K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i9-12900F/盒裝/i9-12900F_盒裝_006.jpg",
+    "truth": "i9-12900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i9-13900/盒裝/i9-13900_盒裝_004.jpg",
+    "truth": "i9-13900",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "i9-13900F/散片/i9-13900F_散片_004.jpg",
+    "truth": "i9-13900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R3-3200G/盒裝/R3-3200G_盒裝_001.jpg",
+    "truth": "R3-3200G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R3-4350G-PRO/散片/R3-4350G-PRO_散片_002.jpg",
+    "truth": "R3-4350G-PRO",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-4600G/散片/R5-4600G_散片_001.jpg",
+    "truth": "R5-4600G",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-5500GT/盒裝/R5-5500GT_盒裝_009.jpg",
+    "truth": "R5-5500GT",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-5500X3D/散片/R5-5500X3D_散片_004.jpg",
+    "truth": "R5-5500X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-5600X/散片/R5-5600X_散片_006.jpg",
+    "truth": "R5-5600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-7600X/盒裝/R5-7600X_盒裝_008.jpg",
+    "truth": "R5-7600X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8400F/散片/R5-8400F_散片_007.jpg",
+    "truth": "R5-8400F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8500G/散片/R5-8500G_散片_001.jpg",
+    "truth": "R5-8500G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8500G/盒裝/R5-8500G_盒裝_002.jpg",
+    "truth": "R5-8500G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8600G/散片/R5-8600G_散片_002.jpg",
+    "truth": "R5-8600G",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-8600G/散片/R5-8600G_散片_006.jpg",
+    "truth": "R5-8600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R5-9600X/盒裝/R5-9600X_盒裝_004.jpg",
+    "truth": "R5-9600X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5700G/盒裝/R7-5700G_盒裝_009.jpg",
+    "truth": "R7-5700G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5700X/散片/R7-5700X_散片_001.jpg",
+    "truth": "R7-5700X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5700X/盒裝/R7-5700X_盒裝_004.jpg",
+    "truth": "R7-5700X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5700X3D/散片/R7-5700X3D_散片_005.jpg",
+    "truth": "R7-5700X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5800X/散片/R7-5800X_散片_003.jpg",
+    "truth": "R7-5800X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5800X/散片/R7-5800X_散片_004.jpg",
+    "truth": "R7-5800X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-5800X/散片/R7-5800X_散片_005.jpg",
+    "truth": "R7-5800X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-7700/盒裝/R7-7700_盒裝_005.jpg",
+    "truth": "R7-7700",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-7700X/盒裝/R7-7700X_盒裝_004.jpg",
+    "truth": "R7-7700X",
+    "reason": "conflict",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-7800X3D/散片/R7-7800X3D_散片_009.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-8700F/散片/R7-8700F_散片_003.jpg",
+    "truth": "R7-8700F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-9800X3D/散片/R7-9800X3D_散片_008.jpg",
+    "truth": "R7-9800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R7-9800X3D/盒裝/R7-9800X3D_盒裝_003.jpg",
+    "truth": "R7-9800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-5900X/盒裝/R9-5900X_盒裝_003.jpg",
+    "truth": "R9-5900X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7900X3D/散片/R9-7900X3D_散片_006.jpg",
+    "truth": "R9-7900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_001.jpg",
+    "truth": "R9-7950X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_002.jpg",
+    "truth": "R9-7950X",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X3D/散片/R9-7950X3D_散片_003.jpg",
+    "truth": "R9-7950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9"
+    },
+    "reply": "目前只能確定是 Ryzen 9，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X3D/散片/R9-7950X3D_散片_006.jpg",
+    "truth": "R9-7950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-9900X3D/盒裝/R9-9900X3D_盒裝_006.jpg",
+    "truth": "R9-9900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "R9-9950X3D/散片/R9-9950X3D_散片_007.jpg",
+    "truth": "R9-9950X3D",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 225F/盒裝/Ultra 5 225F_盒裝_001.jpg",
+    "truth": "Ultra 5 225F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 225F/盒裝/Ultra 5 225F_盒裝_002.jpg",
+    "truth": "Ultra 5 225F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 245KF/盒裝/Ultra 5 245KF_盒裝_002.jpg",
+    "truth": "Ultra 5 245KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 250KF Plus/盒裝/Ultra 5 250KF Plus_盒裝_001.jpg",
+    "truth": "Ultra 5 250KF Plus",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_001.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_002.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_004.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265KF/盒裝/Ultra 7 265KF_盒裝_002.jpg",
+    "truth": "Ultra 7 265KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面的刻字，或盒子側邊的型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "i9-14900F/散片/web_20261116_14900ff_photo_0.jpg",
+    "truth": "i9-14900F",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9"
+    },
+    "reply": "照片上讀得到型號文字，但本次型號核對沒有通過，暫時無法確認。請換個角度重拍晶片表面或盒側型號貼紙。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "Ultra 7 265F/散片/web_20261116_merc265fa_photo_0.jpg",
+    "truth": "Ultra 7 265F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "i3-14100F/盒裝/web_20261116_cpu_images_i314100f_5.jpg",
+    "truth": "i3-14100F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  },
+  {
+    "config": "v4|rescue_only|0.6",
+    "set": "newClassTest",
+    "image": "i3-14100F/散片/web_20261116_i3bare_4.png",
+    "truth": "i3-14100F",
+    "reason": "text_not_clear_enough",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但型號文字讀取不夠清楚。請把完整型號（包含最後的字母）拍清楚，不要只拍盒子正面。"
+  }
+]

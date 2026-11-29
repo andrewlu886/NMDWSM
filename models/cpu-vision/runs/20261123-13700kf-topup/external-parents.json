@@ -1,0 +1,23 @@
+[
+  {
+    "id": "user13700kf-05",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\5.webp",
+    "sha256": "bae6b5d4ac61d2cbd464932d59dcf7f212157378c6e8083457dee5033a14e54c",
+    "sourceUrl": "https://www.ebay.com/itm/287468402840",
+    "reading": {
+      "sku": "i7-13700KF",
+      "sSpec": "SRMB9",
+      "fpo": "X250L121"
+    },
+    "entityGroup": "user13700kf:X250L121",
+    "admitted": false,
+    "split": null,
+    "requiredSplitIfAdmittedLater": "train",
+    "derivedChildren": [
+      "user13700kf-05-cpu-crop"
+    ],
+    "countsAsIndependentCpu": false,
+    "independentUnitVerified": false,
+    "reason": "User authorized only reviewed crop; original5 retains seller-style overlay and is excluded."
+  }
+]

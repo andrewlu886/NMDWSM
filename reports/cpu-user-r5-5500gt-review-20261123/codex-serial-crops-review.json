@@ -1,0 +1,153 @@
+{
+  "reviewer": "codex",
+  "utc": "2026-11-22T18:18:27.063628+00:00",
+  "bridgeContext": [
+    77,
+    78,
+    80
+  ],
+  "entityGroupingHistory": [
+    {
+      "attachmentNumber": 1,
+      "previousEntityGroup": "user5500gt:2347SUS",
+      "entityGroup": "user5500gt:9ABL720X30058",
+      "basis": "SKU+complete-serial",
+      "policySource": "AI Bridge main #77; directly requested by user in current chat",
+      "utc": "2026-11-22T18:18:23.724217+00:00"
+    },
+    {
+      "attachmentNumber": 2,
+      "previousEntityGroup": "user5500gt:2523SUS",
+      "entityGroup": "user5500gt:9AMM271R50312",
+      "basis": "SKU+complete-serial",
+      "policySource": "AI Bridge main #77; directly requested by user in current chat",
+      "utc": "2026-11-22T18:18:23.724217+00:00"
+    },
+    {
+      "attachmentNumber": 3,
+      "previousEntityGroup": "user5500gt:2349SUS",
+      "entityGroup": "user5500gt:9ACF317M40258",
+      "basis": "SKU+complete-serial",
+      "policySource": "AI Bridge main #77; directly requested by user in current chat",
+      "utc": "2026-11-22T18:18:23.724217+00:00"
+    },
+    {
+      "attachmentNumber": 4,
+      "previousEntityGroup": "user5500gt:2349SUS",
+      "entityGroup": "user5500gt:9ABM246X30013",
+      "basis": "SKU+complete-serial",
+      "policySource": "AI Bridge main #77; directly requested by user in current chat",
+      "utc": "2026-11-22T18:18:23.724217+00:00"
+    },
+    {
+      "attachmentNumber": 5,
+      "previousEntityGroup": "user5500gt:2349SUS",
+      "entityGroup": "user5500gt:9ABM246X30013",
+      "basis": "SKU+complete-serial",
+      "policySource": "AI Bridge main #77; directly requested by user in current chat",
+      "utc": "2026-11-22T18:18:23.724217+00:00"
+    },
+    {
+      "attachmentNumber": 6,
+      "previousEntityGroup": "user5500gt:unread-06",
+      "entityGroup": "user5500gt:unread-06",
+      "basis": "unresolved serial and batch; no new entity count",
+      "policySource": "AI Bridge main #77; directly requested by user in current chat",
+      "utc": "2026-11-22T18:18:23.724217+00:00"
+    }
+  ],
+  "currentGroups": {
+    "1": "user5500gt:9ABL720X30058",
+    "2": "user5500gt:9AMM271R50312",
+    "3": "user5500gt:9ACF317M40258",
+    "4": "user5500gt:9ABM246X30013",
+    "5": "user5500gt:9ABM246X30013",
+    "6": "user5500gt:unread-06"
+  },
+  "imageVerdicts": {
+    "imagePass": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "uncertain": [
+      6
+    ],
+    "rejectDuplicate": [
+      5
+    ],
+    "bareImagePass": [
+      1,
+      4
+    ],
+    "boxWindowImagePass": [
+      2,
+      3
+    ],
+    "derivedPass": [
+      "user5500gt-02-cpu-crop",
+      "user5500gt-03-cpu-crop",
+      "user5500gt-04-cpu-crop"
+    ],
+    "readableSerialGroups": 4,
+    "unresolvedIdentityAttachments": [
+      6
+    ],
+    "verifiedNewIndependentCpuCount": null,
+    "formalAdmissions": 0,
+    "trainingStarted": false
+  },
+  "cropPixelChecks": [
+    {
+      "attachmentNumber": 2,
+      "pixelEqualityVerifiedIndependently": true,
+      "sha256MatchesClaude": true,
+      "claudeRgbOnlyHashVerified": "ef1096b059e3e3f13cbbfcc68ba24524e804c9d938182eb8f21d369723045576"
+    },
+    {
+      "attachmentNumber": 3,
+      "pixelEqualityVerifiedIndependently": true,
+      "sha256MatchesClaude": true,
+      "claudeRgbOnlyHashVerified": "ac24d218e5ec284ad60c394ade99d00997f33076c77e3d8b5c62ae3ca6b6b5e8"
+    },
+    {
+      "attachmentNumber": 4,
+      "pixelEqualityVerifiedIndependently": true,
+      "sha256MatchesClaude": true,
+      "claudeRgbOnlyHashVerified": "1fa476c0dd524af28dccec5cc1bf215c86b56e3b49f23a37e2d7f71c959ea53a"
+    }
+  ],
+  "cropFingerprints": {
+    "2": {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\R5-5500GT\\user_20261123_5500gt_02_a403f7a1a0_cpu-crop.png",
+      "sha256": "07a3b8c02170492d5543c780f66cfbe95cdfd58a33727f4bc732920856f079ba",
+      "pixelHash": "90624650959987ab3a85f593960107c1ed413168bdf0d2a63dba774c4674052d",
+      "dhash": "2816749998931328831",
+      "dhashHex": "27171b3343623f3f",
+      "width": 450,
+      "height": 445
+    },
+    "3": {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\R5-5500GT\\user_20261123_5500gt_03_134705d978_cpu-crop.png",
+      "sha256": "25414b88b1891c5f8f521c63232055432c079b79ac8bf014255e4ce52d4ddee7",
+      "pixelHash": "5217c404b3a8a7901f66c291fb942d18ce61cc3700f456eccecb8a3d7c54df53",
+      "dhash": "73505658926072065",
+      "dhashHex": "01052501e1450101",
+      "width": 615,
+      "height": 595
+    },
+    "4": {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\R5-5500GT\\散片\\user_20261123_5500gt_04_e468834c1c_cpu-crop.png",
+      "sha256": "c923acf0be6e31ddcc4c7492a7815fdcbebc06945c659e13e9c894b0c8b870fb",
+      "pixelHash": "438d379adf72918f43735d602d6cec4a2cff5c496db00c4f4a7c10f933e0146d",
+      "dhash": "2262343311019041057",
+      "dhashHex": "1f65754145456121",
+      "width": 480,
+      "height": 460
+    }
+  },
+  "dedupMatches": [],
+  "recommendation": "未來第4張優先用無商家標記的裁切版，原圖留作來源追溯；第2、3張裁切作同顆CPU的讀字補充。原圖和裁切不能跨split，也不另計顆數；本次不選定訓練圖或權重。",
+  "historicalIdentityLimit": "Old unreadable/partial serials are not treated as proof of a new physical CPU."
+}

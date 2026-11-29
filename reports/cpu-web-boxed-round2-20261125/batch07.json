@@ -1,0 +1,445 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "model": "i9-12900K",
+      "sourceUrl": "https://jp.mercari.com/item/m71904222023",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m71904222023_4.jpg?1784124365",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "method": "rendered public product gallery DOM"
+      },
+      "id": "codexr2:i9-12900K:40e4ef6da4",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_40e4ef6da4.jpg",
+      "sha256": "40e4ef6da4f42a2992c34988bf449beb23d69cc161f81065f20e9a5797287490",
+      "size": [
+        1080,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 151996,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m71904222023_4.jpg?1784124365",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-12900K",
+        "sSpec": "SRL4H",
+        "fpo": "V216E100",
+        "serial": "828H31P201889"
+      },
+      "entityGroup": "codexr2:i9-12900K:V216E100",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping if serial uncertain. Some legacy markings unreadable; independent unit remains unverified.",
+      "sameSourceSupportingViews": [
+        {
+          "model": "i9-12900K",
+          "sourceUrl": "https://jp.mercari.com/item/m71904222023",
+          "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m71904222023_1.jpg?1784124365",
+          "sourcePageVerified": true,
+          "imageToPageMatchVerified": true,
+          "sourcePageEvidence": {
+            "record": "discovery15.json",
+            "pageSha256": "d9e364479496aa762672e88ae28365a6ed6eef2037341cea32aaad2bc00227d9",
+            "imageUrlSeenInHtml": true
+          },
+          "id": "codexr2:i9-12900K:76e951e33d",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_76e951e33d.jpg",
+          "sha256": "76e951e33da2baa6d879d8a4d248a744c23ef8f78c4300abbd46f5db2d844827",
+          "size": [
+            1080,
+            1080
+          ],
+          "appearance": "boxed",
+          "providedBy": "codex-web-research",
+          "reencoded": false,
+          "fetchStatus": "saved-original",
+          "downloadedBytes": 54546,
+          "imageResponseStatus": 200,
+          "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m71904222023_1.jpg?1784124365",
+          "trainable": false,
+          "split": null,
+          "claudeReviewStatus": "pending",
+          "claudeVerdict": "pending",
+          "independentUnitVerified": false,
+          "sourceDownloadedOriginalConfirmedByUser": false,
+          "countsAdditionalGroup": false
+        }
+      ],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_40e4ef6da4.jpg",
+        "sha256": "40e4ef6da4f42a2992c34988bf449beb23d69cc161f81065f20e9a5797287490",
+        "pixelHash": "e3c0b1bdcb034ee94d3d2f39c7aa3966b6a9e73506e3de66738b21756e24b064",
+        "dhash": "10249752732933619969",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2098,
+        "matches": []
+      }
+    },
+    {
+      "model": "i5-14400",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z673968162",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/05977898b69f68f502d5238277550898dc126b85/i-img900x1200-1788306971276mvub56.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery16.json",
+        "pageSha256": "713a566ffc9c9df3f883b8074995171b0192fb9cae4ae3840a0db57fa5c78321",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:i5-14400:f93a83bcd4",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_f93a83bcd4.jpg",
+      "sha256": "f93a83bcd41b72a05324d84813942ad795797ce3d6682e133d6e84123ec84b9a",
+      "size": [
+        900,
+        1200
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 72882,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/05977898b69f68f502d5238277550898dc126b85/i-img900x1200-1788306971276mvub56.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i5-14400",
+        "sSpec": "SRN3Q",
+        "fpo": "V436I386"
+      },
+      "entityGroup": "codexr2:i5-14400:V436I386",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping if serial uncertain. Some legacy markings unreadable; independent unit remains unverified.",
+      "sameSourceSupportingViews": [
+        {
+          "model": "i5-14400",
+          "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z673968162",
+          "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/05977898b69f68f502d5238277550898dc126b85/i-img900x1200-17883069712766eveqy.jpg",
+          "sourcePageVerified": true,
+          "imageToPageMatchVerified": true,
+          "sourcePageEvidence": {
+            "record": "discovery16.json",
+            "pageSha256": "713a566ffc9c9df3f883b8074995171b0192fb9cae4ae3840a0db57fa5c78321",
+            "imageUrlSeenInHtml": true
+          },
+          "id": "codexr2:i5-14400:f550921bc5",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_f550921bc5.jpg",
+          "sha256": "f550921bc5562c4aa56437cfb55fabc8d34bc1f7408d128aa1633b4af9f9fab7",
+          "size": [
+            900,
+            1200
+          ],
+          "appearance": "boxed",
+          "providedBy": "codex-web-research",
+          "reencoded": false,
+          "fetchStatus": "saved-original",
+          "downloadedBytes": 104309,
+          "imageResponseStatus": 200,
+          "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0209/users/05977898b69f68f502d5238277550898dc126b85/i-img900x1200-17883069712766eveqy.jpg",
+          "trainable": false,
+          "split": null,
+          "claudeReviewStatus": "pending",
+          "claudeVerdict": "pending",
+          "independentUnitVerified": false,
+          "sourceDownloadedOriginalConfirmedByUser": false,
+          "countsAdditionalGroup": false
+        }
+      ],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_f93a83bcd4.jpg",
+        "sha256": "f93a83bcd41b72a05324d84813942ad795797ce3d6682e133d6e84123ec84b9a",
+        "pixelHash": "32cdce62d5a2e5477e7926f63ee9832bf4c0bbaf20d33327d06c0273e683c100",
+        "dhash": "17639699055241073418",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2098,
+        "matches": []
+      }
+    },
+    {
+      "model": "i5-12600",
+      "sourceUrl": "https://jp.mercari.com/item/m81341439707",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m81341439707_1.jpg?1746931367",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery17.json",
+        "pageSha256": "34d896acd064412638e03510e253ecdf5bd8c87807093a0f978aff620c6319a3",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:i5-12600:6ce90ff3fd",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-12600\\盒裝\\codex_r2_20261125_i5-12600_6ce90ff3fd.jpg",
+      "sha256": "6ce90ff3fd670c24d6be830b37cc9add6bb8111791610b7e58cb0dd40a1e1225",
+      "size": [
+        1080,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 150143,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m81341439707_1.jpg?1746931367",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i5-12600"
+      },
+      "entityGroup": "codexr2:i5-12600:source:6ce90ff3fd",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping if serial uncertain. Some legacy markings unreadable; independent unit remains unverified.",
+      "sameSourceSupportingViews": [],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-12600\\盒裝\\codex_r2_20261125_i5-12600_6ce90ff3fd.jpg",
+        "sha256": "6ce90ff3fd670c24d6be830b37cc9add6bb8111791610b7e58cb0dd40a1e1225",
+        "pixelHash": "f9eceab2174502f6695ac5667b0cf330d5603e31e9d0bcd3de8b0e77d2afa401",
+        "dhash": "4123356650830772063",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2098,
+        "matches": []
+      }
+    },
+    {
+      "model": "R5-5600GT",
+      "sourceUrl": "https://jp.mercari.com/item/m87388010624",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m87388010624_8.jpg?1792805085",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "method": "rendered public gallery DOM"
+      },
+      "id": "codexr2:R5-5600GT:c24c455eaf",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_c24c455eaf.jpg",
+      "sha256": "c24c455eaf87e7c7e3878ba169b0144cc20ae1561795295ec58befe60d54675c",
+      "size": [
+        1080,
+        813
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 124642,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m87388010624_8.jpg?1792805085",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R5-5600GT",
+        "serialCandidate": "9MT6848V50073"
+      },
+      "entityGroup": "codexr2:R5-5600GT:source:c24c455eaf",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping if serial uncertain. Some legacy markings unreadable; independent unit remains unverified.",
+      "sameSourceSupportingViews": [
+        {
+          "model": "R5-5600GT",
+          "sourceUrl": "https://jp.mercari.com/item/m87388010624",
+          "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m87388010624_1.jpg?1792805085",
+          "sourcePageVerified": true,
+          "imageToPageMatchVerified": true,
+          "sourcePageEvidence": {
+            "record": "discovery18.json",
+            "pageSha256": "f82539a8042b4a617fa740089ab86136cf9092cb26bb562e35ea80c24e712543",
+            "imageUrlSeenInHtml": true
+          },
+          "id": "codexr2:R5-5600GT:b7a9b7c859",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_b7a9b7c859.jpg",
+          "sha256": "b7a9b7c8597c788b1852dd137d5248fcf0aa47c73a76b16aedad1b5aa6cebc1b",
+          "size": [
+            813,
+            1080
+          ],
+          "appearance": "boxed",
+          "providedBy": "codex-web-research",
+          "reencoded": false,
+          "fetchStatus": "saved-original",
+          "downloadedBytes": 127195,
+          "imageResponseStatus": 200,
+          "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m87388010624_1.jpg?1792805085",
+          "trainable": false,
+          "split": null,
+          "claudeReviewStatus": "pending",
+          "claudeVerdict": "pending",
+          "independentUnitVerified": false,
+          "sourceDownloadedOriginalConfirmedByUser": false,
+          "countsAdditionalGroup": false
+        }
+      ],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_c24c455eaf.jpg",
+        "sha256": "c24c455eaf87e7c7e3878ba169b0144cc20ae1561795295ec58befe60d54675c",
+        "pixelHash": "708c569855399ad66f490e3159cba7a9434c95579a93f46d26c49913a9fd226b",
+        "dhash": "17578661844427460559",
+        "width": 1080,
+        "height": 813
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2098,
+        "matches": []
+      }
+    },
+    {
+      "model": "R7-5800XT",
+      "sourceUrl": "https://jp.mercari.com/item/m74067257897",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m74067257897_2.jpg?1774271390",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "method": "rendered public gallery DOM"
+      },
+      "id": "codexr2:R7-5800XT:1bc6131fe2",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_1bc6131fe2.jpg",
+      "sha256": "1bc6131fe2197c6b00d3402fcb8920d3ca83f66a7bbf10018e426c86a052e32c",
+      "size": [
+        1080,
+        1039
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 151473,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m74067257897_2.jpg?1774271390",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-5800XT",
+        "serialCandidate": "9LQ7782Q40269"
+      },
+      "entityGroup": "codexr2:R7-5800XT:source:1bc6131fe2",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source grouping if serial uncertain. Some legacy markings unreadable; independent unit remains unverified.",
+      "sameSourceSupportingViews": [],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_1bc6131fe2.jpg",
+        "sha256": "1bc6131fe2197c6b00d3402fcb8920d3ca83f66a7bbf10018e426c86a052e32c",
+        "pixelHash": "ecfc290d617ecf0601a8416ec3c05993d9601780b7915148485e2c0836665485",
+        "dhash": "16190634752496012496",
+        "width": 1080,
+        "height": 1039
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2098,
+        "matches": []
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false,
+  "sameModelIdentityReview": {
+    "legacyIndex": "legacy-b07-index.json",
+    "rowsVisuallyCompared": 70,
+    "candidateMarkedSerialsDoNotMatchReadableLegacy": true,
+    "allLegacySerialsReadable": false,
+    "physicalIndependenceVerified": false
+  }
+}

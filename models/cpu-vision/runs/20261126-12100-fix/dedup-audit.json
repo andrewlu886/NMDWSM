@@ -1,0 +1,78 @@
+{
+  "utc": "2026-11-26T16:29:36.624829+00:00",
+  "formalCount": 1636,
+  "pendingCount": 660,
+  "candidateCount": 1,
+  "comparisons": 2295,
+  "allImagesFreshlyDecoded": true,
+  "cacheUsed": false,
+  "candidate": {
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-12100\\散片\\user_20261126_12100_e468b19ce2.png",
+    "sha256": "e468b19ce2b7c314aab33eeaddab224161890fc1b9b33883f563aaf844b9ac4c",
+    "pixelHash": "fb5ea7878ea1640b82260cec1b99ca0c913327c9153a9bf755f97c0f78c2a261",
+    "dhash": "13890938017323288160",
+    "dhashHex": "c0c6868787860660",
+    "width": 650,
+    "height": 567
+  },
+  "threshold": {
+    "sameShaOrExifNormalizedPixelHash": true,
+    "dhashMax": 8,
+    "mae24RgbStrictlyLessThan": 18
+  },
+  "implementation": "EXIF transpose RGB; pixel SHA256(RGB bytes+str(size)); Pillow default BICUBIC resize9x8 then L, horizontal dHash LSB-first; default RGB24x24 resize MAE.",
+  "matches": [],
+  "unexpectedMatches": [],
+  "nearestFormalByDhash": [
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\散片\\i5-12400_散片_022.png",
+      "sha256": "016d591927d66667cd667b70ea92fb558aba10429dc1bd16b06b780f6a536f48",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 13,
+      "mae24Rgb": 47.06481481481482,
+      "matchesThreshold": false
+    },
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 235\\散片\\web_20261121_topup8_u235b.jpg",
+      "sha256": "d5c2a32d9e1f4590761b235254d3d06541b3eec28de2f2b4077ab7699179434c",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 13,
+      "mae24Rgb": 50.48784722222222,
+      "matchesThreshold": false
+    },
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 235\\散片\\web_20261121_topup8_u235a.jpg",
+      "sha256": "ba113b0bbefd4fc20e5314f63fddfb868fefdf91ecc4417b39141ae7fd90e4bd",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 13,
+      "mae24Rgb": 79.60358796296296,
+      "matchesThreshold": false
+    },
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265F\\散片\\web_20261116_merc265fb_photo_0.jpg",
+      "sha256": "b8f1b2be50f6a40b60c0abf419e387ce395f7b484cc5f1175e99d10ccdd0185c",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 14,
+      "mae24Rgb": 32.93460648148148,
+      "matchesThreshold": false
+    },
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\散片\\i9-12900_散片_006.jpg",
+      "sha256": "f31e234e239f9957d1dd4f57b29ea87fd39c54d147a4c35f4195d7627496cf65",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 15,
+      "mae24Rgb": 37.13715277777778,
+      "matchesThreshold": false
+    }
+  ]
+}

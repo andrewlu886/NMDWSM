@@ -1,0 +1,31 @@
+{
+  "reviewedBy": "codex",
+  "purpose": "Read-only same-model FPO comparison before additional collection. Existing library files were viewed, never modified.",
+  "models": {
+    "i5-14600K": {
+      "knownFpos": [
+        "X334P191",
+        "L334E036"
+      ],
+      "uncertainFpos": [
+        "L337D922"
+      ],
+      "notes": "001,004,005 all read X334P191; do not count another review photo of X334P191 as new."
+    },
+    "Ultra 5 225": {
+      "knownFpos": [
+        "V512I604"
+      ],
+      "uncertainFpos": [
+        "L447F052"
+      ]
+    },
+    "Ultra 5 245": {
+      "knownFpos": [
+        "V517H602",
+        "V448H036"
+      ],
+      "knownSspec": "SRVFE"
+    }
+  }
+}

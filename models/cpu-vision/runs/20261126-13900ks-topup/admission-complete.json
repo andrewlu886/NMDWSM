@@ -1,0 +1,60 @@
+{
+  "utc": "2026-11-26T15:21:37.156257+00:00",
+  "formalCopies": 2,
+  "registeredFormalTotal": 1635,
+  "prefix1633ExactlyEqual": true,
+  "allNewSplits": "train",
+  "copies": [
+    {
+      "utc": "2026-11-26T15:21:25.412122+00:00",
+      "id": "user20261126:i9-13900KS:27dc6ac454",
+      "sourcePath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\user_20261126_13900KS_27dc6ac454.webp",
+      "destinationPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\盒裝\\i9-13900KS_盒裝_011.webp",
+      "sha256": "27dc6ac4546933fea9bbc6659802fa4c570cc033b03eca011157be7bc657ac5a",
+      "entityGroup": "user20261126:i9-13900KS:sn:U2FG358703605",
+      "split": "train",
+      "exclusiveCreate": true,
+      "copiedBytesWithoutReencoding": true,
+      "postCopyShaVerified": true,
+      "postCopyPixelAndDhashVerified": true,
+      "bytes": 46600
+    },
+    {
+      "utc": "2026-11-26T15:21:25.462391+00:00",
+      "id": "user20261126:i9-13900KS:club386-60e4a8a762",
+      "sourcePath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_60e4a8a762.jpg",
+      "destinationPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\盒裝\\i9-13900KS_盒裝_012.jpg",
+      "sha256": "60e4a8a762ed712f428720411c325778a35c3b83d5ad1aa069cdab51fca12a7b",
+      "entityGroup": "user20261126:i9-13900KS:photo:club386-13900KS-Title",
+      "split": "train",
+      "exclusiveCreate": true,
+      "copiedBytesWithoutReencoding": true,
+      "postCopyShaVerified": true,
+      "postCopyPixelAndDhashVerified": true,
+      "bytes": 130199
+    }
+  ],
+  "splitPlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261126-13900ks-topup\\split-plan.json",
+  "splitPlanSha256": "6d42cd5c1b57fd5279f744301ecef3a5e7c457521cf5336aa62009e9a844980b",
+  "groupCountChanges": {
+    "model": "i9-13900KS",
+    "category": "盒裝",
+    "usableGroupsBefore": 3,
+    "usableGroupsAfter": 5,
+    "newGroups": 2,
+    "newQuotaGroups": 1,
+    "newExtraGroups": 1,
+    "countsAreNotVerifiedPhysicalCpuCounts": true
+  },
+  "protectedFilesUnchanged": 7010,
+  "protectedChanged": [],
+  "protectedMissing": [],
+  "unexpectedFingerprintMatches": 0,
+  "expectedPendingSamePhotoMatches": 6,
+  "allPendingSourcesUnchanged": true,
+  "oldRunsModelsAndWebsiteUnchanged": true,
+  "trainingExecuted": false,
+  "packagesInstalled": false,
+  "filesDeletedOrMoved": false,
+  "commitOrPushPerformed": false
+}

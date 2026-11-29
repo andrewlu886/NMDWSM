@@ -1,0 +1,2539 @@
+{
+  "utc": "2026-11-25T06:24:21.310146+00:00",
+  "allReferencesFreshlyDecoded": true,
+  "cacheUsed": false,
+  "formalCount": 1573,
+  "candidateCount": 60,
+  "formalComparisons": 94380,
+  "batchComparisons": 1770,
+  "threshold": {
+    "sha256Equal": true,
+    "exifNormalizedPixelHashEqual": true,
+    "dhashMax": 8,
+    "mae24RgbStrictlyLessThan": 18
+  },
+  "implementation": "EXIF transpose RGB; pixel SHA256(RGB bytes + str(size)); Pillow default BICUBIC RGB resize9x8 then L; horizontal dHash LSB-first; RGB resize24x24 MAE.",
+  "rows": [
+    {
+      "id": "codexr2:R3-4100:a0ce68774c",
+      "model": "R3-4100",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R3-4100\\盒裝\\codex_r2_20261125_R3-4100_a0ce68774c.jpg",
+        "sha256": "a0ce68774cd7eb1d6e0241f019eb416ff0bfeab49e30b44cebedf2f1cb08ed0f",
+        "pixelHash": "11026c293a5bb5df52f4860580dbdec45f951500320afd02302f934507789922",
+        "dhash": "10915863307426960932",
+        "width": 1080,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\盒裝\\R9-5900X_盒裝_006.jpg",
+          "sha256": "e77684dad83089240eb1901e5f1a27083ceec32401a61845923de2fa41abc5a9",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 96.72627314814815,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\散片\\i9-13900F_散片_004.jpg",
+          "sha256": "95a1add2c4a0369140553d078ae212117208ea5b18bd541148950387e1273215",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 21,
+          "mae24Rgb": 68.97685185185185,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\盒裝\\i7-14700F_盒裝_003.jpg",
+          "sha256": "96a33b4d1f5ed53fde1523ba3e268de9663f9d51769e83abdafb7c42ec179ef3",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 21,
+          "mae24Rgb": 72.31886574074075,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R3-4100:4b63d15082",
+      "model": "R3-4100",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R3-4100\\盒裝\\codex_r2_20261125_R3-4100_4b63d15082.jpg",
+        "sha256": "4b63d1508277973ef368098bac50c624694fa3acd5ae11746158fda156fe2738",
+        "pixelHash": "a459a9099760687e7226f29ceee0530e1109e6e0bcefbfc4d9e44d4f04776bca",
+        "dhash": "1037920419530093315",
+        "width": 1200,
+        "height": 900
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\盒裝\\R5-9600X_盒裝_002.jpg",
+          "sha256": "9e6fa68ad1fa275b09c1824cbb4f173a56327a1aba3a0e783bec550e988de311",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 51.988425925925924,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_003.jpg",
+          "sha256": "26c30d640bb0a004421abbc8ff3efbc52949f3c595383ab079fa74541f034a09",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 44.66608796296296,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\盒裝\\R5-9600X_盒裝_001.jpg",
+          "sha256": "28c50238d695aff1c01e569529fc62c16e0db6bc397662cb09d6d39e8b269256",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 44.904513888888886,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-5600GT:fe9e246969",
+      "model": "R5-5600GT",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_fe9e246969.jpg",
+        "sha256": "fe9e246969da7127c1de9412ad52651beaaaa3c02527486d1aa71381a8be016c",
+        "pixelHash": "13222d4842b78be7c6da8619a07c3101c8437e5552d3f1ec7ccb80e4b36505ae",
+        "dhash": "17937894051489575496",
+        "width": 1200,
+        "height": 673
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_006.jpg",
+          "sha256": "ea3ec5a1d0868678cb922149e567388a63a0c07fdae3d1e6626bf70abf3587a0",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 50.2193287037037,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\散片\\i3-13100F_散片_004.jpg",
+          "sha256": "354986518d33247670c826f8cce8446d86db03406d95c784bc827e70a1c99e74",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 51.10648148148148,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X\\盒裝\\R9-9900X_盒裝_007.jpg",
+          "sha256": "2b0a1847d678d0559cc9613cc56a5d68dae9a3ba108bf9f059d14b7f1ea5770f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 78.41030092592592,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-5700:6268d7b943",
+      "model": "R7-5700",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_6268d7b943.jpg",
+        "sha256": "6268d7b943a3af6739627b94c811ca8b93ec2090f041a6c7d6b92246033cbf0d",
+        "pixelHash": "b2c6a64d24f0d92dadfe6220ceb95fe117cf7323a266a8c8a9487c4d1983d543",
+        "dhash": "18445898820576043827",
+        "width": 900,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KF\\散片\\i9-13900KF_散片_010.png",
+          "sha256": "468fec2df0a4336dd0f0e858b3f869b9c4be8bc498c15bf2d32531997c83074d",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 56.61805555555556,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700K\\散片\\i7-14700K_散片_004.jpg",
+          "sha256": "9c2fc221ed3febbfe349013c3f406d41726dd74e9d30d0a8bdb197a27d7fb0ef",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 54.264467592592595,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600K\\散片\\i5-14600K_散片_006.jpg",
+          "sha256": "29818eb5fc370d1b89cdcb2a165ef707fc4a65babc1db9efb26756aea08d516a",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 54.29050925925926,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i9-14900KS:df75ec9f66",
+      "model": "i9-14900KS",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_r2_20261125_i9-14900KS_df75ec9f66.jpg",
+        "sha256": "df75ec9f66e4cd7199979231023047d6248e4b26843bcb5a25f61c09569ad650",
+        "pixelHash": "128b6bda3e57099e3bc9c58d885bec70ef8c359f45cb04312d7d40d9add45c1a",
+        "dhash": "17940353860783098060",
+        "width": 1080,
+        "height": 810
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\盒裝\\R5-8600G_盒裝_008.jpg",
+          "sha256": "70fa2dfcbd778b9a4d7f8a70e32439dcb2e0c5f839d8418d229aeb434d4a9f09",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 7,
+          "mae24Rgb": 47.48206018518518,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_009.jpg",
+          "sha256": "786fb44fde52a89243d0804b32af54408785c2082457716d25ed2d02ddd42080",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 7,
+          "mae24Rgb": 85.23148148148148,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_006.jpg",
+          "sha256": "ea3ec5a1d0868678cb922149e567388a63a0c07fdae3d1e6626bf70abf3587a0",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 8,
+          "mae24Rgb": 44.167245370370374,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-5600XT:4ccbda45fc",
+      "model": "R5-5600XT",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\codex_r2_20261125_R5-5600XT_4ccbda45fc.jpg",
+        "sha256": "4ccbda45fcb473788a673ee7cde6807cbfc288218102de59e2e5539559cf37fa",
+        "pixelHash": "1aa57a7b0fb61ca50379ee46ea07253cf12ae260ee550c620aa5f7706f7b6adc",
+        "dhash": "17941492639528875787",
+        "width": 1080,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-4750G-PRO\\散片\\R7-4750G-PRO_散片_002.jpg",
+          "sha256": "a60b7365e9c0f573ee56dc2115d95c9e6c213cdc46ba8b55b53e0c07808de16f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 68.4855324074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-4750G-PRO\\散片\\R7-4750G-PRO_散片_005.jpg",
+          "sha256": "48d084ade21f1caf685975468420c32a991cb2307f90eb3a64f5f8e9ea1a7577",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 73.79456018518519,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265F\\盒裝\\web_20261116_ultra265f_2.jpg",
+          "sha256": "2f4bbf67ed58ab4c8baba25b8ad881d45ff6c20e0aee9ae6d798c22c4132b3b4",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 54.679976851851855,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-8500G:3e60801ccb",
+      "model": "R5-8500G",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-8500G\\盒裝\\codex_r2_20261125_R5-8500G_3e60801ccb.jpg",
+        "sha256": "3e60801ccbdbb3fe0d18c2419cf4919f11d70da59d2c4377d022567c06e12e0a",
+        "pixelHash": "55ddb69c31d4e3387aa31fd79cacc8220294fb545cedd243a64d975ad72b3b50",
+        "dhash": "3492656761430420480",
+        "width": 1080,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\盒裝\\i5-12400F_盒裝_019.jpg",
+          "sha256": "ce574e559cecc42db859387e93462ead61a917492872a7a44ca01baa4335ab39",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 70.29629629629629,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X\\散片\\R9-9950X_散片_004.jpg",
+          "sha256": "7c90676648fb44971cfbb1b2ecf49b17cc0c7545744e16e3f4f18c9473f19ce2",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 55.295717592592595,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-4750G-PRO\\散片\\R7-4750G-PRO_散片_001.jpg",
+          "sha256": "0829ecfd98593edd0e2c656e9697920d39b8c7e121b7bb229ef8fe73a13d4020",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 76.96469907407408,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-9850X3D:c907b02c2f",
+      "model": "R7-9850X3D",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-9850X3D\\盒裝\\codex_r2_20261125_R7-9850X3D_c907b02c2f.jpg",
+        "sha256": "c907b02c2f41c2003be9c937a5220d884e840d6c4d9b0ca97cf763cbb00fa256",
+        "pixelHash": "93beb56dba896d11a8e98573b3b7e745385a41dbe3c88ccd1e915fc1efaaea0d",
+        "dhash": "29388195214948352",
+        "width": 1920,
+        "height": 1280
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KF\\散片\\i9-14900KF_散片_002.jpg",
+          "sha256": "8c1f9d58a8878703d9d6d3aada24a3cdcf37ecd6a1999b0d8f3f2e299c142780",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 2,
+          "mae24Rgb": 25.69386574074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900K\\散片\\i9-14900K_散片_006.jpg",
+          "sha256": "4b3f5a77a7e4f0520fa04483e88e9002afc4032ab41bedc9a6ee959022dc2e88",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 3,
+          "mae24Rgb": 30.32002314814815,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\散片\\i3-13100_散片_019.jpg",
+          "sha256": "f932127ab8fa857267bd2d49453a84d8d845d00b55baf7120445fd1322cb02f8",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 5,
+          "mae24Rgb": 31.93460648148148,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R9-9950X3D2:d7ccba010c",
+      "model": "R9-9950X3D2",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R9-9950X3D2\\盒裝\\codex_r2_20261125_R9-9950X3D2_d7ccba010c.jpg",
+        "sha256": "d7ccba010c9186dcc7a49e4cc34d4a82f0326511cdf89b7a3527da39615ddcb1",
+        "pixelHash": "df481f865e738561ed034b8ffdab39bfc8881ca5a50c44eaa36452ac4028967b",
+        "dhash": "4078252235037074369",
+        "width": 1024,
+        "height": 768
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\盒裝\\R9-7950X3D_盒裝_004.jpg",
+          "sha256": "9d264d9b4c73288ad61356d65c50618b14803265a3101a7b6cbac002086aae12",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 32.792824074074076,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X3D\\盒裝\\R9-9900X3D_盒裝_004.jpg",
+          "sha256": "8b9e6d72ce75378c2628f125a76a224325e3e808e9185604498fef2c73573d26",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 34.795717592592595,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9850X3D\\盒裝\\R7-9850X3D_盒裝_002.jpg",
+          "sha256": "ecd50c8f3fee97cad92218599091f7f98d1dbf6ec883063fe67445c5eba5a21e",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 41.970486111111114,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i9-12900F:46d656a3fa",
+      "model": "i9-12900F",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900F\\盒裝\\codex_r2_20261125_i9-12900F_46d656a3fa.jpg",
+        "sha256": "46d656a3fae7ee807ba3c18a9f33f5cba20cc2cf0088468d2745f2ada88e730c",
+        "pixelHash": "70ed43d0169140433555ab57484cc599ed4f21b220d594a42c53fd553cba42c6",
+        "dhash": "10215364669409007933",
+        "width": 1080,
+        "height": 810
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X3D\\盒裝\\R9-9900X3D_盒裝_003.jpg",
+          "sha256": "0b4fef74b7b600a28877f03a656bdf68bb6666a5c91da8b3701fb36edeae955f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 46.25636574074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600\\盒裝\\R5-9600_盒裝_001.jpg",
+          "sha256": "edac5aad25afdbd92ed22f021725b568f06c445f712825aa504ea16527a1dc2b",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 62.708333333333336,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9800X3D\\散片\\R7-9800X3D_散片_002.jpg",
+          "sha256": "6b11ff9ac6af7ff14dd8f58adb3953856c7b3a79fd86e7c26008b0da5c6b106f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 57.10358796296296,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-5800XT:f3aa8d9d9f",
+      "model": "R7-5800XT",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_f3aa8d9d9f.jpg",
+        "sha256": "f3aa8d9d9f157758e2588f3e9247542e85e5d8abcd0047f2a562a5cb705477e4",
+        "pixelHash": "79758ebaacc8778b7811d3b5792fb6d40e90843aea8159180c97b6e4d3d08bda",
+        "dhash": "9489279679645664551",
+        "width": 600,
+        "height": 800
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250KF Plus\\散片\\web_20261122_batch2_d501.jpg",
+          "sha256": "fd01917cdbb1851ff6e1ba64e82621dda4caeb0d8f345848860df57b20a0d293",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 50.19386574074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D2\\散片\\web_20261116_ts9950_12.jpg",
+          "sha256": "7cbdbd7886ef62568ff214a807d95d7b0f0d257b681ef2f01da460584ef2dc62",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 102.05844907407408,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\盒裝\\R9-9950X3D_盒裝_009.jpg",
+          "sha256": "1cf007021197ef933bd8efcb4cb716c0937c8d290eca12a2a3f500805685e2b0",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 60.795138888888886,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-5800X:22ecddc096",
+      "model": "R7-5800X",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_22ecddc096.jpg",
+        "sha256": "22ecddc0964b34723d02e297e87252e00d13296ecc8c953003e6ad4a1fe54f05",
+        "pixelHash": "ee0018968699803cf4f532b2b9b23501ad026a80f410a3b4a969299ad14ace61",
+        "dhash": "15634315630586581760",
+        "width": 640,
+        "height": 640
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_001.jpg",
+          "sha256": "c97f89cdaa0fe531233dee9b688a04849bc6a747ffcf26ee2fed2bb306d7bcd4",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 104.12905092592592,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\散片\\i5-12400_散片_005.jpg",
+          "sha256": "93e7105ae02d02006609096d715f780d198ca663d90dc08fd7321e66ff762ccb",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 83.11458333333333,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_004.jpg",
+          "sha256": "eb4ab04f979f05d28d68bac9fb67851be0dda4e6b0ce3f543fc887660e2baa3f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 122.37442129629629,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-3400G:bead202733",
+      "model": "R5-3400G",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-3400G\\盒裝\\codex_r2_20261125_R5-3400G_bead202733.jpg",
+        "sha256": "bead20273354412af05479c34b0d00aa5bea5987aa12d05f8a03feb3c6bb5e91",
+        "pixelHash": "e371827764585ec36d870bde7c205b57dadeaec6fe9afd433876ba9bfb78245b",
+        "dhash": "8662740120750704246",
+        "width": 1080,
+        "height": 1047
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\盒裝\\R5-4500_盒裝_005.jpg",
+          "sha256": "1bd674debb595dfa44673e8d95488271f3711cd9aa1cc1fa20c17afeed665f01",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 54.782986111111114,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_003.jpg",
+          "sha256": "45e5f88e1202f47825a9287761112918ce9aa8080c9d4cf440b3f3294bd22688",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 63.61168981481482,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600G\\盒裝\\R5-5600G_盒裝_004.jpg",
+          "sha256": "a297219f0d1f3fa7c777d655ee74ec1e87173713caffab7326dfd87a3863d6aa",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 40.933449074074076,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-3600:9b548a1521",
+      "model": "R5-3600",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-3600\\盒裝\\codex_r2_20261125_R5-3600_9b548a1521.jpg",
+        "sha256": "9b548a1521e8af70bb4ae1144340381fbf120a71ae76c512d559705da9753aa0",
+        "pixelHash": "450ea28aaf97c4fc6be0d336be2420fa3d15f6f487a8c79356161c87cb0edce6",
+        "dhash": "16276537646867944584",
+        "width": 1200,
+        "height": 1600
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-3200G\\盒裝\\R3-3200G_盒裝_005.jpg",
+          "sha256": "9a200e45feb904584913f544c23f0f2914b8bdf38e51cf0db87818025ed67381",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 49.28472222222222,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\盒裝\\i9-13900F_盒裝_008.jpg",
+          "sha256": "60dbf603fba39251019a5d3147d293c35c027685d858fb167a78d34074845800",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 50.986111111111114,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\盒裝\\i7-14700KF_盒裝_002.jpg",
+          "sha256": "63ed9da8ec8e390dca9e018d5f10938cc169903ae68c4d16c83dc8f8cad70245",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 62.601851851851855,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-5600:29faf7b946",
+      "model": "R5-5600",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600\\盒裝\\codex_r2_20261125_R5-5600_29faf7b946.jpg",
+        "sha256": "29faf7b94665e053159c8c95f091318789b7fc23c03e266cf9071e2c5619672b",
+        "pixelHash": "b2e3744334e8a1994c8748bbfd230b96245cfbf661db71edea605df3d3cf6f06",
+        "dhash": "4551783832046295128",
+        "width": 517,
+        "height": 690
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600K\\盒裝\\i5-13600K_盒裝_001.jpg",
+          "sha256": "8fd1d333622d41e074fa486ac1c4a55699788bbcaabec107d0a8d182d1de3904",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 52.12731481481482,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\散片\\R9-7950X_散片_002.jpg",
+          "sha256": "5dee0308a682b6042be8b2bf1dcdab7530139a72600ac86150e03d53476b4034",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 57.72222222222222,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KF\\盒裝\\i9-13900KF_盒裝_010.png",
+          "sha256": "d3f26ec7d4c76ffcbae737c5a926fe2d949ada63045f4013132a7715fac6e639",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 63.16608796296296,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-7500F:12f2d68394",
+      "model": "R5-7500F",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-7500F\\盒裝\\codex_r2_20261125_R5-7500F_12f2d68394.png",
+        "sha256": "12f2d68394f6a36ed6ee5332eb5339f7570e647193cb74734a2fe9b121ef2def",
+        "pixelHash": "cc6f423abdf40cbef87aaa8eb2cbc9c8c9bf54849ac3108a7abb39aa75f86b4a",
+        "dhash": "6108155096208954436",
+        "width": 500,
+        "height": 489
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4350G-PRO\\散片\\R3-4350G-PRO_散片_007.jpg",
+          "sha256": "f4dc68a891d122b6299c956f35c7ec356e3c35e75803da54f1327c9eb85eca13",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 65.34722222222223,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\散片\\i5-12400F_散片_043.jpg",
+          "sha256": "358790152de9e23d5f64eeeba724c9a0f3a6a397e7722ec7d94c22f183b9a130",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 50.82233796296296,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KS\\散片\\i9-14900KS_散片_004.jpg",
+          "sha256": "ee83beeb48518dc3a54c04e8d2f688ee82995f842283de399fe03b6d33ffc706",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 55.755208333333336,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-5600G:0ed992ed89",
+      "model": "R5-5600G",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600G\\盒裝\\codex_r2_20261125_R5-5600G_0ed992ed89.jpg",
+        "sha256": "0ed992ed89d39a87a49a1cc6241ff4ef13e03120087353d4ea6ba4adf1e146be",
+        "pixelHash": "b7e761acd8679b46d115bd7973bd90742fb95d6d273c8e141dfee8609579d79d",
+        "dhash": "13890379496063737486",
+        "width": 1600,
+        "height": 1530
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\盒裝\\R7-5700G_盒裝_003.jpg",
+          "sha256": "c7afde65c364ec56edc8c0494539aa6df5de2abd1359d511bbbea668b3ccfbaf",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 54.776041666666664,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\盒裝\\R7-5800X_盒裝_008.jpg",
+          "sha256": "134368ee1ee06762d64b5259cfcd0cfca5de9753552ce140aaa5255a4cb31678",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 68.07175925925925,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X3D\\盒裝\\R7-5700X3D_盒裝_009.jpg",
+          "sha256": "48defc23d3b980cb3e9eea324eba368f7b280d5a99ee0760089a74bf8cfbcad1",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 60.87847222222222,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-5700G:85a27ea02a",
+      "model": "R7-5700G",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700G\\盒裝\\codex_r2_20261125_R7-5700G_85a27ea02a.jpg",
+        "sha256": "85a27ea02a7f500e9ef84cff3fbc87a089c83f417cc86421de051c704bce4207",
+        "pixelHash": "805dfb03ee0eaa7dee88140c2f3a5e87d84da5d66242046073fbfbff38724da0",
+        "dhash": "2819576170545583766",
+        "width": 1200,
+        "height": 751
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\散片\\i9-13900F_散片_001.jpg",
+          "sha256": "5c07890cddc2463e76613a1b4bca15372d43a3c6ded76da9856e15e639d89eea",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 68.53182870370371,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\散片\\Ultra 5 225F_散片_003.jpg",
+          "sha256": "ef5cc7d52e2b9f2e70645c19dc08a479186013e91b88a2f1345bb807b6f8d5eb",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 84.98206018518519,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\散片\\R9-5900X_散片_006.jpg",
+          "sha256": "87852ea6a136c45029f56a7217bdd16dde2581e471ba1db6f004820f7aa778c2",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 54.316550925925924,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-5700X:f5b8ca6a7c",
+      "model": "R7-5700X",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_f5b8ca6a7c.jpg",
+        "sha256": "f5b8ca6a7c205712160e297f9eef0fe8f7fd03811e0367f912fa1b32414555e1",
+        "pixelHash": "cfcf75761413110b308e654e46b9a3cefc3aced8514a2590f2fc084983737fdf",
+        "dhash": "8128045762544045196",
+        "width": 1200,
+        "height": 1044
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\盒裝\\R7-5800X_盒裝_008.jpg",
+          "sha256": "134368ee1ee06762d64b5259cfcd0cfca5de9753552ce140aaa5255a4cb31678",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 9,
+          "mae24Rgb": 77.77256944444444,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\盒裝\\R7-5800X_盒裝_006.jpg",
+          "sha256": "fdb476b5a785838b438db11a14f1ab284325118d2b772484ca6f3c7bdac2f0d5",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 57.0318287037037,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\盒裝\\R7-5700G_盒裝_003.jpg",
+          "sha256": "c7afde65c364ec56edc8c0494539aa6df5de2abd1359d511bbbea668b3ccfbaf",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 80.51620370370371,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-5700X3D:a67072d8dc",
+      "model": "R7-5700X3D",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700X3D\\盒裝\\codex_r2_20261125_R7-5700X3D_a67072d8dc.jpg",
+        "sha256": "a67072d8dcf7dd9e99673440d415cd53a07e7b4ff17cbacbea9cfc5ce257844f",
+        "pixelHash": "d18399437fae6da007fe16d78dd9f02817338095c5cbc11c7907f894010a312e",
+        "dhash": "14085040845789077514",
+        "width": 563,
+        "height": 750
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\R5-5600XT_散片_002.jpg",
+          "sha256": "4e9fa32273970c5d8f15f9f6179c4fed83ae01cb5f255521fe619bd7370d878a",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 43.63368055555556,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\盒裝\\i5-12400F_盒裝_052.jpg",
+          "sha256": "b463d6cd41d9ab44f2f54eda1db5632d1959e18b4b5cbe73316119f4eef8a9cd",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 57.01215277777778,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9700X\\盒裝\\R7-9700X_盒裝_001.jpg",
+          "sha256": "defa638be613d395bfac0339f82b146c360abf1695127d7ad298a37de12f6081",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 56.679398148148145,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-5800X3D:55ebee6382",
+      "model": "R7-5800X3D",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_r2_20261125_R7-5800X3D_55ebee6382.jpg",
+        "sha256": "55ebee6382d1df41b76adf2973e31ab8882bb354ba59ef599f769083caaa1758",
+        "pixelHash": "8c2c8deae4c46ce60f397c8fbb8ca97b29ad6d1bb0d8450d56448b279a8d4117",
+        "dhash": "288082488534959903",
+        "width": 900,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600G\\盒裝\\R5-5600G_盒裝_006.jpg",
+          "sha256": "34790c49cc61d8c28c52741ea935974af655ed8e3c1325a522513eccf539e6f5",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 62.670717592592595,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\散片\\i9-13900KS_散片_001.jpg",
+          "sha256": "9426dcb0373ddfb56f6ac12c85ee7836782a227ba24072dbd44db91c25c2b5fc",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 62.07465277777778,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\散片\\i7-12700KF_散片_003.jpg",
+          "sha256": "73c6f34e9158c7a884b1e80769a08ae78e3ad1d04d5548d798776daf3fbcdc68",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 81.23784722222223,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i9-14900K:5a67c82821",
+      "model": "i9-14900K",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_5a67c82821.jpg",
+        "sha256": "5a67c82821b8117d44435a1814e8502dac84ccafbc3a343191c8d51ff9081cd5",
+        "pixelHash": "b987b7a82d369e2879d6d20af26071cf17c9e6de9311bb7724cad6cb33bd03b6",
+        "dhash": "153992139126924",
+        "width": 960,
+        "height": 720
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600GT\\散片\\R5-5600GT_散片_001.jpg",
+          "sha256": "a46ab2d4a01946e4d9367624a6960aea3513e8506b0015d7ca3167006477868b",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 112.83101851851852,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\盒裝\\R7-5800X_盒裝_001.jpg",
+          "sha256": "341ca12c3d6899e618c41205096f7e4d4cb10b79e9e4a6b5b48723caac0b9af7",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 55.507523148148145,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\盒裝\\i7-13700K_盒裝_005.jpg",
+          "sha256": "d74ecd33a39e1edf24275035c8047348fce98d542894b82b9654ea2c9736ed94",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 59.69386574074074,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i9-14900K:bad0962dd4",
+      "model": "i9-14900K",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_bad0962dd4.jpg",
+        "sha256": "bad0962dd40f75d870316520466f8412861d76188afdac3c2fb4260c15dcc813",
+        "pixelHash": "69d3915d54f22311c8a8a063bb5b7ca912797d39b366f2e583e2d31885d5a971",
+        "dhash": "15336107785317527600",
+        "width": 1539,
+        "height": 1350
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_005.jpg",
+          "sha256": "063fd58ac3574a38529eafd9d85d9bdf416aa052ed5c364f262dbf7fd1e88142",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 9,
+          "mae24Rgb": 45.171875,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400\\盒裝\\i5-14400_盒裝_002.jpg",
+          "sha256": "092a209d7037b3ca265263944b748d8f66dc00293eec96cc12199cc3a2ad9c21",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 104.48900462962963,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\散片\\i5-12600KF_散片_006.jpg",
+          "sha256": "79c2dcd371e990378645dc4fdac2a1b06f906d0a271ae557b99ea1650df56295",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 113.24016203703704,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i9-12900:2f6dba6458",
+      "model": "i9-12900",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_r2_20261125_i9-12900_2f6dba6458.jpg",
+        "sha256": "2f6dba64586bb17bc86e69f8462d805b8807bbd882bd18708715f4daf9c429ac",
+        "pixelHash": "3f33a6e3baf23e4f6b7f3651002efa2c82d710764000a51692b276e3961d5b07",
+        "dhash": "18186908486439453412",
+        "width": 900,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14500\\散片\\i5-14500_散片_001.jpg",
+          "sha256": "fa334ce1899d2c050d28d0a89b70b9552f3576c196a6eaaa450c4b95396e2272",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 58.7337962962963,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\散片\\i9-12900_散片_004.jpg",
+          "sha256": "30e50b50e8f380a7ac6e00260489c1cbe7184dbc878146c36864cc44a0f6ceee",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 71.98206018518519,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\盒裝\\i7-14700KF_盒裝_001.jpg",
+          "sha256": "4099c0aa52f191d1a3905f285b3a47f2c543f2991db565e32777eceb6f9d6e72",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 63.35590277777778,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codex_r2:Ultra 9 285K:ba820a8ae6-box-crop",
+      "model": "Ultra 9 285K",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_ba820a8ae6_box-crop.png",
+        "sha256": "3f57a87c9c3aeda8cc297a18bb5bc5866feeba3d99313e8ab916ba43dbad81f2",
+        "pixelHash": "092099d7f10070749a15373546c1c49347d1bf7ee9669691ef4cd141491efa41",
+        "dhash": "8963514450452417807",
+        "width": 810,
+        "height": 915
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X3D\\盒裝\\R7-5800X3D_盒裝_002.jpg",
+          "sha256": "9128cc1810693cbb938d1fc98d29d31f0eae57f1a313d657265f3f71d02a7abc",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 47.720486111111114,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 270K Plus\\盒裝\\Ultra 7 270K Plus_盒裝_003.jpg",
+          "sha256": "5fd53b5449e1f76f1da26f1cf95847b0b7a0d7826cd931aa847db9a5d59f381e",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 50.84606481481482,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900\\盒裝\\i9-13900_盒裝_005.jpg",
+          "sha256": "37450045af19ec3fd4287e424116628335bb5d34501c10d5346e8d8fd099353f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 49.65625,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R3-3200G:b02466d182",
+      "model": "R3-3200G",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R3-3200G\\盒裝\\codex_r2_20261125_R3-3200G_b02466d182.jpg",
+        "sha256": "b02466d18282a596beeefd160a34c84d3932e7fc35c9392f7a64091673a03a3d",
+        "pixelHash": "934c8c8d6676bc93a15560238f072db3440a3dcfd9b972a125c5fb95538aab59",
+        "dhash": "5055918657258123788",
+        "width": 900,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600G\\盒裝\\R5-5600G_盒裝_006.jpg",
+          "sha256": "34790c49cc61d8c28c52741ea935974af655ed8e3c1325a522513eccf539e6f5",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 53.199074074074076,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X\\散片\\R9-9950X_散片_008.jpg",
+          "sha256": "802048885ec0bf21b4bab1191aee41d153a85195ff90f67bc8f305e7e608ed7c",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 45.109375,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\散片\\i7-13700_散片_005.jpg",
+          "sha256": "20009c0cabb1ea661152ef81f60cb3f1954adc963cee2b800a5a921aa991dcf6",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 54.517361111111114,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-4600G:5cf35e9046",
+      "model": "R5-4600G",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\codex_r2_20261125_R5-4600G_5cf35e9046.jpg",
+        "sha256": "5cf35e90467688d6ed6ef11949b83c3dd3c0d71bee8057622cdb82326800c770",
+        "pixelHash": "0353a4fd72b7dc8f010dc16ea4f7ec0fceddb40a8e43dfbf61a70a86f03835fd",
+        "dhash": "2603698880989563430",
+        "width": 1280,
+        "height": 1280
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-3200G\\散片\\R3-3200G_散片_004.jpg",
+          "sha256": "ef21b29770109f6c39b0c0810ee16bb753dec01b60564d951cf3db17529c7836",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 85.98090277777777,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X\\散片\\R9-7900X_散片_002.jpg",
+          "sha256": "3521d05d804748106d70577b0de49c72d0a29bbc425b3b1b15e5d6a1b53e5021",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 92.03587962962963,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\散片\\i9-13900KS_散片_001.jpg",
+          "sha256": "9426dcb0373ddfb56f6ac12c85ee7836782a227ba24072dbd44db91c25c2b5fc",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 74.37326388888889,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-8400F:7e0dee221b",
+      "model": "R5-8400F",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-8400F\\盒裝\\codex_r2_20261125_R5-8400F_7e0dee221b.jpg",
+        "sha256": "7e0dee221bcc8ff42f2e9ee060f5e48f59c2c779ecf7a02458caac10463f891f",
+        "pixelHash": "a8fc935b6d800e4de76a805872959c8134e3b8d724ad1364194816fd52a7501c",
+        "dhash": "13550495779139225238",
+        "width": 1196,
+        "height": 810
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\盒裝\\i5-12600KF_盒裝_020.jpg",
+          "sha256": "f4d2d8a142b8a88004ccf4d26af1dbfdecf4d81493b51b9acc5409c8fc64b7f3",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 78.46817129629629,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\散片\\R5-8600G_散片_003.jpg",
+          "sha256": "3c9822c647590d88839a9d7e3c7ed369c7ae71849677b0b363d20fa6e2b357d7",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 39.99363425925926,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800XT\\盒裝\\R7-5800XT_盒裝_002.jpg",
+          "sha256": "79a5a181beffe327dad5f44e9107b0b9c24156e6dd87679c0e27d036f293ebae",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 90.59201388888889,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-7700:c474465161",
+      "model": "R7-7700",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-7700\\盒裝\\codex_r2_20261125_R7-7700_c474465161.jpg",
+        "sha256": "c4744651617987881d11286d8188bf10a5109b6d6e21135149e870959ba37c9f",
+        "pixelHash": "c74e8dfeb3c67186854dce9c00e28766eb5689837054f31b9fbb32287215f9b3",
+        "dhash": "16672114845369187",
+        "width": 1200,
+        "height": 894
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4100\\盒裝\\R3-4100_盒裝_003.jpg",
+          "sha256": "81b3de50fa6d8c147c483c956d0a771e35d798f856103f404bb1bddbdadf2947",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 43.25347222222222,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\盒裝\\i7-14700KF_盒裝_008.jpg",
+          "sha256": "134219d93cb1139ab15f397a54b8f1d0ba51557bb0888c8869ce15f991af76f1",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 54.48726851851852,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\散片\\i5-12400_散片_005.jpg",
+          "sha256": "93e7105ae02d02006609096d715f780d198ca663d90dc08fd7321e66ff762ccb",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 49.810763888888886,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-5500X3D:3455a8d72c",
+      "model": "R5-5500X3D",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\codex_r2_20261125_R5-5500X3D_3455a8d72c.jpg",
+        "sha256": "3455a8d72c97ae192d87dbbbcfe6c186730530603e559b021d975cbee9cf086c",
+        "pixelHash": "fa2f1d06c2588156c0efa8b3a491e348f2cb6bd91519034fa769d1a713d6f4e2",
+        "dhash": "17350331585397974633",
+        "width": 790,
+        "height": 1054
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8500G\\散片\\R5-8500G_散片_005.jpg",
+          "sha256": "7261bfd775fe9b595f8f145415ed9591515b17aa5a8e813466c59e2a971c4180",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 66.36400462962963,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245K\\散片\\Ultra 5 245K_散片_001.jpg",
+          "sha256": "74074456ae32ad30568097f0cc13903350f4b8689e83a9320222090d82f5c729",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 39.07465277777778,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\盒裝\\Ultra 5 225F_盒裝_001.jpg",
+          "sha256": "b7c28eb7db50231b93ae37c42996d5b93f004b54ff7ca8e062e9cef5a2301532",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 50.22569444444444,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-8700F:a789d8846e",
+      "model": "R7-8700F",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\codex_r2_20261125_R7-8700F_a789d8846e.jpg",
+        "sha256": "a789d8846ecbf7aab375a5268dffe1cddd400d474ebd9451b42809ccadde2d4a",
+        "pixelHash": "fa74d56d6306b8fcc7f730dcb0e36acac59596db943084baacd1553ca0eb6d7d",
+        "dhash": "11538363034569342977",
+        "width": 1272,
+        "height": 1280
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\盒裝\\R9-9950X3D_盒裝_003.jpg",
+          "sha256": "f28c2ca7ed6b618e593af2b3e0f0ac17684638ec1baaafba7d601e33b7f8888e",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 61.46296296296296,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\R5-5600XT_散片_002.jpg",
+          "sha256": "4e9fa32273970c5d8f15f9f6179c4fed83ae01cb5f255521fe619bd7370d878a",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 23.97222222222222,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\盒裝\\i7-12700_盒裝_003.jpg",
+          "sha256": "0cd960df915c46445d54f76522e28172acdcc25230a0dcdcf853b29a8ecb1ad5",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 42.238425925925924,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:Ultra 5 250K Plus:27ca46f358",
+      "model": "Ultra 5 250K Plus",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_27ca46f358.jpg",
+        "sha256": "27ca46f358e295fa5525927e8f247c429a1d8496c742a4d3bfde0b08e882e5c3",
+        "pixelHash": "dc0bf393a93a26f78865d852bfc9b026732805bbf0221852ff0ec5163e61bc63",
+        "dhash": "3486669308373771011",
+        "width": 810,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\盒裝\\i5-12600K_盒裝_021.jpg",
+          "sha256": "6d6201cd33e12c9ee173173049952d4295324dd15472975e97da454fc153deda",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 58.314236111111114,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_043.jpg",
+          "sha256": "9aef0309edc11280148c34edb8cbac771beb3416eac3e7b1e3184810de90ca10",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 58.46238425925926,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\散片\\i7-13700KF_散片_008.webp",
+          "sha256": "6115607310bc517cd3c5ccbbbf88ea6a6f248f85d0d6dd33e2882b99444126a0",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 43.927083333333336,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:Ultra 5 250K Plus:e28c3f63cb",
+      "model": "Ultra 5 250K Plus",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_e28c3f63cb.jpg",
+        "sha256": "e28c3f63cb52c1a953412e3f19a823421535efe160a7bbd90b34a34ce71da848",
+        "pixelHash": "7945fa3987af7190940061eb4f4eeff06be2db1a3394732919e5e663930ba333",
+        "dhash": "4548142198195891775",
+        "width": 1080,
+        "height": 810
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_008.jpg",
+          "sha256": "27f45916c3780d93a315c842b74abdf95c2a61d0462757b0cdf2b1183ee07726",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 48.905092592592595,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245\\散片\\Ultra 5 245_散片_001.png",
+          "sha256": "386c9b01a506423ce1e83a706830259f3973b151db51b0518186159b62deb473",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 30.837962962962962,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\散片\\web_20261122_batch2_b297.jpg",
+          "sha256": "4d7d6e46ef3fbd5d19808b21eb1975595ba3a43a74a84edb92546b3f736303e8",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 34.2505787037037,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:Ultra 7 270K Plus:134ef34609",
+      "model": "Ultra 7 270K Plus",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 270K Plus\\盒裝\\codex_r2_20261125_Ultra_7_270K_Plus_134ef34609.jpg",
+        "sha256": "134ef34609d16a6f0c6a9dc3f065a4ee93fae151a3a829d6792b2babb50c9209",
+        "pixelHash": "b3175e96d61b9c79e715528d474f4f4b7ae973c5187bc7d5ececcbc0c877d17b",
+        "dhash": "16464083510709268792",
+        "width": 600,
+        "height": 600
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600\\散片\\R5-5600_散片_007.jpg",
+          "sha256": "365eef654e917b2cefcb5b202609072a1361effff515cac9a22a5165f953fccc",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 62.236111111111114,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\盒裝\\i3-14100_盒裝_037.jpg",
+          "sha256": "8868beb3796aeeba265a1464462942735b02a85cc67440abf1ac81b73d5c69d4",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 64.9386574074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600\\散片\\R5-9600_散片_003.jpg",
+          "sha256": "5dc7e437e53763d2ebe0a9ae4162efdb27a80057052b2022b42423682ed0c91b",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 65.69212962962963,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:Ultra 5 225:18a52838e5",
+      "model": "Ultra 5 225",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_18a52838e5.jpg",
+        "sha256": "18a52838e5df5b7c889b821a718f3ea2105f5443d7c9dcf47a3e57151a4a15b2",
+        "pixelHash": "8105d068a2bea0a5031d4c6fc472045a2a52e5d09eb2fe76806c2502d1c33feb",
+        "dhash": "18382320524725296994",
+        "width": 900,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_021.jpg",
+          "sha256": "aee2eaf6c8fb4b1745d98bb42b3b821a4eeaf7b13df2547eea365c5795a327f4",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 72.42592592592592,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\盒裝\\i3-14100_盒裝_010.jpg",
+          "sha256": "e5bc47bc78fd8d0e7d87b504de3e0a6e8a0a591080523ae5ebe769218371b1b2",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 45.94328703703704,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\散片\\R5-5600X_散片_002.jpg",
+          "sha256": "143626052e1cd9262636039395388524024d34a4d555674c980d425aabdcfb01",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 50.0619212962963,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i9-14900KS:7f12fbc76b",
+      "model": "i9-14900KS",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_r2_20261125_i9-14900KS_7f12fbc76b.jpg",
+        "sha256": "7f12fbc76bbee72a8013398f88f3f7ed328491465c9eb8e5ef37209ba7743b0d",
+        "pixelHash": "4b0eaa27884137fbbe690df0b1ac4cbede7198b6a3f026133dc3bc10fe57b685",
+        "dhash": "508082201854305392",
+        "width": 1200,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_026.jpg",
+          "sha256": "0067251b38e592634bfe3ae8a5dd11741ed9470d64fadd36715c415add767000",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 98.97974537037037,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X\\散片\\R7-5700X_散片_001.jpg",
+          "sha256": "8c94acaa5c71d902fc1d380385f0d9d7d6cef5ace80bca20aa8595be5a2848e3",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 57.24305555555556,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\盒裝\\R7-7700_盒裝_007.jpg",
+          "sha256": "b0c92b5cb7cb6786cc0797ec7cc6433125e8cf2f8596cdba4ebad7667f3a6bab",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 75.31076388888889,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i9-12900K:40e4ef6da4",
+      "model": "i9-12900K",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_40e4ef6da4.jpg",
+        "sha256": "40e4ef6da4f42a2992c34988bf449beb23d69cc161f81065f20e9a5797287490",
+        "pixelHash": "e3c0b1bdcb034ee94d3d2f39c7aa3966b6a9e73506e3de66738b21756e24b064",
+        "dhash": "10249752732933619969",
+        "width": 1080,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\散片\\R9-9950X3D_散片_007.jpg",
+          "sha256": "9283f4726b2731d2521296521c4f7937bb68068aa09977e374c8cd437ae6f52a",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 63.90625,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\盒裝\\R5-5600X_盒裝_001.jpg",
+          "sha256": "bd8b388981aaaf80c638f0e09000c42cc2d8f48d3bc6f3e381351bf8b1bcdfe7",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 82.94328703703704,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9700X\\盒裝\\R7-9700X_盒裝_005.jpg",
+          "sha256": "b1acea9f548f8125af2e7eadbd928d62a7ae230d74fa65ceafefa0732308aff1",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 60.10648148148148,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i5-14400:f93a83bcd4",
+      "model": "i5-14400",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_f93a83bcd4.jpg",
+        "sha256": "f93a83bcd41b72a05324d84813942ad795797ce3d6682e133d6e84123ec84b9a",
+        "pixelHash": "32cdce62d5a2e5477e7926f63ee9832bf4c0bbaf20d33327d06c0273e683c100",
+        "dhash": "17639699055241073418",
+        "width": 900,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700K\\盒裝\\i7-12700K_盒裝_009.jpg",
+          "sha256": "47fb47f571e951ac450af3c6d2fa8a673657304510f417fe0e20be407f1563b9",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 69.38136574074075,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600K\\盒裝\\i5-13600K_盒裝_007.jpg",
+          "sha256": "41bb5de0ee28508ac4bd0e4d5db61736577a3154d3f25b6f833443be4ed2b20c",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 36.97511574074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900K\\盒裝\\i9-14900K_盒裝_002.jpg",
+          "sha256": "412305260a5df2d33b1d858afa4480af09e839f198e4351f883c374f7c2afeb9",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 62.261574074074076,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i5-12600:6ce90ff3fd",
+      "model": "i5-12600",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-12600\\盒裝\\codex_r2_20261125_i5-12600_6ce90ff3fd.jpg",
+        "sha256": "6ce90ff3fd670c24d6be830b37cc9add6bb8111791610b7e58cb0dd40a1e1225",
+        "pixelHash": "f9eceab2174502f6695ac5667b0cf330d5603e31e9d0bcd3de8b0e77d2afa401",
+        "dhash": "4123356650830772063",
+        "width": 1080,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\散片\\R5-8600G_散片_003.jpg",
+          "sha256": "3c9822c647590d88839a9d7e3c7ed369c7ae71849677b0b363d20fa6e2b357d7",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 11,
+          "mae24Rgb": 45.817129629629626,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_010.jpg",
+          "sha256": "71bb7d93db98b2a6f2eed423d09431acf14d4e75fe121e78523808998dc382d1",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 52.70949074074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\散片\\R5-5600X_散片_002.jpg",
+          "sha256": "143626052e1cd9262636039395388524024d34a4d555674c980d425aabdcfb01",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 44.25347222222222,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R5-5600GT:c24c455eaf",
+      "model": "R5-5600GT",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_c24c455eaf.jpg",
+        "sha256": "c24c455eaf87e7c7e3878ba169b0144cc20ae1561795295ec58befe60d54675c",
+        "pixelHash": "708c569855399ad66f490e3159cba7a9434c95579a93f46d26c49913a9fd226b",
+        "dhash": "17578661844427460559",
+        "width": 1080,
+        "height": 813
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600KF\\盒裝\\i5-14600KF_盒裝_001.jpg",
+          "sha256": "895612f9bc7f2ba88fee902b09e6d4113c514fa2ac4da6842555198dd2bebc96",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 83.14930555555556,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X3D\\散片\\R7-5700X3D_散片_001.jpg",
+          "sha256": "5d210d5cc49fa17f56c44558b53370f449dd0d8ecfc592e48366a7c1dfc567d1",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 55.704861111111114,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700\\盒裝\\R7-5700_盒裝_001.jpg",
+          "sha256": "8a8628e797672436674cb59a477e2a0311bf9330573b622941be271e11b27f70",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 57.808449074074076,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-5800XT:1bc6131fe2",
+      "model": "R7-5800XT",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_1bc6131fe2.jpg",
+        "sha256": "1bc6131fe2197c6b00d3402fcb8920d3ca83f66a7bbf10018e426c86a052e32c",
+        "pixelHash": "ecfc290d617ecf0601a8416ec3c05993d9601780b7915148485e2c0836665485",
+        "dhash": "16190634752496012496",
+        "width": 1080,
+        "height": 1039
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\散片\\i5-12600K_散片_012.jpg",
+          "sha256": "21c655e184b258a9c6da45811678345c424529662638980cf529ea9584d4a469",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 41.248842592592595,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600X\\盒裝\\R5-7600X_盒裝_010.jpg",
+          "sha256": "1eb314e62202f37b1dcb80585a43b1a170d2c7d7e2d67dae5d75daa827dfb726",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 46.085648148148145,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\盒裝\\Ultra 5 225F_盒裝_004.jpg",
+          "sha256": "870cf8d270ec2249ecbf20fee81fdd3b9179191727c3697a666e680c9cd95879",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 53.51793981481482,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:Ultra 5 245K:7bf11c8679",
+      "model": "Ultra 5 245K",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245K\\盒裝\\codex_r2_20261125_Ultra_5_245K_7bf11c8679.jpg",
+        "sha256": "7bf11c8679a93b8dac72890c60d834e84c7ed954f7826546ede0f875d7024d8c",
+        "pixelHash": "772f609294f618b85959fea22645b0703162b3b3226034f61554512168c0bb03",
+        "dhash": "1402981528830504969",
+        "width": 1080,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X\\散片\\R9-9950X_散片_004.jpg",
+          "sha256": "7c90676648fb44971cfbb1b2ecf49b17cc0c7545744e16e3f4f18c9473f19ce2",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 45.494791666666664,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\散片\\R5-5600X_散片_008.jpg",
+          "sha256": "37221b02d6d32277c4fa970b9ecca969267dc1da701270b48030acc6b6f6190c",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 81.58912037037037,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 235\\散片\\Ultra 5 235_散片_002.jpg",
+          "sha256": "2be65eb6480c650d3549f0b4772494481447b0b0d9b79b9cad8660e1aef966ab",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 42.0150462962963,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:Ultra 5 235:3c681939f0",
+      "model": "Ultra 5 235",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_r2_20261125_Ultra_5_235_3c681939f0.jpg",
+        "sha256": "3c681939f06501070f44ea8e7caf62a79c8a966f55c25587ed6b967c98dd01c0",
+        "pixelHash": "c26d2912739d0d99628fa91315fa101eff167bfa2c2c311222ab5cd8b33b8271",
+        "dhash": "1261926279181130844",
+        "width": 1200,
+        "height": 900
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\盒裝\\R5-4500_盒裝_003.jpg",
+          "sha256": "b7a94fa1e16ff75335715f636c936ab2b97cbb1442674227c7e754c8721e9316",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 55.234375,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\盒裝\\i9-13900KS_盒裝_008.jpg",
+          "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 59.9994212962963,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\散片\\i9-12900KF_散片_004.jpg",
+          "sha256": "745677377eb050c665b7ba7164e19fdcd1856c1b2bb9342b24e02b27a5e133de",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 70.65104166666667,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codex20261125:i9-13900KS:1f3422dd58",
+      "model": "i9-13900KS",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_1f3422dd58.jpg",
+        "sha256": "1f3422dd58174feebaa4e877847aa00051426e22d25c084edb256a9b17585587",
+        "pixelHash": "3d833bdfbb804ac4b266d2c001dec0a1ceed7df905257bee5cf16d6edcc44ecd",
+        "dhash": "73497221127816519",
+        "width": 1200,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900F\\散片\\web_20261116_14900ff_photo_0.jpg",
+          "sha256": "5f66afec863f90c14eb9ecab61411f6d1b6eefff647adb2495a86b05417bd8db",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 63.989583333333336,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_014.png",
+          "sha256": "25414b88b1891c5f8f521c63232055432c079b79ac8bf014255e4ce52d4ddee7",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 74.83449074074075,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\散片\\R7-7800X3D_散片_002.jpg",
+          "sha256": "84772ff0c49fe55f3e0f068d215914fe76c0cf04188c10102f6aebb7bd6c7180",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 60.59375,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:Ultra 9 285:1fd5b1a6ca",
+      "model": "Ultra 9 285",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285\\盒裝\\codex_r2_20261125_Ultra_9_285_1fd5b1a6ca.jpg",
+        "sha256": "1fd5b1a6ca4ddd37ceac14a5f29fe1655966e808003797a57f3f93e6feb02eea",
+        "pixelHash": "daf9e9960c84408242628ffec60bc8f2b99303eb0993e5b91703f593bc4fb611",
+        "dhash": "18356318650694942205",
+        "width": 1084,
+        "height": 967
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\盒裝\\i7-12700KF_盒裝_005.jpg",
+          "sha256": "848c95a8b125f2019a93201ce111a44d9e707eb63bfdf4b416f38ec159c4400c",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 9,
+          "mae24Rgb": 38.02199074074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9700X\\盒裝\\R7-9700X_盒裝_003.jpg",
+          "sha256": "b495f5901e0ed41ca25146a3233d4a3c7e6e76a5296ddafe6a3084b251c49ec6",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 64.48958333333333,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\散片\\i7-12700_散片_005.jpg",
+          "sha256": "84d6a37f6d7ca8c662dfc60da3e87503536575dd2809f68d44cff67437f2a6a4",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 68.99826388888889,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-5700:5f49a2b41e",
+      "model": "R7-5700",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_5f49a2b41e.jpg",
+        "sha256": "5f49a2b41e116d2c4d4a2ab4df9d57271929019bcf99f2d9895ddfe7a79b27e1",
+        "pixelHash": "01ebc86284c4eeb0aa9b0434ff0be246222cf988096f861e3d9a7100a6611a3f",
+        "dhash": "4557570935994392351",
+        "width": 677,
+        "height": 900
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\散片\\Ultra 5 225F_散片_003.jpg",
+          "sha256": "ef5cc7d52e2b9f2e70645c19dc08a479186013e91b88a2f1345bb807b6f8d5eb",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 11,
+          "mae24Rgb": 105.52025462962963,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400\\散片\\i5-13400_散片_007.jpg",
+          "sha256": "a513fc6df2ddf59b1b21a144a7ae174ec9ed53901435bb6ceba17edc1de37a05",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 102.90393518518519,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\盒裝\\i5-14400F_盒裝_003.jpg",
+          "sha256": "2b9677049ba98598e7fc9e97c1177c74bc9b9cba2356bbe5b880cba8f688b436",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 61.60011574074074,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:R7-8700F:5f600b06a5",
+      "model": "R7-8700F",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\codex_r2_20261125_R7-8700F_5f600b06a5.webp",
+        "sha256": "5f600b06a55dbf697555990baedf2f1cfbde64e2069a4674cb3d1f6227387aef",
+        "pixelHash": "9ef9f45e923c2ae6a2aa6fd739e763c32b74853ccbd42bed21717ff3e95cc9dc",
+        "dhash": "10570091865602950790",
+        "width": 500,
+        "height": 497
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_001.jpg",
+          "sha256": "27659066cf3a8e4895d2d4d9f9a60aca6a4fbf7f7fcd12dd5de13e36dcbf8086",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 6,
+          "mae24Rgb": 36.16956018518518,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600X\\盒裝\\R5-7600X_盒裝_004.jpg",
+          "sha256": "94ebb824548f18b9460fa18766ae5193b481512936392d6ced6e7628b9a83407",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 33.030092592592595,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\盒裝\\R9-7950X3D_盒裝_003.jpg",
+          "sha256": "c0b7a83990f02afd697747f2cb161881bc8a009caa774b6a5e6ea91482bb63ba",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 86.44502314814815,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:Ultra 9 285K:688cb3a220",
+      "model": "Ultra 9 285K",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_688cb3a220.jpg",
+        "sha256": "688cb3a2209006b4d5a92b08d6207a3911abeeee719a9e917883d09b51425c96",
+        "pixelHash": "230f3583bab539be45a01fbd670f813ad20b07f10d1697bb0e7437006e4dd9d6",
+        "dhash": "3734265830382036064",
+        "width": 1080,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250KF Plus\\散片\\Ultra 5 250KF Plus_散片_001.jpg",
+          "sha256": "be786b82d894b468e206cda5211994d64b329c46c3109142b08412c9712ee9bc",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 88.3738425925926,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\盒裝\\i5-12600K_盒裝_014.jpg",
+          "sha256": "bf0f031734407747ef739830532418cce8cf465bfcd6f34b39b3d4844e548733",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 82.07060185185185,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600KF\\散片\\i5-14600KF_散片_006.jpg",
+          "sha256": "e1301fde1f66c2dde52893d0646e48a8286fa35bbf0e441d268b8e7208e3e518",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 96.27488425925925,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i9-13900K:9c6b3aecc5",
+      "model": "i9-13900K",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_9c6b3aecc5.jpg",
+        "sha256": "9c6b3aecc50c191b8a31f3362036a692d1d59bb6c94fe0463d9b50b181846dd3",
+        "pixelHash": "08c2f49871db9c246c12e9e954e487dcf86ebb7c09d8e83ff30557020e30ac23",
+        "dhash": "18227342642756835376",
+        "width": 810,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_024.jpg",
+          "sha256": "64c14582f5db6f653495fedfc34e0c8c6e195ff3b75bc97c3490e3e497273b5f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 69.20833333333333,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_006.jpg",
+          "sha256": "92c9f4cf87a28615fff20e78844514421018eb364fde7020c6c6eac7ae8ac6ea",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 63.94328703703704,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\盒裝\\R9-7950X3D_盒裝_006.jpg",
+          "sha256": "17707e0c3e836cdc4311b0d47c141bfffdfb0b74153765e2d010a5f3aa0d4489",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 76.24016203703704,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "claude20261125:R5-9600:f797f0e025",
+      "model": "R5-9600",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_f797f0e025.jpg",
+        "sha256": "f797f0e025ea76a4f6af03546917684661eb530ee3473965b46702ab1904ccff",
+        "pixelHash": "eb6fb17b44d400968b784ab0c0232baba22e6fd330d65f7a3318a91d8e1e5cdd",
+        "dhash": "14760790274850455567",
+        "width": 1200,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\盒裝\\i7-12700_盒裝_001.jpg",
+          "sha256": "e3909e6d5b8321c57aa151bd6cfb841aea8ade5ff50d9cfde8e7344ddbf5945d",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 62.2193287037037,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\盒裝\\R7-7800X3D_盒裝_005.jpg",
+          "sha256": "35041a5684bc52fce95d4c9d9243139fae8805411b81b1e87d347adba53b0426",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 11,
+          "mae24Rgb": 77.4855324074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600\\盒裝\\R5-9600_盒裝_004.jpg",
+          "sha256": "e8ed4dbbda41c087d8983e15aece5bbd5a421221e6d8d56cf605ec1ac9a9e020",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 45.670138888888886,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "claude20261125:Ultra 5 250KF Plus:534d26b10a:crop",
+      "model": "Ultra 5 250KF Plus",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\claude_20261125_Ultra 5 250KF Plus_534d26b10a_label-crop.png",
+        "sha256": "3d98288124484789f9868d84c2ef3897b137e0dbfb1daf26f8a184554d44e8af",
+        "pixelHash": "1db26061e4cc1f64cff383a04d2b0ae67b896402b72e4dab2e68e10b122db84c",
+        "dhash": "5079124142236294398",
+        "width": 860,
+        "height": 539
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_003.jpg",
+          "sha256": "45e5f88e1202f47825a9287761112918ce9aa8080c9d4cf440b3f3294bd22688",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 60.03414351851852,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600G\\盒裝\\R5-5600G_盒裝_004.jpg",
+          "sha256": "a297219f0d1f3fa7c777d655ee74ec1e87173713caffab7326dfd87a3863d6aa",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 42.292245370370374,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_009.jpg",
+          "sha256": "3bf0aab52266c1fd6665afcaf4a24a0012c614836ba55154267cf7770ca09b7d",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 19,
+          "mae24Rgb": 71.28414351851852,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "claude20261125:R5-9600:e83e69cbdb",
+      "model": "R5-9600",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e83e69cbdb.jpg",
+        "sha256": "e83e69cbdb27d6bc0d80e3d9a69cc69b55471ea6e7d4f2eab4948389d5ae59df",
+        "pixelHash": "5318b503228a52735f726ed98c42c4346bd4771b082019c0e527191c7638ec0b",
+        "dhash": "14186559293658352064",
+        "width": 1200,
+        "height": 800
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\散片\\R9-7950X_散片_008.jpg",
+          "sha256": "aa87cce9193fe35287a0824b423bd1b41126f98caeda2b5672f1d4665869517d",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 46.567708333333336,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X3D\\盒裝\\R7-5700X3D_盒裝_004.jpg",
+          "sha256": "82b2bfa7962c5291fca7478e66cd08d67864427cbb4e76c4d2bca2ebce7496df",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 85.75462962962963,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\盒裝\\R5-3400G_盒裝_001.jpg",
+          "sha256": "80e63705066221deb060384855502330dfb47f2b8bcc2ff92a72e929ff55790b",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 107.13831018518519,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "claude20261125:i9-14900F:35e6e681c0",
+      "model": "i9-14900F",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\claude_20261125_i9-14900F_35e6e681c0.jpg",
+        "sha256": "35e6e681c0416ed8024600b8d568843d1690969d34aad66301d6c11029b43cd8",
+        "pixelHash": "917ce4a173ca339ed5565577a723adcf99b12b0d12a6ee3e5151e33c418f46f3",
+        "dhash": "15056884608319778816",
+        "width": 1080,
+        "height": 1080
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\盒裝\\i9-13900F_盒裝_008.jpg",
+          "sha256": "60dbf603fba39251019a5d3147d293c35c027685d858fb167a78d34074845800",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 40.65972222222222,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900K\\盒裝\\i9-14900K_盒裝_003.jpg",
+          "sha256": "8c48f20cd611026c01e0f501fae50870502e2dd1df39ecb3b665c0e3927e5f8d",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 44.498842592592595,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X3D\\盒裝\\R9-9900X3D_盒裝_004.jpg",
+          "sha256": "8b9e6d72ce75378c2628f125a76a224325e3e808e9185604498fef2c73573d26",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 50.4537037037037,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "claude20261125:i9-14900F:83cc9e73c4",
+      "model": "i9-14900F",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900F\\盒裝\\claude_20261125_i9-14900F_83cc9e73c4.jpg",
+        "sha256": "83cc9e73c40d3e60ae0d8083ac7d2fe49f4f18a2be4ed6d5a6975245d9ec7147",
+        "pixelHash": "2ed2483ae6200530e2c08f585eead4830f6aedb9482099aa6bc28b66941d8e43",
+        "dhash": "7886751200036463419",
+        "width": 1200,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400\\散片\\i5-13400_散片_007.jpg",
+          "sha256": "a513fc6df2ddf59b1b21a144a7ae174ec9ed53901435bb6ceba17edc1de37a05",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 87.50462962962963,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600\\散片\\R5-7600_散片_001.jpg",
+          "sha256": "5611f6761ac35bffde0cb2d8a6dd27db8a5a345dacc2ff06b2ac81acf0e87600",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 38.91493055555556,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\盒裝\\i5-14400F_盒裝_005.jpg",
+          "sha256": "cf5cce6d1dfa701e0a0e5257829b2df7e82f46c0485810efed613429ae70c65b",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 40.654513888888886,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "claude20261125:Ultra 7 265F:8b5432b571",
+      "model": "Ultra 7 265F",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 265F\\盒裝\\claude_20261125_Ultra 7 265F_8b5432b571.jpg",
+        "sha256": "8b5432b571735bf2db71a13539e9f890ad9e3a6f4f185eb07225f35341f40b01",
+        "pixelHash": "634d3b1053ba8eb19c71d6860cacb57efeb68e1c448d269c41b2bc43367bea8f",
+        "dhash": "17976251406297430284",
+        "width": 1024,
+        "height": 768
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KS\\盒裝\\i9-12900KS_盒裝_001.jpg",
+          "sha256": "0ed64ef73951255b2a3d16ffe2c0a3695db143a7635ae9577c49608a5f24ad06",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 45.379629629629626,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13500\\盒裝\\i5-13500_盒裝_010.jpg",
+          "sha256": "1271154a4fbfad4a9843bf13730fc29e698cda8ca0b96ef5507f4a09563b6695",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 11,
+          "mae24Rgb": 36.182870370370374,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600G\\盒裝\\R5-5600G_盒裝_002.jpg",
+          "sha256": "b2f7700335748aebd68ed527e08699edd9346336ad25f6ab3e1e209bf3940985",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 49.27893518518518,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codexr2:i9-12900K:0b4d77bc29",
+      "model": "i9-12900K",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_0b4d77bc29.jpg",
+        "sha256": "0b4d77bc294e2c5ad318fd7557b71d212ca9b844cb10186ea1d27450e931bc69",
+        "pixelHash": "349e8bf5a6e4ce254a4e77a92775fe1167cba8d767e7faf600cc1fc250aaacc1",
+        "dhash": "37847884580226816",
+        "width": 930,
+        "height": 930
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\散片\\R5-9600X_散片_007.jpg",
+          "sha256": "361256d9741da6317d8ff7281b38bdc1c7e30f8f34b05900b5ad57467500a5c2",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 39.125,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\盒裝\\R5-8600G_盒裝_001.jpg",
+          "sha256": "f4264da3a9230a0fce05a9212d483c2cfcad86133f1e1c402b8db9d8c0b6c256",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 70.04108796296296,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\散片\\R5-4500_散片_008.jpg",
+          "sha256": "a142228ac06a0803f93ad8c6da7dffa5366e44fee01bf3e9afb5d067fdad544a",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 21,
+          "mae24Rgb": 90.13425925925925,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "codex20261125:i9-12900KS:94fe86a0eb",
+      "model": "i9-12900KS",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+        "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+        "pixelHash": "a1d8d53e665497cf13926df88ccbc029c85c3b94ab880779eda63f82c107d626",
+        "dhash": "15905795356170432198",
+        "width": 543,
+        "height": 543
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_005.jpg",
+          "sha256": "82345dbd05b3fb42cd2094ef55a46df348b52b3ec100e80f5950ba3761f8f0dc",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 59.26331018518518,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285K\\散片\\Ultra 9 285K_散片_003.jpg",
+          "sha256": "6a60e18efabb3ba2be9beb04acb75dc3df3aa17aa6f8916b9063471ffc713486",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 12,
+          "mae24Rgb": 68.90393518518519,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500\\盒裝\\R5-5500_盒裝_007.jpg",
+          "sha256": "6f3721026874641bdf124293261b6d12deffe6708edd613adb4812610b75daab",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 13,
+          "mae24Rgb": 60.93981481481482,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "claude20261125:i9-13900K:e2669ad7fd",
+      "model": "i9-13900K",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\claude_20261125_i9-13900K_e2669ad7fd.jpg",
+        "sha256": "e2669ad7fd4c98f16d759fcd020bbde41f73cfeb35cabc36671e91dca4477559",
+        "pixelHash": "ed2fff7849cfff0ed4e9e3a7bd7fcf2a23763a8004424495e8c13035fe27732d",
+        "dhash": "16059413484255984700",
+        "width": 1200,
+        "height": 986
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\web_20261121_topup8_r5600a.jpg",
+          "sha256": "006db24b03f50c6dc419a7e2c671d5b3af93ba909d107f1c9d58eadca380c64d",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 96.45659722222223,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\散片\\i9-13900KS_散片_005.jpg",
+          "sha256": "26201f225a51c9a04fcdf2f57c6ea6907a22951dbcbbed15f73d3463beacc8fb",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 53.635995370370374,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-3200G\\散片\\R3-3200G_散片_007.jpg",
+          "sha256": "497aad4700038a0ad3cf0213fd8cf780aa94eba943c7faadacd99890f1fe2233",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 64.34722222222223,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "claude20261125:i9-12900KS:21737c648d",
+      "model": "i9-12900KS",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\claude_20261125_i9-12900KS_21737c648d.jpg",
+        "sha256": "21737c648d68be0466e3b8fac0646e660fb272a18d58359e675d1154c3bd409c",
+        "pixelHash": "2be69616bbfb8254b54bd95e1a75eb1acfa72100ea795c84b29e48e659e297e2",
+        "dhash": "18204322206963088944",
+        "width": 1110,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\散片\\i7-14700_散片_004.jpg",
+          "sha256": "4f7a241d7f8659841282fb0b54c065d7565614b7487dc3c13ca9b6bb5f27e66f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 14,
+          "mae24Rgb": 66.16666666666667,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900F\\散片\\i9-14900F_散片_001.png",
+          "sha256": "0440cc86febe5ba32aa62515dc67730084dc745540438e38f64c2b2a740cdd77",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 31.97511574074074,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600\\盒裝\\R5-7600_盒裝_001.jpg",
+          "sha256": "859e5a0a6e382f7ce9535b1feb7513e2387631a2c88afc2c690ba1a663b772b2",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 51.546875,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "claude20261125:i9-13900KS:6ed835b068",
+      "model": "i9-13900KS",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\claude_20261125_i9-13900KS_6ed835b068.jpg",
+        "sha256": "6ed835b068716cac5f1fd3c79c21fb1c4b497d393b842418ef3311b03baf0335",
+        "pixelHash": "58c22613e443da69bfca15a7390b586fc0734a0c6f7cab3509c92b909a4ac5fc",
+        "dhash": "4783550810126180576",
+        "width": 1106,
+        "height": 1200
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\盒裝\\i5-13600KF_盒裝_005.jpg",
+          "sha256": "d7b7b068e1557c614f6d373775bc598918338abbc027b12ff2fd115d9e63aa2c",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 60.570601851851855,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\盒裝\\i5-12400_盒裝_031.jpg",
+          "sha256": "3746099893db3d1704724d9b35f9072fbccefe79a7191aa0fcd941597c84c864",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 15,
+          "mae24Rgb": 64.02604166666667,
+          "matchesThreshold": false
+        },
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\盒裝\\i9-12900F_盒裝_003.jpg",
+          "sha256": "507db8d23b934f379835754dc0890b12c7e235fff0bf4f208e9d6ceaa12b7885",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 42.35648148148148,
+          "matchesThreshold": false
+        }
+      ]
+    }
+  ],
+  "unexpectedMatches": []
+}

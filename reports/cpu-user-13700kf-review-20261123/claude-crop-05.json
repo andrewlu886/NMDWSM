@@ -1,0 +1,32 @@
+{
+  "id": "user13700kf-05-cpu-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i7-13700KF\\散片\\user_20261123_13700kf_05_bae6b5d4ac_cpu-crop.png",
+  "sha256": "1b7aeb9a6f71901ac446218afbd6e7c6dc8a7b60026c3c56f8cef81fa0a48acd",
+  "pixelHashRgbOnly": "b3cb0b13572b6721d41d9114a071931d078aedcb85e5f5bbfd429fbeaa239097",
+  "width": 715,
+  "height": 840,
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    365,
+    275,
+    1080,
+    1115
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700KF\\5.webp",
+  "parentSha256": "bae6b5d4ac61d2cbd464932d59dcf7f212157378c6e8083457dee5033a14e54c",
+  "purpose": "使用者授權：裁掉第 5 張左上角商家式標記，只留 CPU。裁切範圍不含該標記。",
+  "userInstruction": "裁掉標記再收",
+  "reading": {
+    "model": "i7-13700KF",
+    "sspec": "SRMB9",
+    "fpo": "X250L121"
+  },
+  "entityGroup": "user13700kf:X250L121",
+  "countsAsIndependentCpu": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "trainable": false,
+  "split": null,
+  "sourceConfirmation": "pending"
+}

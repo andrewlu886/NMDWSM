@@ -1,0 +1,239 @@
+{
+  "codesFile": "models\\cpu-vision\\runs\\20261122-train-v4\\official-sku-codes.json",
+  "parserCoverage": {
+    "codes": 202,
+    "parsable": 202,
+    "unparsable": []
+  },
+  "results": {
+    "live+current": {
+      "fixedComparisonTest": {
+        "samples": 138,
+        "supportedSamples": 138,
+        "accepted": 19,
+        "correct": 19,
+        "precision": 1.0,
+        "coverage": 0.13768115942028986,
+        "correctOfAll": 0.13768115942028986,
+        "reasons": {
+          "unreadable_or_conflicting": 72,
+          "ocr_text_not_clear": 47,
+          "text_and_visual_agree": 19
+        }
+      },
+      "newClassTest": {
+        "samples": 9,
+        "supportedSamples": 0,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "correctOfAll": 0.0,
+        "reasons": {
+          "unreadable_or_conflicting": 9
+        }
+      },
+      "holdout2": {
+        "samples": 11,
+        "supportedSamples": 11,
+        "accepted": 4,
+        "correct": 4,
+        "precision": 1.0,
+        "coverage": 0.36363636363636365,
+        "correctOfAll": 0.36363636363636365,
+        "reasons": {
+          "ocr_text_not_clear": 7,
+          "text_and_visual_agree": 4
+        }
+      },
+      "validation": {
+        "samples": 193,
+        "supportedSamples": 189,
+        "accepted": 39,
+        "correct": 39,
+        "precision": 1.0,
+        "coverage": 0.20207253886010362,
+        "correctOfAll": 0.20207253886010362,
+        "reasons": {
+          "ocr_text_not_clear": 64,
+          "unreadable_or_conflicting": 90,
+          "text_and_visual_agree": 39
+        }
+      }
+    },
+    "live+v2": {
+      "fixedComparisonTest": {
+        "samples": 138,
+        "supportedSamples": 138,
+        "accepted": 68,
+        "correct": 68,
+        "precision": 1.0,
+        "coverage": 0.4927536231884058,
+        "correctOfAll": 0.4927536231884058,
+        "reasons": {
+          "accepted": 68,
+          "low_confidence_suffix": 25,
+          "no_readable_sku": 44,
+          "visual_disagrees": 1
+        }
+      },
+      "newClassTest": {
+        "samples": 9,
+        "supportedSamples": 0,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "correctOfAll": 0.0,
+        "reasons": {
+          "no_readable_sku": 7,
+          "sku_not_supported": 2
+        }
+      },
+      "holdout2": {
+        "samples": 11,
+        "supportedSamples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "precision": 1.0,
+        "coverage": 1.0,
+        "correctOfAll": 1.0,
+        "reasons": {
+          "accepted": 11
+        }
+      },
+      "validation": {
+        "samples": 193,
+        "supportedSamples": 189,
+        "accepted": 96,
+        "correct": 96,
+        "precision": 1.0,
+        "coverage": 0.49740932642487046,
+        "correctOfAll": 0.49740932642487046,
+        "reasons": {
+          "low_confidence_suffix": 33,
+          "accepted": 96,
+          "no_readable_sku": 60,
+          "visual_disagrees": 2,
+          "model_text_vs_code_conflict": 1,
+          "sku_not_supported": 1
+        }
+      }
+    },
+    "v4+current": {
+      "fixedComparisonTest": {
+        "samples": 138,
+        "supportedSamples": 138,
+        "accepted": 21,
+        "correct": 21,
+        "precision": 1.0,
+        "coverage": 0.15217391304347827,
+        "correctOfAll": 0.15217391304347827,
+        "reasons": {
+          "unreadable_or_conflicting": 71,
+          "ocr_text_not_clear": 46,
+          "text_and_visual_agree": 21
+        }
+      },
+      "newClassTest": {
+        "samples": 9,
+        "supportedSamples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "precision": null,
+        "coverage": 0.0,
+        "correctOfAll": 0.0,
+        "reasons": {
+          "unreadable_or_conflicting": 5,
+          "ocr_text_not_clear": 4
+        }
+      },
+      "holdout2": {
+        "samples": 11,
+        "supportedSamples": 11,
+        "accepted": 4,
+        "correct": 4,
+        "precision": 1.0,
+        "coverage": 0.36363636363636365,
+        "correctOfAll": 0.36363636363636365,
+        "reasons": {
+          "ocr_text_not_clear": 7,
+          "text_and_visual_agree": 4
+        }
+      },
+      "validation": {
+        "samples": 193,
+        "supportedSamples": 193,
+        "accepted": 39,
+        "correct": 39,
+        "precision": 1.0,
+        "coverage": 0.20207253886010362,
+        "correctOfAll": 0.20207253886010362,
+        "reasons": {
+          "ocr_text_not_clear": 65,
+          "unreadable_or_conflicting": 89,
+          "text_and_visual_agree": 39
+        }
+      }
+    },
+    "v4+v2": {
+      "fixedComparisonTest": {
+        "samples": 138,
+        "supportedSamples": 138,
+        "accepted": 69,
+        "correct": 69,
+        "precision": 1.0,
+        "coverage": 0.5,
+        "correctOfAll": 0.5,
+        "reasons": {
+          "accepted": 69,
+          "low_confidence_suffix": 25,
+          "no_readable_sku": 44
+        }
+      },
+      "newClassTest": {
+        "samples": 9,
+        "supportedSamples": 9,
+        "accepted": 4,
+        "correct": 4,
+        "precision": 1.0,
+        "coverage": 0.4444444444444444,
+        "correctOfAll": 0.4444444444444444,
+        "reasons": {
+          "accepted": 4,
+          "visual_disagrees": 1,
+          "low_confidence_suffix": 3,
+          "no_readable_sku": 1
+        }
+      },
+      "holdout2": {
+        "samples": 11,
+        "supportedSamples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "precision": 1.0,
+        "coverage": 1.0,
+        "correctOfAll": 1.0,
+        "reasons": {
+          "accepted": 11
+        }
+      },
+      "validation": {
+        "samples": 193,
+        "supportedSamples": 193,
+        "accepted": 97,
+        "correct": 97,
+        "precision": 1.0,
+        "coverage": 0.5025906735751295,
+        "correctOfAll": 0.5025906735751295,
+        "reasons": {
+          "low_confidence_suffix": 36,
+          "accepted": 97,
+          "no_readable_sku": 57,
+          "visual_disagrees": 2,
+          "model_text_vs_code_conflict": 1
+        }
+      }
+    }
+  }
+}

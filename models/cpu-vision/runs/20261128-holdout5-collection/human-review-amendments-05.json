@@ -1,0 +1,31 @@
+{
+  "corrections": [],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b04-099-",
+      "reason": "FPO X233K604 matches reference-linked h5b05-223-i03; same CPU despite different crop/format"
+    },
+    {
+      "idPrefix": "h5b05-223-",
+      "reason": "Reference-linked CPU X233K604, exclude whole unit"
+    }
+  ],
+  "referenceIdentityAliases": [
+    {
+      "label": "i9-13900K",
+      "fpo": "X233K604",
+      "discoveredFrom": "h5b05-223-i03",
+      "alsoExclude": "h5b04-099-i01"
+    },
+    {
+      "label": "i5-14600K",
+      "fpo": "X334P191",
+      "discoveredFrom": "h5b02-012-i01"
+    },
+    {
+      "label": "i7-13700K",
+      "fpo": "L230E344",
+      "discoveredFrom": "h5b01-12-i01"
+    }
+  ]
+}

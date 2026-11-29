@@ -1,0 +1,340 @@
+{
+  "reviewedRange": "snapshot-03-early04, h5b03-072 through 097",
+  "method": "Visual inspection of all sheets, native sizes for retained readable CPUs. Group and source audit still pending.",
+  "eligible": [
+    {
+      "id": "h5b03-074-i02",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:074-ram",
+      "reading": {
+        "object": "RAM installed on motherboard, no exposed CPU"
+      },
+      "environmentNote": "White G.Skill RAM closeup, CPU not in frame"
+    },
+    {
+      "id": "h5b03-075-i01",
+      "label": "i7-13700KF",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X236F906",
+      "reading": {
+        "model": "Intel Core i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X236F906"
+      },
+      "environmentNote": "CPU on white sheet under diagonal shadow"
+    },
+    {
+      "id": "h5b03-076-i01",
+      "label": "i7-13700KF",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:L328E099",
+      "reading": {
+        "model": "Intel Core i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "L328E099"
+      },
+      "environmentNote": "CPU on warm rustic wood"
+    },
+    {
+      "id": "h5b03-076-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:L328E099",
+      "reading": {},
+      "environmentNote": "Back of same CPU on warm rustic wood"
+    },
+    {
+      "id": "h5b03-077-i01",
+      "label": "i7-13700KF",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X403Q200",
+      "reading": {
+        "model": "Intel Core i7-13700KF",
+        "sSpec": "SRMB9",
+        "fpo": "X403Q200"
+      },
+      "environmentNote": "CPU in Thermal Grizzly contact frame on dark MSI board"
+    },
+    {
+      "id": "h5b03-079-i01",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:079",
+      "reading": {},
+      "environmentNote": "Physical i7 box beside booklet, exact suffix too soft"
+    },
+    {
+      "id": "h5b03-080-i02",
+      "label": "R9-9950X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9MR8880T50110",
+      "reading": {
+        "model": "AMD Ryzen 9 9950X3D",
+        "opn": "100-000000719",
+        "batch": "2533PGE",
+        "serial": "9MR8880T50110"
+      },
+      "environmentNote": "CPU on Ryzen box front"
+    },
+    {
+      "id": "h5b03-081-i02",
+      "label": "R9-9950X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:081",
+      "reading": {
+        "model": "AMD Ryzen 9 9950X3D",
+        "serial": null
+      },
+      "environmentNote": "Box back sticker on dark desk, clear complete model"
+    },
+    {
+      "id": "h5b03-082-i01",
+      "label": "R9-9950X3D2",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page03:082",
+      "reading": {
+        "model": "AMD Ryzen 9 9950X3D2",
+        "edition": "Dual Edition",
+        "serial": null
+      },
+      "environmentNote": "Close physical CPU through plain holder window; explicit trailing 2 and Dual Edition, outside supported metadata; reviewer must recheck"
+    },
+    {
+      "id": "h5b03-083-i01",
+      "label": "R9-9950X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:083",
+      "reading": {
+        "model": "AMD Ryzen 9 9950X3D",
+        "opn": "100-000000719",
+        "batch": "2537PGE",
+        "serialTentative": "9MS2689U50201"
+      },
+      "environmentNote": "CPU in black foam of plain box over white rug"
+    },
+    {
+      "id": "h5b03-083-i04",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:083",
+      "reading": {},
+      "environmentNote": "Back of same CPU on wood"
+    },
+    {
+      "id": "h5b03-087-i03",
+      "label": "R5-8600G",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:087",
+      "reading": {
+        "model": "AMD Ryzen 5 8600G",
+        "partNumber": "100-100001237BOX",
+        "serial": null
+      },
+      "environmentNote": "Box side sticker held in hand above dark desk and RGB keyboard"
+    },
+    {
+      "id": "h5b03-088-i01",
+      "label": "R5-8600G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9AHF769S50266",
+      "reading": {
+        "model": "AMD Ryzen 5 8600G",
+        "opn": "100-000001237",
+        "batch": "2528SUE",
+        "serial": "9AHF769S50266"
+      },
+      "environmentNote": "CPU on pink foam sheet"
+    },
+    {
+      "id": "h5b03-088-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9AHF769S50266",
+      "reading": {},
+      "environmentNote": "Back of same CPU on pink foam"
+    },
+    {
+      "id": "h5b03-089-i01",
+      "label": "R5-8600G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:089",
+      "reading": {
+        "model": "AMD Ryzen 5 8600G",
+        "opn": "100-000001237",
+        "serial": null
+      },
+      "environmentNote": "Clamshell on dark speckled gray surface, complete model line visible"
+    },
+    {
+      "id": "h5b03-090-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:090",
+      "reading": {},
+      "environmentNote": "CPU in clamshell under strong glare; full model/suffix not robustly legible"
+    },
+    {
+      "id": "h5b03-091-i01",
+      "label": "R5-8600G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:4804934M40257",
+      "reading": {
+        "model": "AMD Ryzen 5 8600G",
+        "opn": "100-000001237",
+        "batch": "2342SUY",
+        "serial": "4804934M40257"
+      },
+      "environmentNote": "CPU in black foam in blue plain box"
+    },
+    {
+      "id": "h5b03-091-i03",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:4804934M40257",
+      "reading": {},
+      "environmentNote": "Back of same CPU in blue box"
+    },
+    {
+      "id": "h5b03-092-i01",
+      "label": "R5-8600G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:092",
+      "reading": {
+        "model": "AMD Ryzen 5 8600G",
+        "opn": "100-000001237",
+        "batch": "2348SUY",
+        "serialTentative": "9ABP015X30207"
+      },
+      "environmentNote": "CPU flat on gray embossed sheet"
+    },
+    {
+      "id": "h5b03-092-i03",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:092",
+      "reading": {},
+      "environmentNote": "Back of same CPU on gray sheet"
+    },
+    {
+      "id": "h5b03-093-i04",
+      "label": "R9-7900",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:093",
+      "reading": {
+        "model": "AMD Ryzen 9 7900",
+        "partNumber": "100-100000590BOX",
+        "serial": null
+      },
+      "environmentNote": "Worn box on light surface; exact non-X model printed top label"
+    },
+    {
+      "id": "h5b03-093-i01",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:093-cooler",
+      "reading": {
+        "object": "AMD Wraith CPU cooler"
+      },
+      "environmentNote": "Physical cooler in transparent tray, no CPU in frame"
+    },
+    {
+      "id": "h5b03-095-i01",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:095-boardbox",
+      "reading": {
+        "object": "ASUS ROG Crosshair X670E Hero motherboard box"
+      },
+      "environmentNote": "Physical motherboard package flat on wood"
+    },
+    {
+      "id": "h5b03-097-i01",
+      "label": "R9-7900X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9ALS388Q50246",
+      "reading": {
+        "model": "AMD Ryzen 9 7900X",
+        "opn": "100-000000589",
+        "batch": "2513SUY",
+        "serial": "9ALS388Q50246"
+      },
+      "environmentNote": "Clamshell held in hand with same marked thumbnail as page066; same photographic owner, different CPU"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b03-072-",
+      "reason": "Mini-PC with concealed CPU, no exposed label, not an unambiguous nonCPU object"
+    },
+    {
+      "idPrefix": "h5b03-078-",
+      "reason": "Generic retail box render"
+    },
+    {
+      "idPrefix": "h5b03-084-",
+      "reason": "Delidded/disassembled CPU; nonstandard altered hardware not retained"
+    },
+    {
+      "idPrefix": "h5b03-085-",
+      "reason": "Digital advertisements and motherboard catalog collage"
+    },
+    {
+      "idPrefix": "h5b03-094-",
+      "reason": "Screenshot of phone photo viewer"
+    },
+    {
+      "idPrefix": "h5b03-096-",
+      "reason": "Suspicious stock image with malformed manufacturing text/serial; cannot establish genuine unedited photograph"
+    }
+  ],
+  "notRetainedReason": "Other inspected items are extra same-unit views, benchmark/task-manager screenshots, unreadable wide kit views or unknown association; not eligible."
+}

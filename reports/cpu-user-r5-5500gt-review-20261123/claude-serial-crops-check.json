@@ -1,0 +1,12 @@
+{
+  "reviewer": "claude",
+  "utc": "2026-11-22T18:20:13.154518+00:00",
+  "result": "pass",
+  "checks": [
+    "review-request.json 和 source JSON 的 rows 完全一致",
+    "分組正確：1 / 2＋裁切 / 3＋裁切 / 4、5＋裁切 各自依序號成組；6 為 unread-06，不計入新實體",
+    "三張裁切重算 SHA 都和紀錄一致，entityGroup 和原圖相同，countsAsIndependentCpu=false，split=null",
+    "判定正確：1～4 pass、5 reject、6 uncertain；全部 formallyIncludable=false、trainable=false",
+    "Claude 的 claude-crop-02、03、04.json 都沒有被修改"
+  ]
+}

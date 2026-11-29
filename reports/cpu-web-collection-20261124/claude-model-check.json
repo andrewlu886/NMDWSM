@@ -1,0 +1,465 @@
+{
+  "checker": "claude",
+  "date": "2026-11-24",
+  "model": "models/cpu-vision/model.pt (live)",
+  "modelVersion": "2026-10-04T20:25:27.473272+00:00",
+  "note": "Inference only, no training. raw=original file; upload=1024px JPEG q78 like evaluate_uploads.py.",
+  "results": [
+    {
+      "model": "i5-14400F",
+      "appearance": "bare",
+      "file": "codex_20261124_i5-14400F_77ea7ba76a.jpg",
+      "sha256": "77ea7ba76aefde3dff743588960d150cf78aa5daad5840e240ac4aa0c48d637a",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear",
+        "sec": 7.9
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "R5-8600G",
+      "appearance": "bare",
+      "file": "codex_20261124_R5-8600G_f9f18628b8.jpg",
+      "sha256": "f9f18628b8f41fe1ad690377c7110ef131d96751d208caf1016ca6f3ec9ea220",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting",
+        "sec": 8.1
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    },
+    {
+      "model": "i7-12700F",
+      "appearance": "bare",
+      "file": "codex_20261124_i7-12700F_27deae478f.jpg",
+      "sha256": "27deae478f5bd004dc2cbfcd3dd5b5419dc7cc4759432d7f2ea393a2aacdbfa7",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear",
+        "sec": 3.0
+      },
+      "upload": {
+        "accepted": true,
+        "label": "i7-12700F",
+        "model": "i7-12700F",
+        "reason": "text_and_visual_agree"
+      }
+    },
+    {
+      "model": "i5-14400F",
+      "appearance": "bare",
+      "file": "codex_20261124_i5-14400F_293febe405.webp",
+      "sha256": "293febe4051e246ec43d3860cb5bbd5b153228259df1c5268c084d8e639e9c50",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear",
+        "sec": 5.8
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    },
+    {
+      "model": "i3-14100",
+      "appearance": "bare",
+      "file": "codex_20261124_i3-14100_b62a630ef8.webp",
+      "sha256": "b62a630ef8d06270f4d4cb8b9d6b841af2d6ce59bb654c9f3132f455efb61373",
+      "raw": {
+        "accepted": true,
+        "label": "i3-14100",
+        "model": "i3-14100",
+        "reason": "text_and_visual_agree",
+        "sec": 5.2
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    },
+    {
+      "model": "i7-14700",
+      "appearance": "bare",
+      "file": "codex_20261124_i7-14700_0cd15467f6.jpg",
+      "sha256": "0cd15467f68690418bd4a5b31d3376e37f4c0782eaacd693d776856a7279ef8a",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear",
+        "sec": 7.1
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "i7-13700K",
+      "appearance": "bare",
+      "file": "codex_20261124_i7-13700K_dbc3808287.jpg",
+      "sha256": "dbc38082875dc846f8991a328c68d94461eab24d9b7e119d1432c3fff17cc378",
+      "raw": {
+        "accepted": true,
+        "label": "i7-13700K",
+        "model": "i7-13700K",
+        "reason": "text_and_visual_agree",
+        "sec": 3.0
+      },
+      "upload": {
+        "accepted": true,
+        "label": "i7-13700K",
+        "model": "i7-13700K",
+        "reason": "text_and_visual_agree"
+      }
+    },
+    {
+      "model": "i9-13900",
+      "appearance": "bare",
+      "file": "codex_20261124_i9-13900_f0c8156ee9.jpg",
+      "sha256": "f0c8156ee95c281561664b9d2918137a9653809a9f7db793782e8e5ec41ccb96",
+      "raw": {
+        "accepted": true,
+        "label": "i9-13900",
+        "model": "i9-13900",
+        "reason": "text_and_visual_agree",
+        "sec": 1.6
+      },
+      "upload": {
+        "accepted": true,
+        "label": "i9-13900",
+        "model": "i9-13900",
+        "reason": "text_and_visual_agree"
+      }
+    },
+    {
+      "model": "i9-14900",
+      "appearance": "bare",
+      "file": "codex_20261124_i9-14900_0b70600cc2.jpg",
+      "sha256": "0b70600cc27bedcba2c12cc4be2894951f2b38415e2a55637aebc6609f460091",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting",
+        "sec": 7.0
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    },
+    {
+      "model": "i5-14500",
+      "appearance": "bare",
+      "file": "codex_20261124_i5-14500_01b3494a75.webp",
+      "sha256": "01b3494a757c18da0470079e2f74d169652c60f5ed3ab6f5bad45c2e658c2b59",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear",
+        "sec": 5.8
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "i5-14600K",
+      "appearance": "bare",
+      "file": "codex_20261124_i5-14600K_29818eb5fc.jpg",
+      "sha256": "29818eb5fc370d1b89cdcb2a165ef707fc4a65babc1db9efb26756aea08d516a",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear",
+        "sec": 2.0
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "Ultra 5 250K Plus",
+      "appearance": "boxed",
+      "file": "codex_20261124_Ultra_5_250K_Plus_20574a7eb8.jpg",
+      "sha256": "20574a7eb8235092edc35261475b1d9e5f7b8e9c96cee02cd4f6f1b5a3d77e50",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting",
+        "sec": 5.7
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "i5-13600KF",
+      "appearance": "bare",
+      "file": "codex_20261124_i5-13600KF_a63b486e22_cpu-crop.png",
+      "sha256": "16a1087a41c63e7627f11b31c015e4571784a8aa8e28fb019bed406ea72628a3",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear",
+        "sec": 2.2
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "i5-13600KF",
+      "appearance": "bare",
+      "file": "codex_20261124_i5-13600KF_fe0db00ddf_cpu-crop.png",
+      "sha256": "e09a863453cfb86379d02b26d3e09c23f94e2b7b809c8d7260ba1aeb79b11743",
+      "raw": {
+        "accepted": true,
+        "label": "i5-13600KF",
+        "model": "i5-13600KF",
+        "reason": "text_and_visual_agree",
+        "sec": 1.2
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "i7-14700",
+      "appearance": "bare",
+      "file": "codex_20261124_i7-14700_2f51d11552_cpu-crop.png",
+      "sha256": "9c77a8ce5585fda4e6958b50c3c2fd998af3aae48ac6a6bff113cf323125e66f",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting",
+        "sec": 1.6
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "i7-14700F",
+      "appearance": "bare",
+      "file": "codex_20261124_i7-14700F_46418d7698_cpu-crop.png",
+      "sha256": "3d29382d369e22a54a700dbe928e62a53fed0b4c8674615d3818a3852e3f492d",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting",
+        "sec": 2.8
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    },
+    {
+      "model": "i7-14700KF",
+      "appearance": "bare",
+      "file": "codex_20261124_i7-14700KF_2f989b0ff7_cpu-crop.png",
+      "sha256": "7151c5a18aabb7eeb70b31d3eb2f08a4888870994dc10d46971e000cedcdb99f",
+      "raw": {
+        "accepted": true,
+        "label": "i7-14700KF",
+        "model": "i7-14700KF",
+        "reason": "text_and_visual_agree",
+        "sec": 3.0
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "i9-13900K",
+      "appearance": "boxed",
+      "file": "codex_20261124_i9-13900K_9a2a20f377_label-crop.png",
+      "sha256": "973cad5fa4c0019e49b222d704ec501d4af80c16ad378a7a100dd74ce2bc4d09",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting",
+        "sec": 3.0
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    },
+    {
+      "model": "i9-14900F",
+      "appearance": "bare",
+      "file": "codex_20261124_i9-14900F_2a23d8e45f_cpu-crop.png",
+      "sha256": "0440cc86febe5ba32aa62515dc67730084dc745540438e38f64c2b2a740cdd77",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting",
+        "sec": 1.7
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    },
+    {
+      "model": "i9-14900KS",
+      "appearance": "boxed",
+      "file": "codex_20261124_i9-14900KS_b8f08781fe_label-crop.png",
+      "sha256": "c6e3a0ed0a250ba87dde93454b268faed2d4e0bfec178a8985898bf24327a7bb",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting",
+        "sec": 1.9
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    },
+    {
+      "model": "R7-5800X3D",
+      "appearance": "boxed",
+      "file": "codex_20261124_R7-5800X3D_d7c9b85c95_label-crop.png",
+      "sha256": "db6dde1f002aeba546f62546c74452e9b117fe715af4d8688058ddf5f5f910cc",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear",
+        "sec": 4.8
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear"
+      }
+    },
+    {
+      "model": "Ultra 5 225",
+      "appearance": "bare",
+      "file": "codex_20261124_Ultra_5_225_fb846261ea_cpu-crop.png",
+      "sha256": "23fa415bafb0350908ba4f2fbdcd9a1d0fd3bda73b66941bb4e14dee3ecf3ef0",
+      "raw": {
+        "accepted": true,
+        "label": "Ultra 5 225",
+        "model": "Ultra 5 225",
+        "reason": "text_and_visual_agree",
+        "sec": 2.5
+      },
+      "upload": {
+        "accepted": true,
+        "label": "Ultra 5 225",
+        "model": "Ultra 5 225",
+        "reason": "text_and_visual_agree"
+      }
+    },
+    {
+      "model": "Ultra 7 270K Plus",
+      "appearance": "bare",
+      "file": "codex_20261124_Ultra_7_270K_Plus_b934ae0443_cpu-crop.png",
+      "sha256": "e6147039a2467efaa0cca6845a53bd3ee3a61ca3cf90979b7a95c3a6af56f676",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "ocr_text_not_clear",
+        "sec": 2.3
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    },
+    {
+      "model": "Ultra 9 285K",
+      "appearance": "boxed",
+      "file": "codex_20261124_Ultra_9_285K_52f761b058_label-crop.png",
+      "sha256": "22286503b86d2526d9828ac3296bdfa03350d03ddef7cac3b41d26ec3e55c657",
+      "raw": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting",
+        "sec": 1.6
+      },
+      "upload": {
+        "accepted": false,
+        "label": null,
+        "model": null,
+        "reason": "unreadable_or_conflicting"
+      }
+    }
+  ]
+}

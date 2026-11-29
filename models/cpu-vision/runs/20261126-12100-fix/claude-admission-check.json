@@ -1,0 +1,64 @@
+{
+  "reviewer": "claude",
+  "checkedAt": "2026-11-27",
+  "run": "20261126-12100-fix",
+  "result": "pass",
+  "baselineSha": "8347aa6ae261c752615e283ea3f535b96054972d55cc6d3029b257e028345a6a",
+  "newPlanSha": "efbc942985c64bd41f46f773350cfe3511cbe211257db594f08133919a7d3d5a",
+  "baseRows": 1636,
+  "newRows": 1637,
+  "changedRowIdx": [
+    7
+  ],
+  "changedRowFile": [
+    "i3-12100_散片_017.jpg"
+  ],
+  "changedFields": [
+    {
+      "excludedReason": [
+        null,
+        "S-spec SRL63 belongs to i3-12100F; label/S-spec mismatch, likely relabelled"
+      ],
+      "excludedBy": [
+        null,
+        "user-decision-20261126"
+      ],
+      "split": [
+        "train",
+        null
+      ]
+    }
+  ],
+  "added": {
+    "n": 1,
+    "file": "i3-12100_散片_039.png",
+    "shaOk": true,
+    "srcOk": true,
+    "split": "train",
+    "group": "user20261126:i3-12100:X145L615",
+    "indep": false
+  },
+  "file_016": {
+    "exists": true,
+    "shaUnchanged": true
+  },
+  "file_017": {
+    "exists": true,
+    "shaUnchanged": true
+  },
+  "onDisk": 1637,
+  "shaMismatch": 0,
+  "missing": 0,
+  "extra": [],
+  "protectedChecked": 7063,
+  "protectedChanged": 0,
+  "dedupHits": [],
+  "i3_12100_bare_usable": 6,
+  "train": 4,
+  "notDone": [
+    "no training",
+    "no install",
+    "no commit/push",
+    "no deletion or moves"
+  ]
+}

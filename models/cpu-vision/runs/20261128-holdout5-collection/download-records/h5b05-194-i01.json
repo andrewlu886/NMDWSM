@@ -1,0 +1,62 @@
+{
+  "id": "h5b05-194-i01",
+  "label": "R5-5500GT",
+  "stratumHint": "main",
+  "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/amd-ryzen-5-5500gt-prozessor-cpu/3573437029-225-9399",
+  "sourceDomain": "kleinanzeigen.de",
+  "sourceGroup": "kleinanzeigen.de:public-owner:725ed4a4bdf6a0b6",
+  "sourceGroupEvidence": "Public profile link plus human environment review required",
+  "publicProfileLinkSha256": "725ed4a4bdf6a0b6ca9cde2ae6f823fbae766d124d9bcf522f0e6b8e5036b392",
+  "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ac/acc17e5c-7e8e-4e69-866b-08d377de3861?rule=$_59.JPG",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable image asset URL/path present in saved public HTML",
+  "pageSha256": "999f4bf40daab1098c62989456b5c79f71bf422419bbdfbcbec7453bf4d0f9a3",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pages\\page-8eccaab899a0dca6.html",
+  "sha256": "d81f972980a147e176aa5a5a97587f0594aac7561e2ba5da2e399bf1869ac0ea",
+  "pixelHash": "8e46f5bd5ab02501423b08a6464ef0c6f946764142bdeba70c0b893c6d66490a",
+  "dHash": "30353525350903c2",
+  "size": [
+    702,
+    665
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-194-i01_d81f972980.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ac/acc17e5c-7e8e-4e69-866b-08d377de3861?rule=$_59.JPG",
+  "dedup": {
+    "referencesCompared": 2599,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\散片\\R5-5500GT_散片_002.webp",
+        "label": "R5-5500GT",
+        "sha256": "afc79fbf340b478f88a3e5e2b5c8a60c55684e062b563f8cc54e6fcf403b3c27",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.25636574074074076,
+        "scopes": [
+          "formal"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\R5-5500GT\\s-l1603.webp",
+        "label": "R5-5500GT",
+        "sha256": "afc79fbf340b478f88a3e5e2b5c8a60c55684e062b563f8cc54e6fcf403b3c27",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.25636574074074076,
+        "scopes": [
+          "cpu-all"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\R5-5500GT\\散片\\user_20261123_5500gt_01_afc79fbf34.webp",
+        "label": "_待審_FB",
+        "sha256": "afc79fbf340b478f88a3e5e2b5c8a60c55684e062b563f8cc54e6fcf403b3c27",
+        "dHashDistance": 0,
+        "rgb24Mae": 0.25636574074074076,
+        "scopes": [
+          "formal-and-pending"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

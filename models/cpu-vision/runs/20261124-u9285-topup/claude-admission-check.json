@@ -1,0 +1,204 @@
+{
+  "reviewer": "claude",
+  "checkedAt": "2026-11-24",
+  "run": "20261124-u9285-topup",
+  "result": "pass",
+  "method": "Independent script: re-hashed 4 formal copies and their _待審 sources, compared split-plan prefix to 14600-topup baseline row by row, checked crop parent/derived fields and re-verified crop pixels against EXIF-normalized formal 003 region [610,322,835,568], matched every plan path to disk (path-based), re-hashed all protected-before entries, re-ran perceptual dedupe of the 4 candidates vs every root image except their own formal copies, plus 6 intra pairs.",
+  "baselineSha": "bcf2dc026a1639029222e0f87c2dceb71015e992f4b420bb1479ec7291af8ae0",
+  "baseRows": 1527,
+  "newRows": 1531,
+  "prefixIdentical": true,
+  "added": [
+    {
+      "dest": "Ultra 9 285_散片_001.webp",
+      "sha": "5bee7dc99fea4409772f4d044c063e171abbbbdb23006c4a01ddcba3b3c41d61",
+      "shaRowOk": true,
+      "shaExpOk": true,
+      "srcShaOk": true,
+      "destOk": true,
+      "groupOk": true,
+      "labelOk": true,
+      "trainOk": true,
+      "indepFalseOk": true,
+      "verdictOk": true,
+      "srcConfirmedOk": true,
+      "matchFalseOk": true,
+      "fpoOk": true,
+      "sspecOk": true
+    },
+    {
+      "dest": "Ultra 9 285_散片_002.jpg",
+      "sha": "1e2d2091dd42cf5fe1f610d295115fef0b013930acd703006f2e13054a5e957d",
+      "shaRowOk": true,
+      "shaExpOk": true,
+      "srcShaOk": true,
+      "destOk": true,
+      "groupOk": true,
+      "labelOk": true,
+      "trainOk": true,
+      "indepFalseOk": true,
+      "verdictOk": true,
+      "srcConfirmedOk": true,
+      "matchFalseOk": true,
+      "fpoOk": true,
+      "sspecOk": true
+    },
+    {
+      "dest": "Ultra 9 285_散片_003.jpg",
+      "sha": "ee89907db6a387a1b822658283d0a1adaabd60068dcb2c0a87b96a1314dfc6ab",
+      "shaRowOk": true,
+      "shaExpOk": true,
+      "srcShaOk": true,
+      "destOk": true,
+      "groupOk": true,
+      "labelOk": true,
+      "trainOk": true,
+      "indepFalseOk": true,
+      "verdictOk": true,
+      "srcConfirmedOk": true,
+      "matchFalseOk": true,
+      "fpoOk": true,
+      "sspecOk": true
+    },
+    {
+      "dest": "Ultra 9 285_散片_004.png",
+      "sha": "d845de80e73707de50bf2a8ca00081453a1fd43258212d30e37444b0bd353983",
+      "shaRowOk": true,
+      "shaExpOk": true,
+      "srcShaOk": true,
+      "destOk": true,
+      "groupOk": true,
+      "labelOk": true,
+      "trainOk": true,
+      "indepFalseOk": true,
+      "verdictOk": true,
+      "srcConfirmedOk": true,
+      "matchFalseOk": true,
+      "fpoOk": true,
+      "sspecOk": true
+    }
+  ],
+  "cropChecks": {
+    "derivedFromOk": true,
+    "mustShareOk": true,
+    "countsFalseOk": true,
+    "parentShaOk": true,
+    "derivedFromPathOk": true,
+    "sameSplitOk": true,
+    "pixelEqualOk": true
+  },
+  "allAddedOk": true,
+  "oldU9285": [
+    [
+      "web_20261116_u285bare_4.jpg",
+      null,
+      "285-L503F562"
+    ],
+    [
+      "web_20261116_gdm285_1.jpg",
+      "train",
+      "gdm-285-box"
+    ],
+    [
+      "web_20261116_gdm285_2.jpg",
+      null,
+      "gdm-285-box"
+    ],
+    [
+      "web_20261116_gdm285_3.jpg",
+      "train",
+      "gdm-285-box"
+    ],
+    [
+      "web_20261116_watch285_a1.jpg",
+      "train",
+      "watch-285-box"
+    ],
+    [
+      "web_20261116_ascii285_0.jpg",
+      null,
+      "ascii-285-box"
+    ],
+    [
+      "web_20261116_a285alt_0.jpg",
+      "test",
+      "285-L451G685"
+    ],
+    [
+      "web_20261116_a285alt_2.jpg",
+      null,
+      "285-L451G685"
+    ]
+  ],
+  "usableBareGroups": [
+    "285-L451G685",
+    "useru9285:L448G648",
+    "useru9285:L503F191",
+    "useru9285:X513N699"
+  ],
+  "rootScan": 1531,
+  "formalOnDisk": 1531,
+  "formalShaMismatch": 0,
+  "planPathsMissing": 0,
+  "extra": [],
+  "protectedChecked": 4892,
+  "protectedChanged": 0,
+  "protectedChangedList": [],
+  "perceptualComparisons": 6108,
+  "intraPairs": [
+    [
+      "Ultra 9 285_散片_001.webp",
+      "Ultra 9 285_散片_002.jpg",
+      35,
+      63.3
+    ],
+    [
+      "Ultra 9 285_散片_001.webp",
+      "Ultra 9 285_散片_003.jpg",
+      25,
+      70.6
+    ],
+    [
+      "Ultra 9 285_散片_001.webp",
+      "Ultra 9 285_散片_004.png",
+      14,
+      82.6
+    ],
+    [
+      "Ultra 9 285_散片_002.jpg",
+      "Ultra 9 285_散片_003.jpg",
+      30,
+      88.3
+    ],
+    [
+      "Ultra 9 285_散片_002.jpg",
+      "Ultra 9 285_散片_004.png",
+      31,
+      80.8
+    ],
+    [
+      "Ultra 9 285_散片_003.jpg",
+      "Ultra 9 285_散片_004.png",
+      29,
+      94.9
+    ]
+  ],
+  "perceptualHits": [],
+  "nearest": [
+    8,
+    67.92766203703704,
+    "Ultra 9 285_散片_004.png vs i5-13600KF\\散片\\web_20261122_batch2_b297.jpg"
+  ],
+  "notes": [
+    "Perceptual dedupe re-run by Claude: 6108 comparisons + 6 intra pairs, 0 hits. Nearest dHash 8 but MAE 67.9 (Ultra 9 285_散片_004.png vs i5-13600KF/散片/web_20261122_batch2_b297.jpg), not a duplicate.",
+    "Usable bare groups (split non-null) = 4: 285-L451G685 (test) + 3 new train groups; the crop is not counted separately. 285-L503F562 split=null not counted.",
+    "Crop row sourceConfirmation=confirmed-by-user differs from raw claude-crop-03.json (pending); accepted because the user confirmed the source; raw record untouched.",
+    "Old web_20261116_* Ultra 9 285 files unchanged in name, content and split."
+  ],
+  "notDone": [
+    "no training",
+    "no install",
+    "no commit/push",
+    "no deletion or moves"
+  ]
+}

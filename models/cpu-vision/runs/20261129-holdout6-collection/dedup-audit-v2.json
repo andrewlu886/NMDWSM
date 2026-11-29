@@ -1,0 +1,51 @@
+{
+  "selectionPath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\selection-v2.json",
+  "selectionSha256": "3ba47a16bdcd1d9b2099e2ca0e4de383d6b92396b38d7a83c1c3b3f52abad30f",
+  "selectedPhotos": 199,
+  "referencePaths": 22013,
+  "referenceUniqueSha256": 16774,
+  "unreadableReferencePaths": 0,
+  "unresolvedHistoricalDatasetPaths": 0,
+  "originalTruncatedImageRecovery": {
+    "oldPath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-065-i01_755cb09619.jpg",
+    "oldSha256": "755cb0961955ecfc4133eac4cd1754eb3a5d09406831ae0ccd30c1264233a494",
+    "newPath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\reference-recovery\\h5b04-065-refetch_37afe3a451.jpg",
+    "newSha256": "37afe3a45141c4ecaa1395c9925ec81846a5f3f36f27be2b3d17ff6760827783",
+    "oldIsPrefixOfNew": true,
+    "strictDecodePassed": true,
+    "fingerprint": {
+      "sha256": "37afe3a45141c4ecaa1395c9925ec81846a5f3f36f27be2b3d17ff6760827783",
+      "pixelHash": "a37e2262523ca1f4e6d4ce8408fc59eb373a9ff3c222e9e25368a3bb3179f611",
+      "dHash": "372729a75b3d6bf9",
+      "size": [
+        3000,
+        4000
+      ]
+    },
+    "imageUrl": "https://forum.il2sturmovik.ru/uploads/monthly_2022_11/IMG_20221107_191008.jpg.87d730dbeaca5eb5c8e5227bd217fd3c.jpg",
+    "sourceUrl": "https://forum.il2sturmovik.ru/topic/15946-%D0%BC%D0%B0%D1%82-%D0%BF%D0%BB%D0%B0%D1%82%D0%B0z69064%D0%B3%D0%B3-%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%B8-%D0%B8-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80-12900%D0%BA/",
+    "oldFileUntouched": true
+  },
+  "thresholds": {
+    "dHashMax": 8,
+    "rgb24MaeExclusiveMax": 18,
+    "maeSize": [
+      24,
+      24
+    ]
+  },
+  "selectedHistoricalNonExemptFingerprintHits": 0,
+  "selectedDocumentedIdentityHits": 0,
+  "selectedMutualPhotoHits": 0,
+  "mutualCandidateHitsExcluded": [],
+  "selectedAuthorizedH5SelfMatches": 76,
+  "H5Exemption": "Only user-authorized151 eligible-pool-not-selected original photos; exact self-SHA paths under H5 history. No waiver for formal/H5selected/other reference matches.",
+  "fullCandidateAuditPath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\candidate-audit-final-v5.json",
+  "referencePathAuditPath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\reference-path-audit-v2.json",
+  "sourceCanonicalAliasPath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\source-group-aliases-v2.json",
+  "knownH5SelectedSourceGroupsExcluded": true,
+  "maxSourceGroupImages": 2,
+  "maxUnitGroupImages": 2,
+  "sharedChallengeImagesWithMain": 17,
+  "identityLimit": "No recorded match is not proof of a different physical CPU when serials/old provenance are missing."
+}

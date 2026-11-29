@@ -1,0 +1,52 @@
+{
+  "id": "h5b04-067-i01",
+  "label": "i9-12900",
+  "stratumHint": null,
+  "sourceUrl": "https://hk.xfastest.com/131068/intel-gen12-i9-12900k-packaging/",
+  "sourceDomain": "hk.xfastest.com",
+  "sourceGroup": "hk.xfastest.com",
+  "sourceGroupEvidence": "Conservative whole domain, no public photographic owner established",
+  "publicProfileLinkSha256": null,
+  "imageUrl": "https://cdn.xfastest.com.hk/2021/10/Intel_Corei9_12900K_A.jpg",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable image asset URL/path present in saved public HTML",
+  "pageSha256": "1adeef0fe7be2a0af2ec839e3ad3aaea6fef5f6d35864a009961a058e738bc98",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pages\\page-ce37928ea89010e3.html",
+  "sha256": "91a968fecbe1ad301efe97577f3cd5fda737417c924305c5d163848a52e638b5",
+  "pixelHash": "53c7b6edc65a55144886bd63994cd598b7870def5389d8ba5cc89dfa5b3b6b17",
+  "dHash": "c3d9fcce4a6b0c85",
+  "size": [
+    1152,
+    2048
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-067-i01_91a968fecb.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://cdn.xfastest.com.hk/2021/10/Intel_Corei9_12900K_A.jpg",
+  "dedup": {
+    "referencesCompared": 2599,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900K\\盒裝\\i9-12900K_盒裝_002.jpg",
+        "label": "i9-12900K",
+        "sha256": "1acfa170c750705d1a4a6b8da8a6326bebf18ae58ac5a2a6a3fceee5790e53b5",
+        "dHashDistance": 1,
+        "rgb24Mae": 0.5376157407407407,
+        "scopes": [
+          "formal"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_08fd652f67.jpg",
+        "label": "i9-12900K",
+        "sha256": "08fd652f67f07154fc261a0459721fdf4859b138e08c65ee0e29d0b6da1bffd6",
+        "dHashDistance": 1,
+        "rgb24Mae": 0.5370370370370371,
+        "scopes": [
+          "cpu-all"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

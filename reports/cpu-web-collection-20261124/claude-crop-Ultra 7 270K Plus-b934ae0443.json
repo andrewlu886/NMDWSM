@@ -1,0 +1,33 @@
+{
+  "id": "web20261124:Ultra 7 270K Plus:b934ae0443-cpu-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 270K Plus\\散片\\codex_20261124_Ultra_7_270K_Plus_b934ae0443_cpu-crop.png",
+  "sha256": "e6147039a2467efaa0cca6845a53bd3ee3a61ca3cf90979b7a95c3a6af56f676",
+  "width": 475,
+  "height": 565,
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    520,
+    505,
+    995,
+    1070
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 270K Plus\\散片\\codex_20261124_Ultra_7_270K_Plus_b934ae0443.jpg",
+  "parentSha256": "b934ae0443a64b118ff7778ca96e94fc39c9aedd8b4b821259d476c3f4c57d72",
+  "purpose": "Remove the PayMore green logo under the stand; keep the full CPU.",
+  "reading": {
+    "sSpec": "SA4V6",
+    "fpo": "L601L426"
+  },
+  "verdict": "pass-derivative",
+  "derivedFrom": "web20261124:Ultra 7 270K Plus:b934ae0443",
+  "mustShareSplitWith": "web20261124:Ultra 7 270K Plus:b934ae0443",
+  "entityGroup": "web20261124:Ultra 7 270K Plus:L601L426",
+  "countsAsIndependentCpu": false,
+  "independentUnitVerified": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "note": "Admit the crop only; the original carries the shop logo.",
+  "trainable": false,
+  "split": null
+}

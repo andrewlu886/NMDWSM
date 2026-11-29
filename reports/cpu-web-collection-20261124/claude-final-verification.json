@@ -1,0 +1,17 @@
+{
+  "evidence": "AI Bridge main #151, received 2026-11-24",
+  "reviewer": "claude",
+  "summary": "completion-summary-v001.json",
+  "approvedImagesComparedAgainstAll13Reviews": 24,
+  "approvedBareGroups": 19,
+  "approvedBoxedGroups": 5,
+  "notFoundGroups": 14,
+  "claudeIndependentlyRehashedProtectedFiles": 4911,
+  "claudeProtectedFilesChanged": 0,
+  "baselinePlanSha256": "3c719be9adc6173fff971b364f19f3b132a26caba37bd70edbf2b6554b4126e6",
+  "pendingOnly": true,
+  "allTrainableFalse": true,
+  "allSplitNull": true,
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

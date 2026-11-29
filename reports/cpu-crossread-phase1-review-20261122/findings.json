@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-22",
+  "bridgeMessageReviewed": 53,
+  "decision": "request_changes",
+  "readyForPhase2": false,
+  "findings": [
+    {
+      "id": "F1",
+      "priority": 1,
+      "title": "救援可掩蓋衝突碼並繞過 policy.enabled",
+      "file": "scripts/cpu_vision/crossread_prototype.py",
+      "startLine": 152,
+      "endLine": 157,
+      "evidence": "synthetic-decision-counterexamples.json",
+      "requiredFix": "共用前置衝突與停用門檻；不可只用 raw 集合 membership 救援。"
+    },
+    {
+      "id": "F2",
+      "priority": 1,
+      "title": "Gemma 的類別外完整型號被忽略，否決失效",
+      "file": "scripts/cpu_vision/crossread_prototype.py",
+      "startLine": 32,
+      "endLine": 36,
+      "evidence": "synthetic-decision-counterexamples.json",
+      "requiredFix": "完整 SKU 語法解析不受 labels 白名單限制，先查衝突再查支援。"
+    },
+    {
+      "id": "F3",
+      "priority": 1,
+      "title": "含問號的不完整型號可被當成基礎款採用",
+      "file": "scripts/cpu_vision/crossread_prototype.py",
+      "startLine": 143,
+      "endLine": 157,
+      "evidence": "synthetic-decision-counterexamples.json",
+      "requiredFix": "新 adapter 保留不確定字元與尾碼狀態；不可讓 ? 變成型號結束。"
+    },
+    {
+      "id": "F4",
+      "priority": 2,
+      "title": "未完整驗證 Gemma schema，無效資料回 ok 或造成 KeyError",
+      "file": "scripts/cpu_vision/gemma_transcribe.py",
+      "startLine": 45,
+      "endLine": 49,
+      "evidence": "schema-counterexamples.json",
+      "requiredFix": "驗證全部欄位、enum、長度、行數、截斷；consumer 安全失敗。"
+    },
+    {
+      "id": "F5",
+      "priority": 1,
+      "title": "partialIdentity 產生已確認的錯誤系列回覆",
+      "file": "scripts/cpu_vision/crossread_prototype.py",
+      "startLine": 52,
+      "endLine": 70,
+      "evidence": "visual-spot-checks.json",
+      "requiredFix": "逐來源與區域解析；禁止跨文字抓數字，處理矛盾後只回有證據的粗層級。"
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+ "0.6/classifier": {
+  "holdout4": [
+   101,
+   61,
+   0
+  ],
+  "h4-borderline": [
+   1,
+   0,
+   0
+  ],
+  "distractor": [
+   231,
+   4,
+   0
+  ],
+  "fixedTest": [
+   138,
+   79,
+   0
+  ],
+  "blind-legible": [
+   56,
+   37,
+   0
+  ],
+  "blind-notLegible": [
+   138,
+   8,
+   0
+  ],
+  "h5:main-core": [
+   172,
+   91,
+   0
+  ],
+  "h5:main-borderline": [
+   4,
+   0,
+   0
+  ],
+  "holdout5:nonCpu": [
+   30,
+   0,
+   0
+  ],
+  "holdout5:notLegibleSupportedCpu": [
+   37,
+   0,
+   0
+  ],
+  "holdout5:unsupportedCpu": [
+   30,
+   0,
+   0
+  ]
+ },
+ "0.6/gemma": {
+  "holdout4": [
+   101,
+   63,
+   0
+  ],
+  "h4-borderline": [
+   1,
+   0,
+   0
+  ],
+  "distractor": [
+   231,
+   4,
+   0
+  ],
+  "fixedTest": [
+   138,
+   82,
+   0
+  ],
+  "blind-legible": [
+   56,
+   41,
+   0
+  ],
+  "blind-notLegible": [
+   138,
+   8,
+   0
+  ],
+  "h5:main-core": [
+   172,
+   101,
+   0
+  ],
+  "h5:main-borderline": [
+   4,
+   0,
+   0
+  ],
+  "holdout5:nonCpu": [
+   30,
+   0,
+   0
+  ],
+  "holdout5:notLegibleSupportedCpu": [
+   37,
+   0,
+   0
+  ],
+  "holdout5:unsupportedCpu": [
+   30,
+   0,
+   0
+  ]
+ },
+ "0.6/none": {
+  "holdout4": [
+   101,
+   63,
+   0
+  ],
+  "h4-borderline": [
+   1,
+   0,
+   0
+  ],
+  "distractor": [
+   231,
+   4,
+   0
+  ],
+  "fixedTest": [
+   138,
+   83,
+   0
+  ],
+  "blind-legible": [
+   56,
+   41,
+   0
+  ],
+  "blind-notLegible": [
+   138,
+   9,
+   0
+  ],
+  "h5:main-core": [
+   172,
+   102,
+   0
+  ],
+  "h5:main-borderline": [
+   4,
+   0,
+   0
+  ],
+  "holdout5:nonCpu": [
+   30,
+   0,
+   0
+  ],
+  "holdout5:notLegibleSupportedCpu": [
+   37,
+   0,
+   0
+  ],
+  "holdout5:unsupportedCpu": [
+   30,
+   0,
+   0
+  ]
+ },
+ "0.5/classifier": {
+  "holdout4": [
+   101,
+   68,
+   0
+  ],
+  "h4-borderline": [
+   1,
+   0,
+   0
+  ],
+  "distractor": [
+   231,
+   4,
+   0
+  ],
+  "fixedTest": [
+   138,
+   88,
+   0
+  ],
+  "blind-legible": [
+   56,
+   38,
+   0
+  ],
+  "blind-notLegible": [
+   138,
+   9,
+   0
+  ],
+  "h5:main-core": [
+   172,
+   101,
+   0
+  ],
+  "h5:main-borderline": [
+   4,
+   0,
+   0
+  ],
+  "holdout5:nonCpu": [
+   30,
+   0,
+   0
+  ],
+  "holdout5:notLegibleSupportedCpu": [
+   37,
+   0,
+   0
+  ],
+  "holdout5:unsupportedCpu": [
+   30,
+   0,
+   0
+  ]
+ },
+ "0.5/gemma": {
+  "holdout4": [
+   101,
+   72,
+   0
+  ],
+  "h4-borderline": [
+   1,
+   0,
+   0
+  ],
+  "distractor": [
+   231,
+   4,
+   0
+  ],
+  "fixedTest": [
+   138,
+   90,
+   0
+  ],
+  "blind-legible": [
+   56,
+   42,
+   0
+  ],
+  "blind-notLegible": [
+   138,
+   10,
+   0
+  ],
+  "h5:main-core": [
+   172,
+   112,
+   0
+  ],
+  "h5:main-borderline": [
+   4,
+   0,
+   0
+  ],
+  "holdout5:nonCpu": [
+   30,
+   0,
+   0
+  ],
+  "holdout5:notLegibleSupportedCpu": [
+   37,
+   0,
+   0
+  ],
+  "holdout5:unsupportedCpu": [
+   30,
+   0,
+   0
+  ]
+ },
+ "0.5/none": {
+  "holdout4": [
+   101,
+   74,
+   0
+  ],
+  "h4-borderline": [
+   1,
+   0,
+   0
+  ],
+  "distractor": [
+   231,
+   4,
+   0
+  ],
+  "fixedTest": [
+   138,
+   91,
+   0
+  ],
+  "blind-legible": [
+   56,
+   42,
+   0
+  ],
+  "blind-notLegible": [
+   138,
+   10,
+   0
+  ],
+  "h5:main-core": [
+   172,
+   113,
+   0
+  ],
+  "h5:main-borderline": [
+   4,
+   0,
+   0
+  ],
+  "holdout5:nonCpu": [
+   30,
+   0,
+   0
+  ],
+  "holdout5:notLegibleSupportedCpu": [
+   37,
+   0,
+   0
+  ],
+  "holdout5:unsupportedCpu": [
+   30,
+   0,
+   1
+  ]
+ },
+ "0.4/classifier": {
+  "holdout4": [
+   101,
+   71,
+   0
+  ],
+  "h4-borderline": [
+   1,
+   0,
+   0
+  ],
+  "distractor": [
+   231,
+   4,
+   0
+  ],
+  "fixedTest": [
+   138,
+   88,
+   0
+  ],
+  "blind-legible": [
+   56,
+   40,
+   0
+  ],
+  "blind-notLegible": [
+   138,
+   10,
+   0
+  ],
+  "h5:main-core": [
+   172,
+   114,
+   0
+  ],
+  "h5:main-borderline": [
+   4,
+   0,
+   0
+  ],
+  "holdout5:nonCpu": [
+   30,
+   0,
+   0
+  ],
+  "holdout5:notLegibleSupportedCpu": [
+   37,
+   0,
+   0
+  ],
+  "holdout5:unsupportedCpu": [
+   30,
+   0,
+   0
+  ]
+ },
+ "0.4/gemma": {
+  "holdout4": [
+   101,
+   76,
+   0
+  ],
+  "h4-borderline": [
+   1,
+   0,
+   0
+  ],
+  "distractor": [
+   231,
+   4,
+   0
+  ],
+  "fixedTest": [
+   138,
+   91,
+   0
+  ],
+  "blind-legible": [
+   56,
+   44,
+   0
+  ],
+  "blind-notLegible": [
+   138,
+   12,
+   0
+  ],
+  "h5:main-core": [
+   172,
+   123,
+   0
+  ],
+  "h5:main-borderline": [
+   4,
+   0,
+   0
+  ],
+  "holdout5:nonCpu": [
+   30,
+   0,
+   0
+  ],
+  "holdout5:notLegibleSupportedCpu": [
+   37,
+   0,
+   0
+  ],
+  "holdout5:unsupportedCpu": [
+   30,
+   0,
+   0
+  ]
+ },
+ "0.4/none": {
+  "holdout4": [
+   101,
+   78,
+   0
+  ],
+  "h4-borderline": [
+   1,
+   0,
+   0
+  ],
+  "distractor": [
+   231,
+   4,
+   0
+  ],
+  "fixedTest": [
+   138,
+   92,
+   0
+  ],
+  "blind-legible": [
+   56,
+   44,
+   0
+  ],
+  "blind-notLegible": [
+   138,
+   13,
+   0
+  ],
+  "h5:main-core": [
+   172,
+   124,
+   0
+  ],
+  "h5:main-borderline": [
+   4,
+   0,
+   0
+  ],
+  "holdout5:nonCpu": [
+   30,
+   0,
+   0
+  ],
+  "holdout5:notLegibleSupportedCpu": [
+   37,
+   0,
+   0
+  ],
+  "holdout5:unsupportedCpu": [
+   30,
+   0,
+   1
+  ]
+ }
+}

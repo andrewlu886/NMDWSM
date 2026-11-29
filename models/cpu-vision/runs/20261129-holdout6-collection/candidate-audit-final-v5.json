@@ -1,0 +1,3382 @@
+{
+  "candidateCount": 240,
+  "referencePaths": 22013,
+  "referenceUniqueSha": 16774,
+  "unreadableReferencePaths": 0,
+  "unresolvedHistoricalDatasetPaths": 0,
+  "threshold": {
+    "dHashMax": 8,
+    "rgb24MaeExclusiveMax": 18,
+    "maeSize": [
+      24,
+      24
+    ]
+  },
+  "rows": [
+    {
+      "id": "h6b01-012-i01",
+      "sha256": "ee554d2dcae1eedaa2b40f66e812d044485e4063585d825b6217a5664f34df30",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b01-027-i01",
+      "sha256": "22c6daf94778c475ae392828fd4b2ce914ad4c3b128ccd6a4fa76befa3416bef",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": [
+        "Historical canonical sourceGroup; no independently established new owner"
+      ]
+    },
+    {
+      "id": "h6b01-030-i01",
+      "sha256": "e30a1e4dc9e06721d14c8dc545266aadf0ee8ada979b2a0629e5b7ad78828c01",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": [
+        "Historical canonical sourceGroup; no independently established new owner"
+      ]
+    },
+    {
+      "id": "h6b01-030-i04",
+      "sha256": "94c43f497af7c00a57c0c3659c7b09763cc4578ecb50cf2be64f0be0f859f33c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": [
+        "Historical canonical sourceGroup; no independently established new owner"
+      ]
+    },
+    {
+      "id": "h6b02-002-i03",
+      "sha256": "0b1a4b164705a78bdbf732137f878a2de6d07697d044fa390692a2ea8383ba70",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-003-i03",
+      "sha256": "4ec3cf7352b6b7d8a793bd8c795a08a30bd17ca688247f41719326b763488d10",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-005-i01",
+      "sha256": "6c9a9bc45bd22ba088b806872dfe1df9829b799b23cbce51874525dd67596e2e",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-006-i03",
+      "sha256": "b00f66f7977a77d94ec33372ebd8309f61c1fcacb58c87dd0a5c3ca204ab7c3e",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-008-i02",
+      "sha256": "2be263c5fc8d74458c622ec859294008a207b390ae7ca7c3189cce943471e5cb",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-011-i01",
+      "sha256": "7c4f156ea310b9336753a5280b1c94aa90af9230d738090dfb1850c78b101d90",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-011-i02",
+      "sha256": "3004669b5b37ebb628e32e880e03e1e58121d9dd4e63459149c3ffd515e30b92",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-012-i01",
+      "sha256": "9ffa6f8270df2a378ef84ae77c1e432f2b6efe4b3f58f4afc9a39b623e8ed4ed",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-014-i03",
+      "sha256": "2a03f157a148760c96712fe51aefbba206fa339f88aa0fb10166872c72ee45f0",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-014-i04",
+      "sha256": "90b8fa5ffbaf5832e82e75f9d79a094aba57209551cc8560ef20d5126d223d99",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-017-i01",
+      "sha256": "b76f656e02e318d64eaebf92933110369db4bfdb76594e37a36f079d7c99188d",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-021-i01",
+      "sha256": "ec60aec77fea59f0eac30c27230382f5044e9da987f5861665823242333051fd",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-022-i01",
+      "sha256": "4050a662f9c5d87838534a1ab0d73d27857b831af2d10b672b39006f17260361",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-022-i02",
+      "sha256": "589dd2f40537839522fd9bbadfaf8d21fbe0fd7d81380f9d558a09e0c0048492",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-024-i01",
+      "sha256": "416ec10e27cc31faaa3f4abf9db589175ccb73081524ed927b0d373aa6318485",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": [
+        "Historical canonical sourceGroup; no independently established new owner"
+      ]
+    },
+    {
+      "id": "h6b02-025-i02",
+      "sha256": "9d73ce79900c656a4e838265232001484688cf133fd9bfa442c21f6554629ae4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-028-i04",
+      "sha256": "61c1a628100bbe2609b85f7858497712112af8d479466db9e5a6e2b6cfaeaf6c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-030-i01",
+      "sha256": "b3b9ce7920a0679fcaaaa102620a98d44af64047bdb359b1c385611bed4bb843",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-031-i01",
+      "sha256": "c30ac4b7e50eb4022b41a348ec760ffe7fda3afff5bb20a74b1c5570feb7d773",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-035-i01",
+      "sha256": "c19b7c182a5026d8fe740fd29c8e6fb296782d2bfb543ee48816d0647dbe8214",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-037-i01",
+      "sha256": "02c6a0d62553c784849a40b349c9d848c9ae5f5c087da43b8e52d58839b7599a",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-038-i02",
+      "sha256": "cc5da8a4b716d5dd777148060bc6640aa97bffe3e1c293f6a357dd03857aa8a3",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-038-i04",
+      "sha256": "3a39e49b6b450c145c2cc8a0fbfe6e1283e0862839c43fd733e1d189ba3fe6fa",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-039-i01",
+      "sha256": "b7ba83266d49a46e983ec25b9f49fa7f7147a33cc317856f7017007d380618bd",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-041-i01",
+      "sha256": "34c2888c9f378c947542a33753fc6f9becf5c964ce0acfe5f2fb2cddd57b4a26",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-041-i02",
+      "sha256": "0e772730a90c5fe2367d1dcc2c9004f3d54d0dd2b4ab23f79d2aeded1e40ace6",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-042-i01",
+      "sha256": "065b1a80f4a48cd14520046c8f896a9792f1a404f8b5345fdf372528b332a64f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-042-i03",
+      "sha256": "a67ffbee727d8ce8963257fa6643479651abb0433bb3613e4f3b0a8348fb60b9",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-045-i01",
+      "sha256": "6eb0875a2f03ccb83d33b9c1ef4c855c51346da95647858a5455e18385e37d04",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-047-i01",
+      "sha256": "99db91ebb93f2b733f73240cd20beb162451304100630775472952fc37737fb4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-047-i03",
+      "sha256": "27471e5e18e373c782516523e74b524c301393e4180dfe778512ca8fa5d8d046",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-050-i01",
+      "sha256": "6515412905e0cd7e6c3554478d2bc5311146fb14f0463ee3ea2f07ecd00ae5e7",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-053-i01",
+      "sha256": "d3520a37f1c75c31e4f0932a54248aa4a633b779f7596db486f41e6b5ce51fd4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-053-i02",
+      "sha256": "3a704a783c68ccd7d910ffc31997070e2b9b90f222d5548cc4b308b8ba32e5bd",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-053-i03",
+      "sha256": "47615fbc28c43e5fac5b1a6cffb860d4bb45b988d10de77d89df8af65d9e7760",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-054-i01",
+      "sha256": "fbc7562918e2ca6d053a7b10b5f444a7802801310425ac5b240add88da22d930",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-054-i03",
+      "sha256": "390a4dee6813ddf66912a006efd32e9021ba1834459cb13b3496464d08e2262c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-056-i01",
+      "sha256": "6d095c212f1a43d5207f1010e33d8b09a42b74b8b601d0a3dd5546fa57750d47",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-057-i01",
+      "sha256": "eb2ef5495430ef95e4490901d8a821d3e02c90707ad522303b71b1646c099375",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-058-i01",
+      "sha256": "4451492919dbdf7391b596cfcbef6aec88069440fdb8f65cb62f21f63cb27153",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-059-i01",
+      "sha256": "4d5fc409babac239e5d434e66e878be1f01196016f589b021c753ba69feb1ab1",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-060-i01",
+      "sha256": "3354e49c1409da02f1cceb0edc4907c067d00401399ead76b9a4d2950896e8f5",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-060-i02",
+      "sha256": "da842c8126dc328b923d2a565597a253d7f4cc1d803964ce79cd92c12fd8f5d2",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-061-i01",
+      "sha256": "bf0a010fa88ae175af88cdcf49ea3d20f14afbb6e07f726bdb3b38af21a7a794",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-061-i02",
+      "sha256": "4823b9219eb90dcf41233b671cddc311444efe8165884ca06f18a0734152f90d",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-062-i01",
+      "sha256": "8b37061162867e83f437ed68be0cf71dc7391aeaf2154baa9553a7e30efb9a33",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-064-i01",
+      "sha256": "94f17c7f38d252cb21c11bac0670873dbfefb4352e87999a2c2342ccabea2ca1",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-064-i02",
+      "sha256": "dfade5267c547ef9fce79c885cdafbb83cbad6a10e19f30398ce1e604314878c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-069-i01",
+      "sha256": "961783a23ad632bfc55ad9bb54e1f35236a267bb83c597aa2679296f88457814",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-069-i02",
+      "sha256": "6dbb4a62b4f6c922ad5eee3830bc7363820f35fa37674d6c103c30289c08de33",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-071-i01",
+      "sha256": "24bf19984052fa09154123126436604cd700a1fde5bc8b0a983fb916b1b71c59",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-071-i04",
+      "sha256": "28303d1026185e46b401989b471d3619169b4468ac1743af32a8aa78de9de3f9",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-073-i01",
+      "sha256": "aa3f042cb2ba4eedf15baf29513a342c6091d1986fcca70c811c288f721176d2",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-076-i01",
+      "sha256": "22ba11cc637e97562a2a03be323cda3b556392730b86f26f9682eb4051ddc2ea",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-076-i02",
+      "sha256": "30e427c0b5ade84dc75f0d31c3485acfc677790a4f7a8ddc7b50992a7315ebd5",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-080-i01",
+      "sha256": "2779d33d88ef082190ef3c8ff8ef0a175141f8404979fcff4367362c8c633367",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-084-i01",
+      "sha256": "5197bb2434f75eb20da6ba02501119ec8f68b2d6167b5b0b1aa85fd96efa02ef",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-084-i02",
+      "sha256": "9afaeab0eff4ece441e0f7fc3cb1e74ad7858cf9765e2300b7e689a261a1c0aa",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-087-i02",
+      "sha256": "7d5540d31c4febf2fba1edd6d32281e6b932d533359520a5b8b290cfce3ebf19",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-089-i01",
+      "sha256": "40677f116980c51a447f86002870ed55885b3d6840dd1c16c3cfa2f3c7d04ff0",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-090-i01",
+      "sha256": "1584ddf770ed7ce1dc2e2401b8ef580f9e158b20a9b05a9098f1f48800112831",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-091-i01",
+      "sha256": "a89e16a53fc055a62a2377e292fcb08cfad3bc1c4e93d5796bf0963dcb8f4449",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-102-i04",
+      "sha256": "b277f21b805420be4bb0ad49f27c93e21a0b080d7ac3ea5d018ead4ae35f82b7",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-107-i02",
+      "sha256": "9638935bb44c7706b5856ef563906dc9ce04a5512729e350ff9dbc795b4af6cc",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-118-i01",
+      "sha256": "b9918a40b4a17c859d9e92c00907e3ebb792ccfd0bbe887a0b5391f7962dedd4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-127-i01",
+      "sha256": "9e3ad0e76a9ec912c4987f2e84801e8e826051f51ff561d8e51722bebbc695a6",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-129-i01",
+      "sha256": "505952d9fd0655087dbbb3fd6d8a69413cb719287f290fd36d82c8b4830c7dda",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-137-i03",
+      "sha256": "cbc35935463a54d2a8f314e9e3f6bcf5deda3eb598e15397aeb8649cd1eefc07",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-138-i01",
+      "sha256": "ebf1d40cd8e31da0025cdbb7a2de3e29ed8bd818b701ecb71e1dfd78c2b43883",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-140-i03",
+      "sha256": "bc19f3beb14a6c29b59521d79ce692b9ba8047a546ec95945f70b4dea713661e",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-145-i01",
+      "sha256": "cf17c92632cf46184989e9282c4e89a4ed891f082568f38bd1bc091e123dbd21",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-148-i02",
+      "sha256": "6e8b8313248a438dd03dc85963ae14f42e9899cf73dca9d7d0fd254bb1430659",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-148-i04",
+      "sha256": "11abf7450781fd3fa7168c259b111c42e3dd9672b878d82167f8f5620f4896f2",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-150-i01",
+      "sha256": "6b4630ac3d4e24a15b3cfb6b2d7ff672eb8b21fcb9075f5c3892428790039a7a",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-152-i01",
+      "sha256": "364f69fb61acb42006c86939f1ac4495f1342741abaeed1541060ebbe8ab4137",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-157-i02",
+      "sha256": "74bc5c903ece936e7507f9e5911157e1d2a39876bff9d22767cefd7a1179d7f4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-157-i03",
+      "sha256": "dd6dd1562ce19e0010bbe490154f907eed358bc15316a171e6ee72cb0b6ccb52",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-161-i01",
+      "sha256": "b429529a5998653575e7a09e98a6a0b5455370f49224acca85cab3a7d380db0d",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-163-i01",
+      "sha256": "7337838c5f014f387bcf97ca456560da1d525f2aba3dd6172f6ea5f6baceeeda",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-166-i01",
+      "sha256": "16d82c8d089b08d8c882c7920d4f261edca047d729e2bcf90d95d96087e0a1d7",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-167-i01",
+      "sha256": "66624bbf29f4a5a876e7cf7c871989dc3fbc1122888f52e4b823526fc722eb89",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-169-i01",
+      "sha256": "f818e35648c55a571fc3ea42f03fcf72182b8f2d5248639d1be50747f7f16e5f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-171-i01",
+      "sha256": "d90e01a36b3097ecd818cb14264f15cc43c3523e7844d2682a8e497ada6be2cc",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-173-i01",
+      "sha256": "9d428e417b6e045e4f834f4e11a6f6dfff4429a70e5ad3ae9a9ba132e75a6e73",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-174-i04",
+      "sha256": "8d02b134fe98842d89d18e4fc5b503065d5650c10c9fea6f16d92d57e6860a4a",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-175-i01",
+      "sha256": "2733827f8d6e57ac4f3e2a1874d05f59c36df238c93f9544b51fabd10d0cac28",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-176-i02",
+      "sha256": "1e9ab4349d28c8da14bcd9facfbb31feb38892eac796ab1a08185815a8601093",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-214-i02",
+      "sha256": "58868ff38037d0ffaf17299a4e50a59d19e8fbd67f0466c6ab7367d0e69658e0",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-216-i01",
+      "sha256": "c40de21544ded7c6920b1ccc21a4f8606f9fff03250c361eb12fa89fe4d10a3d",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-218-i01",
+      "sha256": "7bec540f2007fcd413f76d0367fa4c5df33c9aeac4de7a995f404ca3ffd3650b",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-229-i01",
+      "sha256": "70a3d33ae0a1ec50e24dbb713221d4624e26fcb6ad14e3e4211931dd4fb546d6",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-232-i03",
+      "sha256": "aae06ffe1b71e3e169298f5fe416999a0128417acba410813f1add28b8e84e5b",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-237-i01",
+      "sha256": "20c4053a4a54c63b1b2905ad217b9ccd3f45d3e3f227f2a275d361788d65ae29",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-239-i01",
+      "sha256": "2878e0225b65ac639f23e33a0f8954acec6e043d918635aca8243957d06cf55e",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b02-240-i01",
+      "sha256": "dea1ee0cd27b4478ba48300905943b6de6186221f25f7fa9eda3da5682426469",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-002-i02",
+      "sha256": "692c4a4b799eb3b88000b9e8487a7f0620ef1ec28e6fd1e79677e3f8300dc658",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-003-i01",
+      "sha256": "822ffbfdef721672f5eb22b4c0643a5e17353af42387548fc0227d286f426e8f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-004-i03",
+      "sha256": "47218995a8d6fd59eed7b105631644140d91b46de63d4c3383cd167175cb642f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-004-i04",
+      "sha256": "4c5555c664d1bfaaa678ededbcfd7cdf3523ba521d93c95ab3e7f0671caacd53",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-005-i01",
+      "sha256": "4eb8debfdde476f772fafb33117ddfad6303a49f52ad6101c877642e97a718e2",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-005-i02",
+      "sha256": "5a1310b113ba88802686b19f1b5e4aebfa67e1898da896ec93efa3938804043f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-006-i01",
+      "sha256": "45337a9f38b6cd32593af66ecd286eaea0d2ed3f707ec7b8b26c011cb4f32330",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\claude-review.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\human-review-05d.json",
+          "unitGroup": "h5:page05:113"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pool-audit-04.json",
+          "unitGroup": "h5:page05:113"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pool-audit-05.json",
+          "unitGroup": "h5:page05:113"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\preselection-v001.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\preselection-v002.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\selection-v2.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\selection-v2.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\selection.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\selection.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-eval\\holdout5-frozen.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-eval\\raw-b.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        },
+        {
+          "token": "X228L650",
+          "record": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-eval\\raw-b3.json",
+          "unitGroup": "identity:i5-12400F:fpo:X228L650"
+        }
+      ],
+      "reasons": [
+        "Historical documented CPU identity match or possible match"
+      ]
+    },
+    {
+      "id": "h6b03-007-i02",
+      "sha256": "59b7952f604b75b1f8f8a7a3f6fb312a91bef07512c1d5efc93b059894b3d0da",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-008-i01",
+      "sha256": "c4d417e692e9d3e9446409bf5c14e80c7f1b7b069463e161fa894844ba4440ac",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-009-i01",
+      "sha256": "a8cda3006f827b381ebb3998572e4dc1fb3149c0a98b12fa43f5cf697a308ae4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-010-i01",
+      "sha256": "c5767a3a3c26110bc21322da9540ad86f995d9cdc4bc94b5b05c09c12bfe075d",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-012-i01",
+      "sha256": "eb0d7f9ebd993f0bca1d53296541f8a1af11f797bc8bec27e174a0b9f795eae7",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-012-i02",
+      "sha256": "03034d790e88c02662187e1fe89444279ce56dfae7ba772eb562eb66360cf4d4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-013-i01",
+      "sha256": "5669327c001215bc1de83cf98f01ba202d377a6e76f75292b9e6eec2404faa1a",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-014-i01",
+      "sha256": "9332fa8596d3e33a503b858ecc1efa1dab17040fbe228fc67c88ad1da02603aa",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-016-i01",
+      "sha256": "dda4b75e976266ff45c44eb0adc3cc0a6477f9535a3a983a21cd0d65fccd55cc",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-017-i01",
+      "sha256": "97f56e7a17abc1c4e9112a35d43ac479a259f46912a966247488a121b8db479f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": [
+        "Historical source/listing already used"
+      ]
+    },
+    {
+      "id": "h6b03-018-i01",
+      "sha256": "cf2f44d8de87d93e465e339790c2ced2edafa5736c929e86ee22fa79eecab633",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-019-i01",
+      "sha256": "ff0ba36aeb66be63712af443032025689b9fac1a15656d30a65a535da5fe3071",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-020-i01",
+      "sha256": "1d33b4793f22fdbf03ff1f4ed4e862a000656a269558774bd01034075add970a",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": [
+        "Historical source/listing already used"
+      ]
+    },
+    {
+      "id": "h6b03-021-i01",
+      "sha256": "7c9e3a0b9188120f133f7a734ec1a1d5df335acb1fdf456e1c00c0ee0a97d0b1",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-022-i01",
+      "sha256": "7f25d88f54c9cf7935867b4b6a4411850b0b50fce0185a95bd67dcd29c7d53bf",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-023-i01",
+      "sha256": "a5e5b55796a3aec9ca2cc1aa6b0032cc201deb2725b4fdc84e32929073f4f343",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": [
+        "Another photo from same listing matches historical reference; conservative listing exclusion"
+      ]
+    },
+    {
+      "id": "h6b03-025-i01",
+      "sha256": "449471eb680fe25e590531fe19e70f12a850762ea72cdfdff4fb50c2fa5510b0",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-026-i03",
+      "sha256": "5f8d286963ae23a1ac55b149f317438d58f1ee0d9c9578fe4712ec59fb1bfdc4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-027-i01",
+      "sha256": "e1b60b828f35c095b11647752f77f2ff61342edff20c958fde40444cd184d87d",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-028-i02",
+      "sha256": "61f94353cf38f287c1e352caad4026a811aa92601eed36c5c45d3aa89b5f7f9e",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-029-i01",
+      "sha256": "8862449279ed650be33d0c8d87641a99f0dbf6dac3e716d7d7b88a44cb73ee78",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-029-i03",
+      "sha256": "d2557518cd79678628cfe99ddaf3e44d0f0123a0b646cc3cd6e6eb7a9873d4dc",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-030-i02",
+      "sha256": "65d0ba5dc3b3e771772ba20c45e611071613fcfbec2a32bc019238f75cf967cb",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-031-i01",
+      "sha256": "9d363e4588aa8ac75dcfbaee4115fd9ad3239ecc27947aa409a6f7ed17c0cd37",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-032-i01",
+      "sha256": "e9624c1fcab597e2e1eb440e52d8f619731dd85d9746821a854fc1f6d3e6ce1e",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-033-i01",
+      "sha256": "921bf123b8ce66ea83bcba132658ff707d996c718702dcc8188badee9f86930f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-034-i01",
+      "sha256": "ee5036196fff4ea4325266b9bd684aa48041e0c44b08ddc8ac8159169cacd104",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-035-i01",
+      "sha256": "2bbbce832895b2942345079d967800d3274f9e694825174dbddca62bd4465d9a",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-036-i01",
+      "sha256": "ffc657137230ab7c20e080d413ab3c4cb86682f6f2bd5ac6e0436fb9fbc0d0ff",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b03-037-i01",
+      "sha256": "c209d11326ee99090ddbe50f83a1c4dc3a9ac712463d06844d11de583f887630",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": [
+        "Historical source/listing already used"
+      ]
+    },
+    {
+      "id": "h6b04-001-i01",
+      "sha256": "c8560bc7dcc4286fd0754aa0c4a5bed6ab6909dcbfe6e42eafbb7af62c698795",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-003-i01",
+      "sha256": "470c701cd346ec5be5961ea541a67ab576e1b72439a641475a4784c2a86b3acc",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-008-i01",
+      "sha256": "697d6ee669202587fa987a83c6994f6648c2df95246002172710ee1087c52965",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-009-i01",
+      "sha256": "85881af6846edcb0b28e239bc91851383d2fbee4f646db8bcafc4ff50fa3cd37",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-014-i01",
+      "sha256": "019ccdc1ebab7f59957de45ceaf470fc2e9cd4acb170043c9090fb5b8839dfe4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-018-i01",
+      "sha256": "f1787a3c6f917a187ac44e2fec96c2afee7f935b56750fa5fdaaa40d894a4868",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-019-i01",
+      "sha256": "982b312af2573aaaf0065050193f8d3eb256bc064941c8ea2302ee2a4e55bc3a",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-022-i03",
+      "sha256": "8b59641b23dc8194535aae8092d277a87421c4fd0df523a82eec21a4ff7d41c0",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-030-i01",
+      "sha256": "5498cdff7dbce46c00114d426bf9a25bf645ae43c245dd4a8f6411879c11a8c4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-031-i01",
+      "sha256": "8ce3db0456a7d49afe6a928617d047d0296df90c2fabf59d5b497e03cc2be2f6",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-032-i01",
+      "sha256": "e5157707bc090ebb33ac397fb6c9991a3e5db614b2e5b847823945cc68f2b38f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-036-i01",
+      "sha256": "318288c9d27026a34d78a92fa0e8e38e701e066d33d42d8878aab1eade4d6fee",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-040-i02",
+      "sha256": "b15b704db20e197ac20f12a4beb475d378ae29558d5a202fde624bad216db2d7",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-047-i01",
+      "sha256": "a1718cc1f4af9ed39e995dcdec6b99539f3f13b78c656f661bad32c59ae89f97",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-073-i02",
+      "sha256": "f4c22e3c739ae5749455fa1c4d219e1987abef21d8d6892e989c443792afad0b",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-082-i03",
+      "sha256": "3f611026c3ac7c6f06206ce6f10bf754fb6f1670e8ad40a0f1078bd9a6752c88",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-097-i01",
+      "sha256": "18e19b0fec414a6c97aa1bd47715744f24e3d3c03f1bf3a727faef9636b545ca",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-098-i01",
+      "sha256": "def3b392361b2a4cc294a79855f61d9ab55fcefeab2742284eaf80a8fc536123",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-105-i01",
+      "sha256": "fc9c24323c66f736544ee39b05bf272d551efd83d98de53c4a293cb6e2aaf99f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-113-i01",
+      "sha256": "26e6f4d805c9cd159f60add623a313db171f0b5e58e455b43f145c564b1e4e95",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-114-i01",
+      "sha256": "f68a44bc67e2118ab6740fd5788e9eeb71efb6e153e2b9f2d32f9de2db41e36e",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-117-i02",
+      "sha256": "3292f98c7df03f2f725bf588de68d7edda4c4ee06d90397703155a4a9612be65",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-022-i02",
+      "sha256": "0733ebdca4b2018895cb9bde248714a243f0a22b5892ae82d205bb53bb00e43b",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-022-i02_0733ebdca4.jpg",
+          "sha256": "0733ebdca4b2018895cb9bde248714a243f0a22b5892ae82d205bb53bb00e43b",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-220-i01",
+      "sha256": "477cd4d49566f6d866e9410fd182e3b91f9e5a69d0735d12e67bcb61fb19c6a5",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-220-i01_477cd4d495.jpg",
+          "sha256": "477cd4d49566f6d866e9410fd182e3b91f9e5a69d0735d12e67bcb61fb19c6a5",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-014-i03",
+      "sha256": "c115adf7650dbd30dc56331965cf78a17ccd4b623f03db2f7074d80872bdee20",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-014-i03_c115adf765.jpg",
+          "sha256": "c115adf7650dbd30dc56331965cf78a17ccd4b623f03db2f7074d80872bdee20",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-131-i04",
+      "sha256": "8c8759b5a8b1d7080d421c6b2f1a3f5548c48fc83f536d732cd7a2c2455f0ada",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-131-i04_8c8759b5a8.jpg",
+          "sha256": "8c8759b5a8b1d7080d421c6b2f1a3f5548c48fc83f536d732cd7a2c2455f0ada",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b04-016-i01",
+      "sha256": "35ed67ceb628fbb1eca6bfbc7042cfff3054aa4e0b202142b9b032745c6b4d14",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-016-i01_35ed67ceb6.jpg",
+          "sha256": "35ed67ceb628fbb1eca6bfbc7042cfff3054aa4e0b202142b9b032745c6b4d14",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-018-i03",
+      "sha256": "7597b2ecadb2107648e9a1a9fc3f1ed4d776c1d18cf72bb795c1580424e1ebb4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-018-i03_7597b2ecad.jpg",
+          "sha256": "7597b2ecadb2107648e9a1a9fc3f1ed4d776c1d18cf72bb795c1580424e1ebb4",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-110-i04",
+      "sha256": "6fc0f7f854dd75a1ef8dabe3c47f0c4904dc5fa5ff32252fd02cd98ffca58fc1",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-110-i04_6fc0f7f854.jpg",
+          "sha256": "6fc0f7f854dd75a1ef8dabe3c47f0c4904dc5fa5ff32252fd02cd98ffca58fc1",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-120-i01",
+      "sha256": "96395596582553b4ecfe7eeb66974dacd5186d1d02987b513badeea9a78bfc68",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-120-i01_9639559658.jpg",
+          "sha256": "96395596582553b4ecfe7eeb66974dacd5186d1d02987b513badeea9a78bfc68",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-040-i01",
+      "sha256": "59732a97cbf686bccadd9b5eca63983c6d0eda53fc1c3d9a73901be638000a8e",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-040-i01_59732a97cb.jpg",
+          "sha256": "59732a97cbf686bccadd9b5eca63983c6d0eda53fc1c3d9a73901be638000a8e",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-054-i02",
+      "sha256": "0bd7ff3ca8d1777aafe9d464ecf1aa8ff4f3b75d6218c2d2da5b06592fabffb4",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-054-i02_0bd7ff3ca8.jpg",
+          "sha256": "0bd7ff3ca8d1777aafe9d464ecf1aa8ff4f3b75d6218c2d2da5b06592fabffb4",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-203-i01",
+      "sha256": "b7ef6ca6185a753fbfa092da190a2f418c38b755f8314b00573bfac6ff2b9588",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-203-i01_b7ef6ca618.jpg",
+          "sha256": "b7ef6ca6185a753fbfa092da190a2f418c38b755f8314b00573bfac6ff2b9588",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-038-i01",
+      "sha256": "51477ccfdba6574ba1d55a3c5c8c38f978882d8dc53aa063802167e75377d083",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-038-i01_51477ccfdb.jpg",
+          "sha256": "51477ccfdba6574ba1d55a3c5c8c38f978882d8dc53aa063802167e75377d083",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b04-035-i01",
+      "sha256": "2e15f80a583f926d0a9ee85c9075f201d34fac94f888253e0b599cd321094eff",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-035-i01_2e15f80a58.jpg",
+          "sha256": "2e15f80a583f926d0a9ee85c9075f201d34fac94f888253e0b599cd321094eff",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": [
+        "Same canonical sourceGroup as H5 selection-v2"
+      ]
+    },
+    {
+      "id": "h6reuse-h5b03-008-i01",
+      "sha256": "04d2a804ae3310ea8c6e559334fe0c82e875752ec08d52d7b8245e59bf8a49ee",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-008-i01_04d2a804ae.jpg",
+          "sha256": "04d2a804ae3310ea8c6e559334fe0c82e875752ec08d52d7b8245e59bf8a49ee",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-091-i01",
+      "sha256": "b35d29f0cdf8edd9c6cc3005ebff434664b7441deb5182181895bdd0734a1c17",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-091-i01_b35d29f0cd.jpg",
+          "sha256": "b35d29f0cdf8edd9c6cc3005ebff434664b7441deb5182181895bdd0734a1c17",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-049-i01",
+      "sha256": "7044eb33b2f6187b1b67812f25a13730dd6f86f96801a7f5c3dcf98fbf95e920",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-049-i01_7044eb33b2.jpg",
+          "sha256": "7044eb33b2f6187b1b67812f25a13730dd6f86f96801a7f5c3dcf98fbf95e920",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b04-043-i01",
+      "sha256": "bdfe08216fc7a105faff0c3e91cc8d64d34e29c21f9a200b6caa9b2f183d0ae8",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-043-i01_bdfe08216f.jpg",
+          "sha256": "bdfe08216fc7a105faff0c3e91cc8d64d34e29c21f9a200b6caa9b2f183d0ae8",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-128-i01",
+      "sha256": "60eb4be7465d09b90330bcbdef151c3da91d5d933c8f314bc78a049bf900e503",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-128-i01_60eb4be746.jpg",
+          "sha256": "60eb4be7465d09b90330bcbdef151c3da91d5d933c8f314bc78a049bf900e503",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-055-i04",
+      "sha256": "1fce720eafb26f964c7f487a9a302c53172ff4d09bc5d5ebc2bf0b7eb914cea2",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-055-i04_1fce720eaf.jpg",
+          "sha256": "1fce720eafb26f964c7f487a9a302c53172ff4d09bc5d5ebc2bf0b7eb914cea2",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-005-i02",
+      "sha256": "8eb63c8d3fccb402710f42b9839836fa2f9a6d49e1e17c6f49ad1ed04b51c01b",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-005-i02_8eb63c8d3f.jpg",
+          "sha256": "8eb63c8d3fccb402710f42b9839836fa2f9a6d49e1e17c6f49ad1ed04b51c01b",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-031-i01",
+      "sha256": "0d5aa4091c92ec8c857a387483c25e5d26d225ac6da1b7a4d90b0a261405f798",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-031-i01_0d5aa4091c.jpg",
+          "sha256": "0d5aa4091c92ec8c857a387483c25e5d26d225ac6da1b7a4d90b0a261405f798",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-017-i02",
+      "sha256": "5a2b811e83c234dc57524760d5448cadc556a4b4e7c24643881b43cf27b4c248",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-017-i02_5a2b811e83.jpg",
+          "sha256": "5a2b811e83c234dc57524760d5448cadc556a4b4e7c24643881b43cf27b4c248",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b04-028-i01",
+      "sha256": "c7ab919a038042fada2fa91adf599fd0218d9cdb0b30288fd1f3bca1c81723f3",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-028-i01_c7ab919a03.jpg",
+          "sha256": "c7ab919a038042fada2fa91adf599fd0218d9cdb0b30288fd1f3bca1c81723f3",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-136-i01",
+      "sha256": "69689de2f9586c767bfdc44fd0d905d8d44aca2645ae2a9e071d619e732953e9",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-136-i01_69689de2f9.jpg",
+          "sha256": "69689de2f9586c767bfdc44fd0d905d8d44aca2645ae2a9e071d619e732953e9",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-053-i02",
+      "sha256": "462eb5180fd342d899e303d5cc027061138d0d25d46c013de92c9b52c75ec7e9",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-053-i02_462eb5180f.jpg",
+          "sha256": "462eb5180fd342d899e303d5cc027061138d0d25d46c013de92c9b52c75ec7e9",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-015-i02",
+      "sha256": "dd4b326745d1cc71d82bc17d3cee29fae264e56cecbc444213b6cb427f5c6ca1",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-015-i02_dd4b326745.jpg",
+          "sha256": "dd4b326745d1cc71d82bc17d3cee29fae264e56cecbc444213b6cb427f5c6ca1",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-042-i01",
+      "sha256": "5939f564b895d840b4a9d9ebbbf0ab8205660c786b3dee03b2c6bec7d7ee1042",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-042-i01_5939f564b8.jpg",
+          "sha256": "5939f564b895d840b4a9d9ebbbf0ab8205660c786b3dee03b2c6bec7d7ee1042",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-307-i01",
+      "sha256": "9a9ed6b8f49da4bbc83a011945459ad6b2d8a9c2c765471629ae84ede03fec73",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-307-i01_9a9ed6b8f4.jpg",
+          "sha256": "9a9ed6b8f49da4bbc83a011945459ad6b2d8a9c2c765471629ae84ede03fec73",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-322-i02",
+      "sha256": "15257c408fcb459f42abc905af42f02e92f70eb6ca497e31c15f20ffb9d7cab7",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-322-i02_15257c408f.jpg",
+          "sha256": "15257c408fcb459f42abc905af42f02e92f70eb6ca497e31c15f20ffb9d7cab7",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-049-i02",
+      "sha256": "379dd05d2fe3a46143d00d99714082e9183bdf2c55257fce79010456c11efee8",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-049-i02_379dd05d2f.jpg",
+          "sha256": "379dd05d2fe3a46143d00d99714082e9183bdf2c55257fce79010456c11efee8",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-090-i01",
+      "sha256": "38de974092d40f271e4341aacbaf1d2f0d3eb96243d00abe93bf8e2930272728",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-090-i01_38de974092.jpg",
+          "sha256": "38de974092d40f271e4341aacbaf1d2f0d3eb96243d00abe93bf8e2930272728",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-007-i02",
+      "sha256": "76468eb5b1878bbd6a2966576e82f01e973a8565ce77a82453ecd3757470daff",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-007-i02_76468eb5b1.jpg",
+          "sha256": "76468eb5b1878bbd6a2966576e82f01e973a8565ce77a82453ecd3757470daff",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-326-i01",
+      "sha256": "96c5b3461fff1025f17de6530846dafbba3cd7cd6dc279769d634271b993f5ba",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-326-i01_96c5b3461f.jpg",
+          "sha256": "96c5b3461fff1025f17de6530846dafbba3cd7cd6dc279769d634271b993f5ba",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-316-i01",
+      "sha256": "4527070f70248de6d652ee791364f5e60b002498a6a333429c335104124e4605",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-316-i01_4527070f70.jpg",
+          "sha256": "4527070f70248de6d652ee791364f5e60b002498a6a333429c335104124e4605",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-091-i03",
+      "sha256": "8f5629964e654c1bb7d58d03e656121b27520a9a382c30b9c1275dad74e6ac1c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-091-i03_8f5629964e.jpg",
+          "sha256": "8f5629964e654c1bb7d58d03e656121b27520a9a382c30b9c1275dad74e6ac1c",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-313-i02",
+      "sha256": "f4a2507e0a4c70766c62608aa2da390732b902a5197595754378fc17173d028d",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-313-i02_f4a2507e0a.jpg",
+          "sha256": "f4a2507e0a4c70766c62608aa2da390732b902a5197595754378fc17173d028d",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-314-i01",
+      "sha256": "f3b5915a3a884838e49118a64e6ac0f7dc6f78688c848abb1ec02611fc769bf2",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-314-i01_f3b5915a3a.jpg",
+          "sha256": "f3b5915a3a884838e49118a64e6ac0f7dc6f78688c848abb1ec02611fc769bf2",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-004-i01",
+      "sha256": "3fc2c28a691ca8e83bb40cb0c25c02d6f8d1f3a0d844bfbd25072de59808566a",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-004-i01_3fc2c28a69.jpg",
+          "sha256": "3fc2c28a691ca8e83bb40cb0c25c02d6f8d1f3a0d844bfbd25072de59808566a",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-064-i01",
+      "sha256": "495debdc7e394060cb1032e3154d21fac465a7fe9c03f1597017a8869a2b22e0",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-064-i01_495debdc7e.jpg",
+          "sha256": "495debdc7e394060cb1032e3154d21fac465a7fe9c03f1597017a8869a2b22e0",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-092-i03",
+      "sha256": "442159f298a6b0e797cb9b7a6bfa18a7a20b74129525c63a99da24ecb037c680",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-092-i03_442159f298.jpg",
+          "sha256": "442159f298a6b0e797cb9b7a6bfa18a7a20b74129525c63a99da24ecb037c680",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-204-i04",
+      "sha256": "bc9bb9dabd268761cf7b1d2acd14bc653db87c906a2f4123fc8b1fbf625bdd6b",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-204-i04_bc9bb9dabd.jpg",
+          "sha256": "bc9bb9dabd268761cf7b1d2acd14bc653db87c906a2f4123fc8b1fbf625bdd6b",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-310-i01",
+      "sha256": "8b8941759cf8a42b4e77e45a442e4ddbd4d50f19b515984a4842bd81a0824ef2",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-310-i01_8b8941759c.jpg",
+          "sha256": "8b8941759cf8a42b4e77e45a442e4ddbd4d50f19b515984a4842bd81a0824ef2",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-150-i02",
+      "sha256": "4cf8b77ac0b565912d15720e94cf3a9b37b1c3574c11818026211c55b566e33e",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-150-i02_4cf8b77ac0.webp",
+          "sha256": "4cf8b77ac0b565912d15720e94cf3a9b37b1c3574c11818026211c55b566e33e",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-098-i04",
+      "sha256": "720fc6894cf80cbe39a9e35df0d3d8d4003d7c84960005ae3018a80de360c56f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-098-i04_720fc6894c.jpg",
+          "sha256": "720fc6894cf80cbe39a9e35df0d3d8d4003d7c84960005ae3018a80de360c56f",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-104-i01",
+      "sha256": "b1a19290008343b2e94aebd483d1fc032bb72891307f1723593a42533bb80490",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-104-i01_b1a1929000.jpg",
+          "sha256": "b1a19290008343b2e94aebd483d1fc032bb72891307f1723593a42533bb80490",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-031-i02",
+      "sha256": "8aab404eee74f7acb5d3b2e667c4a3be3b4f9d3826d389d86d654c010f7a2ebb",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-031-i02_8aab404eee.jpg",
+          "sha256": "8aab404eee74f7acb5d3b2e667c4a3be3b4f9d3826d389d86d654c010f7a2ebb",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-147-i02",
+      "sha256": "925759b85c5360554430dde9f5ca302b8a00aac28cc09b5993a5fedd1871c2b7",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-147-i02_925759b85c.jpg",
+          "sha256": "925759b85c5360554430dde9f5ca302b8a00aac28cc09b5993a5fedd1871c2b7",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        },
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-148-i02_925759b85c.jpg",
+          "sha256": "925759b85c5360554430dde9f5ca302b8a00aac28cc09b5993a5fedd1871c2b7",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-327-i01",
+      "sha256": "1b15369bee178464a800cf65b4bad746e1aeb3bb00e1235957c276b73e4735eb",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-327-i01_1b15369bee.jpg",
+          "sha256": "1b15369bee178464a800cf65b4bad746e1aeb3bb00e1235957c276b73e4735eb",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-090-i02",
+      "sha256": "9cd44b1f5a103877bfa759a55e93e1158bd6e21a114a95a1c8a4c04dedc4dbdf",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-090-i02_9cd44b1f5a.jpg",
+          "sha256": "9cd44b1f5a103877bfa759a55e93e1158bd6e21a114a95a1c8a4c04dedc4dbdf",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-047-i02",
+      "sha256": "042ac6c5603c7dbe932e4d40c70c2a5b2490da16615a888a26a2535f67a531e2",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-047-i02_042ac6c560.jpg",
+          "sha256": "042ac6c5603c7dbe932e4d40c70c2a5b2490da16615a888a26a2535f67a531e2",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-040-i02",
+      "sha256": "31657777d585c4adcad3c72f0b63a28e222899eec4a00d6bf13b56259ceb233f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-040-i02_31657777d5.jpg",
+          "sha256": "31657777d585c4adcad3c72f0b63a28e222899eec4a00d6bf13b56259ceb233f",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-053-i02",
+      "sha256": "8fecf640428d28f350309455ea87bf83101008c23ff07734c560bff06f1b1be9",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-053-i02_8fecf64042.jpg",
+          "sha256": "8fecf640428d28f350309455ea87bf83101008c23ff07734c560bff06f1b1be9",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-076-i02",
+      "sha256": "3e1591feb44ec7c267a93fa9b202363c18df4c8c8567b52f8b247b7906b5b3c7",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-076-i02_3e1591feb4.jpg",
+          "sha256": "3e1591feb44ec7c267a93fa9b202363c18df4c8c8567b52f8b247b7906b5b3c7",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-214-i01",
+      "sha256": "eb4c9c6c91a1f34e2418e719c039004a0da25277b4b893df3cc45cd1a0146feb",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-214-i01_eb4c9c6c91.jpg",
+          "sha256": "eb4c9c6c91a1f34e2418e719c039004a0da25277b4b893df3cc45cd1a0146feb",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-136-i02",
+      "sha256": "93ff883acd0a9160b60c14c101d5e1758fba1af775cd3d145118a9e90c9b297c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-136-i02_93ff883acd.jpg",
+          "sha256": "93ff883acd0a9160b60c14c101d5e1758fba1af775cd3d145118a9e90c9b297c",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-030-i03",
+      "sha256": "60ee2f88aa2b842e54763f05eacdf52172d08b2b664ce5168a632bb0d3d3c2c2",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-030-i03_60ee2f88aa.jpg",
+          "sha256": "60ee2f88aa2b842e54763f05eacdf52172d08b2b664ce5168a632bb0d3d3c2c2",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-312-i02",
+      "sha256": "c44728e9ee44c3fccb64819b9ef2dc93078d687861a8accd1651807b19a5f63c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-312-i02_c44728e9ee.jpg",
+          "sha256": "c44728e9ee44c3fccb64819b9ef2dc93078d687861a8accd1651807b19a5f63c",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-008-i03",
+      "sha256": "a1b8dd6f97071851fa832031d4cee1d6cf52fa3a52484b426b95debf0b6bcf4c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-008-i03_a1b8dd6f97.jpg",
+          "sha256": "a1b8dd6f97071851fa832031d4cee1d6cf52fa3a52484b426b95debf0b6bcf4c",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b04-104-i01",
+      "sha256": "ee9fa110acce3d8a60a83b772e8c62fd1761ea28f7848717614b1d53313b85fb",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-104-i01_ee9fa110ac.jpg",
+          "sha256": "ee9fa110acce3d8a60a83b772e8c62fd1761ea28f7848717614b1d53313b85fb",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": [
+        "Same canonical sourceGroup as H5 selection-v2"
+      ]
+    },
+    {
+      "id": "h6reuse-h5b04-231-i01",
+      "sha256": "cf1fbff7e7cbe0320ab17ba02ec17b643bd10657c9ec232b1f5ac2c48c18f753",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-231-i01_cf1fbff7e7.jpg",
+          "sha256": "cf1fbff7e7cbe0320ab17ba02ec17b643bd10657c9ec232b1f5ac2c48c18f753",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-126-i01",
+      "sha256": "baf43deed434ddfbec9c6f9510fa390e7fdabef01a992ec3aa7d795341263425",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-126-i01_baf43deed4.jpg",
+          "sha256": "baf43deed434ddfbec9c6f9510fa390e7fdabef01a992ec3aa7d795341263425",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-032-i02",
+      "sha256": "6f328788aad667a24143adc4fa6544f4fb356c1a52b3fa57c20f5e08e95b1222",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-032-i02_6f328788aa.jpg",
+          "sha256": "6f328788aad667a24143adc4fa6544f4fb356c1a52b3fa57c20f5e08e95b1222",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-137-i01",
+      "sha256": "35495f44c05ef60ea5ea4cd486830a3d5899a480c6be122f9ff21e3b2696f777",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-137-i01_35495f44c0.jpg",
+          "sha256": "35495f44c05ef60ea5ea4cd486830a3d5899a480c6be122f9ff21e3b2696f777",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-032-i03",
+      "sha256": "ad78f9d465b9473c4f68afd65f73b7c6b11b2d60bb5d86b76c8f5dd695af4b84",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-032-i03_ad78f9d465.jpg",
+          "sha256": "ad78f9d465b9473c4f68afd65f73b7c6b11b2d60bb5d86b76c8f5dd695af4b84",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-019-i01",
+      "sha256": "39c7948171bbdf0dc3b7a339a875fe19c771a709a16c917ee7d17d386c4df4e9",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-019-i01_39c7948171.jpg",
+          "sha256": "39c7948171bbdf0dc3b7a339a875fe19c771a709a16c917ee7d17d386c4df4e9",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-118-i02",
+      "sha256": "6bb2d77fec1424586ddda759f16d2f9490b30dd01a01a62bb79ec95e179f9660",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-118-i02_6bb2d77fec.jpg",
+          "sha256": "6bb2d77fec1424586ddda759f16d2f9490b30dd01a01a62bb79ec95e179f9660",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-043-i02",
+      "sha256": "c828f01759380a7ff6980208c00f73eae7021470dd229c8a8d095884839c14d9",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-043-i02_c828f01759.jpg",
+          "sha256": "c828f01759380a7ff6980208c00f73eae7021470dd229c8a8d095884839c14d9",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-162-i01",
+      "sha256": "9981a0724d193cc9c68758875fa2f150917c07ad7576a3ee07f699f8450bf59c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-162-i01_9981a0724d.jpg",
+          "sha256": "9981a0724d193cc9c68758875fa2f150917c07ad7576a3ee07f699f8450bf59c",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-050-i01",
+      "sha256": "3bacd96f37a5721d6930719c11305ba0b150cc7e3cfb350edd8ccd4091c3c652",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-050-i01_3bacd96f37.jpg",
+          "sha256": "3bacd96f37a5721d6930719c11305ba0b150cc7e3cfb350edd8ccd4091c3c652",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-178-i01",
+      "sha256": "31c18740db7e75ab5db66169aac4230d6a6e5159737a2f8005eaf7e7e5409f4c",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-178-i01_31c18740db.jpg",
+          "sha256": "31c18740db7e75ab5db66169aac4230d6a6e5159737a2f8005eaf7e7e5409f4c",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-211-i01",
+      "sha256": "4464057181d2bab0273ebcba080710b0db54ca062a2f6da7956b0be404c3e8fa",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-211-i01_4464057181.jpg",
+          "sha256": "4464057181d2bab0273ebcba080710b0db54ca062a2f6da7956b0be404c3e8fa",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b04-423-i01",
+      "sha256": "5d784c35d80a4ae2eff051eee4702f82acf9e1abdbd8c8a4fc153ceef81694d9",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-423-i01_5d784c35d8.jpg",
+          "sha256": "5d784c35d80a4ae2eff051eee4702f82acf9e1abdbd8c8a4fc153ceef81694d9",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-119-i03",
+      "sha256": "782ccaedd8f9b1f73f11482bad06f5a2933c2b90cdec99fb927fb639ad6f6ba8",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-119-i03_782ccaedd8.jpg",
+          "sha256": "782ccaedd8f9b1f73f11482bad06f5a2933c2b90cdec99fb927fb639ad6f6ba8",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-141-i03",
+      "sha256": "5acf9482ade77b601da6c71661eaf9e18b4da16bbb9524625eea937fc2e356da",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-141-i03_5acf9482ad.jpg",
+          "sha256": "5acf9482ade77b601da6c71661eaf9e18b4da16bbb9524625eea937fc2e356da",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-026-i01",
+      "sha256": "6f1965c617aef7c36440646e2adf5360d1103e5b356ddceb0272fc1027f85bbd",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-026-i01_6f1965c617.jpg",
+          "sha256": "6f1965c617aef7c36440646e2adf5360d1103e5b356ddceb0272fc1027f85bbd",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-033-i02",
+      "sha256": "a22fc931bf16e4bccc9645294783d168101a3cbdfbe02ed7ce046f632d7007a5",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-033-i02_a22fc931bf.jpg",
+          "sha256": "a22fc931bf16e4bccc9645294783d168101a3cbdfbe02ed7ce046f632d7007a5",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b04-177-i01",
+      "sha256": "5ac19bbc0288114d18077ba470f92f3c299be77c73b9b2a2ded5c72407e2f86f",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-177-i01_5ac19bbc02.jpg",
+          "sha256": "5ac19bbc0288114d18077ba470f92f3c299be77c73b9b2a2ded5c72407e2f86f",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b05-009-i03",
+      "sha256": "0170ab33d0147c5f881d147d92fe6658ee7da718309cea6ce28b3ae5db906d32",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-009-i03_0170ab33d0.jpg",
+          "sha256": "0170ab33d0147c5f881d147d92fe6658ee7da718309cea6ce28b3ae5db906d32",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6reuse-h5b03-184-i01",
+      "sha256": "f812ca80f062a3b45accb65bf847978271622aee8e72cf91cfb41a906692f0d8",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [
+        {
+          "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b03-184-i01_f812ca80f0.jpg",
+          "sha256": "f812ca80f062a3b45accb65bf847978271622aee8e72cf91cfb41a906692f0d8",
+          "dHashDistance": 0,
+          "rgb24Mae": 0.0
+        }
+      ],
+      "identityMatches": [],
+      "reasons": [
+        "Same canonical sourceGroup as H5 selection-v2"
+      ]
+    },
+    {
+      "id": "h6b04-049-i02",
+      "sha256": "df4782e4f29771c78a4d0afeaefa31f706cdd23a7990017b26820fa068a6d85a",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-050-i02",
+      "sha256": "9869acbefec1eadb041d8c65be87d6ae6676f0a9e079936032873c1f280d1e2b",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    },
+    {
+      "id": "h6b04-054-i02",
+      "sha256": "98cf117f3f2a11875a329984de8aaaeba1f8919fdaf5baaa64eeb4c1d4695568",
+      "referenceMatches": [],
+      "authorizedH5UnselectedSelfMatches": [],
+      "identityMatches": [],
+      "reasons": []
+    }
+  ],
+  "mutualCandidatePhotoMatches": [],
+  "excludedOrReserve": {
+    "h6b01-027-i01": [
+      "Historical canonical sourceGroup; no independently established new owner"
+    ],
+    "h6b01-030-i01": [
+      "Historical canonical sourceGroup; no independently established new owner"
+    ],
+    "h6b01-030-i04": [
+      "Historical canonical sourceGroup; no independently established new owner"
+    ],
+    "h6b02-024-i01": [
+      "Historical canonical sourceGroup; no independently established new owner"
+    ],
+    "h6b03-006-i01": [
+      "Historical documented CPU identity match or possible match"
+    ],
+    "h6b03-017-i01": [
+      "Historical source/listing already used"
+    ],
+    "h6b03-020-i01": [
+      "Historical source/listing already used"
+    ],
+    "h6b03-023-i01": [
+      "Another photo from same listing matches historical reference; conservative listing exclusion"
+    ],
+    "h6b03-037-i01": [
+      "Historical source/listing already used"
+    ],
+    "h6reuse-h5b04-035-i01": [
+      "Same canonical sourceGroup as H5 selection-v2"
+    ],
+    "h6reuse-h5b04-104-i01": [
+      "Same canonical sourceGroup as H5 selection-v2"
+    ],
+    "h6reuse-h5b03-184-i01": [
+      "Same canonical sourceGroup as H5 selection-v2"
+    ],
+    "h6b03-005-i01": [
+      "Main model maximum2 across core/borderline",
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-030-i02": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-036-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-034-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-002-i03": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-022-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-014-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-007-i02": [
+      "Main model maximum2 across core/borderline",
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-006-i03": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-026-i03": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-012-i02": [
+      "Main model maximum2 across core/borderline",
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-053-i03": [
+      "Source group maximum2 across all buckets",
+      "Same CPU/object unit maximum2",
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-003-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-037-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-004-i04": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-005-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-025-i02": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-038-i04": [
+      "Main model maximum2 across core/borderline",
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-028-i04": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-021-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-042-i01": [
+      "Main model maximum2 across core/borderline",
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-084-i02": [
+      "Source group maximum2 across all buckets",
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-035-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-039-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-071-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-163-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b03-018-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-062-i01": [
+      "Fixed bucket quota reached"
+    ],
+    "h6b02-089-i01": [
+      "Main model maximum2 across core/borderline"
+    ]
+  },
+  "unitMembers": {
+    "h6b01-012-i01": [
+      "h6b01-012-i01"
+    ],
+    "h6b01-027-i01": [
+      "h6b01-027-i01"
+    ],
+    "h6b01-030-i01": [
+      "h6b01-030-i01",
+      "h6b01-030-i04"
+    ],
+    "h6b02-002-i03": [
+      "h6b02-002-i03"
+    ],
+    "h6b02-003-i03": [
+      "h6b02-003-i03"
+    ],
+    "h6b02-005-i01": [
+      "h6b02-005-i01"
+    ],
+    "h6b02-006-i03": [
+      "h6b02-006-i03"
+    ],
+    "h6b02-008-i02": [
+      "h6b02-008-i02"
+    ],
+    "h6b02-011-i01": [
+      "h6b02-011-i01",
+      "h6b02-011-i02"
+    ],
+    "h6b02-012-i01": [
+      "h6b02-012-i01"
+    ],
+    "h6b02-014-i03": [
+      "h6b02-014-i03",
+      "h6b02-014-i04"
+    ],
+    "h6b02-017-i01": [
+      "h6b02-017-i01"
+    ],
+    "h6b02-021-i01": [
+      "h6b02-021-i01"
+    ],
+    "h6b02-022-i01": [
+      "h6b02-022-i01",
+      "h6b02-022-i02"
+    ],
+    "h6b02-024-i01": [
+      "h6b02-024-i01"
+    ],
+    "h6b02-025-i02": [
+      "h6b02-025-i02"
+    ],
+    "h6b02-028-i04": [
+      "h6b02-028-i04"
+    ],
+    "h6b02-030-i01": [
+      "h6b02-030-i01"
+    ],
+    "h6b02-031-i01": [
+      "h6b02-031-i01"
+    ],
+    "h6b02-035-i01": [
+      "h6b02-035-i01"
+    ],
+    "h6b02-037-i01": [
+      "h6b02-037-i01"
+    ],
+    "h6b02-038-i02": [
+      "h6b02-038-i02",
+      "h6b02-038-i04"
+    ],
+    "h6b02-039-i01": [
+      "h6b02-039-i01"
+    ],
+    "h6b02-041-i01": [
+      "h6b02-041-i01",
+      "h6b02-041-i02"
+    ],
+    "h6b02-042-i01": [
+      "h6b02-042-i01",
+      "h6b02-042-i03"
+    ],
+    "h6b02-045-i01": [
+      "h6b02-045-i01"
+    ],
+    "h6b02-047-i01": [
+      "h6b02-047-i01",
+      "h6b02-047-i03"
+    ],
+    "h6b02-050-i01": [
+      "h6b02-050-i01"
+    ],
+    "h6b02-053-i01": [
+      "h6b02-053-i01",
+      "h6b02-053-i02",
+      "h6b02-053-i03"
+    ],
+    "h6b02-054-i01": [
+      "h6b02-054-i01",
+      "h6b02-054-i03"
+    ],
+    "h6b02-056-i01": [
+      "h6b02-056-i01"
+    ],
+    "h6b02-057-i01": [
+      "h6b02-057-i01"
+    ],
+    "h6b02-058-i01": [
+      "h6b02-058-i01"
+    ],
+    "h6b02-059-i01": [
+      "h6b02-059-i01"
+    ],
+    "h6b02-060-i01": [
+      "h6b02-060-i01",
+      "h6b02-060-i02"
+    ],
+    "h6b02-061-i01": [
+      "h6b02-061-i01",
+      "h6b02-061-i02"
+    ],
+    "h6b02-062-i01": [
+      "h6b02-062-i01"
+    ],
+    "h6b02-064-i01": [
+      "h6b02-064-i01",
+      "h6b02-064-i02"
+    ],
+    "h6b02-069-i01": [
+      "h6b02-069-i01",
+      "h6b02-069-i02"
+    ],
+    "h6b02-071-i01": [
+      "h6b02-071-i01",
+      "h6b02-071-i04"
+    ],
+    "h6b02-073-i01": [
+      "h6b02-073-i01"
+    ],
+    "h6b02-076-i01": [
+      "h6b02-076-i01",
+      "h6b02-076-i02"
+    ],
+    "h6b02-080-i01": [
+      "h6b02-080-i01"
+    ],
+    "h6b02-084-i01": [
+      "h6b02-084-i01",
+      "h6b02-084-i02"
+    ],
+    "h6b02-087-i02": [
+      "h6b02-087-i02"
+    ],
+    "h6b02-089-i01": [
+      "h6b02-089-i01"
+    ],
+    "h6b02-090-i01": [
+      "h6b02-090-i01"
+    ],
+    "h6b02-091-i01": [
+      "h6b02-091-i01"
+    ],
+    "h6b02-102-i04": [
+      "h6b02-102-i04"
+    ],
+    "h6b02-107-i02": [
+      "h6b02-107-i02"
+    ],
+    "h6b02-118-i01": [
+      "h6b02-118-i01"
+    ],
+    "h6b02-127-i01": [
+      "h6b02-127-i01"
+    ],
+    "h6b02-129-i01": [
+      "h6b02-129-i01"
+    ],
+    "h6b02-137-i03": [
+      "h6b02-137-i03"
+    ],
+    "h6b02-138-i01": [
+      "h6b02-138-i01"
+    ],
+    "h6b02-140-i03": [
+      "h6b02-140-i03"
+    ],
+    "h6b02-145-i01": [
+      "h6b02-145-i01"
+    ],
+    "h6b02-148-i02": [
+      "h6b02-148-i02",
+      "h6b02-148-i04"
+    ],
+    "h6b02-150-i01": [
+      "h6b02-150-i01"
+    ],
+    "h6b02-152-i01": [
+      "h6b02-152-i01"
+    ],
+    "h6b02-157-i02": [
+      "h6b02-157-i02",
+      "h6b02-157-i03"
+    ],
+    "h6b02-161-i01": [
+      "h6b02-161-i01"
+    ],
+    "h6b02-163-i01": [
+      "h6b02-163-i01"
+    ],
+    "h6b02-166-i01": [
+      "h6b02-166-i01"
+    ],
+    "h6b02-167-i01": [
+      "h6b02-167-i01"
+    ],
+    "h6b02-169-i01": [
+      "h6b02-169-i01"
+    ],
+    "h6b02-171-i01": [
+      "h6b02-171-i01"
+    ],
+    "h6b02-173-i01": [
+      "h6b02-173-i01"
+    ],
+    "h6b02-174-i04": [
+      "h6b02-174-i04"
+    ],
+    "h6b02-175-i01": [
+      "h6b02-175-i01"
+    ],
+    "h6b02-176-i02": [
+      "h6b02-176-i02"
+    ],
+    "h6b02-214-i02": [
+      "h6b02-214-i02"
+    ],
+    "h6b02-216-i01": [
+      "h6b02-216-i01"
+    ],
+    "h6b02-218-i01": [
+      "h6b02-218-i01"
+    ],
+    "h6b02-229-i01": [
+      "h6b02-229-i01"
+    ],
+    "h6b02-232-i03": [
+      "h6b02-232-i03"
+    ],
+    "h6b02-237-i01": [
+      "h6b02-237-i01"
+    ],
+    "h6b02-239-i01": [
+      "h6b02-239-i01"
+    ],
+    "h6b02-240-i01": [
+      "h6b02-240-i01"
+    ],
+    "h6b03-002-i02": [
+      "h6b03-002-i02"
+    ],
+    "h6b03-003-i01": [
+      "h6b03-003-i01"
+    ],
+    "h6b03-004-i03": [
+      "h6b03-004-i03",
+      "h6b03-004-i04"
+    ],
+    "h6b03-005-i01": [
+      "h6b03-005-i01",
+      "h6b03-005-i02"
+    ],
+    "h6b03-006-i01": [
+      "h6b03-006-i01"
+    ],
+    "h6b03-007-i02": [
+      "h6b03-007-i02"
+    ],
+    "h6b03-008-i01": [
+      "h6b03-008-i01"
+    ],
+    "h6b03-009-i01": [
+      "h6b03-009-i01"
+    ],
+    "h6b03-010-i01": [
+      "h6b03-010-i01"
+    ],
+    "h6b03-012-i01": [
+      "h6b03-012-i01",
+      "h6b03-012-i02"
+    ],
+    "h6b03-013-i01": [
+      "h6b03-013-i01"
+    ],
+    "h6b03-014-i01": [
+      "h6b03-014-i01"
+    ],
+    "h6b03-016-i01": [
+      "h6b03-016-i01"
+    ],
+    "h6b03-017-i01": [
+      "h6b03-017-i01"
+    ],
+    "h6b03-018-i01": [
+      "h6b03-018-i01"
+    ],
+    "h6b03-019-i01": [
+      "h6b03-019-i01"
+    ],
+    "h6b03-020-i01": [
+      "h6b03-020-i01"
+    ],
+    "h6b03-021-i01": [
+      "h6b03-021-i01"
+    ],
+    "h6b03-022-i01": [
+      "h6b03-022-i01"
+    ],
+    "h6b03-023-i01": [
+      "h6b03-023-i01"
+    ],
+    "h6b03-025-i01": [
+      "h6b03-025-i01"
+    ],
+    "h6b03-026-i03": [
+      "h6b03-026-i03"
+    ],
+    "h6b03-027-i01": [
+      "h6b03-027-i01"
+    ],
+    "h6b03-028-i02": [
+      "h6b03-028-i02"
+    ],
+    "h6b03-029-i01": [
+      "h6b03-029-i01",
+      "h6b03-029-i03"
+    ],
+    "h6b03-030-i02": [
+      "h6b03-030-i02"
+    ],
+    "h6b03-031-i01": [
+      "h6b03-031-i01"
+    ],
+    "h6b03-032-i01": [
+      "h6b03-032-i01"
+    ],
+    "h6b03-033-i01": [
+      "h6b03-033-i01"
+    ],
+    "h6b03-034-i01": [
+      "h6b03-034-i01"
+    ],
+    "h6b03-035-i01": [
+      "h6b03-035-i01"
+    ],
+    "h6b03-036-i01": [
+      "h6b03-036-i01"
+    ],
+    "h6b03-037-i01": [
+      "h6b03-037-i01"
+    ],
+    "h6b04-001-i01": [
+      "h6b04-001-i01"
+    ],
+    "h6b04-003-i01": [
+      "h6b04-003-i01"
+    ],
+    "h6b04-008-i01": [
+      "h6b04-008-i01"
+    ],
+    "h6b04-009-i01": [
+      "h6b04-009-i01"
+    ],
+    "h6b04-014-i01": [
+      "h6b04-014-i01"
+    ],
+    "h6b04-018-i01": [
+      "h6b04-018-i01"
+    ],
+    "h6b04-019-i01": [
+      "h6b04-019-i01"
+    ],
+    "h6b04-022-i03": [
+      "h6b04-022-i03"
+    ],
+    "h6b04-030-i01": [
+      "h6b04-030-i01"
+    ],
+    "h6b04-031-i01": [
+      "h6b04-031-i01"
+    ],
+    "h6b04-032-i01": [
+      "h6b04-032-i01"
+    ],
+    "h6b04-036-i01": [
+      "h6b04-036-i01"
+    ],
+    "h6b04-040-i02": [
+      "h6b04-040-i02"
+    ],
+    "h6b04-047-i01": [
+      "h6b04-047-i01"
+    ],
+    "h6b04-073-i02": [
+      "h6b04-073-i02"
+    ],
+    "h6b04-082-i03": [
+      "h6b04-082-i03"
+    ],
+    "h6b04-097-i01": [
+      "h6b04-097-i01"
+    ],
+    "h6b04-098-i01": [
+      "h6b04-098-i01"
+    ],
+    "h6b04-105-i01": [
+      "h6b04-105-i01"
+    ],
+    "h6b04-113-i01": [
+      "h6b04-113-i01"
+    ],
+    "h6b04-114-i01": [
+      "h6b04-114-i01"
+    ],
+    "h6b04-117-i02": [
+      "h6b04-117-i02"
+    ],
+    "h6reuse-h5b03-022-i02": [
+      "h6reuse-h5b03-022-i02"
+    ],
+    "h6reuse-h5b03-220-i01": [
+      "h6reuse-h5b03-220-i01"
+    ],
+    "h6reuse-h5b05-014-i03": [
+      "h6reuse-h5b05-014-i03"
+    ],
+    "h6reuse-h5b03-131-i04": [
+      "h6reuse-h5b03-131-i04"
+    ],
+    "h6reuse-h5b04-016-i01": [
+      "h6reuse-h5b04-016-i01"
+    ],
+    "h6reuse-h5b05-018-i03": [
+      "h6reuse-h5b05-018-i03"
+    ],
+    "h6reuse-h5b05-110-i04": [
+      "h6reuse-h5b05-110-i04"
+    ],
+    "h6reuse-h5b03-120-i01": [
+      "h6reuse-h5b03-120-i01"
+    ],
+    "h6reuse-h5b03-040-i01": [
+      "h6reuse-h5b03-040-i01",
+      "h6reuse-h5b03-040-i02"
+    ],
+    "h6reuse-h5b05-054-i02": [
+      "h6reuse-h5b05-054-i02"
+    ],
+    "h6reuse-h5b05-203-i01": [
+      "h6reuse-h5b05-203-i01"
+    ],
+    "h6reuse-h5b05-038-i01": [
+      "h6reuse-h5b05-038-i01"
+    ],
+    "h6reuse-h5b04-035-i01": [
+      "h6reuse-h5b04-035-i01"
+    ],
+    "h6reuse-h5b03-008-i01": [
+      "h6reuse-h5b03-008-i01",
+      "h6reuse-h5b03-008-i03"
+    ],
+    "h6reuse-h5b03-091-i01": [
+      "h6reuse-h5b03-091-i01",
+      "h6reuse-h5b03-091-i03"
+    ],
+    "h6reuse-h5b03-049-i01": [
+      "h6reuse-h5b03-049-i01",
+      "h6reuse-h5b03-049-i02"
+    ],
+    "h6reuse-h5b04-043-i01": [
+      "h6reuse-h5b04-043-i01"
+    ],
+    "h6reuse-h5b05-128-i01": [
+      "h6reuse-h5b05-128-i01"
+    ],
+    "h6reuse-h5b03-055-i04": [
+      "h6reuse-h5b03-055-i04"
+    ],
+    "h6reuse-h5b05-005-i02": [
+      "h6reuse-h5b05-005-i02"
+    ],
+    "h6reuse-h5b03-031-i01": [
+      "h6reuse-h5b03-031-i01",
+      "h6reuse-h5b03-031-i02"
+    ],
+    "h6reuse-h5b03-017-i02": [
+      "h6reuse-h5b03-017-i02"
+    ],
+    "h6reuse-h5b04-028-i01": [
+      "h6reuse-h5b04-028-i01"
+    ],
+    "h6reuse-h5b03-136-i01": [
+      "h6reuse-h5b03-136-i01",
+      "h6reuse-h5b03-136-i02"
+    ],
+    "h6reuse-h5b05-053-i02": [
+      "h6reuse-h5b05-053-i02"
+    ],
+    "h6reuse-h5b03-015-i02": [
+      "h6reuse-h5b03-015-i02"
+    ],
+    "h6reuse-h5b03-042-i01": [
+      "h6reuse-h5b03-042-i01"
+    ],
+    "h6reuse-h5b05-307-i01": [
+      "h6reuse-h5b05-307-i01"
+    ],
+    "h6reuse-h5b05-322-i02": [
+      "h6reuse-h5b05-322-i02"
+    ],
+    "h6reuse-h5b05-090-i01": [
+      "h6reuse-h5b05-090-i01"
+    ],
+    "h6reuse-h5b03-007-i02": [
+      "h6reuse-h5b03-007-i02"
+    ],
+    "h6reuse-h5b05-326-i01": [
+      "h6reuse-h5b05-326-i01"
+    ],
+    "h6reuse-h5b05-316-i01": [
+      "h6reuse-h5b05-316-i01"
+    ],
+    "h6reuse-h5b05-313-i02": [
+      "h6reuse-h5b05-313-i02"
+    ],
+    "h6reuse-h5b05-314-i01": [
+      "h6reuse-h5b05-314-i01"
+    ],
+    "h6reuse-h5b03-004-i01": [
+      "h6reuse-h5b03-004-i01"
+    ],
+    "h6reuse-h5b05-064-i01": [
+      "h6reuse-h5b05-064-i01"
+    ],
+    "h6reuse-h5b03-092-i03": [
+      "h6reuse-h5b03-092-i03"
+    ],
+    "h6reuse-h5b05-204-i04": [
+      "h6reuse-h5b05-204-i04"
+    ],
+    "h6reuse-h5b05-310-i01": [
+      "h6reuse-h5b05-310-i01"
+    ],
+    "h6reuse-h5b03-150-i02": [
+      "h6reuse-h5b03-150-i02"
+    ],
+    "h6reuse-h5b05-098-i04": [
+      "h6reuse-h5b05-098-i04"
+    ],
+    "h6reuse-h5b03-104-i01": [
+      "h6reuse-h5b03-104-i01"
+    ],
+    "h6reuse-h5b03-147-i02": [
+      "h6reuse-h5b03-147-i02"
+    ],
+    "h6reuse-h5b05-327-i01": [
+      "h6reuse-h5b05-327-i01"
+    ],
+    "h6reuse-h5b03-090-i02": [
+      "h6reuse-h5b03-090-i02"
+    ],
+    "h6reuse-h5b03-047-i02": [
+      "h6reuse-h5b03-047-i02"
+    ],
+    "h6reuse-h5b03-053-i02": [
+      "h6reuse-h5b03-053-i02"
+    ],
+    "h6reuse-h5b03-076-i02": [
+      "h6reuse-h5b03-076-i02"
+    ],
+    "h6reuse-h5b05-214-i01": [
+      "h6reuse-h5b05-214-i01"
+    ],
+    "h6reuse-h5b05-030-i03": [
+      "h6reuse-h5b05-030-i03"
+    ],
+    "h6reuse-h5b05-312-i02": [
+      "h6reuse-h5b05-312-i02"
+    ],
+    "h6reuse-h5b04-104-i01": [
+      "h6reuse-h5b04-104-i01"
+    ],
+    "h6reuse-h5b04-231-i01": [
+      "h6reuse-h5b04-231-i01"
+    ],
+    "h6reuse-h5b03-126-i01": [
+      "h6reuse-h5b03-126-i01"
+    ],
+    "h6reuse-h5b03-032-i02": [
+      "h6reuse-h5b03-032-i02"
+    ],
+    "h6reuse-h5b03-137-i01": [
+      "h6reuse-h5b03-137-i01"
+    ],
+    "h6reuse-h5b05-032-i03": [
+      "h6reuse-h5b05-032-i03"
+    ],
+    "h6reuse-h5b05-019-i01": [
+      "h6reuse-h5b05-019-i01"
+    ],
+    "h6reuse-h5b03-118-i02": [
+      "h6reuse-h5b03-118-i02"
+    ],
+    "h6reuse-h5b05-043-i02": [
+      "h6reuse-h5b05-043-i02"
+    ],
+    "h6reuse-h5b03-162-i01": [
+      "h6reuse-h5b03-162-i01"
+    ],
+    "h6reuse-h5b03-050-i01": [
+      "h6reuse-h5b03-050-i01"
+    ],
+    "h6reuse-h5b05-178-i01": [
+      "h6reuse-h5b05-178-i01"
+    ],
+    "h6reuse-h5b05-211-i01": [
+      "h6reuse-h5b05-211-i01"
+    ],
+    "h6reuse-h5b04-423-i01": [
+      "h6reuse-h5b04-423-i01"
+    ],
+    "h6reuse-h5b03-119-i03": [
+      "h6reuse-h5b03-119-i03"
+    ],
+    "h6reuse-h5b05-141-i03": [
+      "h6reuse-h5b05-141-i03"
+    ],
+    "h6reuse-h5b03-026-i01": [
+      "h6reuse-h5b03-026-i01"
+    ],
+    "h6reuse-h5b05-033-i02": [
+      "h6reuse-h5b05-033-i02"
+    ],
+    "h6reuse-h5b04-177-i01": [
+      "h6reuse-h5b04-177-i01"
+    ],
+    "h6reuse-h5b05-009-i03": [
+      "h6reuse-h5b05-009-i03"
+    ],
+    "h6reuse-h5b03-184-i01": [
+      "h6reuse-h5b03-184-i01"
+    ],
+    "h6b04-049-i02": [
+      "h6b04-049-i02"
+    ],
+    "h6b04-050-i02": [
+      "h6b04-050-i02"
+    ],
+    "h6b04-054-i02": [
+      "h6b04-054-i02"
+    ]
+  }
+}

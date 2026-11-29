@@ -1,0 +1,19 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch04 (7 files + 1 crop request)",
+  "method": "Re-hashed all 8 (match). Viewed each original, zoomed labels; made and pixel-verified the 285K crop and checked its bottom edge for any watermark.",
+  "rows": [
+    {"model": "R7-5700G", "sha256prefix": "85a27ea02a", "reading": {"sn": "9KI9615P20478"}, "verdict": "pass", "reason": "Real photo of box label; the warehouse LPN sticker is physical, not a watermark.", "entityGroup": "box:9KI9615P20478"},
+    {"model": "R7-5700X", "sha256prefix": "f5b8ca6a7c", "reading": {"model": "AMD Ryzen 7 5700X", "opn": "100-100000926WOF", "sn": "about 9LC4524U20731, small"}, "verdict": "pass", "reason": "Real photo; model clear on the AMD label and on the shop retail sticker. SN is small and angled; Codex's reading is plausible but not unambiguous; group by source photo.", "entityGroup": "box:src-f5b8ca6a7c"},
+    {"model": "R7-5700X3D", "sha256prefix": "a67072d8dc", "reading": {"model": "AMD Ryzen 7 5700X3D", "sn": "not readable"}, "verdict": "pass", "reason": "Real photo; model readable. SN too small; group by source photo.", "entityGroup": "box:src-a67072d8dc"},
+    {"model": "R7-5800X3D", "sha256prefix": "55ebee6382", "reading": {"sn": "9KR8328M30513"}, "verdict": "pass", "reason": "Real photo of box label; agrees with Codex. Differs from admitted 9KP7114W20331.", "entityGroup": "box:9KR8328M30513"},
+    {"model": "i9-14900K", "sha256prefix": "5a67c82821", "reading": {"model": "i9-14900K", "sSpec": "SRN48", "batch": "X408M704"}, "verdict": "pass", "reason": "Real photo of box side label. SRN48 is the correct S-spec for the 14900K (the earlier CeX 14900F with SRN48 was wrong for an F part).", "entityGroup": "box:X408M704"},
+    {"model": "i9-14900K", "sha256prefix": "bad0962dd4", "reading": {"model": "i9-14900K / LGA1700 on box front"}, "verdict": "pass", "reason": "Real photo of box front from a different source; group by source photo. i9-14900K box gap of 2 filled.", "entityGroup": "box:src-bad0962dd4"},
+    {"model": "i9-12900", "sha256prefix": "2f6dba6458", "reading": {"model": "i9-12900 / LGA1700 on box front sticker"}, "verdict": "pass", "reason": "Real photo; zoomed sticker reads i9-12900 (no suffix). Differs from admitted 5fe3fba4c0 source.", "entityGroup": "box:src-2f6dba6458"},
+    {"model": "Ultra 9 285K", "sha256prefix": "ba820a8ae6", "reading": {"model": "Intel Core Ultra 9 285K on physical shop price label"}, "verdict": "pass-with-crop", "reason": "Shop real photo; original carries a Subito site watermark at the bottom, so only the crop is usable. Claude cropped [0,0,810,915] (Codex suggested bottom 940, but the logo starts near y=940; 915 leaves margin). Pixel-verified; bottom edge checked clean.", "crop": "claude-crop-Ultra-9-285K-ba820a8ae6.json, SHA 3f57a87c9c3aeda8cc297a18bb5bc5866feeba3d99313e8ab916ba43dbad81f2", "entityGroup": "box:src-ba820a8ae6"}
+  ],
+  "summary": {"pass": 8},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. One crop PNG created next to its original (exclusive create)."]
+}

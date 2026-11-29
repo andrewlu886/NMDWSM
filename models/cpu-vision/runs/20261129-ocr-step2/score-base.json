@@ -1,0 +1,127 @@
+{
+ "rows": 938,
+ "summary": {
+  "holdout4": {
+   "n": 101,
+   "b4b": [
+    57,
+    0
+   ],
+   "base": [
+    57,
+    0
+   ]
+  },
+  "holdout4-borderline": {
+   "n": 1,
+   "b4b": [
+    0,
+    0
+   ],
+   "base": [
+    0,
+    0
+   ]
+  },
+  "distractor": {
+   "n": 231,
+   "b4b": [
+    4,
+    0
+   ],
+   "base": [
+    4,
+    0
+   ]
+  },
+  "fixedTest": {
+   "n": 138,
+   "b4b": [
+    74,
+    0
+   ],
+   "base": [
+    74,
+    0
+   ]
+  },
+  "blind-notLegible": {
+   "n": 138,
+   "b4b": [
+    6,
+    0
+   ],
+   "base": [
+    6,
+    0
+   ]
+  },
+  "blind-legible": {
+   "n": 56,
+   "b4b": [
+    35,
+    0
+   ],
+   "base": [
+    35,
+    0
+   ]
+  },
+  "holdout5:main-core": {
+   "n": 172,
+   "b4b": [
+    80,
+    0
+   ],
+   "base": [
+    80,
+    0
+   ]
+  },
+  "holdout5:nonCpu": {
+   "n": 30,
+   "b4b": [
+    0,
+    0
+   ],
+   "base": [
+    0,
+    0
+   ]
+  },
+  "holdout5:notLegibleSupportedCpu": {
+   "n": 37,
+   "b4b": [
+    0,
+    0
+   ],
+   "base": [
+    0,
+    0
+   ]
+  },
+  "holdout5:unsupportedCpu": {
+   "n": 30,
+   "b4b": [
+    0,
+    0
+   ],
+   "base": [
+    0,
+    0
+   ]
+  },
+  "holdout5:main-borderline": {
+   "n": 4,
+   "b4b": [
+    0,
+    0
+   ],
+   "base": [
+    0,
+    0
+   ]
+  }
+ },
+ "changes": []
+}

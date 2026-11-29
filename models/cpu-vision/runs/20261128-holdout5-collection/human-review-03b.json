@@ -1,0 +1,369 @@
+{
+  "reviewedRange": "Downloaded snapshot-03-early02: h5b03-022 through 043",
+  "method": "Contact sheets visually inspected, native-size photos inspected for retained readable CPUs. No recognition models. Tentative serials must be independently reviewed; not independent-unit proof.",
+  "eligible": [
+    {
+      "id": "h5b03-022-i02",
+      "label": "R5-7600",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9AEZ114T40755",
+      "reading": {
+        "model": "AMD Ryzen 5 7600",
+        "opn": "100-000001015",
+        "batch": "2434SUK",
+        "serial": "9AEZ114T40755"
+      },
+      "environmentNote": "Clamshell on gray wood with dark insert"
+    },
+    {
+      "id": "h5b03-023-i03",
+      "label": "R5-7600X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:023",
+      "reading": {
+        "model": "AMD Ryzen 5 7600X",
+        "opn": "100-000000593",
+        "batch": "2512SUK",
+        "serialTentative": "9ALN269D50325"
+      },
+      "environmentNote": "Warm dark clamshell; full X suffix visible"
+    },
+    {
+      "id": "h5b03-024-i01",
+      "label": "R5-7600X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:024",
+      "reading": {
+        "model": "AMD Ryzen 5 7600X",
+        "opn": "100-000000593",
+        "serialTentative": "9KA2281T20316"
+      },
+      "environmentNote": "CPU and box against white ground"
+    },
+    {
+      "id": "h5b03-024-i02",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:024",
+      "reading": {},
+      "environmentNote": "Same box-window with glare; no robust complete model"
+    },
+    {
+      "id": "h5b03-025-i01",
+      "label": "R5-5600G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9JR4084W10386",
+      "reading": {
+        "model": "AMD Ryzen 5 5600G",
+        "opn": "100-000000252",
+        "batch": "2145SUS",
+        "serial": "9JR4084W10386"
+      },
+      "environmentNote": "Warm clamshell on wood"
+    },
+    {
+      "id": "h5b03-025-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9JR4084W10386",
+      "reading": {},
+      "environmentNote": "Pin side of same CPU"
+    },
+    {
+      "id": "h5b03-025-i03",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:025-cooler",
+      "reading": {
+        "object": "be quiet CPU cooler"
+      },
+      "environmentNote": "Physical cooler on wood; no CPU"
+    },
+    {
+      "id": "h5b03-026-i01",
+      "label": "R5-5600G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9KG1429U10556",
+      "reading": {
+        "model": "AMD Ryzen 5 5600G",
+        "opn": "100-000000252",
+        "batch": "2139PGS",
+        "serial": "9KG1429U10556"
+      },
+      "environmentNote": "CPU installed in green Foxconn AM4 board"
+    },
+    {
+      "id": "h5b03-028-i01",
+      "label": "i3-13100",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X248J371",
+      "reading": {
+        "model": "Intel Core i3-13100",
+        "sSpec": "SRMBU",
+        "fpo": "X248J371"
+      },
+      "environmentNote": "Small 375x500 photo on white surface, complete model readable"
+    },
+    {
+      "id": "h5b03-029-i01",
+      "label": "i3-13100F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X545D972",
+      "reading": {
+        "model": "Intel Core i3-13100F",
+        "sSpec": "SRMBV",
+        "fpo": "X545D972"
+      },
+      "environmentNote": "CPU on rough gray wood under directional lighting"
+    },
+    {
+      "id": "h5b03-029-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:X545D972",
+      "reading": {},
+      "environmentNote": "Back of same CPU on gray wood"
+    },
+    {
+      "id": "h5b03-029-i03",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:029-cooler",
+      "reading": {
+        "object": "Thermaltake CPU cooler"
+      },
+      "environmentNote": "Physical fan/heatsink without CPU"
+    },
+    {
+      "id": "h5b03-030-i01",
+      "label": "i3-13100T",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:intel:X405L874",
+      "reading": {
+        "model": "Intel Core i3-13100T",
+        "sSpec": "SRMBT",
+        "fpo": "X405L874"
+      },
+      "environmentNote": "T suffix clear in full-size photo, unsupported by current 114 metadata labels; black fabric"
+    },
+    {
+      "id": "h5b03-031-i01",
+      "label": "i3-13100F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X239L361",
+      "reading": {
+        "model": "Intel Core i3-13100F",
+        "sSpec": "SRMBV",
+        "fpo": "X239L361"
+      },
+      "environmentNote": "CPU rotated on blue wave-pattern mat, full F suffix"
+    },
+    {
+      "id": "h5b03-031-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:X239L361",
+      "reading": {},
+      "environmentNote": "Back of same CPU"
+    },
+    {
+      "id": "h5b03-032-i02",
+      "label": "R9-7950X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9ADE211P40143",
+      "reading": {
+        "model": "AMD Ryzen 9 7950X3D",
+        "serial": "9ADE211P40143"
+      },
+      "environmentNote": "Physical side label on gray box over wooden table"
+    },
+    {
+      "id": "h5b03-035-i04",
+      "label": "R9-7950X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9KT0956R30021",
+      "reading": {
+        "model": "AMD Ryzen 9 7950X3D",
+        "serial": "9KT0956R30021"
+      },
+      "environmentNote": "Box side sticker with patterned rug background"
+    },
+    {
+      "id": "h5b03-036-i01",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:036",
+      "reading": {},
+      "environmentNote": "Physical box on gray fabric; tiny faint CPU model cannot be read robustly"
+    },
+    {
+      "id": "h5b03-037-i01",
+      "label": "R9-7950X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9MA1870D40077",
+      "reading": {
+        "model": "AMD Ryzen 9 7950X3D",
+        "opn": "100-000000908",
+        "batch": "2409PGE",
+        "serial": "9MA1870D40077"
+      },
+      "environmentNote": "Whole box with CPU against its front; full model readable on CPU"
+    },
+    {
+      "id": "h5b03-037-i02",
+      "label": "R9-7950X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9MA1870D40077",
+      "reading": {
+        "model": "AMD Ryzen 9 7950X3D",
+        "opn": "100-000000908",
+        "batch": "2409PGE",
+        "serial": "9MA1870D40077"
+      },
+      "environmentNote": "Close physical CPU on box; original separate photo, not generated crop"
+    },
+    {
+      "id": "h5b03-038-i01",
+      "label": "i7-12700K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:V134J921",
+      "reading": {
+        "model": "Intel Core i7-12700K",
+        "sSpec": "SRL4N",
+        "fpo": "V134J921"
+      },
+      "environmentNote": "Blue box front on light wood; SKU printed bottom right, identity tied to same gallery CPU"
+    },
+    {
+      "id": "h5b03-038-i02",
+      "label": "i7-12700K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:V134J921",
+      "reading": {
+        "model": "Intel Core i7-12700K",
+        "sSpec": "SRL4N",
+        "fpo": "V134J921"
+      },
+      "environmentNote": "CPU in open clamshell on same light wood"
+    },
+    {
+      "id": "h5b03-040-i01",
+      "label": "i7-12700K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:V135I804",
+      "reading": {
+        "model": "Intel Core i7-12700K",
+        "sSpec": "SRL4N",
+        "fpo": "V135I804"
+      },
+      "environmentNote": "CPU in clamshell on black desk mat; FPO letter after 135 is I"
+    },
+    {
+      "id": "h5b03-040-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:V135I804",
+      "reading": {},
+      "environmentNote": "Back of same CPU"
+    },
+    {
+      "id": "h5b03-042-i02",
+      "label": "i7-12700K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:V135I543",
+      "reading": {
+        "model": "Intel Core i7-12700K",
+        "sSpec": "SRL4N",
+        "fpo": "V135I543"
+      },
+      "environmentNote": "Warm gray CPU in clamshell on white surface; FPO I letter"
+    },
+    {
+      "id": "h5b03-042-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:V135I543",
+      "reading": {},
+      "environmentNote": "Back of same CPU"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b03-027-",
+      "reason": "Generic Ryzen box render"
+    },
+    {
+      "idPrefix": "h5b03-033-",
+      "reason": "Screenshot of Amazon product page"
+    },
+    {
+      "idPrefix": "h5b03-034-",
+      "reason": "Generic stock/render plus software screenshots, reference matches"
+    },
+    {
+      "idPrefix": "h5b03-039-",
+      "reason": "Installed kit with hidden CPU and computer-screen photos; no independent legible CPU label"
+    },
+    {
+      "idPrefix": "h5b03-041-",
+      "reason": "Intel Core logo and rendered CPU"
+    },
+    {
+      "idPrefix": "h5b03-043-",
+      "reason": "FPO deliberately pixelated/mosaicked in CPU photo; other gallery items advertising composites, invoice and software screenshot"
+    }
+  ],
+  "notRetainedReason": "Remaining inspected views are extra same-unit angles, unreadable distant views, or component/software views. Only explicitly eligible rows proceed to identity and quota audit; two views maximum per unit."
+}

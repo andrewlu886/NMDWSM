@@ -1,0 +1,12 @@
+{
+  "scope": "Collection provenance clarification before marketplace candidate selection; original protocol retained",
+  "marketplaceSourceGroup": "A public seller-profile URL, hashed to avoid retaining seller names, may identify an actual photographic source. A separate marketplace listing alone never establishes a different source. When a seller cannot be identified, retain the whole domain as one conservative source group. Visually shared studios across owners must be merged during human review.",
+  "retailSourceGroup": "One store or publisher, including all subdomains and branches, is one source unless independently documented otherwise. PayMore is always one group.",
+  "environmentEvidence": "Human note describing the actual backdrop/light/setup plus public profile-link evidence where available; distinct URLs or different model names are not environment evidence.",
+  "youtubeUserSteering": "The user explicitly allowed screenshots from inside publicly playable unboxing videos, beyond cover images. Record video URL, channel/source group, timestamp, capture method, and screenshot SHA. A video CPU shares one unit group across all captured frames and is still subject to max two images. No cover/title-based truth, no burned-in overlays/watermarks, no login/verification bypass.",
+  "youtubeProofOnly": "youtube-playback-proof-0059.jpg demonstrates playback at about 59.1335 seconds of -LVW8V5x5vQ; it is not a candidate or an eligible test photograph because the CPU text is not legible and the screenshot includes player overlays.",
+  "quotaChanges": false,
+  "qualityThresholdChanges": false,
+  "recognitionExecuted": false,
+  "frozen": false
+}

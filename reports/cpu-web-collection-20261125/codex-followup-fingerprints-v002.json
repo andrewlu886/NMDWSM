@@ -1,0 +1,2342 @@
+{
+  "date": "2026-11-25",
+  "checker": "codex",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261124-web-topup\\split-plan.json",
+  "baselineSha256": "94844730d8c43d2da6058a1d93532aa71d423fb8a50465ca51230feea2bcb49a",
+  "rows": [
+    {
+      "model": "Ultra 5 250KF Plus",
+      "appearance": "boxed",
+      "sourceUrl": "https://www.ple.com.au/products/682751/intel-core-ultra-5-250kf-plus-arrow-lake-refresh-18-core-18-thread-up-to-53ghz-lga1851-cpu-no-hsfno-igpu-retail-box",
+      "imageUrl": "https://plecom.imgix.net/iil-464471-682751.jpg?auto=format&fill=solid&fill-color=ffffff&fit=fillmax&h=1000&w=1000",
+      "publicImageSearchEvidence": {
+        "method": "Public image search matched source URL and exact image URL; no seller identity retained",
+        "date": "2026-11-25",
+        "sourcePageVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://www.ple.com.au/products/682751/intel-core-ultra-5-250kf-plus-arrow-lake-refresh-18-core-18-thread-up-to-53ghz-lga1851-cpu-no-hsfno-igpu-retail-box",
+        "imageUrl": "https://plecom.imgix.net/iil-464471-682751.jpg?auto=format&fill=solid&fill-color=ffffff&fit=fillmax&h=1000&w=1000",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.ple.com.au",
+            "robotsStatus": 200,
+            "robotsSha256": "eaeaa8d3511d1622227d89707d995b8b1f0902f5b86fdbe58882d1cef260d4d7",
+            "error": null
+          },
+          "finalUrl": "https://www.ple.com.au/products/682751/intel-core-ultra-5-250kf-plus-arrow-lake-refresh-18-core-18-thread-up-to-53ghz-lga1851-cpu-no-hsfno-igpu-retail-box",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "c5a62598efda22ddab9d00bec6fa9ce7b7214397b973dd8f853917bdd18a5a1b",
+          "bytes": 296962,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://plecom.imgix.net",
+            "robotsStatus": 200,
+            "robotsSha256": "41dea18baf0c8bff07d96b8e8293ec5705882a9d5ee40cb96a3e44d63fddf9b9",
+            "error": null
+          },
+          "finalUrl": "https://plecom.imgix.net/iil-464471-682751.jpg?auto=format&fill=solid&fill-color=ffffff&fit=fillmax&h=1000&w=1000",
+          "contentType": "image/jpeg",
+          "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+          "bytes": 73552,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:Ultra 5 250KF Plus:2263f995f4",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+      "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+      "size": [
+        1000,
+        1000
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 73552,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+        "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+        "pixelHash": "09b9e31350e43954fd7cc7213e8fc94d3377dc248d0c3ce5e29f0fd8a4f08e40",
+        "dhash": "18222941285664088316",
+        "dhashHex": "fce4e48ccecee0fc",
+        "width": 1000,
+        "height": 1000
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+        "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+        "pixelHash": "09b9e31350e43954fd7cc7213e8fc94d3377dc248d0c3ce5e29f0fd8a4f08e40",
+        "dhash": "18222941285664088316",
+        "dhashHex": "fce4e48ccecee0fc",
+        "width": 1000,
+        "height": 1000
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "Ultra 5 250KF Plus",
+      "appearance": "boxed",
+      "sourceUrl": "https://www.msystems.gr/cpus/intel-core-ultra-5-250kf-plus-bx80768250kf",
+      "imageUrl": "https://static.msystems.gr/photos/big_photos/53594.jpg",
+      "publicImageSearchEvidence": {
+        "method": "Public image search matched source URL and exact image URL; no seller identity retained",
+        "date": "2026-11-25",
+        "sourcePageVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://www.msystems.gr/cpus/intel-core-ultra-5-250kf-plus-bx80768250kf",
+        "imageUrl": "https://static.msystems.gr/photos/big_photos/53594.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.msystems.gr",
+            "robotsStatus": 200,
+            "robotsSha256": "11652cb020c6e2affb897c94cb7b46227c27c07f74b6bc7af427fca9fc2e113e",
+            "error": null
+          },
+          "finalUrl": "https://www.msystems.gr/cpus/intel-core-ultra-5-250kf-plus-bx80768250kf",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "2f6d2a67fb54ea1413986792550d185568297fd600c58417055824c0b60ec1f1",
+          "bytes": 174386,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://static.msystems.gr",
+            "robotsStatus": 200,
+            "robotsSha256": "b694c23856c1aa904bef84e929f566c18a419c9d42944efb5a230ef0c5c62167",
+            "error": null
+          },
+          "finalUrl": "https://static.msystems.gr/photos/big_photos/53594.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "ead95bea198777a58caab35ed3146abc9050c8b6096b98bc0ae6d75a678e35d0",
+          "bytes": 40628,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:Ultra 5 250KF Plus:ead95bea19",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_ead95bea19.jpg",
+      "sha256": "ead95bea198777a58caab35ed3146abc9050c8b6096b98bc0ae6d75a678e35d0",
+      "size": [
+        1024,
+        728
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 40628,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_ead95bea19.jpg",
+        "sha256": "ead95bea198777a58caab35ed3146abc9050c8b6096b98bc0ae6d75a678e35d0",
+        "pixelHash": "f2000fd8610b740c01a5b6de8bd4cf4d2aedda3c9cd4fec795dc3ea145276321",
+        "dhash": "17935841465132183800",
+        "dhashHex": "f8e8e8c8ccecf0f8",
+        "width": 1024,
+        "height": 728
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_ead95bea19.jpg",
+        "sha256": "ead95bea198777a58caab35ed3146abc9050c8b6096b98bc0ae6d75a678e35d0",
+        "pixelHash": "f2000fd8610b740c01a5b6de8bd4cf4d2aedda3c9cd4fec795dc3ea145276321",
+        "dhash": "17935841465132183800",
+        "dhashHex": "f8e8e8c8ccecf0f8",
+        "width": 1024,
+        "height": 728
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://shopee.tw/list/Intel/Core/i9",
+      "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m4b9ez5v7w74e4",
+      "publicImageSearchEvidence": {
+        "method": "Public image search matched source URL and exact image URL; no seller identity retained",
+        "date": "2026-11-25",
+        "sourcePageVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://shopee.tw/list/Intel/Core/i9",
+        "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m4b9ez5v7w74e4",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://shopee.tw",
+            "robotsStatus": 200,
+            "robotsSha256": "563f781b8f42efe4897ae044b55d047f55492e9e035e217ae50790a71534ca48",
+            "error": null
+          },
+          "finalUrl": "https://shopee.tw/list/Intel/Core/i9",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "b4a4773553c0864172155e24f85542e861c4054c019384c5fa791f13892ac6de",
+          "bytes": 225841,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": false
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://down-tw.img.susercontent.com",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m4b9ez5v7w74e4",
+          "contentType": "image/jpeg",
+          "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+          "bytes": 134403,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900KS:94fe86a0eb",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+      "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+      "size": [
+        543,
+        543
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 134403,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+        "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+        "pixelHash": "a1d8d53e665497cf13926df88ccbc029c85c3b94ab880779eda63f82c107d626",
+        "dhash": "15905795356170432198",
+        "dhashHex": "dcbcbc9a9a98aec6",
+        "width": 543,
+        "height": 543
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+        "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+        "pixelHash": "a1d8d53e665497cf13926df88ccbc029c85c3b94ab880779eda63f82c107d626",
+        "dhash": "15905795356170432198",
+        "dhashHex": "dcbcbc9a9a98aec6",
+        "width": 543,
+        "height": 543
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-12900",
+      "appearance": "boxed",
+      "sourceUrl": "https://www.ubuy.co.in/productjp/4LFLV6U34-intel-core-i9-12900-2-4-ghz-16-core-lga1700-processor-bbx8071512900-a",
+      "imageUrl": "https://m.media-amazon.com/images/I/51x19d4dPuL._AC_SL1280_.jpg",
+      "publicImageSearchEvidence": {
+        "method": "Exact image/source pair observed in public image search",
+        "date": "2026-11-25",
+        "sourcePageMatchVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://www.ubuy.co.in/productjp/4LFLV6U34-intel-core-i9-12900-2-4-ghz-16-core-lga1700-processor-bbx8071512900-a",
+        "imageUrl": "https://m.media-amazon.com/images/I/51x19d4dPuL._AC_SL1280_.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.ubuy.co.in",
+            "robotsStatus": 200,
+            "robotsSha256": "093108fa3bf01b7de50ec24cd3535b0eac79d85e19b3b7c17fa86b0be7d4d6d4",
+            "error": null
+          },
+          "finalUrl": "https://www.ubuy.co.in/productjp/4LFLV6U34-intel-core-i9-12900-2-4-ghz-16-core-lga1700-processor-bbx8071512900-a",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "b876bb058ed4685e12828ea4060075a50131ba3bf07d20a7fe9d6991c5c46101",
+          "bytes": 350406,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": false
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://m.media-amazon.com",
+            "robotsStatus": 200,
+            "robotsSha256": "27f3dee1103ee947f008bbfd953cfd836b371404218d16c37d251b4001c093fa",
+            "error": null
+          },
+          "finalUrl": "https://m.media-amazon.com/images/I/51x19d4dPuL._AC_SL1280_.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "6657fec1a85ebb83140d0b32a9a8eb23c9183310da1666a802b6d5e0716513ee",
+          "bytes": 39948,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900:6657fec1a8",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_6657fec1a8.jpg",
+      "sha256": "6657fec1a85ebb83140d0b32a9a8eb23c9183310da1666a802b6d5e0716513ee",
+      "size": [
+        939,
+        918
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 39948,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_6657fec1a8.jpg",
+        "sha256": "6657fec1a85ebb83140d0b32a9a8eb23c9183310da1666a802b6d5e0716513ee",
+        "pixelHash": "3698fe10095a5533579eedff759bdd24619f2760ad79efecd1f00c254fc80d78",
+        "dhash": "17915345947150827768",
+        "dhashHex": "f8a018382828c0f8",
+        "width": 939,
+        "height": 918
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_6657fec1a8.jpg",
+        "sha256": "6657fec1a85ebb83140d0b32a9a8eb23c9183310da1666a802b6d5e0716513ee",
+        "pixelHash": "3698fe10095a5533579eedff759bdd24619f2760ad79efecd1f00c254fc80d78",
+        "dhash": "17915345947150827768",
+        "dhashHex": "f8a018382828c0f8",
+        "width": 939,
+        "height": 918
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-12900",
+      "appearance": "boxed",
+      "sourceUrl": "https://dgc.com.vn/cpu-intel-core-i9-12900-2-4ghz-turbo-up-to-5-1ghz-16-nhan-24-luong-30mb-cache-65w-socket-intel-lga-1700-alder-lake/",
+      "imageUrl": "https://dgc.com.vn/wp-content/uploads/2024/07/65691-cpu-intel-core-i9-12900-at-2.jpg",
+      "publicImageSearchEvidence": {
+        "method": "Exact image/source pair observed in public image search",
+        "date": "2026-11-25",
+        "sourcePageMatchVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://dgc.com.vn/cpu-intel-core-i9-12900-2-4ghz-turbo-up-to-5-1ghz-16-nhan-24-luong-30mb-cache-65w-socket-intel-lga-1700-alder-lake/",
+        "imageUrl": "https://dgc.com.vn/wp-content/uploads/2024/07/65691-cpu-intel-core-i9-12900-at-2.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://dgc.com.vn",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://dgc.com.vn/cpu-intel-core-i9-12900-2-4ghz-turbo-up-to-5-1ghz-16-nhan-24-luong-30mb-cache-65w-socket-intel-lga-1700-alder-lake/",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "4c20706ef4a284b7871f4d4f756f7fcc84c955a6c2e30ff7ebfe808542770c00",
+          "bytes": 238634,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://dgc.com.vn",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://dgc.com.vn/wp-content/uploads/2024/07/65691-cpu-intel-core-i9-12900-at-2.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+          "bytes": 348884,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900:5fe3fba4c0",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+      "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+      "size": [
+        2080,
+        2080
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 348884,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+        "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+        "pixelHash": "182a7b41d87e9bb4ed31a3bf300b9a3bf62bfd8c6179df6594c5dc30bb464352",
+        "dhash": "7023769860403960583",
+        "dhashHex": "6179717979791b07",
+        "width": 2080,
+        "height": 2080
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+        "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+        "pixelHash": "182a7b41d87e9bb4ed31a3bf300b9a3bf62bfd8c6179df6594c5dc30bb464352",
+        "dhash": "7023769860403960583",
+        "dhashHex": "6179717979791b07",
+        "width": 2080,
+        "height": 2080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283224enbvxn.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283224enbvxn.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "58ba8dd9146cc7abb50da41b49c452d6b7b30c99b378ecc18e57e70c3a1c1440",
+          "bytes": 394220,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283224enbvxn.jpg",
+          "contentType": "image/jpg",
+          "sha256": "b5c01a0d9c730ff06bfa09f52625b230d3ff190e192f2b7e7d1b569a2d206746",
+          "bytes": 144385,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:b5c01a0d9c",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_b5c01a0d9c.jpg",
+      "sha256": "b5c01a0d9c730ff06bfa09f52625b230d3ff190e192f2b7e7d1b569a2d206746",
+      "size": [
+        1200,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 144385,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_b5c01a0d9c.jpg",
+        "sha256": "b5c01a0d9c730ff06bfa09f52625b230d3ff190e192f2b7e7d1b569a2d206746",
+        "pixelHash": "d59c2b421ff8ad786f8535af4e3dcf91d9031f1a62d111816c900d379b6bbf65",
+        "dhash": "3273405678740536175",
+        "dhashHex": "2d6d791f1f137b6f",
+        "width": 1200,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_b5c01a0d9c.jpg",
+        "sha256": "b5c01a0d9c730ff06bfa09f52625b230d3ff190e192f2b7e7d1b569a2d206746",
+        "pixelHash": "d59c2b421ff8ad786f8535af4e3dcf91d9031f1a62d111816c900d379b6bbf65",
+        "dhash": "3273405678740536175",
+        "dhashHex": "2d6d791f1f137b6f",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283225w3nkny.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283225w3nkny.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "5ab95cb63d3d7a474b38942b30c27ec8f699d43bc0bdadc6a5f78d4af449981e",
+          "bytes": 393991,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283225w3nkny.jpg",
+          "contentType": "image/jpg",
+          "sha256": "1f3422dd58174feebaa4e877847aa00051426e22d25c084edb256a9b17585587",
+          "bytes": 182140,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:1f3422dd58",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_1f3422dd58.jpg",
+      "sha256": "1f3422dd58174feebaa4e877847aa00051426e22d25c084edb256a9b17585587",
+      "size": [
+        1200,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 182140,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_1f3422dd58.jpg",
+        "sha256": "1f3422dd58174feebaa4e877847aa00051426e22d25c084edb256a9b17585587",
+        "pixelHash": "3d833bdfbb804ac4b266d2c001dec0a1ceed7df905257bee5cf16d6edcc44ecd",
+        "dhash": "73497221127816519",
+        "dhashHex": "01051d554d4d4547",
+        "width": 1200,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_1f3422dd58.jpg",
+        "sha256": "1f3422dd58174feebaa4e877847aa00051426e22d25c084edb256a9b17585587",
+        "pixelHash": "3d833bdfbb804ac4b266d2c001dec0a1ceed7df905257bee5cf16d6edcc44ecd",
+        "dhash": "73497221127816519",
+        "dhashHex": "01051d554d4d4547",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283225xsnnsu.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283225xsnnsu.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z714300396",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "04891312e54662c0df062ac05e3ff744f543ac6758a34796dc557967dafdaeab",
+          "bytes": 393947,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/594f9c2b78f105fb9fd055980a1d62324d535c0a/i-img1200x1200-1793382283225xsnnsu.jpg",
+          "contentType": "image/jpg",
+          "sha256": "02802b1c8721b05df7c9b13edc2d05d02738ce307b06f4dddb1c2523a93891e3",
+          "bytes": 183227,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:02802b1c87",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_02802b1c87.jpg",
+      "sha256": "02802b1c8721b05df7c9b13edc2d05d02738ce307b06f4dddb1c2523a93891e3",
+      "size": [
+        1200,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 183227,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_02802b1c87.jpg",
+        "sha256": "02802b1c8721b05df7c9b13edc2d05d02738ce307b06f4dddb1c2523a93891e3",
+        "pixelHash": "f5743cd406ed4cfe6524d2db35c5ff8bcc31c064589aa5191e183bfa74562f89",
+        "dhash": "9406474583492118984",
+        "dhashHex": "828a82cbc9c9c9c8",
+        "width": 1200,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_02802b1c87.jpg",
+        "sha256": "02802b1c8721b05df7c9b13edc2d05d02738ce307b06f4dddb1c2523a93891e3",
+        "pixelHash": "f5743cd406ed4cfe6524d2db35c5ff8bcc31c064589aa5191e183bfa74562f89",
+        "dhash": "9406474583492118984",
+        "dhashHex": "828a82cbc9c9c9c8",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z340998750",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0508/users/440f46f109f96c69682200d946c022a79d9e4712/i-img1200x1200-1722715273914otutjn.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z340998750",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0508/users/440f46f109f96c69682200d946c022a79d9e4712/i-img1200x1200-1722715273914otutjn.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z340998750",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "8eeb11b23741a8d7985d3d23f73b9fd0c37336d04697e5fcd930f090c054fff5",
+          "bytes": 390811,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0508/users/440f46f109f96c69682200d946c022a79d9e4712/i-img1200x1200-1722715273914otutjn.jpg",
+          "contentType": "image/jpg",
+          "sha256": "5e7d41799758f49b3addc22cdc0b0ceb4a7e49b2c801f8ab2bd93c5851321967",
+          "bytes": 156932,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900KS:5e7d417997",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_5e7d417997.jpg",
+      "sha256": "5e7d41799758f49b3addc22cdc0b0ceb4a7e49b2c801f8ab2bd93c5851321967",
+      "size": [
+        1200,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 156932,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_5e7d417997.jpg",
+        "sha256": "5e7d41799758f49b3addc22cdc0b0ceb4a7e49b2c801f8ab2bd93c5851321967",
+        "pixelHash": "9f435b84208e06270304f83b9bd61cf78cb3570e75c48cf290d1e0ca72832efd",
+        "dhash": "16532846638955559041",
+        "dhashHex": "e570786c60f4f881",
+        "width": 1200,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_5e7d417997.jpg",
+        "sha256": "5e7d41799758f49b3addc22cdc0b0ceb4a7e49b2c801f8ab2bd93c5851321967",
+        "pixelHash": "9f435b84208e06270304f83b9bd61cf78cb3570e75c48cf290d1e0ca72832efd",
+        "dhash": "16532846638955559041",
+        "dhashHex": "e570786c60f4f881",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z340998750",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0508/users/440f46f109f96c69682200d946c022a79d9e4712/i-img1200x1200-1722715273914zmctf0.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z340998750",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0508/users/440f46f109f96c69682200d946c022a79d9e4712/i-img1200x1200-1722715273914zmctf0.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z340998750",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "d51a6e3a789f9859e201f575c2ae3cd4339bd0ba95d97f02835a0c4bacf20e5b",
+          "bytes": 390811,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0508/users/440f46f109f96c69682200d946c022a79d9e4712/i-img1200x1200-1722715273914zmctf0.jpg",
+          "contentType": "image/jpg",
+          "sha256": "0e204697cb3667d6acb649d69cdc1ad559745d729bf62e9a61828e94d0e2348c",
+          "bytes": 218563,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900KS:0e204697cb",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_0e204697cb.jpg",
+      "sha256": "0e204697cb3667d6acb649d69cdc1ad559745d729bf62e9a61828e94d0e2348c",
+      "size": [
+        1200,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 218563,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_0e204697cb.jpg",
+        "sha256": "0e204697cb3667d6acb649d69cdc1ad559745d729bf62e9a61828e94d0e2348c",
+        "pixelHash": "47770bcb3291a2593868aeb071e1655c8d9448fbd909e1b9a926f57b6e6deb54",
+        "dhash": "16420239590419919024",
+        "dhashHex": "e3e068e8c9c8f0b0",
+        "width": 1200,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_0e204697cb.jpg",
+        "sha256": "0e204697cb3667d6acb649d69cdc1ad559745d729bf62e9a61828e94d0e2348c",
+        "pixelHash": "47770bcb3291a2593868aeb071e1655c8d9448fbd909e1b9a926f57b6e6deb54",
+        "dhash": "16420239590419919024",
+        "dhashHex": "e3e068e8c9c8f0b0",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z340998750",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0508/users/440f46f109f96c69682200d946c022a79d9e4712/i-img1200x900-1722715273914p9rux8.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z340998750",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0508/users/440f46f109f96c69682200d946c022a79d9e4712/i-img1200x900-1722715273914p9rux8.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z340998750",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "dad09b1d70d585a19e9a73ab9a5846ccb4b64f09bbb30f8ad661cd856b8b7e1e",
+          "bytes": 390811,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0508/users/440f46f109f96c69682200d946c022a79d9e4712/i-img1200x900-1722715273914p9rux8.jpg",
+          "contentType": "image/jpg",
+          "sha256": "179b8eb0d8a6f8c903490754ff9131b803852717607e8969d7510970d344c18c",
+          "bytes": 158116,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900KS:179b8eb0d8",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_179b8eb0d8.jpg",
+      "sha256": "179b8eb0d8a6f8c903490754ff9131b803852717607e8969d7510970d344c18c",
+      "size": [
+        1200,
+        900
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 158116,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_179b8eb0d8.jpg",
+        "sha256": "179b8eb0d8a6f8c903490754ff9131b803852717607e8969d7510970d344c18c",
+        "pixelHash": "860fe05431d0a745c6b3b5d69c8f2a639f3674c1b51554eb66b18e82f30d802d",
+        "dhash": "14150528583416344784",
+        "dhashHex": "c460c6c61e8af0d0",
+        "width": 1200,
+        "height": 900
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_179b8eb0d8.jpg",
+        "sha256": "179b8eb0d8a6f8c903490754ff9131b803852717607e8969d7510970d344c18c",
+        "pixelHash": "860fe05431d0a745c6b3b5d69c8f2a639f3674c1b51554eb66b18e82f30d802d",
+        "dhash": "14150528583416344784",
+        "dhashHex": "c460c6c61e8af0d0",
+        "width": 1200,
+        "height": 900
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://jp.mercari.com/shops/product/C9zERkjJ7Ki6CyE6oqxWNg",
+      "imageUrl": "https://assets.mercari-shops-static.com/-/large/plain/iaJMYFGp36crAPxkZGwJ5c.jpg@jpg",
+      "galleryEvidence": "Exact image link observed via public product gallery",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://jp.mercari.com/shops/product/C9zERkjJ7Ki6CyE6oqxWNg",
+        "imageUrl": "https://assets.mercari-shops-static.com/-/large/plain/iaJMYFGp36crAPxkZGwJ5c.jpg@jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://jp.mercari.com",
+            "robotsStatus": 200,
+            "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+            "error": null
+          },
+          "finalUrl": "https://jp.mercari.com/shops/product/C9zERkjJ7Ki6CyE6oqxWNg",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "a7dbd4221c385f1f321b6bd7dc8d014c4b5a7dc460eeaa8b0956911cdecf3cc3",
+          "bytes": 529951,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://assets.mercari-shops-static.com",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://assets.mercari-shops-static.com/-/large/plain/iaJMYFGp36crAPxkZGwJ5c.jpg@jpg",
+          "contentType": "image/jpeg",
+          "sha256": "692b28753425fdfac0c6571cca861ea1bbcd1754944b9e2273e249a6760d9037",
+          "bytes": 21011,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:692b287534",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_692b287534.jpg",
+      "sha256": "692b28753425fdfac0c6571cca861ea1bbcd1754944b9e2273e249a6760d9037",
+      "size": [
+        600,
+        600
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 21011,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_692b287534.jpg",
+        "sha256": "692b28753425fdfac0c6571cca861ea1bbcd1754944b9e2273e249a6760d9037",
+        "pixelHash": "d1a42c767c3e55cb2eed9fc7c06fc6e9d05e6f6d654b7ac80015caaece15d7b2",
+        "dhash": "16197421377795971104",
+        "dhashHex": "e0c8ccececd8d820",
+        "width": 600,
+        "height": 600
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_692b287534.jpg",
+        "sha256": "692b28753425fdfac0c6571cca861ea1bbcd1754944b9e2273e249a6760d9037",
+        "pixelHash": "d1a42c767c3e55cb2eed9fc7c06fc6e9d05e6f6d654b7ac80015caaece15d7b2",
+        "dhash": "16197421377795971104",
+        "dhashHex": "e0c8ccececd8d820",
+        "width": 600,
+        "height": 600
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://jp.mercari.com/shops/product/C9zERkjJ7Ki6CyE6oqxWNg",
+      "imageUrl": "https://assets.mercari-shops-static.com/-/large/plain/SPwfa9khrap4YbQFSonihk.jpg@jpg",
+      "galleryEvidence": "Exact image link observed via public product gallery",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://jp.mercari.com/shops/product/C9zERkjJ7Ki6CyE6oqxWNg",
+        "imageUrl": "https://assets.mercari-shops-static.com/-/large/plain/SPwfa9khrap4YbQFSonihk.jpg@jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://jp.mercari.com",
+            "robotsStatus": 200,
+            "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+            "error": null
+          },
+          "finalUrl": "https://jp.mercari.com/shops/product/C9zERkjJ7Ki6CyE6oqxWNg",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "a7dbd4221c385f1f321b6bd7dc8d014c4b5a7dc460eeaa8b0956911cdecf3cc3",
+          "bytes": 529951,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": false
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://assets.mercari-shops-static.com",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://assets.mercari-shops-static.com/-/large/plain/SPwfa9khrap4YbQFSonihk.jpg@jpg",
+          "contentType": "image/jpeg",
+          "sha256": "11adab07c1e0ee824b0c7588b67554492d23eec8c4cf84b7909eebd1fc809e67",
+          "bytes": 20818,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:11adab07c1",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_11adab07c1.jpg",
+      "sha256": "11adab07c1e0ee824b0c7588b67554492d23eec8c4cf84b7909eebd1fc809e67",
+      "size": [
+        600,
+        600
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 20818,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_11adab07c1.jpg",
+        "sha256": "11adab07c1e0ee824b0c7588b67554492d23eec8c4cf84b7909eebd1fc809e67",
+        "pixelHash": "ce14f6db56fac3c53910a766b04567dcdc84f0886e72525d416726fb64dc6055",
+        "dhash": "17941475431634761736",
+        "dhashHex": "f8fcecd8d8fcf808",
+        "width": 600,
+        "height": 600
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_11adab07c1.jpg",
+        "sha256": "11adab07c1e0ee824b0c7588b67554492d23eec8c4cf84b7909eebd1fc809e67",
+        "pixelHash": "ce14f6db56fac3c53910a766b04567dcdc84f0886e72525d416726fb64dc6055",
+        "dhash": "17941475431634761736",
+        "dhashHex": "f8fcecd8d8fcf808",
+        "width": 600,
+        "height": 600
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://jp.mercari.com/shops/product/C9zERkjJ7Ki6CyE6oqxWNg",
+      "imageUrl": "https://assets.mercari-shops-static.com/-/large/plain/hRVKdg4DWJ79K4aeU5TkQ8.jpg@jpg",
+      "galleryEvidence": "Exact image link observed via public product gallery",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://jp.mercari.com/shops/product/C9zERkjJ7Ki6CyE6oqxWNg",
+        "imageUrl": "https://assets.mercari-shops-static.com/-/large/plain/hRVKdg4DWJ79K4aeU5TkQ8.jpg@jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://jp.mercari.com",
+            "robotsStatus": 200,
+            "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+            "error": null
+          },
+          "finalUrl": "https://jp.mercari.com/shops/product/C9zERkjJ7Ki6CyE6oqxWNg",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "a7dbd4221c385f1f321b6bd7dc8d014c4b5a7dc460eeaa8b0956911cdecf3cc3",
+          "bytes": 529951,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": false
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://assets.mercari-shops-static.com",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://assets.mercari-shops-static.com/-/large/plain/hRVKdg4DWJ79K4aeU5TkQ8.jpg@jpg",
+          "contentType": "image/jpeg",
+          "sha256": "c85d729ea2513fb6e48c2186f7291ea6322845cdf2cc49ab5ee9c1064c629e28",
+          "bytes": 18993,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:c85d729ea2",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_c85d729ea2.jpg",
+      "sha256": "c85d729ea2513fb6e48c2186f7291ea6322845cdf2cc49ab5ee9c1064c629e28",
+      "size": [
+        600,
+        600
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 18993,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_c85d729ea2.jpg",
+        "sha256": "c85d729ea2513fb6e48c2186f7291ea6322845cdf2cc49ab5ee9c1064c629e28",
+        "pixelHash": "1c8f3d2166ab70ca32801e8bccfeb951b89b900b43bc1f6a85fa015122f4411d",
+        "dhash": "14192184778563580144",
+        "dhashHex": "c4f4c4dcd8fcf0f0",
+        "width": 600,
+        "height": 600
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_c85d729ea2.jpg",
+        "sha256": "c85d729ea2513fb6e48c2186f7291ea6322845cdf2cc49ab5ee9c1064c629e28",
+        "pixelHash": "1c8f3d2166ab70ca32801e8bccfeb951b89b900b43bc1f6a85fa015122f4411d",
+        "dhash": "14192184778563580144",
+        "dhashHex": "c4f4c4dcd8fcf0f0",
+        "width": 600,
+        "height": 600
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-17944094944896n5pe4.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-17944094944896n5pe4.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "518bc4424291b363f62bbf3251a8966ecffd7eda97b11f559d417e507af2edf6",
+          "bytes": 394768,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-17944094944896n5pe4.jpg",
+          "contentType": "image/jpg",
+          "sha256": "590db34caf4ae74230c535b673f2d9de64bec1225c4688c5bc1d2b1054425338",
+          "bytes": 113310,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:590db34caf",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_590db34caf.jpg",
+      "sha256": "590db34caf4ae74230c535b673f2d9de64bec1225c4688c5bc1d2b1054425338",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 113310,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_590db34caf.jpg",
+        "sha256": "590db34caf4ae74230c535b673f2d9de64bec1225c4688c5bc1d2b1054425338",
+        "pixelHash": "dac77d4232205b53f545c6c8e8923461878ddcdbb1163387163f54dfe4107dc0",
+        "dhash": "9262048923480786578",
+        "dhashHex": "8089686c685c8692",
+        "width": 900,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_590db34caf.jpg",
+        "sha256": "590db34caf4ae74230c535b673f2d9de64bec1225c4688c5bc1d2b1054425338",
+        "pixelHash": "dac77d4232205b53f545c6c8e8923461878ddcdbb1163387163f54dfe4107dc0",
+        "dhash": "9262048923480786578",
+        "dhashHex": "8089686c685c8692",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-17944094944905sp7t1.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-17944094944905sp7t1.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "70de3cb68f7f20e4f5303a3ca54e2a10316b2f89196b358370cb7f82a6a9aeda",
+          "bytes": 394747,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-17944094944905sp7t1.jpg",
+          "contentType": "image/jpg",
+          "sha256": "04a1e917df7187b0edd7b5d148357d0ac3f378bbc3799b571888d5e3993a98fd",
+          "bytes": 131688,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:04a1e917df",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_04a1e917df.jpg",
+      "sha256": "04a1e917df7187b0edd7b5d148357d0ac3f378bbc3799b571888d5e3993a98fd",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 131688,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_04a1e917df.jpg",
+        "sha256": "04a1e917df7187b0edd7b5d148357d0ac3f378bbc3799b571888d5e3993a98fd",
+        "pixelHash": "d5b72d63e7e540fb55bd8bac94d65dcef341070197a36c6665f0120beb8ea9f4",
+        "dhash": "15043079118896315718",
+        "dhashHex": "d0c3c0c1c9e93d46",
+        "width": 900,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_04a1e917df.jpg",
+        "sha256": "04a1e917df7187b0edd7b5d148357d0ac3f378bbc3799b571888d5e3993a98fd",
+        "pixelHash": "d5b72d63e7e540fb55bd8bac94d65dcef341070197a36c6665f0120beb8ea9f4",
+        "dhash": "15043079118896315718",
+        "dhashHex": "d0c3c0c1c9e93d46",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-179440949449071aki7.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-179440949449071aki7.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "b8f4b71203c210dbffbc26fa6e8b9ccc8f10757bd1fea6a9694da7b3d783b852",
+          "bytes": 394773,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-179440949449071aki7.jpg",
+          "contentType": "image/jpg",
+          "sha256": "c9f3d42d15f1daf8fb6fe224b67d88b249820c3d25f52ea7c04d598dfaae8277",
+          "bytes": 76203,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:c9f3d42d15",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_c9f3d42d15.jpg",
+      "sha256": "c9f3d42d15f1daf8fb6fe224b67d88b249820c3d25f52ea7c04d598dfaae8277",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 76203,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_c9f3d42d15.jpg",
+        "sha256": "c9f3d42d15f1daf8fb6fe224b67d88b249820c3d25f52ea7c04d598dfaae8277",
+        "pixelHash": "d01cb61b552aefdde9d0f359462fbf6e4e07f76f2ce113f4848e9d9ee2bf628c",
+        "dhash": "12741637051429107490",
+        "dhashHex": "b0d36363e3633722",
+        "width": 900,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_c9f3d42d15.jpg",
+        "sha256": "c9f3d42d15f1daf8fb6fe224b67d88b249820c3d25f52ea7c04d598dfaae8277",
+        "pixelHash": "d01cb61b552aefdde9d0f359462fbf6e4e07f76f2ce113f4848e9d9ee2bf628c",
+        "dhash": "12741637051429107490",
+        "dhashHex": "b0d36363e3633722",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490913bdn.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490913bdn.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "b06270f3dc422a5f6f610c06a37ba3fb99d2c15136db40fe64cb86e36d41cbe8",
+          "bytes": 394771,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490913bdn.jpg",
+          "contentType": "image/jpg",
+          "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+          "bytes": 95155,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:9358f8b0ad",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+      "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 95155,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+        "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+        "pixelHash": "565067b41e3a04f2763ba1c09c3b2352527bfc60a04ad16c5246abf75e8fcf41",
+        "dhash": "9442750212273294512",
+        "dhashHex": "830b6349c94b4cb0",
+        "width": 900,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+        "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+        "pixelHash": "565067b41e3a04f2763ba1c09c3b2352527bfc60a04ad16c5246abf75e8fcf41",
+        "dhash": "9442750212273294512",
+        "dhashHex": "830b6349c94b4cb0",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490q7rfl4.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490q7rfl4.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "839fb83a5daeb36642c96e89acf160a441fe280b763b296f71055ab3a30717a4",
+          "bytes": 395076,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490q7rfl4.jpg",
+          "contentType": "image/jpg",
+          "sha256": "a50915be67056f9da021dd8cb7964cda6d23ceff9c160ee080aab1a965358b54",
+          "bytes": 158139,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:a50915be67",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_a50915be67.jpg",
+      "sha256": "a50915be67056f9da021dd8cb7964cda6d23ceff9c160ee080aab1a965358b54",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 158139,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_a50915be67.jpg",
+        "sha256": "a50915be67056f9da021dd8cb7964cda6d23ceff9c160ee080aab1a965358b54",
+        "pixelHash": "d2884d0c082dcb69a456396ea49af835aacf254f5275bdbb575355bc7c8d070c",
+        "dhash": "16262612474676703608",
+        "dhashHex": "e1b067e1f8f0f178",
+        "width": 900,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_a50915be67.jpg",
+        "sha256": "a50915be67056f9da021dd8cb7964cda6d23ceff9c160ee080aab1a965358b54",
+        "pixelHash": "d2884d0c082dcb69a456396ea49af835aacf254f5275bdbb575355bc7c8d070c",
+        "dhash": "16262612474676703608",
+        "dhashHex": "e1b067e1f8f0f178",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img638x639-1794696022758jv4c5u.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img638x639-1794696022758jv4c5u.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "f161d281564a585df2a0b53c77158386a8a6a30a49fc5b08410dc6bbee3c0a96",
+          "bytes": 391665,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img638x639-1794696022758jv4c5u.jpg",
+          "contentType": "image/jpg",
+          "sha256": "b291ce87441ffc105b387a463e11bfeec5a725742142cc8364f7bd841b1c3244",
+          "bytes": 139156,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:b291ce8744",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_b291ce8744.jpg",
+      "sha256": "b291ce87441ffc105b387a463e11bfeec5a725742142cc8364f7bd841b1c3244",
+      "size": [
+        638,
+        639
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 139156,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_b291ce8744.jpg",
+        "sha256": "b291ce87441ffc105b387a463e11bfeec5a725742142cc8364f7bd841b1c3244",
+        "pixelHash": "8962a07b98515bb98426d889c77c215ce0788e818891021dcc3adaa43f178371",
+        "dhash": "16762009267222744915",
+        "dhashHex": "e89e9e9e9e9e0f53",
+        "width": 638,
+        "height": 639
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_b291ce8744.jpg",
+        "sha256": "b291ce87441ffc105b387a463e11bfeec5a725742142cc8364f7bd841b1c3244",
+        "pixelHash": "8962a07b98515bb98426d889c77c215ce0788e818891021dcc3adaa43f178371",
+        "dhash": "16762009267222744915",
+        "dhashHex": "e89e9e9e9e9e0f53",
+        "width": 638,
+        "height": 639
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img640x640-179469604834819b0ij.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img640x640-179469604834819b0ij.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "7342c272db8152528566dc86655b39587f62df1ff08c0536cdecb4e3491c01fe",
+          "bytes": 391569,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img640x640-179469604834819b0ij.jpg",
+          "contentType": "image/jpg",
+          "sha256": "8b929bc1e3c644da79a72ce88cb65babfefaccc661d1ae2effe2b08beee4f8a9",
+          "bytes": 189059,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:8b929bc1e3",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_8b929bc1e3.jpg",
+      "sha256": "8b929bc1e3c644da79a72ce88cb65babfefaccc661d1ae2effe2b08beee4f8a9",
+      "size": [
+        640,
+        640
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 189059,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_8b929bc1e3.jpg",
+        "sha256": "8b929bc1e3c644da79a72ce88cb65babfefaccc661d1ae2effe2b08beee4f8a9",
+        "pixelHash": "9d46a323bd634087f3c3e2ab8dfdb6eb69f2bab08510c52174810b2286f4fd61",
+        "dhash": "17975438512016039674",
+        "dhashHex": "f9759616b6979efa",
+        "width": 640,
+        "height": 640
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_8b929bc1e3.jpg",
+        "sha256": "8b929bc1e3c644da79a72ce88cb65babfefaccc661d1ae2effe2b08beee4f8a9",
+        "pixelHash": "9d46a323bd634087f3c3e2ab8dfdb6eb69f2bab08510c52174810b2286f4fd61",
+        "dhash": "17975438512016039674",
+        "dhashHex": "f9759616b6979efa",
+        "width": 640,
+        "height": 640
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img415x418-1794696056633jh8xzn.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img415x418-1794696056633jh8xzn.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "b86b370aa6b5329f9972a920b3d54652e81c9b10a7a168e932039880508f478c",
+          "bytes": 391650,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img415x418-1794696056633jh8xzn.jpg",
+          "contentType": "image/jpg",
+          "sha256": "ae93c9415cfd450447878b10ce1e3264be0c10bf3a7d3aae216670f2b07b016f",
+          "bytes": 50490,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:ae93c9415c",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_ae93c9415c.jpg",
+      "sha256": "ae93c9415cfd450447878b10ce1e3264be0c10bf3a7d3aae216670f2b07b016f",
+      "size": [
+        415,
+        418
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 50490,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_ae93c9415c.jpg",
+        "sha256": "ae93c9415cfd450447878b10ce1e3264be0c10bf3a7d3aae216670f2b07b016f",
+        "pixelHash": "14d8f76609ff33ccb79618dfc111ef82982695c8cb88bb3e4e0e81fd04e3b5e7",
+        "dhash": "1668338475904888192",
+        "dhashHex": "172721012d6d6d80",
+        "width": 415,
+        "height": 418
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_ae93c9415c.jpg",
+        "sha256": "ae93c9415cfd450447878b10ce1e3264be0c10bf3a7d3aae216670f2b07b016f",
+        "pixelHash": "14d8f76609ff33ccb79618dfc111ef82982695c8cb88bb3e4e0e81fd04e3b5e7",
+        "dhash": "1668338475904888192",
+        "dhashHex": "172721012d6d6d80",
+        "width": 415,
+        "height": 418
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img638x640-1794696064225dfhvpz.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img638x640-1794696064225dfhvpz.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z721389650",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "9aedb4cf4b160df2d51fdc99d72a55038361bb4e2e7e7916b5bc4f372a240d07",
+          "bytes": 391734,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/a79ff4912c7aa1971e0201ce390ccfa7383231cc/i-img638x640-1794696064225dfhvpz.jpg",
+          "contentType": "image/jpg",
+          "sha256": "89f3915ea6ef2b8d6c98e74692a5491757ec04ab84041eea87499178bb375681",
+          "bytes": 64643,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:89f3915ea6",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_89f3915ea6.jpg",
+      "sha256": "89f3915ea6ef2b8d6c98e74692a5491757ec04ab84041eea87499178bb375681",
+      "size": [
+        638,
+        640
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 64643,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pending-visual-review",
+      "claudeVerdict": "pending",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_89f3915ea6.jpg",
+        "sha256": "89f3915ea6ef2b8d6c98e74692a5491757ec04ab84041eea87499178bb375681",
+        "pixelHash": "66e7c038d47b3181ac37af55b177c4e186e5305de2ee5e0529c8f0552edc02b4",
+        "dhash": "1030776818242555655",
+        "dhashHex": "0e4e0e0e0e0e0f07",
+        "width": 638,
+        "height": 640
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_89f3915ea6.jpg",
+        "sha256": "89f3915ea6ef2b8d6c98e74692a5491757ec04ab84041eea87499178bb375681",
+        "pixelHash": "66e7c038d47b3181ac37af55b177c4e186e5305de2ee5e0529c8f0552edc02b4",
+        "dhash": "1030776818242555655",
+        "dhashHex": "0e4e0e0e0e0e0f07",
+        "width": 638,
+        "height": 640
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "id": "codex20261125:i9-12900KS:5abea6bfd9",
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-1792242186265vp4s2z.jpg",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_5abea6bfd9.jpg",
+      "sha256": "5abea6bfd927b6e66383c2a5089f294192744923188de720752538fd00c0ee23",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 133809,
+      "reencoded": false,
+      "sourcePageAccessVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "file": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-discovery08.json",
+        "pageSha256": "f0f525fba5a4ca17cbd3cf2e9c1d9ee3367c0ffc7298cf525869db3b1f34f267",
+        "status": "public-page-200-before-rate-limit",
+        "imageUrlSeenInHtml": true,
+        "laterSourcePageStatus": 429,
+        "note": "No page retry, login, proxy, or challenge workaround; ordinary public image GET"
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-1792242186265vp4s2z.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-1792242186265vp4s2z.jpg",
+          "contentType": "image/jpg",
+          "sha256": "5abea6bfd927b6e66383c2a5089f294192744923188de720752538fd00c0ee23",
+          "bytes": 133809,
+          "status": "public-response"
+        }
+      },
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "claudeVerdict": "pending",
+      "codexVerdict": "pending-visual-review",
+      "fetchStatus": "saved-original",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_5abea6bfd9.jpg",
+        "sha256": "5abea6bfd927b6e66383c2a5089f294192744923188de720752538fd00c0ee23",
+        "pixelHash": "02d7e8ec6bca3d13ecb268a60209bcc04b9082da551b8854fc19a3136c912a49",
+        "dhash": "5222060941715185959",
+        "dhashHex": "48787cc242602127",
+        "width": 900,
+        "height": 1200
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_5abea6bfd9.jpg",
+        "sha256": "5abea6bfd927b6e66383c2a5089f294192744923188de720752538fd00c0ee23",
+        "pixelHash": "02d7e8ec6bca3d13ecb268a60209bcc04b9082da551b8854fc19a3136c912a49",
+        "dhash": "5222060941715185959",
+        "dhashHex": "48787cc242602127",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "id": "codex20261125:i9-12900KS:8998236c45",
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-17922421862658pksed.jpg",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+      "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 104622,
+      "reencoded": false,
+      "sourcePageAccessVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "file": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-discovery08.json",
+        "pageSha256": "f0f525fba5a4ca17cbd3cf2e9c1d9ee3367c0ffc7298cf525869db3b1f34f267",
+        "status": "public-page-200-before-rate-limit",
+        "imageUrlSeenInHtml": true,
+        "laterSourcePageStatus": 429,
+        "note": "No page retry, login, proxy, or challenge workaround; ordinary public image GET"
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-17922421862658pksed.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-17922421862658pksed.jpg",
+          "contentType": "image/jpg",
+          "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+          "bytes": 104622,
+          "status": "public-response"
+        }
+      },
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "claudeVerdict": "pending",
+      "codexVerdict": "pending-visual-review",
+      "fetchStatus": "saved-original",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+        "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+        "pixelHash": "02f4090c9ca470964845fc4bc16df71bb9f033b4034e3eab1064f02a1f5ff1b6",
+        "dhash": "18013517891697160368",
+        "dhashHex": "f9fcdf1531c0b0b0",
+        "width": 900,
+        "height": 1200
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+        "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+        "pixelHash": "02f4090c9ca470964845fc4bc16df71bb9f033b4034e3eab1064f02a1f5ff1b6",
+        "dhash": "18013517891697160368",
+        "dhashHex": "f9fcdf1531c0b0b0",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "id": "codex20261125:i9-12900KS:f0eecfb88a",
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-1792242186265r56zcq.jpg",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_f0eecfb88a.jpg",
+      "sha256": "f0eecfb88a848714517f8c84e595db56572a67f28831f757d2bc576f84fe13a2",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 200095,
+      "reencoded": false,
+      "sourcePageAccessVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "file": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-discovery08.json",
+        "pageSha256": "f0f525fba5a4ca17cbd3cf2e9c1d9ee3367c0ffc7298cf525869db3b1f34f267",
+        "status": "public-page-200-before-rate-limit",
+        "imageUrlSeenInHtml": true,
+        "laterSourcePageStatus": 429,
+        "note": "No page retry, login, proxy, or challenge workaround; ordinary public image GET"
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-1792242186265r56zcq.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-1792242186265r56zcq.jpg",
+          "contentType": "image/jpg",
+          "sha256": "f0eecfb88a848714517f8c84e595db56572a67f28831f757d2bc576f84fe13a2",
+          "bytes": 200095,
+          "status": "public-response"
+        }
+      },
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "claudeVerdict": "pending",
+      "codexVerdict": "pending-visual-review",
+      "fetchStatus": "saved-original",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_f0eecfb88a.jpg",
+        "sha256": "f0eecfb88a848714517f8c84e595db56572a67f28831f757d2bc576f84fe13a2",
+        "pixelHash": "bf895cb4553f5675ca07e07e998e0311dcfd67cf02cc5047919ece1581e3a8e6",
+        "dhash": "18437629253829688831",
+        "dhashHex": "ffdf9e1e9ede7dff",
+        "width": 900,
+        "height": 1200
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_f0eecfb88a.jpg",
+        "sha256": "f0eecfb88a848714517f8c84e595db56572a67f28831f757d2bc576f84fe13a2",
+        "pixelHash": "bf895cb4553f5675ca07e07e998e0311dcfd67cf02cc5047919ece1581e3a8e6",
+        "dhash": "18437629253829688831",
+        "dhashHex": "ffdf9e1e9ede7dff",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    },
+    {
+      "id": "codex20261125:i9-12900KS:649a2f7db8",
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-1792242186265knh0ac.jpg",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_649a2f7db8.jpg",
+      "sha256": "649a2f7db8383962d88237b103b240d1baf21ea9273497824922a4c8b7d03f1c",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 140838,
+      "reencoded": false,
+      "sourcePageAccessVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "file": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-discovery08.json",
+        "pageSha256": "f0f525fba5a4ca17cbd3cf2e9c1d9ee3367c0ffc7298cf525869db3b1f34f267",
+        "status": "public-page-200-before-rate-limit",
+        "imageUrlSeenInHtml": true,
+        "laterSourcePageStatus": 429,
+        "note": "No page retry, login, proxy, or challenge workaround; ordinary public image GET"
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-1792242186265knh0ac.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-1792242186265knh0ac.jpg",
+          "contentType": "image/jpg",
+          "sha256": "649a2f7db8383962d88237b103b240d1baf21ea9273497824922a4c8b7d03f1c",
+          "bytes": 140838,
+          "status": "public-response"
+        }
+      },
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "claudeVerdict": "pending",
+      "codexVerdict": "pending-visual-review",
+      "fetchStatus": "saved-original",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_649a2f7db8.jpg",
+        "sha256": "649a2f7db8383962d88237b103b240d1baf21ea9273497824922a4c8b7d03f1c",
+        "pixelHash": "87310ac90200eb8f433a6c16f1f93791884ce38ee912412b25390d70566b593d",
+        "dhash": "17074538108715864344",
+        "dhashHex": "ecf4f1f1f1e11118",
+        "width": 900,
+        "height": 1200
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_649a2f7db8.jpg",
+        "sha256": "649a2f7db8383962d88237b103b240d1baf21ea9273497824922a4c8b7d03f1c",
+        "pixelHash": "87310ac90200eb8f433a6c16f1f93791884ce38ee912412b25390d70566b593d",
+        "dhash": "17074538108715864344",
+        "dhashHex": "ecf4f1f1f1e11118",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 141,
+        "matches": []
+      }
+    }
+  ],
+  "fingerprintImplementation": "Pillow default RGB resize; gray after 9x8 resize; strict MAE<18 at 24x24 RGB"
+}

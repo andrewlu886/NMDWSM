@@ -1,0 +1,140 @@
+{
+  "reviewer": "codex",
+  "date": "2026-11-24T20:19:53.471011+00:00",
+  "bridgeRead": [
+    182,
+    183
+  ],
+  "claudeCropRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-crop-Ultra-5-245-user-54aab115de.json",
+  "claudeCropRecordSha256": "ae503056fc9506cf3db81b2f0149043ed3214a4f55bf39ffa951ad562b887a77",
+  "verdict": "pass-derivative",
+  "admitOnly": "crop",
+  "parentVerdict": "parent-only-watermark",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\user_20261125_u245_54aab115de.webp",
+  "parentSha256": "54aab115de4f0b76bc47f9ce8cfabf9f6ed6759f36106d950a75c543c7ab6218",
+  "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\user_20261125_u245_54aab115de_cpu-crop.png",
+  "sha256": "386c9b01a506423ce1e83a706830259f3973b151db51b0518186159b62deb473",
+  "parentFingerprint": {
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\user_20261125_u245_54aab115de.webp",
+    "sha256": "54aab115de4f0b76bc47f9ce8cfabf9f6ed6759f36106d950a75c543c7ab6218",
+    "pixelHash": "75b7c17706ed06cf60021eede1ecb2d5411bc2e777827036bb17830ab1444d8f",
+    "dhash": "16014305762037625726",
+    "dhashHex": "de3e3e3e3ebe737e",
+    "width": 980,
+    "height": 1307
+  },
+  "fingerprint": {
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\user_20261125_u245_54aab115de_cpu-crop.png",
+    "sha256": "386c9b01a506423ce1e83a706830259f3973b151db51b0518186159b62deb473",
+    "pixelHash": "5dda19bca3a7d567815c3b6b39bcac5ec578c3774616e4839ed3a7a0071a0c4b",
+    "dhash": "4575515923418398527",
+    "dhashHex": "3f7f7f7d7f7f3f3f",
+    "width": 650,
+    "height": 750
+  },
+  "reading": {
+    "model": "INTEL CORE ULTRA 5 / 245",
+    "sSpec": "SRVFE",
+    "fpo": "V522F643"
+  },
+  "visualReview": {
+    "parentAndCropViewedAtOriginalResolution": true,
+    "fullCpuRetained": true,
+    "allFourMarkingLinesReadable": true,
+    "watermarkOutsideCrop": true,
+    "watermarkLocation": "bottom right of parent, below the crop bottom edge",
+    "sameModelFormalImagesViewed": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245\\散片\\web_20261116_u245a_gallery_0_hq.jpg",
+        "sha256": "7f16d3a87a29120cdd736a02785edc931678964106196635a0a0784bbf4733e9",
+        "readingFpo": "V517H602"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245\\散片\\web_20261116_245qs_bare_0.jpg",
+        "sha256": "c7ca48a1b76441f0972f61ac016f379f9247efe702ca3f260695bd22cfca5d09",
+        "readingFpo": "V448H036"
+      }
+    ]
+  },
+  "officialSpecCheck": {
+    "url": "https://www.intel.com/content/www/us/en/products/sku/241876/intel-core-ultra-5-processor-245-24m-cache-up-to-5-10-ghz/ordering.html",
+    "publisher": "Intel",
+    "result": "SRVFE listed for Ultra 5 245; matches observed image, unlike prior rejected SRQCS candidate."
+  },
+  "cropBoxXYXY": [
+    180,
+    380,
+    830,
+    1130
+  ],
+  "coordinateSpace": "EXIF-normalized RGB; right/bottom exclusive",
+  "size": [
+    650,
+    750
+  ],
+  "pixelEqualityVerified": true,
+  "resized": false,
+  "retouched": false,
+  "reencodedParent": false,
+  "derivedFrom": "user20261125:Ultra 5 245:54aab115de",
+  "mustShareSplitWith": "user20261125:Ultra 5 245:54aab115de",
+  "entityGroup": "user20261125:Ultra 5 245:V522F643",
+  "countsAsIndependentCpu": false,
+  "independentUnitVerified": false,
+  "countsAsNewAppearanceGroup": true,
+  "appearanceGroupLimit": "Parent and crop together count as one traced group; physical independence not independently proven.",
+  "identityAudit": {
+    "knownSameModelFormalFpos": [
+      "V448H036",
+      "V517H602"
+    ],
+    "matches": [],
+    "otherSameModelPendingImages": [
+      "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1.jpg",
+      "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+      "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\codex_20261124_Ultra_5_245_692565a5b5.jpg"
+    ],
+    "priorRejectedCandidate": "V435I443 / SRQCS remains rejected and untouched"
+  },
+  "sourceUrl": "https://www.chiphell.com/thread-2729877-1-1.html",
+  "sourceProvidedByUser": true,
+  "sourceDownloadedOriginalConfirmedByUser": false,
+  "sourcePageVerified": false,
+  "imageToPageMatchVerified": false,
+  "sourcePageStatus": "Ordinary direct GET returned200 without detected challenge; public web tool earlier returned567. The image-to-page correspondence remains unverified.",
+  "sourceAccessAudit": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-u245-verify-20261125\\source-access.json",
+  "formalReferences": 1572,
+  "otherPendingReferences": 146,
+  "unexpectedFingerprintMatches": 0,
+  "protectedFilesUnchanged": 6022,
+  "trainingExecuted": false,
+  "admissionExecuted": false,
+  "trainable": false,
+  "split": null,
+  "formalTotalUnchanged": 1572,
+  "formalPlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-web2-topup\\split-plan.json",
+  "formalPlanSha256": "48db2369f6c42dac168ddc42730cca2b3882529fc2d95070bd6e3fa93e1efd04",
+  "scope": "Pending-only independent review. Does not authorize admission.",
+  "supersedes": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-u245-verify-20261125\\codex-review.json",
+  "sourcePageResponseVerified": true,
+  "sourceAccess": {
+    "url": "https://www.chiphell.com/thread-2729877-1-1.html",
+    "method": "one ordinary public GET",
+    "imageToPageMatchVerified": false,
+    "status": 200,
+    "finalUrl": "https://www.chiphell.com/thread-2729877-1-1.html",
+    "contentType": "text/html; charset=utf-8",
+    "pageSha256": "2a110f65037cbba6f461f52b742afbffb14fca5a1f6d5b8d52640ca7563fe823",
+    "bytes": 141517,
+    "challengeDetected": false,
+    "sourcePageResponseVerified": true,
+    "sourcePageVerified": false,
+    "note": "A page response alone does not verify correspondence with the pasted local image."
+  },
+  "kind": "裸片裁切",
+  "sourceAttributionProvidedByUser": true,
+  "pendingOnly": true,
+  "countsAsNewGroup": true,
+  "countsTowardQuota": true,
+  "fingerprintImplementation": "EXIF transpose then RGB; SHA256(RGB bytes + str(size)); dHash RGB resize9x8 using Pillow default BICUBIC, then convertL, compare adjacent columns, LSB-first bits; MAE RGB default-BICUBIC resize24x24."
+}

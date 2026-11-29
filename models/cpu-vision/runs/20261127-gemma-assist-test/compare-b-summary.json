@@ -1,0 +1,87 @@
+{
+ "summary": {
+  "blind-legible|B": {
+   "n": 56,
+   "answered": 32,
+   "correct": 32
+  },
+  "blind-legible|B_gemma": {
+   "n": 56,
+   "seconds": 217.34999999999997,
+   "answered": 33,
+   "correct": 33,
+   "strict": 33
+  },
+  "blind-notLegible|B": {
+   "n": 138,
+   "answered": 6,
+   "correct": 6
+  },
+  "blind-notLegible|B_gemma": {
+   "n": 138,
+   "seconds": 547.0700000000002,
+   "answered": 6,
+   "correct": 6,
+   "strict": 6
+  },
+  "fixedComparisonTest|B": {
+   "n": 138,
+   "answered": 65,
+   "correct": 65
+  },
+  "fixedComparisonTest|B_gemma": {
+   "n": 138,
+   "seconds": 538.3900000000001,
+   "answered": 69,
+   "correct": 69,
+   "strict": 69
+  }
+ },
+ "diffs": [
+  {
+   "set": "fixedComparisonTest",
+   "path": "i3-13100F_盒裝_039.jpg",
+   "truth": "i3-13100F",
+   "B": null,
+   "B_gemma": "i3-13100F",
+   "method": "strict",
+   "gemma": "Category: CPU\nModel: i3-13100F\nEvidence: i3-13100F\nConfidence: high"
+  },
+  {
+   "set": "fixedComparisonTest",
+   "path": "i5-12400_盒裝_008.jpg",
+   "truth": "i5-12400",
+   "B": null,
+   "B_gemma": "i5-12400",
+   "method": "strict",
+   "gemma": "Category: CPU\nModel: i5-12400\nEvidence: i5-12400 LGA1700\nConfidence: high"
+  },
+  {
+   "set": "fixedComparisonTest",
+   "path": "i5-13600K_盒裝_003.jpg",
+   "truth": "i5-13600K",
+   "B": null,
+   "B_gemma": "i5-13600K",
+   "method": "strict",
+   "gemma": "Category: CPU\nModel: Intel® Core™ i5-13600K\nEvidence: i5-13600K\nConfidence: high"
+  },
+  {
+   "set": "fixedComparisonTest",
+   "path": "i7-12700K_盒裝_003.jpg",
+   "truth": "i7-12700K",
+   "B": null,
+   "B_gemma": "i7-12700K",
+   "method": "strict",
+   "gemma": "Category: CPU\nModel: i7-12700K\nEvidence: i7-12700K Core i7 12th Gen LGA1700\nConfidence: high"
+  },
+  {
+   "set": "blind-legible",
+   "path": "codex_r2_20261125_R7-5800X_e2cd0c67ce.jpg",
+   "truth": "Ryzen 7 5800X",
+   "B": null,
+   "B_gemma": "Ryzen 7 5800X",
+   "method": "strict",
+   "gemma": "Category: CPU\nModel: AMD Ryzen 7 5800X\nEvidence: AMD Ryzen 7 5800X\nConfidence: high"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+// Copy of test-user-cpu-images.cjs, adapted to recognition only. Original preserved.
+const fs=require('node:fs'), path=require('node:path'), crypto=require('node:crypto');
+const {spawn,execFileSync}=require('node:child_process');
+const {setTimeout:delay}=require('node:timers/promises');
+const puppeteer=require('puppeteer');
+const root=path.resolve(__dirname,'..');
+const {readConfiguration,makeWebsiteEnvironment,findFreePort}=require('../scripts/launch-website');
+const out=path.join(__dirname,'cpu-topup2-20261122'),reportFile=path.join(out,'website-responses.json');
+const report=fs.existsSync(reportFile)?JSON.parse(fs.readFileSync(reportFile)):{startedAt:new Date().toISOString(),realModels:true,filenamesSentToModel:false,workflow:'valuation.html upload -> /api/chat -> analyzeHardwareImage -> Ollama + cpu-vision',samples:[],browserErrors:[]};
+const save=()=>fs.writeFileSync(reportFile,JSON.stringify(report,null,2));
+const redactImages=v=>Array.isArray(v)?v.map(redactImages):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,k==='images'&&Array.isArray(x)?x.map(s=>({base64Length:s.length,sha256:crypto.createHash('sha256').update(s).digest('hex')})):redactImages(x)])):v;
+const canonical=v=>String(v||'').toUpperCase().replace(/AMD|INTEL|CORE|RYZEN|PROCESSOR|CPU|[\s®™-]/g,'').replace(/^R([3579])/,'$1');
+async function main(){
+ const config=readConfiguration(),ollamaUrl='http://127.0.0.1:11434';
+ const port=await findFreePort(3901);
+ const env={...makeWebsiteEnvironment(config,port,ollamaUrl),DB_PATH:':memory:'};
+ const child=spawn(process.execPath,['public/server.js'],{cwd:root,env,windowsHide:true,stdio:['ignore','pipe','pipe']});
+ let serverLog='',browser;
+ child.stdout.on('data',d=>serverLog=(serverLog+d).slice(-12000));child.stderr.on('data',d=>serverLog=(serverLog+d).slice(-12000));
+ try{
+  const base=`http://127.0.0.1:${port}`;let ready=false;
+  for(let i=0;i<200;i++){try{if((await fetch(base+'/api/valuation/model-options?category=cpu')).ok){ready=true;break;}}catch{}if(child.exitCode!==null)throw Error('Website exited: '+serverLog);await delay(100);}
+  if(!ready)throw Error('Website startup timeout');
+  browser=await puppeteer.launch({headless:true,pipe:true,timeout:15000,args:['--disable-gpu']});
+  report.configuration={visionModel:config.visionModel,textModel:config.textModel,ollamaUrl,memoryDb:true};
+  const samples=JSON.parse(fs.readFileSync(path.join(out,'website-queue.json')));
+  for(const sample of samples){
+   if(report.samples.some(r=>r.id===sample.id))continue;
+   const context=await browser.createBrowserContext(),page=await context.newPage();page.setDefaultTimeout(15000);
+   page.on('pageerror',e=>report.browserErrors.push({id:sample.id,error:e.message}));
+   const result={id:sample.id,file:sample.file,expected:sample.model,classifierSupported:sample.classifierSupported,startedAt:new Date().toISOString(),filenamesSentToModel:false};
+   try{
+    const alias=path.join(out,'upload','image'+path.extname(sample.file));fs.mkdirSync(path.dirname(alias),{recursive:true});fs.copyFileSync(sample.file,alias);
+    result.uploadAlias=path.basename(alias);result.originalSha256=crypto.createHash('sha256').update(fs.readFileSync(sample.file)).digest('hex');
+    await page.goto(base+'/valuation.html');await page.click('.ai-chat-launcher');
+    await(await page.$('#ai-chat-image')).uploadFile(alias);await page.waitForSelector('.ai-chat-preview img');
+    const pending=page.waitForResponse(r=>new URL(r.url()).pathname==='/api/chat'&&r.request().method()==='POST',{timeout:100000});
+    const started=Date.now();await page.waitForFunction(()=>!document.querySelector('#ai-chat-input').disabled);
+    await page.evaluate(()=>{const i=document.querySelector('#ai-chat-input');i.value='請辨識這張 CPU 的完整型號';i.form.requestSubmit();});
+    const response=await pending,payload=JSON.parse(response.request().postData()),audit=redactImages(payload);
+    result.requestAudit={nonImagePayload:audit,imageCount:payload.images?.length,images:(payload.images||[]).map(s=>({base64Length:s.length,sha256:crypto.createHash('sha256').update(s).digest('hex')}))};
+    if(JSON.stringify(audit).includes(path.basename(sample.file))||/imageName|filename/i.test(JSON.stringify(audit)))throw Error('Filename leaked into website request');
+    const data=await response.json();result.elapsedMs=Date.now()-started;result.httpStatus=response.status();result.rawResponse=data;
+    await page.waitForFunction(()=>!document.querySelector('#ai-chat-input').disabled,{timeout:100000});
+    result.displayedAnswer=await page.$eval('.ai-chat-message.assistant:last-child',n=>n.textContent);
+    const r=data.cpuRecognition,correct=canonical(r?.model)===canonical(sample.model),uncertain=/低信心|不確定|無法確定|尚未確認|初步辨識|請確認是否|候選是/.test(data.answer||'');
+    result.passed=data.success===true&&correct&&r?.status==='verified'&&r.requiresConfirmation===false&&!r.degradedReason&&!uncertain;
+    result.reason=result.passed?'exact-full-sku-verified-by-website':!data.success?'website-service-failure':!sample.classifierSupported?'unsupported-classifier-class; website did not independently verify full SKU':!correct?'wrong-or-missing-full-sku':'low-confidence-or-confirmation-required';
+    await page.screenshot({path:path.join(out,'answer-'+sample.id+'.png'),fullPage:true});
+   }catch(e){result.passed=false;result.reason='website-test-error';result.error=e.message;}
+   finally{await context.close();}
+   result.finishedAt=new Date().toISOString();report.samples.push(result);save();console.log(JSON.stringify({id:result.id,model:result.expected,passed:result.passed,reason:result.reason,answer:result.rawResponse?.answer,error:result.error}));
+  }
+ }finally{
+  if(browser)await browser.close();try{execFileSync('taskkill.exe',['/PID',String(child.pid),'/T','/F'],{windowsHide:true,stdio:'ignore'});}catch{}
+  report.finishedAt=new Date().toISOString();report.serverLog=serverLog;save();
+ }
+}
+main().catch(e=>{report.error=e.message;save();console.error(e.message);process.exitCode=1;});

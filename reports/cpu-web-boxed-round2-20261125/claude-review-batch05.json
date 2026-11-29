@@ -1,0 +1,17 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch05 (6 files)",
+  "method": "Re-hashed all 6 (match). Viewed each original; zoomed the R3-3200G SN (rotated 180), R5-8400F SN and the R5-5500X3D window.",
+  "rows": [
+    {"model": "R3-3200G", "sha256prefix": "b02466d182", "reading": {"model": "AMD Ryzen 3 3200G", "partNo": "YD3200C5FHBOX", "sn": "about 4604400M20526 / 4G04400M20626, ambiguous"}, "verdict": "pass", "reason": "Real photo of an upside-down box label; model and part number clear. SN digits 2 and 11 are not unambiguous; group by source photo.", "entityGroup": "box:src-b02466d182"},
+    {"model": "R5-4600G", "sha256prefix": "5cf35e9046", "reading": {"sn": "9LK2168R20197"}, "verdict": "pass", "reason": "Shop real photo of box label; model and SN clear.", "entityGroup": "box:9LK2168R20197"},
+    {"model": "R5-8400F", "sha256prefix": "7e0dee221b", "reading": {"model": "AMD Ryzen 5 8400F", "sn": "9MC1053O40010 (O/0 unclear)"}, "verdict": "pass", "reason": "Customer real photo of box label; model clear. One SN character uncertain; group by the SN as read, or by source photo. Source page 403 (sourcePageVerified=false).", "entityGroup": "box:src-7e0dee221b"},
+    {"model": "R7-7700", "sha256prefix": "c474465161", "reading": {"sn": "9MF1959Q40040"}, "verdict": "pass", "reason": "Real photo of box label; clear.", "entityGroup": "box:9MF1959Q40040"},
+    {"model": "R5-5500X3D", "sha256prefix": "3455a8d72c", "reading": {"model": "AMD Ryzen 5 5500X3D (window, faint)"}, "verdict": "pass", "reason": "Real photo; window model line is faint but reads 5500X3D at zoom, and the box carries the 3D V-Cache badge and 5. No SN; group by source photo.", "entityGroup": "box:src-3455a8d72c"},
+    {"model": "R7-8700F", "sha256prefix": "a789d8846e", "reading": {"model": "AMD Ryzen 7 8700F", "opn": "100-000001590", "lot": "2437SUE", "sn": "9AKS262N50035"}, "verdict": "pass", "reason": "Real photo of box window; markings clear. Source page 404 (sourcePageVerified=false).", "entityGroup": "box:9AKS262N50035"}
+  ],
+  "summary": {"pass": 6},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. 285K crop (#197) independently verified by Codex; counts as 1 group."]
+}

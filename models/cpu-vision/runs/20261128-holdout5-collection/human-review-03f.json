@@ -1,0 +1,322 @@
+{
+  "reviewedRange": "snapshot-03-early06, h5b03-122 through 147",
+  "method": "Human visual review only, native CPU/sticker views. Truth follows visible chip despite mismatched Ryzen clamshell sticker on 135.",
+  "eligible": [
+    {
+      "id": "h5b03-123-i01",
+      "label": "i9-14900KF",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:L441F886",
+      "reading": {
+        "model": "Intel Core i9-14900KF",
+        "sSpec": "SRN49",
+        "fpo": "L441F886"
+      },
+      "environmentNote": "CPU on light warm wood, partial shadow"
+    },
+    {
+      "id": "h5b03-123-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:L441F886",
+      "reading": {},
+      "environmentNote": "Back of same CPU on wood"
+    },
+    {
+      "id": "h5b03-126-i01",
+      "label": "i5-13600KF",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X242L438",
+      "reading": {
+        "model": "Intel Core i5-13600KF",
+        "sSpec": "SRMBE",
+        "fpo": "X242L438"
+      },
+      "environmentNote": "Clamshell in front of blue retail box under warm light"
+    },
+    {
+      "id": "h5b03-126-i03",
+      "label": "i5-13600KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X242L438",
+      "reading": {
+        "model": "Intel Core i5-13600KF",
+        "sSpec": "SRMBE",
+        "fpo": "X242L438"
+      },
+      "environmentNote": "Blue box front on cream surface, exact KF sticker"
+    },
+    {
+      "id": "h5b03-127-i03",
+      "label": "i5-13600KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X330L463",
+      "reading": {
+        "model": "Intel Core i5-13600KF",
+        "sSpec": "SRMBE",
+        "fpo": "X330L463",
+        "serial": "U35Y32Y603004",
+        "partNumber": "BX8071513600KF"
+      },
+      "environmentNote": "Torn box side label held in hand under red warm light"
+    },
+    {
+      "id": "h5b03-129-i01",
+      "label": "i5-13600KF",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X245D599",
+      "reading": {
+        "model": "Intel Core i5-13600KF",
+        "sSpec": "SRMBE",
+        "fpo": "X245D599"
+      },
+      "environmentNote": "Clamshell on light rustic wood"
+    },
+    {
+      "id": "h5b03-129-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:X245D599",
+      "reading": {},
+      "environmentNote": "Back of same CPU"
+    },
+    {
+      "id": "h5b03-130-i01",
+      "label": "i5-13600KF",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X249L552",
+      "reading": {
+        "model": "Intel Core i5-13600KF",
+        "sSpec": "SRMBE",
+        "fpo": "X249L552"
+      },
+      "environmentNote": "Clamshell on dark woven background"
+    },
+    {
+      "id": "h5b03-131-i04",
+      "label": "i5-13600KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X248L034",
+      "reading": {
+        "model": "Intel Core i5-13600KF",
+        "sSpec": "SRMBE",
+        "fpo": "X248L034",
+        "serial": "U27L04201481",
+        "partNumber": "BX8071513600KF"
+      },
+      "environmentNote": "Close box label against gray swirl fabric"
+    },
+    {
+      "id": "h5b03-132-i02",
+      "label": "i7-14700F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:L403E296",
+      "reading": {
+        "model": "Intel Core i7-14700F",
+        "sSpec": "SRN3Z",
+        "fpo": "L403E296"
+      },
+      "environmentNote": "CPU on pale stone tabletop"
+    },
+    {
+      "id": "h5b03-133-i01",
+      "label": "i5-13600K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X309M219",
+      "reading": {
+        "model": "Intel Core i5-13600K",
+        "sSpec": "SRMBD",
+        "fpo": "X309M219"
+      },
+      "environmentNote": "CPU placed on box front on dark brown table; complete box model"
+    },
+    {
+      "id": "h5b03-134-i01",
+      "label": "i5-13600K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:134",
+      "reading": {
+        "model": "Intel Core i5-13600K"
+      },
+      "environmentNote": "Blue box on plain white ground; real surface texture and glare, original physical shot"
+    },
+    {
+      "id": "h5b03-135-i01",
+      "label": "i5-13600K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X313M659",
+      "reading": {
+        "model": "Intel Core i5-13600K",
+        "sSpec": "SRMBD",
+        "fpo": "X313M659"
+      },
+      "environmentNote": "Clamshell with Ryzen sticker but actual Intel CPU says 13600K; truth uses CPU"
+    },
+    {
+      "id": "h5b03-136-i01",
+      "label": "i5-13600K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X303F682",
+      "reading": {
+        "model": "Intel Core i5-13600K",
+        "sSpec": "SRMBD",
+        "fpo": "X303F682"
+      },
+      "environmentNote": "CPU held in hand in room with pale wood floor"
+    },
+    {
+      "id": "h5b03-136-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:X303F682",
+      "reading": {},
+      "environmentNote": "Back of same hand-held CPU"
+    },
+    {
+      "id": "h5b03-137-i01",
+      "label": "i5-13600K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X337K239",
+      "reading": {
+        "model": "Intel Core i5-13600K",
+        "sSpec": "SRMBD",
+        "fpo": "X337K239"
+      },
+      "environmentNote": "Real CPU box and clamshell alongside Asus board and RAM on desk with blue/purple light"
+    },
+    {
+      "id": "h5b03-138-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:138",
+      "reading": {},
+      "environmentNote": "Distant soft CPU on wood, full suffix cannot be robustly read"
+    },
+    {
+      "id": "h5b03-140-i04",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:140",
+      "reading": {
+        "partNumber": "BX8071514900KS",
+        "sSpec": "SRN7R",
+        "serial": "U3W46J5401741"
+      },
+      "environmentNote": "Physical outer carton shows product code but not full i9 model string; do not infer exact truth from query"
+    },
+    {
+      "id": "h5b03-142-i04",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:142-socket",
+      "reading": {
+        "object": "Empty AM5 CPU socket"
+      },
+      "environmentNote": "Physical motherboard empty socket closeup, no CPU"
+    },
+    {
+      "id": "h5b03-143-i01",
+      "label": "R9-7900X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9KN1231S20064",
+      "reading": {
+        "model": "AMD Ryzen 9 7900X",
+        "opn": "100-000000589",
+        "batch": "2226PGY",
+        "serial": "9KN1231S20064"
+      },
+      "environmentNote": "CPU standing on reflective surface against brown background"
+    },
+    {
+      "id": "h5b03-147-i02",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:147-dogs",
+      "reading": {
+        "object": "Two dogs lying on outdoor deck"
+      },
+      "environmentNote": "Real outdoor animal photo present in public gallery; no CPU"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b03-122-",
+      "reason": "Generic Intel renders"
+    },
+    {
+      "idPrefix": "h5b03-124-",
+      "reason": "Yellow digital scribble redacts serial in box label; do not retain other same-unit views"
+    },
+    {
+      "idPrefix": "h5b03-125-",
+      "reason": "Built PC with hidden CPU and text-only image"
+    },
+    {
+      "idPrefix": "h5b03-128-",
+      "reason": "CPU under cooler, no legible processor"
+    },
+    {
+      "idPrefix": "h5b03-139-",
+      "reason": "Generic catalog PC stock image, no CPU label"
+    },
+    {
+      "idPrefix": "h5b03-141-",
+      "reason": "Duplicate gallery photos of page140, stock render/logo/outer carton"
+    },
+    {
+      "idPrefix": "h5b03-144-",
+      "reason": "Multiple-photo digital montage"
+    },
+    {
+      "idPrefix": "h5b03-145-",
+      "reason": "Generic render and advertising overlays"
+    },
+    {
+      "idPrefix": "h5b03-146-",
+      "reason": "Assembled PC hides CPU"
+    }
+  ],
+  "notRetainedReason": "Remaining inspected files are extra same-unit views, screens, logos or unreadable alternate views; only explicit eligible rows proceed."
+}

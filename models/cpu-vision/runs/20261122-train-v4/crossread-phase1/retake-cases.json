@@ -1,0 +1,2152 @@
+[
+  {
+    "set": "validation",
+    "image": "i3-12100/盒裝/i3-12100_盒裝_026.jpg",
+    "truth": "i3-12100",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i3-13100/盒裝/i3-13100_盒裝_53.png",
+    "truth": "i3-13100",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3",
+      "series": "13 代"
+    },
+    "reply": "目前只能確定是 Core i3 13 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "intel",
+      "CORE",
+      "13TH GEN",
+      "13-13100",
+      "LGA1700",
+      "i3"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i3-13100F/盒裝/i3-13100F_盒裝_040.jpg",
+    "truth": "i3-13100F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3"
+    },
+    "reply": "目前只能確定是 Core i3，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i5-12400F/盒裝/i5-12400F_盒裝_026.jpg",
+    "truth": "i5-12400F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5",
+      "series": "12 代"
+    },
+    "reply": "目前只能確定是 Core i5 12 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "12TH GEN",
+      "intel",
+      "CORE",
+      "Discrete",
+      "Graphics",
+      "Required",
+      "i5-12400F",
+      "LGA1700",
+      "CF",
+      "Intel is constantly in pursuit of a conflict-free supply chain.",
+      "www.intel.com/conflictfree/makechoice",
+      "Copyright © 2021 Intel Corporation. All rights reserved."
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i5-12600KF/盒裝/i5-12600KF_盒裝_026.jpg",
+    "truth": "i5-12600KF",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {},
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i5-13400/盒裝/i5-13400_盒裝_006.jpg",
+    "truth": "i5-13400",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5",
+      "series": "13 代"
+    },
+    "reply": "目前只能確定是 Core i5 13 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "intel.",
+      "CORE",
+      "i5",
+      "13TH GEN",
+      "15-13400",
+      "LGA1700"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i5-13400F/散片/i5-13400F_散片_008.jpg",
+    "truth": "i5-13400F",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i5-13500/盒裝/i5-13500_盒裝_003.jpg",
+    "truth": "i5-13500",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5",
+      "series": "13 代"
+    },
+    "reply": "目前只能確定是 Core i5 13 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "intel",
+      "CORE",
+      "13TH GEN",
+      "i5-13500",
+      "LGA1700",
+      "intel",
+      "Intel Processor",
+      "intel",
+      "6"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i5-13500/盒裝/i5-13500_盒裝_006.jpg",
+    "truth": "i5-13500",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i5-14400F/盒裝/i5-14400F_盒裝_006.jpg",
+    "truth": "i5-14400F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": "目前只能確定是 Core i5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i5-14600KF/盒裝/i5-14600KF_盒裝_005.jpg",
+    "truth": "i5-14600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": "目前只能確定是 Core i5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i7-12700F/散片/i7-12700F_散片_006.jpg",
+    "truth": "i7-12700F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": "目前只能確定是 Core i7，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "INTEL CORE i7",
+      "i7-12700F",
+      "SRL4R",
+      "X218L965",
+      "6721552"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i7-12700K/散片/i7-12700K_散片_001.jpg",
+    "truth": "i7-12700K",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i7-12700K/散片/i7-12700K_散片_004.jpg",
+    "truth": "i7-12700K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": "目前只能確定是 Core i7，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "INTEL(R) CORE™ i7",
+      "i7-12700K",
+      "SRL4N",
+      "V1343935 (24)"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i7-13700KF/盒裝/i7-13700KF_盒裝_003.jpg",
+    "truth": "i7-13700KF",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "series": "13 代"
+    },
+    "reply": "目前只能確定是 13 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "inte",
+      "C",
+      "13TH GEN",
+      "Discrete Graphics Required",
+      "i7",
+      "i7-13700KF",
+      "LGA1700",
+      "checked"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i7-14700/散片/i7-14700_散片_004.jpg",
+    "truth": "i7-14700",
+    "reason": "model_text_vs_code_conflict",
+    "partialIdentity": {},
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i7-14700/盒裝/i7-14700_盒裝_007.jpg",
+    "truth": "i7-14700",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i7-14700K/散片/i7-14700K_散片_006.jpg",
+    "truth": "i7-14700K",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": [
+      "INTEL© CORE™ i7",
+      "7-14700K",
+      "SRNX",
+      "X337P327",
+      "05193"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i7-14700KF/散片/i7-14700KF_散片_004.jpg",
+    "truth": "i7-14700KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i9-12900/散片/i9-12900_散片_006.jpg",
+    "truth": "i9-12900",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {},
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i9-12900F/散片/i9-12900F_散片_002.jpg",
+    "truth": "i9-12900F",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": [
+      "INTEL® CORE™ i9",
+      "(9-12988F)",
+      "SRL4L",
+      "X1311928 (C)"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i9-12900K/散片/i9-12900K_散片_004.jpg",
+    "truth": "i9-12900K",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": [
+      "INTEL CORE i9",
+      "i9-12900K",
+      "SRL4H",
+      "X1411925",
+      "(24)"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "i9-12900K/散片/i9-12900K_散片_005.jpg",
+    "truth": "i9-12900K",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {},
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i9-12900KF/盒裝/i9-12900KF_盒裝_002.jpg",
+    "truth": "i9-12900KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9"
+    },
+    "reply": "目前只能確定是 Core i9，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i9-13900F/散片/i9-13900F_散片_003.jpg",
+    "truth": "i9-13900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i9-13900F/散片/i9-13900F_散片_008.jpg",
+    "truth": "i9-13900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i9-14900K/散片/i9-14900K_散片_003.jpg",
+    "truth": "i9-14900K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R3-3200G/散片/R3-3200G_散片_001.jpg",
+    "truth": "R3-3200G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "reply": "目前只能確定是 Ryzen 3，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD Ryzen 3 3200G",
+      "AMD",
+      "RYZEN",
+      "2016 AMD",
+      "MADE IN CHINA"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R3-3200G/散片/R3-3200G_散片_005.jpg",
+    "truth": "R3-3200G",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R3-4100/散片/R3-4100_散片_001.jpg",
+    "truth": "R3-4100",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {},
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R3-4350G-PRO/散片/R3-4350G-PRO_散片_003.jpg",
+    "truth": "R3-4350G-PRO",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "reply": "目前只能確定是 Ryzen 3，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-3400G/盒裝/R5-3400G_盒裝_002.jpg",
+    "truth": "R5-3400G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "目前只能確定是 Ryzen 5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-3400G/盒裝/R5-3400G_盒裝_006.jpg",
+    "truth": "R5-3400G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "目前只能確定是 Ryzen 5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "PROCESSOR WITH",
+      "RADEON",
+      "GRAPHICS",
+      "5",
+      "AMD"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R5-3600/盒裝/R5-3600_盒裝_007.jpg",
+    "truth": "R5-3600",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "3 代"
+    },
+    "reply": "目前只能確定是 Ryzen 5 3 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "3RD GEN PROCESSOR",
+      "PCIe GEN 4 READY",
+      "5"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R5-4600G/盒裝/R5-4600G_盒裝_002.jpg",
+    "truth": "R5-4600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "4000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 5 4000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "AMD",
+      "AMD",
+      "AMD",
+      "Processor",
+      "with",
+      "Radeon",
+      "Graphics",
+      "Original",
+      "MD",
+      "RYZEN",
+      "4000"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R5-5500/盒裝/R5-5500_盒裝_003.jpg",
+    "truth": "R5-5500",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "目前只能確定是 Ryzen 5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-5500GT/盒裝/R5-5500GT_盒裝_010.jpg",
+    "truth": "R5-5500GT",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "目前只能確定是 Ryzen 5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "AMD Ryzen 5 5600G",
+      "AMD",
+      "RYZEN",
+      "100-000001467",
+      "EP 2402507",
+      "84644446017",
+      "© 2020 AMD",
+      "MADE IN CHINA"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R5-5500X3D/盒裝/R5-5500X3D_盒裝_003.jpg",
+    "truth": "R5-5500X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "reply": "目前只能確定是 Ryzen 3，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-5600GT/散片/R5-5600GT_散片_004.jpg",
+    "truth": "R5-5600GT",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "目前只能確定是 Ryzen 5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD Ryzen 5 5600GT",
+      "AMD",
+      "RYZEN",
+      "100-00000148",
+      "1514855US",
+      "9AC8L07X30776",
+      "? 2020 AMD"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R5-5600X/散片/R5-5600X_散片_004.jpg",
+    "truth": "R5-5600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-7500F/盒裝/R5-7500F_盒裝_003.jpg",
+    "truth": "R5-7500F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "目前只能確定是 Ryzen 5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-7600/盒裝/R5-7600_盒裝_006.jpg",
+    "truth": "R5-7600",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "7000 系列"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD",
+      "RYZEN",
+      "7000",
+      "SERIES",
+      "PROCESSOR",
+      "5"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R5-7600X/散片/R5-7600X_散片_004.jpg",
+    "truth": "R5-7600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "series": "7000 系列"
+    },
+    "reply": "目前只能確定是 7000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-8400F/盒裝/R5-8400F_盒裝_001.jpg",
+    "truth": "R5-8400F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-8500G/散片/R5-8500G_散片_007.jpg",
+    "truth": "R5-8500G",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "目前只能確定是 Ryzen 5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-8600G/散片/R5-8600G_散片_001.jpg",
+    "truth": "R5-8600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "8000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 5 8000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R5-9600X/盒裝/R5-9600X_盒裝_006.jpg",
+    "truth": "R5-9600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 9 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "9000 SERIES PROCESSOR",
+      "S",
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 9 5900X"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R7-5700G/盒裝/R7-5700G_盒裝_008.jpg",
+    "truth": "R7-5700G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R7-5700X3D/散片/R7-5700X3D_散片_006.jpg",
+    "truth": "R7-5700X3D",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R7-5800X3D/盒裝/R7-5800X3D_盒裝_007.jpg",
+    "truth": "R7-5800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "series": "5000 系列"
+    },
+    "reply": "目前只能確定是 5000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "5000 SERIES PROCESSOR",
+      "AMD PROCESSOR - 7330X3D",
+      "PROCESSOR INCLUDES AMD 3D V-CACHE TECHNOLOGY",
+      "PROCESSOR INCLUDES AMD 3D V-CACHE TECHNOLOGY"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R7-5800X3D/盒裝/R7-5800X3D_盒裝_009.jpg",
+    "truth": "R7-5800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD Ryzen 7 5800X3D",
+      "AMD",
+      "RYZEN",
+      "1005-000005651",
+      "88-2344-P65",
+      "0F761611-2612",
+      "0F761611-2612",
+      "0F761611-2612",
+      "0F761611-2612",
+      "JD"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R7-7700X/盒裝/R7-7700X_盒裝_005.jpg",
+    "truth": "R7-7700X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "series": "7000 系列"
+    },
+    "reply": "目前只能確定是 7000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "7000",
+      "SERIES",
+      "PROCESSOR",
+      "AMD",
+      "RYZEN",
+      "7700X",
+      "MADE",
+      "IN",
+      "TAIWAN",
+      "?"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R7-7800X3D/散片/R7-7800X3D_散片_001.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R7-7800X3D/散片/R7-7800X3D_散片_003.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R7-7800X3D/盒裝/R7-7800X3D_盒裝_005.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "7000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 7 7000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "3D V-CACHE™",
+      "TECHNOLOGY",
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 7 7600X3D",
+      "MADE IN CHINA",
+      "7"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R7-9700X/盒裝/R7-9700X_盒裝_002.jpg",
+    "truth": "R7-9700X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 7 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 7 9700X",
+      "1000-0000000000",
+      "BY EASTERN",
+      "MADE IN CHINA",
+      "AMD",
+      "RYZEN",
+      "9000 SERIES PROCESSOR",
+      "7"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R7-9700X/盒裝/R7-9700X_盒裝_004.jpg",
+    "truth": "R7-9700X",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "7000 系列"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": [
+      "AMD",
+      "Ryzen 7 770X",
+      "10012001010101",
+      "MADE IN CHINA",
+      "G 1002 040",
+      "AMD",
+      "RYZEN",
+      "7000 SERIES PROCESSOR",
+      "7"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R7-9800X3D/盒裝/R7-9800X3D_盒裝_001.jpg",
+    "truth": "R7-9800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 7 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "3D V-CACHE™",
+      "TECHNOLOGY",
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 7 9800X3D",
+      "7663-60000000-0L",
+      "CR 24674L",
+      "PR 0352943015",
+      "1034 AMD",
+      "AMD",
+      "RYZEN"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R7-9850X3D/盒裝/R7-9850X3D_盒裝_001.jpg",
+    "truth": "R7-9850X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 7 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "3D V-CACHE™",
+      "TECHNOLOGY",
+      "AMD",
+      "RYZEN",
+      "QR Code",
+      "1000001071",
+      "SF 250000000",
+      "20210429",
+      "MALAYSIA",
+      "A 0101 000",
+      "AMD"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R7-9850X3D/盒裝/R7-9850X3D_盒裝_005.jpg",
+    "truth": "R7-9850X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 7 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "3D V-CACHE",
+      "TECHNOLOGY",
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 7 9600X3D",
+      "?",
+      "AMD",
+      "9000 SERIES",
+      "PROCESSOR",
+      "7"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R9-5900X/散片/R9-5900X_散片_008.jpg",
+    "truth": "R9-5900X",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "100-000000061",
+      "BG 2141PG",
+      "9KG3464V10211",
+      "DIFFUSED IN USA",
+      "DIFFUSED IN TAIWAN",
+      "MADE IN MALAYSIA",
+      "© 2020 AMD"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R9-7900/盒裝/R9-7900_盒裝_002.jpg",
+    "truth": "R9-7900",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "7000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 9 7000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "7000",
+      "SERIES",
+      "PROCESSOR",
+      "9",
+      "AMD Ryzen 9 7900",
+      "100-10500250795",
+      "100-10500250795"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R9-7900X/散片/R9-7900X_散片_001.jpg",
+    "truth": "R9-7900X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9"
+    },
+    "reply": "目前只能確定是 Ryzen 9，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 9 7900X",
+      "AN5",
+      "ASRock"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R9-7900X3D/盒裝/R9-7900X3D_盒裝_007.jpg",
+    "truth": "R9-7900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "7000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 9 7000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_008.jpg",
+    "truth": "R9-7950X",
+    "reason": "gemma_veto",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "7000 系列"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 5 7600X",
+      "7000 SERIES PROCESSOR",
+      "9"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_009.jpg",
+    "truth": "R9-7950X",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "7000 系列"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R9-7950X3D/盒裝/R9-7950X3D_盒裝_001.jpg",
+    "truth": "R9-7950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9"
+    },
+    "reply": "目前只能確定是 Ryzen 9，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R9-9900X/盒裝/R9-9900X_盒裝_009.jpg",
+    "truth": "R9-9900X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R9-9900X3D/盒裝/R9-9900X3D_盒裝_003.jpg",
+    "truth": "R9-9900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "R9-9950X/盒裝/R9-9950X_盒裝_001.jpg",
+    "truth": "R9-9950X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 9 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 9 9950X",
+      "9",
+      "9000 SERIES PROCESSOR"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "R9-9950X3D/盒裝/R9-9950X3D_盒裝_002.jpg",
+    "truth": "R9-9950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 5 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "3D V-CACHE™",
+      "TECHNOLOGY",
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 9 9950X3D",
+      "100-000020719",
+      "100-1855102033",
+      "100-1855102034",
+      "© 2021 AMD",
+      "AMD",
+      "RYZEN"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 5 235/盒裝/Ultra 5 235_盒裝_001.jpg",
+    "truth": "Ultra 5 235",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "intel",
+      "CORE",
+      "ULTRA",
+      "SERIES",
+      "226",
+      "LGA1851",
+      "5"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 5 245K/散片/Ultra 5 245K_散片_005.jpg",
+    "truth": "Ultra 5 245K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 5 245KF/散片/Ultra 5 245KF_散片_003.jpg",
+    "truth": "Ultra 5 245KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_009.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "intel",
+      "CORE",
+      "ULTRA",
+      "UNLOCKED",
+      "SERIES",
+      "2",
+      "265K",
+      "LGA1851",
+      "7"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 7 265KF/盒裝/Ultra 7 265KF_盒裝_004.jpg",
+    "truth": "Ultra 7 265KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 7 265KF/盒裝/Ultra 7 265KF_盒裝_007.jpg",
+    "truth": "Ultra 7 265KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "intel",
+      "CORE",
+      "ULTRA",
+      "UNLOCKED",
+      "SERIES 2",
+      "265KF",
+      "LGA1851",
+      "7"
+    ]
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 7 270K Plus/盒裝/Ultra 7 270K Plus_盒裝_002.jpg",
+    "truth": "Ultra 7 270K Plus",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 9 285K/散片/Ultra 9 285K_散片_004.jpg",
+    "truth": "Ultra 9 285K",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "Ultra 7 265F/散片/web_20261116_265fc_album_0.jpg",
+    "truth": "Ultra 7 265F",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core Ultra 7"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "validation",
+    "image": "i5-12600/散片/web_20261116_12600a_bare_1.jpg",
+    "truth": "i5-12600",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i3-14100/散片/i3-14100_盒裝_028.jpg",
+    "truth": "i3-14100",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3"
+    },
+    "reply": "目前只能確定是 Core i3，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "INTEL CORE I3",
+      "I3-14100",
+      "SRMX1",
+      "V421607"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-12400/盒裝/i5-12400_盒裝_008.jpg",
+    "truth": "i5-12400",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5",
+      "series": "12 代"
+    },
+    "reply": "目前只能確定是 Core i5 12 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-12400/盒裝/i5-12400_盒裝_011.jpg",
+    "truth": "i5-12400",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-12500/散片/i5-12500_散片_009.png",
+    "truth": "i5-12500",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": "目前只能確定是 Core i5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "INTEL® CORE™ i5",
+      "i5-12500",
+      "SRL5V",
+      "X250K021",
+      " ? "
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-12500/盒裝/i5-12500_散片_043.jpg",
+    "truth": "i5-12500",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-12600K/盒裝/i5-12600K_盒裝_014.jpg",
+    "truth": "i5-12600K",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-12600K/盒裝/i5-12600K_盒裝_016.jpg",
+    "truth": "i5-12600K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5",
+      "series": "12 代"
+    },
+    "reply": "目前只能確定是 Core i5 12 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-12600KF/散片/i5-12600KF_散片_001.jpg",
+    "truth": "i5-12600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-13400/散片/i5-13400_散片_002.jpg",
+    "truth": "i5-13400",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {},
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-14400/盒裝/i5-14400_盒裝_002.jpg",
+    "truth": "i5-14400",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-14500/盒裝/i5-14500_盒裝_001.jpg",
+    "truth": "i5-14500",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i5"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-14600KF/散片/i5-14600KF_散片_005.jpg",
+    "truth": "i5-14600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i5-14600KF/盒裝/i5-14600KF_盒裝_004.jpg",
+    "truth": "i5-14600KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i7-12700K/盒裝/i7-12700K_盒裝_003.jpg",
+    "truth": "i7-12700K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i7-14700/盒裝/i7-14700_盒裝_002.jpg",
+    "truth": "i7-14700",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i7",
+      "series": "14 代"
+    },
+    "reply": "目前只能確定是 Core i7 14 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "i7",
+      "14TH GEN",
+      "intel",
+      "CORE",
+      "17-14700",
+      "LGA1700"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i7-14700K/盒裝/i7-14700K_盒裝_007.jpg",
+    "truth": "i7-14700K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i9-12900F/盒裝/i9-12900F_盒裝_006.jpg",
+    "truth": "i9-12900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9"
+    },
+    "reply": "目前只能確定是 Core i9，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i9-13900/盒裝/i9-13900_盒裝_004.jpg",
+    "truth": "i9-13900",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9",
+      "series": "13 代"
+    },
+    "reply": "目前只能確定是 Core i9 13 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "intel",
+      "CORE",
+      "13TH GEN",
+      "i9-13900",
+      "LGA1700",
+      "intel",
+      "Intel Processor",
+      "intel",
+      "CORE"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i9-13900F/散片/i9-13900F_散片_002.jpg",
+    "truth": "i9-13900F",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {},
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "i9-13900F/散片/i9-13900F_散片_004.jpg",
+    "truth": "i9-13900F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R3-3200G/盒裝/R3-3200G_盒裝_001.jpg",
+    "truth": "R3-3200G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "2 代"
+    },
+    "reply": "目前只能確定是 Ryzen 7 2 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "AMD Ryzen 7 3700G",
+      "PROCESSOR WITH",
+      "RAIDEEON",
+      "GRAPHICS",
+      "PROCESSOR WITH",
+      "RAIDEEON",
+      "GRAPHICS",
+      "RYZEN",
+      "2nd GEN PROCESSOR",
+      "WITH RAIDEEON GRAPHICS",
+      "3"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-4600G/散片/R5-4600G_散片_001.jpg",
+    "truth": "R5-4600G",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": [
+      "AMD Ryzen 5 4600G",
+      "AMD",
+      "RYZEN",
+      "100-000000147",
+      "ED 23465US",
+      "9ABK0008W30067",
+      "MADE IN CHINA",
+      "© 2019"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-5500GT/盒裝/R5-5500GT_盒裝_009.jpg",
+    "truth": "R5-5500GT",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "series": "5000 系列"
+    },
+    "reply": "目前只能確定是 5000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-5500X3D/散片/R5-5500X3D_散片_004.jpg",
+    "truth": "R5-5500X3D",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 5 5600X3D",
+      "100-000001304",
+      "2516758",
+      "98X1030400010",
+      "MADE IN MALAYSIA",
+      "2021 AMD",
+      "(2H)",
+      "Hi, I'm Husky Pack!"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-5600X/散片/R5-5600X_散片_006.jpg",
+    "truth": "R5-5600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-7600X/盒裝/R5-7600X_盒裝_008.jpg",
+    "truth": "R5-7600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "7000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 5 7000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 5 7600X",
+      "AMD Ryzen 5 7600X",
+      "7000 SERIES PROCESSOR",
+      "5"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-8400F/散片/R5-8400F_散片_007.jpg",
+    "truth": "R5-8400F",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-8500G/散片/R5-8500G_散片_001.jpg",
+    "truth": "R5-8500G",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-8500G/盒裝/R5-8500G_盒裝_002.jpg",
+    "truth": "R5-8500G",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-8600G/散片/R5-8600G_散片_002.jpg",
+    "truth": "R5-8600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5"
+    },
+    "reply": "目前只能確定是 Ryzen 5，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN 5 8600G",
+      "?",
+      "?"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-8600G/散片/R5-8600G_散片_006.jpg",
+    "truth": "R5-8600G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R5-9600X/盒裝/R5-9600X_盒裝_004.jpg",
+    "truth": "R5-9600X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 5",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 5 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 5 9600X",
+      "100-000001405",
+      "BY 243050X",
+      "50237104260",
+      "MADE IN ?",
+      "AMD",
+      "RYZEN",
+      "9000 SERIES PROCESSOR",
+      "5"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-5700G/盒裝/R7-5700G_盒裝_009.jpg",
+    "truth": "R7-5700G",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-5700X/散片/R7-5700X_散片_001.jpg",
+    "truth": "R7-5700X",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-5700X/盒裝/R7-5700X_盒裝_004.jpg",
+    "truth": "R7-5700X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "series": "5000 系列"
+    },
+    "reply": "目前只能確定是 5000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "5000 SERIES PROCESSOR",
+      "AMD",
+      "RYZEN"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-5700X3D/散片/R7-5700X3D_散片_005.jpg",
+    "truth": "R7-5700X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD Ryzen 7 5700X3D",
+      "AMD",
+      "RYZEN",
+      "100-000001503",
+      "8826774560144",
+      "MADE IN MALAYSIA",
+      "© 2021 AMD"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-5800X/散片/R7-5800X_散片_003.jpg",
+    "truth": "R7-5800X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-5800X/散片/R7-5800X_散片_004.jpg",
+    "truth": "R7-5800X",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-5800X/散片/R7-5800X_散片_005.jpg",
+    "truth": "R7-5800X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD Ryzen 5800X",
+      "RYZEN",
+      "1004-000000063",
+      "84 2303SUS",
+      "2JJ782M10048",
+      "DIFFUSED IN USA",
+      "DIFFUSED IN TAIWAN",
+      "MADE IN CHINA",
+      "©2020 AMD"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-7700/盒裝/R7-7700_盒裝_005.jpg",
+    "truth": "R7-7700",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "7000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 7 7000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 7700",
+      "7",
+      "AMD",
+      "7000 SERIES PROCESSOR"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-7700X/盒裝/R7-7700X_盒裝_004.jpg",
+    "truth": "R7-7700X",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "7000 系列"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 7 7700X",
+      "100-000000000",
+      "100-000000000",
+      "100-000000000",
+      "DATE TO CHINA",
+      "1077 2024",
+      "1077 2024",
+      "7000 SERIES PROCESSOR",
+      "7"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-7800X3D/散片/R7-7800X3D_散片_009.jpg",
+    "truth": "R7-7800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 7 7800X3D",
+      "100-000000910",
+      "BE 242096E",
+      "RMP 72812840088",
+      "MADE IN MALAYSIA",
+      "© 2024 AMD"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-8700F/散片/R7-8700F_散片_003.jpg",
+    "truth": "R7-8700F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7"
+    },
+    "reply": "目前只能確定是 Ryzen 7，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-9800X3D/散片/R7-9800X3D_散片_008.jpg",
+    "truth": "R7-9800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R7-9800X3D/盒裝/R7-9800X3D_盒裝_003.jpg",
+    "truth": "R7-9800X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 7",
+      "series": "9000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 7 9000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "3D V-CACHE",
+      "TECHNOLOGY",
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 7 8600 X3D",
+      "7654 0724 0724 0724",
+      "9000 SERIES PROCESSOR",
+      "7"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R9-5900X/盒裝/R9-5900X_盒裝_003.jpg",
+    "truth": "R9-5900X",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 3"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R9-7900X3D/散片/R9-7900X3D_散片_006.jpg",
+    "truth": "R9-7900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9"
+    },
+    "reply": "目前只能確定是 Ryzen 9，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_001.jpg",
+    "truth": "R9-7950X",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "7000 系列"
+    },
+    "reply": "目前只能確定是 Ryzen 9 7000 系列，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "AMD",
+      "RYZEN",
+      "AMD Ryzen 7950X",
+      "7000 SERIES PROCESSOR",
+      "9"
+    ]
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_002.jpg",
+    "truth": "R9-7950X",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "AMD",
+      "series": "7000 系列"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X3D/散片/R9-7950X3D_散片_003.jpg",
+    "truth": "R9-7950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9"
+    },
+    "reply": "目前只能確定是 Ryzen 9，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R9-7950X3D/散片/R9-7950X3D_散片_006.jpg",
+    "truth": "R9-7950X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "AMD"
+    },
+    "reply": "目前只能確定是 AMD，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "R9-9900X3D/盒裝/R9-9900X3D_盒裝_006.jpg",
+    "truth": "R9-9900X3D",
+    "reason": "no_readable_sku",
+    "partialIdentity": {},
+    "reply": "目前看得出是 CPU，但讀不到型號。請補拍晶片表面的刻字，或盒子側邊的型號貼紙。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 225F/盒裝/Ultra 5 225F_盒裝_001.jpg",
+    "truth": "Ultra 5 225F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 225F/盒裝/Ultra 5 225F_盒裝_002.jpg",
+    "truth": "Ultra 5 225F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 245KF/盒裝/Ultra 5 245KF_盒裝_002.jpg",
+    "truth": "Ultra 5 245KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "Ultra 5 250KF Plus/盒裝/Ultra 5 250KF Plus_盒裝_001.jpg",
+    "truth": "Ultra 5 250KF Plus",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_001.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_002.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265K/盒裝/Ultra 7 265K_盒裝_004.jpg",
+    "truth": "Ultra 7 265K",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "fixedComparisonTest",
+    "image": "Ultra 7 265KF/盒裝/Ultra 7 265KF_盒裝_002.jpg",
+    "truth": "Ultra 7 265KF",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "目前只能確定是 Intel，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "newClassTest",
+    "image": "i9-14900F/散片/web_20261116_14900ff_photo_0.jpg",
+    "truth": "i9-14900F",
+    "reason": "visual_disagrees",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i9"
+    },
+    "reply": "目前只能確定是 Core i9，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": []
+  },
+  {
+    "set": "newClassTest",
+    "image": "Ultra 7 265F/散片/web_20261116_merc265fa_photo_0.jpg",
+    "truth": "Ultra 7 265F",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {
+      "brand": "Intel"
+    },
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  },
+  {
+    "set": "newClassTest",
+    "image": "i3-14100F/盒裝/web_20261116_cpu_images_i314100f_5.jpg",
+    "truth": "i3-14100F",
+    "reason": "no_readable_sku",
+    "partialIdentity": {
+      "brand": "Intel",
+      "family": "Core i3",
+      "series": "14 代"
+    },
+    "reply": "目前只能確定是 Core i3 14 代，還讀不到完整型號。請拍晶片表面或盒子側邊的型號貼紙，讓完整型號與尾碼清楚入鏡。",
+    "gemmaLines": [
+      "i3",
+      "14TH GEN",
+      "intel",
+      "CORE",
+      "Discrete Graphics Integrated",
+      "i3-14100F",
+      "LGA1700"
+    ]
+  },
+  {
+    "set": "newClassTest",
+    "image": "i3-14100F/散片/web_20261116_i3bare_4.png",
+    "truth": "i3-14100F",
+    "reason": "low_confidence_suffix",
+    "partialIdentity": {},
+    "reply": "完整型號尾碼目前看不清，請把最後的字母一起拍清楚；不要只拍盒子正面。",
+    "gemmaLines": []
+  }
+]

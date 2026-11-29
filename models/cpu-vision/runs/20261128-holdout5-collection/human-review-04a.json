@@ -1,0 +1,410 @@
+{
+  "reviewedRange": "snapshot-all-next08: remaining03 and h5b04 through106",
+  "eligible": [
+    {
+      "id": "h5b03-220-i01",
+      "label": "i7-14700K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b03-220",
+      "reading": {
+        "model": "Intel Core i7-14700K"
+      },
+      "environmentNote": "Physical blue box against gray crosshatched wallpaper on white surface"
+    },
+    {
+      "id": "h5b03-222-i01",
+      "label": "i7-14700K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b03-222",
+      "reading": {
+        "model": "Intel Core i7-14700K"
+      },
+      "environmentNote": "Physical blue box on black desk mat, keyboard and plant at edges"
+    },
+    {
+      "id": "h5b04-002-i01",
+      "label": "R7-4750G-PRO",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9HZ6454R00010",
+      "reading": {
+        "model": "AMD Ryzen 7 PRO 4750G",
+        "opn": "100-000000145",
+        "batch": "2025PGT",
+        "serial": "9HZ6454R00010"
+      },
+      "environmentNote": "CPU standing on light wooden table with blurred Ryzen boxes"
+    },
+    {
+      "id": "h5b04-006-i01",
+      "label": "R7-5700X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-006",
+      "reading": {
+        "model": "AMD Ryzen 7 5700X3D",
+        "opn": "100-000001503",
+        "serialTentative": "9MA9701Q40050"
+      },
+      "environmentNote": "CPU on pink foam in small cardboard box on gray sofa"
+    },
+    {
+      "id": "h5b04-009-i01",
+      "label": "R7-5700X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-009",
+      "reading": {
+        "model": "AMD Ryzen 7 5700X3D",
+        "serialTentative": "9MA8092N40138"
+      },
+      "environmentNote": "Physical CPU box label beside open Aorus motherboard on wood"
+    },
+    {
+      "id": "h5b04-016-i01",
+      "label": "i5-13500",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X349L269",
+      "reading": {
+        "model": "Intel Core i5-13500",
+        "sSpec": "SRMBM",
+        "fpo": "X349L269"
+      },
+      "environmentNote": "Clamshell held in shop/workbench, boxed components behind"
+    },
+    {
+      "id": "h5b04-018-i01",
+      "label": "i5-13500",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X237F382",
+      "reading": {
+        "model": "Intel Core i5-13500",
+        "fpo": "X237F382",
+        "serial": "U2PY117604033"
+      },
+      "environmentNote": "Physical sticker on box over speckled stone with green plants behind"
+    },
+    {
+      "id": "h5b04-028-i01",
+      "label": "i7-13700KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-028",
+      "reading": {
+        "model": "Intel Core i7-13700KF"
+      },
+      "environmentNote": "Physical blue box on busy gray workbench"
+    },
+    {
+      "id": "h5b04-030-i01",
+      "label": "i7-13700KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-030",
+      "reading": {
+        "model": "Intel Core i7-13700KF"
+      },
+      "environmentNote": "Worn physical blue box on pale gray surface with pink background"
+    },
+    {
+      "id": "h5b04-034-i01",
+      "label": "R9-9950X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:F411547X40036",
+      "reading": {
+        "model": "AMD Ryzen 9 9950X3D",
+        "opn": "100-000000719",
+        "batch": "2444PGY",
+        "serial": "F411547X40036"
+      },
+      "environmentNote": "Clamshell against white backdrop"
+    },
+    {
+      "id": "h5b04-035-i01",
+      "label": "R9-9950X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-035",
+      "reading": {
+        "model": "AMD Ryzen 9 9950X3D",
+        "opn": "100-000000719",
+        "serialTentative": "F415149K50074"
+      },
+      "environmentNote": "CPU standing outside box on pink grid cutting mat; loose category, box has no full SKU sticker"
+    },
+    {
+      "id": "h5b04-038-i01",
+      "label": "R9-9950X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:F411549K40172",
+      "reading": {
+        "model": "AMD Ryzen 9 9950X3D",
+        "opn": "100-000000719",
+        "batch": "2444PGY",
+        "serial": "F411549K40172"
+      },
+      "environmentNote": "Clamshell on orange Ryzen box with laptop background"
+    },
+    {
+      "id": "h5b04-039-i01",
+      "label": "i5-14400F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-039",
+      "reading": {
+        "model": "Intel Core i5-14400F"
+      },
+      "environmentNote": "Box in shipping carton; query was14600 but actual printed model14400F"
+    },
+    {
+      "id": "h5b04-040-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page:h5b04-040",
+      "reading": {},
+      "environmentNote": "Wide kit of box, cooler, booklet and CPU; exact CPU label too soft"
+    },
+    {
+      "id": "h5b04-043-i01",
+      "label": "i5-14600K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-043",
+      "reading": {
+        "model": "Intel Core i5-14600K"
+      },
+      "environmentNote": "Hand holds blue box against plain white ground; exact printed K suffix"
+    },
+    {
+      "id": "h5b04-045-i02",
+      "label": "R5-8600G",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9ABI876W30522",
+      "reading": {
+        "model": "AMD Ryzen 5 8600G",
+        "serial": "9ABI876W30522"
+      },
+      "environmentNote": "Box side sticker with Japanese physical distributor label on light ground"
+    },
+    {
+      "id": "h5b04-060-i02",
+      "label": "i9-13900KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-060",
+      "reading": {
+        "model": "Intel Core i9-13900KF"
+      },
+      "environmentNote": "Physical blue box on light wood beside black MSI mug"
+    },
+    {
+      "id": "h5b04-074-i01",
+      "label": "i5-14400",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-074",
+      "reading": {
+        "model": "Intel Core i5-14400"
+      },
+      "environmentNote": "Physical box against white background, model printed lower right"
+    },
+    {
+      "id": "h5b04-079-i01",
+      "label": "i7-12700",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-079",
+      "reading": {
+        "model": "Intel Core i7-12700"
+      },
+      "environmentNote": "Physical box on white table next to RGB-lit PC"
+    },
+    {
+      "id": "h5b04-090-i01",
+      "label": "R9-9950X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page:h5b04-090",
+      "reading": {
+        "model": "AMD Ryzen 9 9950X",
+        "opn": "100-000001277",
+        "batch": "2424PGE",
+        "serialTentative": "9AQ1971S60011"
+      },
+      "environmentNote": "Clamshell held in hand in front of monitor and physical warranty sticker"
+    },
+    {
+      "id": "h5b04-096-i01",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page:h5b04-096",
+      "reading": {},
+      "environmentNote": "Real Special Edition package but complete SKU not visible; do not infer from query"
+    },
+    {
+      "id": "h5b04-097-i01",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page:h5b04-097",
+      "reading": {},
+      "environmentNote": "Real large i9 package front with no full SKU"
+    },
+    {
+      "id": "h5b04-098-i01",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page:h5b04-098",
+      "reading": {},
+      "environmentNote": "Real i9 package top with bag but no full SKU"
+    },
+    {
+      "id": "h5b04-099-i01",
+      "label": "i9-13900K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X233K604",
+      "reading": {
+        "model": "Intel Core i9-13900K",
+        "sSpec": "SRMBH",
+        "fpo": "X233K604"
+      },
+      "environmentNote": "Hands hold clamshell over red wood, open box behind"
+    },
+    {
+      "id": "h5b04-102-i01",
+      "label": "R9-9900X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:Y988559S40052",
+      "reading": {
+        "model": "AMD Ryzen 9 9900X",
+        "opn": "100-000000662",
+        "batch": "2424PGE",
+        "serial": "Y988559S40052"
+      },
+      "environmentNote": "Clamshell in hand over gray ground"
+    },
+    {
+      "id": "h5b04-104-i01",
+      "label": "R9-9900X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:Y988557S40030",
+      "reading": {
+        "model": "AMD Ryzen 9 9900X",
+        "opn": "100-000000662",
+        "batch": "2424PGE",
+        "serial": "Y988557S40030"
+      },
+      "environmentNote": "CPU outside box resting on front against gray textured table; classify loose"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b03-221-",
+      "reason": "Digital publisher watermark and multiple packages"
+    },
+    {
+      "idPrefix": "h5b03-225-",
+      "reason": "Advertising overlay, logo and stock render"
+    },
+    {
+      "idPrefix": "h5b04-020-",
+      "reason": "CPU serial digitally pixelated; original unedited photography not established"
+    },
+    {
+      "idPrefix": "h5b04-021-",
+      "reason": "Same publisher/gallery as pixelated CPU020; stock setup not retained"
+    },
+    {
+      "idPrefix": "h5b04-037-",
+      "reason": "Phone gallery screenshot with UI dots and synthetic blurred side padding"
+    },
+    {
+      "idPrefix": "h5b04-049-",
+      "reason": "Red digital publisher watermark"
+    },
+    {
+      "idPrefix": "h5b04-052-",
+      "reason": "Digital AMD watermark lower right"
+    },
+    {
+      "idPrefix": "h5b04-064-",
+      "reason": "Added INTEL I9-12900K text overlay"
+    },
+    {
+      "idPrefix": "h5b04-066-",
+      "reason": "FPO/serial region appears digitally blurred; no unmodified identity"
+    },
+    {
+      "idPrefix": "h5b04-067-",
+      "reason": "Reference fingerprint hits"
+    },
+    {
+      "idPrefix": "h5b04-068-",
+      "reason": "Duplicate alternate asset of066, same redacted unit"
+    },
+    {
+      "idPrefix": "h5b04-081-",
+      "reason": "HACOM publisher watermark"
+    },
+    {
+      "idPrefix": "h5b04-082-",
+      "reason": "Same physical studio photo as081, watermark-cropped version; reject derived duplicate"
+    },
+    {
+      "idPrefix": "h5b04-093-",
+      "reason": "KitGuru watermark"
+    },
+    {
+      "idPrefix": "h5b04-094-",
+      "reason": "Reference fingerprint hit; same CPU other views excluded"
+    },
+    {
+      "idPrefix": "h5b04-095-",
+      "reason": "Reference fingerprint hit"
+    },
+    {
+      "idPrefix": "h5b04-106-",
+      "reason": "Reference fingerprint hit; same-unit alternate angle excluded"
+    }
+  ],
+  "notRetainedReason": "Other inspected images are extra views of same unit, distant/hidden CPU, uncertain catalog object, promotional render or overlay; no unlisted item eligible."
+}

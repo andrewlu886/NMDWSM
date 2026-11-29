@@ -1,0 +1,28 @@
+import collect5 as c
+rows=[]
+def add(n,i,label,cat,note,reading=None,stratum='main',group=None):
+ rows.append(dict(id=f'h5b05-{n:03}-i{i:02}',label=label,category=cat,legibility='notLegible' if stratum=='notLegibleSupportedCpu' else 'legible',stratum=stratum,unitGroup=group or f'h5:page05:{n:03}',reading=reading or ({'model':label} if label else {}),environmentNote=note))
+add(161,2,'Ultra 7 265K','散片','Installed CPU in Arctic frame on white motherboard; page162 repeats this same photograph',{'model':'Ultra 7 265K','sSpec':'SRQCW','fpo':'X544K658'})
+add(163,2,'Ultra 7 265K','散片','Unannotated physical clamshell CPU on gray counter; advertisement variant excluded',{'model':'Ultra 7 265K','sSpec':'SRQCW','fpo':'V611G900'})
+add(166,2,'i5-14600KF','散片','Installed CPU in black ThermalGrizzly frame',{'model':'i5-14600KF','sSpec':'SRN42','fpo':'X338Q595'})
+add(169,4,'R7-9700X','盒裝','Physical retail package side label, full X model, office chair behind')
+add(172,1,'R7-9700X','散片','Loose CPU on warm wood',{'model':'R7-9700X','opn':'100-000001404','batch':'2448PGE','serial':'9AP8216U50102'})
+add(173,2,'R7-9700X','盒裝','Physical retail package label on striped wood')
+add(177,1,'i9-13900KF','散片','Loose CPU angled on white surface',{'model':'i9-13900KF','sSpec':'SRMBJ','fpo':'X337M260'})
+add(178,1,'i9-13900KF','盒裝','Physical blue box on light wood')
+add(181,1,'i9-14900K','散片','Clamshell CPU held under dim warm lighting; actual K model, search query14900',{'model':'i9-14900K','sSpec':'SRN48','fpo':'X338R175'})
+add(187,2,'R5-7500F','散片','Loose CPU on blue foam',{'model':'R5-7500F','opn':'100-000000597','batch':'2407SUE','serial':'9ACQ989N40258'})
+add(192,1,'R5-7500F','散片','Installed CPU in AM5 retention frame',{'model':'R5-7500F','opn':'100-000000597','batch':'2307SUY','serial':'9LU9811Q30426'})
+add(195,1,'R5-5500GT','散片','Loose CPU in clamshell on reflective marble; complete GT model readable, identity faint')
+add(198,1,'i3-12100','盒裝','Physical blue retail box, complete non-F model')
+add(199,1,'i3-12300','散片','Loose CPU on white background; actual12300, search query12100',{'model':'i3-12300','sSpec':'SRL61','fpo':'X217H795'},stratum='unsupportedCpu')
+add(202,2,'i3-12100F','散片','Loose CPU on dark surface, complete unsupported F model',{'model':'i3-12100F','sSpec':'SRL63','fpo':'X229K094'},stratum='unsupportedCpu')
+add(203,1,'Ultra 7 270K Plus','盒裝','Physical black retail package on gray fabric')
+add(208,1,'Ultra 7 265KF','盒裝','Physical black retail package on pale wood',{'model':'Ultra 7 265KF','fpo':'X507P607'})
+add(208,3,'Ultra 7 265KF','散片','Same CPU in clamshell over Aorus packaging',{'model':'Ultra 7 265KF','sSpec':'SRQCU','fpo':'X507P607'})
+add(204,4,None,'非CPU','Open empty motherboard socket, no CPU installed',stratum='nonCpu')
+add(196,2,None,'非CPU','Physical RAM DIMM on dark surface',stratum='nonCpu')
+reject=[]
+for n,reason in [(162,'Same photograph and CPU as161; alternate listing is not independent'),(164,'Catalog renders/graphics'),(167,'Black digital serial redaction'),(168,'Render'),(170,'Render'),(171,'Render'),(176,'Same photographs/CPU as175'),(180,'Red digital crosses'),(183,'Render'),(188,'Generic CPU render'),(190,'Phone/browser screen photograph'),(193,'Advertising/illustration'),(194,'Reference matches; already formal/user collection'),(200,'Overexposed complete SKU not robustly readable'),(201,'Same photograph as200'),(205,'CPU hidden by cooler or software screens'),(209,'Hidden CPU inside PC')]:reject.append({'idPrefix':f'h5b05-{n:03}-','reason':reason})
+reject.append({'idPrefix':'h5b05-163-i01','reason':'Advertisement overlay'})
+c.save(c.RUN/'human-review-05f.json',{'reviewedRange':'snapshot-all-next17 all ten contact pages and retained native readings','eligible':rows,'rejectedGroups':reject,'otherUnselectedReason':'Soft/auxiliary views, hardware-hidden CPU, software views or same-model/unit pool surplus'})

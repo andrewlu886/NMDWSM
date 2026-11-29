@@ -1,0 +1,62 @@
+[
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D2\\盒裝\\web_20261116_ts9950_6.jpg",
+    "sha256": "dcdf6222dc554a6bb87c69a25e9d35ca3bfccd7615e4f0926287faf7a26813b3",
+    "label": "R9-9950X3D2",
+    "labelSource": {
+      "page": "https://www.techspot.com/review/3114-amd-ryzen-9-9950x3d2/",
+      "previousCollectionNote": "9950X3D2 Dual Edition 實拍，照片同時包含該 CPU 與原盒，無廣告橫幅。"
+    },
+    "modelVersion": "preserved baseline; unsupported requested label",
+    "modelPrediction": "R9-7900X3D",
+    "modelTop1RankingScore": 0.03992486745119095,
+    "claudeJudgment": "R9-7950X3D",
+    "claudeReviewEvidence": "AI Bridge message 16, original-image inspection reported by Claude",
+    "codexJudgment": "R9-7950X3D",
+    "codexReviewEvidence": "Direct local image view by Codex",
+    "reason": "CPU上可讀7950X3D；原收集標籤9950X3D2錯誤。",
+    "status": "quarantine_do_not_train",
+    "references": []
+  },
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D2\\盒裝\\web_20261116_ts9950_7.jpg",
+    "sha256": "87c8178fef93ea6a63fe73bebe51065ebf5500f3235f7edccc04bbbab984fd24",
+    "label": "R9-9950X3D2",
+    "labelSource": {
+      "page": "https://www.techspot.com/review/3114-amd-ryzen-9-9950x3d2/",
+      "previousCollectionNote": "9950X3D2 Dual Edition 實拍，照片同時包含該 CPU 與原盒，無廣告橫幅。"
+    },
+    "modelVersion": "preserved baseline; unsupported requested label",
+    "modelPrediction": "i7-12700K",
+    "modelTop1RankingScore": 0.027446268126368523,
+    "claudeJudgment": "R9-9950X3D",
+    "claudeReviewEvidence": "AI Bridge message 16, original-image inspection reported by Claude",
+    "codexJudgment": "R9-9950X3D",
+    "codexReviewEvidence": "Direct local image view by Codex",
+    "reason": "CPU上可讀9950X3D，沒有2也沒有Dual Edition。",
+    "status": "quarantine_do_not_train",
+    "references": []
+  },
+  {
+    "image": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600\\盒裝\\web_20261116_cpu_images_i512600_box_4.jpg",
+    "sha256": "fede7af53e653c4dbe17f90dbc54e90be14aa4b41398a79f177423d288e8c183",
+    "label": "i5-12600",
+    "labelSource": {
+      "page": "https://hoanghapc.vn/cpu-intel-core-i5-12600",
+      "previousCollectionNote": "實拍原盒，可讀 i5-12600，保留原始檔。"
+    },
+    "modelVersion": "preserved baseline; unsupported requested label",
+    "modelPrediction": "i7-12700KF",
+    "modelTop1RankingScore": 0.08783002942800522,
+    "claudeJudgment": "unknown: SKU/S-spec conflict",
+    "claudeReviewEvidence": "AI Bridge message 16, original-image inspection reported by Claude",
+    "codexJudgment": "unknown: SKU/S-spec conflict",
+    "codexReviewEvidence": "Direct local image view by Codex",
+    "reason": "CPU寫i5-12600，但S-spec為SRL4T；Intel原廠SRL4T對應12600K，12600為SRL5T。不能直接改為K，先隔離。",
+    "status": "quarantine_do_not_train",
+    "references": [
+      "https://www.intel.com/content/www/us/en/products/sku/134589/intel-core-i512600k-processor-20m-cache-up-to-4-90-ghz/ordering.html",
+      "https://www.intel.com/content/www/us/en/products/sku/96149/intel-core-i512600-processor-18m-cache-up-to-4-80-ghz/ordering.html"
+    ]
+  }
+]

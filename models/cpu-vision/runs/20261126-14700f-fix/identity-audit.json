@@ -1,0 +1,55 @@
+{
+  "reading": {
+    "model": "i7-14700F",
+    "sSpec": "SRN3Z",
+    "fpo": "X514K594"
+  },
+  "blockedKnownFpos": [
+    "L416E083",
+    "X327F365",
+    "X346N090",
+    "X346P328",
+    "X416L577"
+  ],
+  "matches": [],
+  "sameModelFormalCount": 10,
+  "originalDimensionBareImagesViewedThisAdmission": [
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\散片\\i7-14700F_散片_001.jpg",
+      "sha256": "4d855c269e4b51351b832eebe0f286d2fddc3436383b16297cdeac06d9cbebdf",
+      "readingFpo": "L416E083",
+      "split": "train"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\散片\\i7-14700F_散片_002.jpg",
+      "sha256": "90658c6f9f13868b5fa71ab2c69d9571ae724dcf0634b920258c3cce8a3938e3",
+      "readingFpo": "X346P328",
+      "split": null
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\散片\\i7-14700F_散片_003.jpg",
+      "sha256": "1fc4d4038dd1673e456952e482a53c52d52ee4e2231356d7ea673d0431b901c8",
+      "readingFpo": "X327F365",
+      "split": null
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\散片\\i7-14700F_散片_004.jpg",
+      "sha256": "ac26c6893ac922d54852fcf49bad9c8e1b436c3bad011fd08f2ea1918b9bfb4e",
+      "readingFpo": "X346N090",
+      "split": "train"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\散片\\i7-14700F_散片_005.png",
+      "sha256": "3d29382d369e22a54a700dbe928e62a53fed0b4c8674615d3818a3852e3f492d",
+      "readingFpo": "X416L577",
+      "split": "train"
+    }
+  ],
+  "newSourceViewedAtOriginalDimensions": true,
+  "newSourceDimensions": [
+    1327,
+    686
+  ],
+  "candidateNoVisibleWatermarkOrDigitalRedaction": true,
+  "independentUnitVerified": false
+}

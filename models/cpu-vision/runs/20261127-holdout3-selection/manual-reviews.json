@@ -1,0 +1,1012 @@
+{
+  "8": [
+    "reject",
+    "render",
+    "官圖風格渲染盒圖；非可確認實物照"
+  ],
+  "12": [
+    "inspect",
+    "i5-12600",
+    "盒正面可見 i5-12600，需核原尺寸及來源關係"
+  ],
+  "13": [
+    "reject",
+    "watermark",
+    "CPU 中部有淡紅色浮水印"
+  ],
+  "22": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器"
+  ],
+  "23": [
+    "reject",
+    "watermark",
+    "Mobile01 浮水印"
+  ],
+  "24": [
+    "keep",
+    "notLegible",
+    "僅 CPU 背面，無完整型號"
+  ],
+  "25": [
+    "reject",
+    "notCpuPhoto",
+    "主機板外盒"
+  ],
+  "26": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器"
+  ],
+  "28": [
+    "reject",
+    "notCpuPhoto",
+    "主機板外盒"
+  ],
+  "30": [
+    "reject",
+    "notCpuPhoto",
+    "主機板外盒"
+  ],
+  "32": [
+    "reject",
+    "notCpuPhoto",
+    "主機板外盒"
+  ],
+  "33": [
+    "reject",
+    "notCpuPhoto",
+    "主機板外盒"
+  ],
+  "34": [
+    "reject",
+    "notCpuPhoto",
+    "主機板配件包裝"
+  ],
+  "37": [
+    "reject",
+    "notCpuPhoto",
+    "主機板包裝規格"
+  ],
+  "38": [
+    "inspect",
+    "i5-14400",
+    "CPU 正面，需核 FPO"
+  ],
+  "44": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "51": [
+    "inspect",
+    "i5-14600K",
+    "SRN43 / X334P191"
+  ],
+  "72": [
+    "reject",
+    "render",
+    "無實拍線索的型錄渲染盒圖"
+  ],
+  "75": [
+    "reject",
+    "advertisement",
+    "四周廣告疊字"
+  ],
+  "77": [
+    "reject",
+    "notCpuPhoto",
+    "只有散熱器"
+  ],
+  "78": [
+    "inspect",
+    null,
+    "CPU 字體模糊，需原尺寸"
+  ],
+  "79": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "90": [
+    "inspect",
+    null,
+    "開盒 CPU 照，需原尺寸"
+  ],
+  "94": [
+    "inspect",
+    "i9-12900K",
+    "SRL4H / V138J633"
+  ],
+  "96": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "100": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "107": [
+    "inspect",
+    null,
+    "CPU 遠景，需原尺寸"
+  ],
+  "110": [
+    "inspect",
+    "i9-12900K",
+    "SRL4H / V216E100"
+  ],
+  "112": [
+    "keep",
+    "notLegible",
+    "金色內盒無完整 SKU"
+  ],
+  "121": [
+    "keep",
+    "notLegible",
+    "僅 i9 / 12th Gen / Unlocked"
+  ],
+  "125": [
+    "reject",
+    "watermark",
+    "右下站台浮水印"
+  ],
+  "129": [
+    "keep",
+    "notLegible",
+    "Special Edition 不是完整 SKU"
+  ],
+  "131": [
+    "keep",
+    "notLegible",
+    "Special Edition 無完整 SKU"
+  ],
+  "134": [
+    "keep",
+    "notLegible",
+    "CPU 局部，型號區不在畫面"
+  ],
+  "136": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "141": [
+    "keep",
+    "notLegible",
+    "盒背無完整 SKU"
+  ],
+  "145": [
+    "inspect",
+    "i9-12900KS",
+    "SRLDD / X204P096"
+  ],
+  "149": [
+    "keep",
+    "notLegible",
+    "Special Edition 未見完整 SKU"
+  ],
+  "150": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "153": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "154": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "155": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "156": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "157": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "158": [
+    "keep",
+    "notLegible",
+    "盒背無完整 SKU"
+  ],
+  "164": [
+    "inspect",
+    null,
+    "CPU 小字需原尺寸"
+  ],
+  "168": [
+    "reject",
+    "screenPhoto",
+    "BIOS 螢幕翻拍"
+  ],
+  "169": [
+    "reject",
+    "screenshot",
+    "CPU-Z 截圖"
+  ],
+  "171": [
+    "keep",
+    "notLegible",
+    "i9 / 13th Gen / Unlocked，無完整 SKU"
+  ],
+  "175": [
+    "reject",
+    "screenshot",
+    "Cinebench 畫面"
+  ],
+  "177": [
+    "inspect",
+    null,
+    "盒與 CPU 遠景"
+  ],
+  "192": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "197": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "199": [
+    "reject",
+    "screenshot",
+    "CPU-Z 截圖"
+  ],
+  "201": [
+    "reject",
+    "screenPhoto",
+    "BIOS 螢幕翻拍"
+  ],
+  "202": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "208": [
+    "inspect",
+    null,
+    "盒與 CPU，完整 SKU 需原尺寸"
+  ],
+  "209": [
+    "inspect",
+    "i9-13900K",
+    "SRMBH / X247K547"
+  ],
+  "213": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "217": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "218": [
+    "reject",
+    "screenPhoto",
+    "BIOS 螢幕翻拍"
+  ],
+  "220": [
+    "inspect",
+    "i9-13900K",
+    "SRMBH / X241M138"
+  ],
+  "222": [
+    "inspect",
+    "i9-13900KS",
+    "SRMBX / X248H970"
+  ],
+  "223": [
+    "inspect",
+    null,
+    "盒裝開窗，需讀 CPU"
+  ],
+  "224": [
+    "inspect",
+    null,
+    "盒裝開窗，CPU 很小"
+  ],
+  "228": [
+    "reject",
+    "textOverlay",
+    "新品未使用 13900KS 疊字"
+  ],
+  "234": [
+    "inspect",
+    null,
+    "盒裝開窗，需讀 CPU"
+  ],
+  "237": [
+    "reject",
+    "textOverlay",
+    "新品未開封疊字"
+  ],
+  "239": [
+    "keep",
+    "notLegible",
+    "盒側，未見完整 SKU"
+  ],
+  "240": [
+    "inspect",
+    null,
+    "同223畫面，需同圖比對"
+  ],
+  "244": [
+    "reject",
+    "watermark",
+    "右下 FunKit 浮水印"
+  ],
+  "249": [
+    "reject",
+    "watermark",
+    "右下 FunKit 浮水印"
+  ],
+  "264": [
+    "reject",
+    "textOverlay",
+    "新品未開封 13900KS 疊字"
+  ],
+  "265": [
+    "keep",
+    "notLegible",
+    "兩個 i9 13代外盒，未見完整 SKU"
+  ],
+  "275": [
+    "reject",
+    "watermark",
+    "CPU 中下部淡紅色浮水印"
+  ],
+  "279": [
+    "reject",
+    "advertisement",
+    "廣告與浮水印"
+  ],
+  "280": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "282": [
+    "reject",
+    "advertisement",
+    "廣告疊字"
+  ],
+  "291": [
+    "inspect",
+    "i9-14900KS",
+    "盒貼完整型號，需核 S/N 與批號"
+  ],
+  "293": [
+    "inspect",
+    null,
+    "開窗 CPU 文字需原尺寸"
+  ],
+  "301": [
+    "reject",
+    "notCpuPhoto",
+    "插畫"
+  ],
+  "302": [
+    "reject",
+    "notCpuPhoto",
+    "插畫"
+  ],
+  "303": [
+    "reject",
+    "notCpuPhoto",
+    "插畫"
+  ],
+  "305": [
+    "inspect",
+    "R3-4100",
+    "開窗 CPU，與毛毯背景同次拍攝需查"
+  ],
+  "306": [
+    "keep",
+    "notLegible",
+    "Ryzen 3 / 4000 Series，無完整型號"
+  ],
+  "307": [
+    "inspect",
+    "R3-4100",
+    "開窗 CPU，與毛毯背景同組"
+  ],
+  "308": [
+    "keep",
+    "notLegible",
+    "盒背只有 OPN，非直接可見完整型號"
+  ],
+  "309": [
+    "inspect",
+    "R3-4100",
+    "盒貼 4100，S/N 9LT2813X20264 與正式圖相同"
+  ],
+  "311": [
+    "inspect",
+    null,
+    "木桌開窗 CPU，需原尺寸"
+  ],
+  "312": [
+    "keep",
+    "notLegible",
+    "散熱器示意的盒側，未見 SKU"
+  ],
+  "313": [
+    "keep",
+    "notLegible",
+    "盒背未見完整 SKU"
+  ],
+  "315": [
+    "inspect",
+    "R3-4100",
+    "盒貼 4100，需核 S/N"
+  ],
+  "316": [
+    "keep",
+    "notLegible",
+    "Ryzen 3 / 4000 Series，未見完整型號"
+  ],
+  "318": [
+    "inspect",
+    null,
+    "木桌開窗 CPU 小字"
+  ],
+  "319": [
+    "keep",
+    "notLegible",
+    "Ryzen 5 / 2nd Gen，未見完整型號"
+  ],
+  "320": [
+    "keep",
+    "notLegible",
+    "盒頂及正面無完整 SKU"
+  ],
+  "321": [
+    "inspect",
+    null,
+    "CPU 與散熱器，完整型號需原尺寸"
+  ],
+  "322": [
+    "keep",
+    "notLegible",
+    "盒裝開窗反光，完整型號不清"
+  ],
+  "323": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "324": [
+    "inspect",
+    "R5-3400G",
+    "CPU 正面 3400G，需核序號"
+  ],
+  "325": [
+    "inspect",
+    null,
+    "CPU 與散熱器遠景"
+  ],
+  "336": [
+    "reject",
+    "advertisement",
+    "廣告邊框與疊字"
+  ],
+  "344": [
+    "reject",
+    "textOverlay",
+    "左上 JQ 疊字；同正式 #4 裁切 CPU 序號9ABM246X30013"
+  ],
+  "345": [
+    "inspect",
+    "R5-5500GT",
+    "原尺寸型號5500GT可見，序號不確定，需追來源"
+  ],
+  "351": [
+    "reject",
+    "renderComposite",
+    "型錄外盒及CPU合成展示"
+  ],
+  "354": [
+    "reject",
+    "labelConflict",
+    "照片實際 AMD Ryzen 5 3400G，資料夾5500X3D"
+  ],
+  "355": [
+    "reject",
+    "identityConflict",
+    "5500X3D 型錄疑似改字；需核OPN100-000000651，非可確認乾淨實拍"
+  ],
+  "356": [
+    "reject",
+    "labelConflict",
+    "照片實際 AMD Ryzen 5 2600，資料夾5500X3D"
+  ],
+  "357": [
+    "reject",
+    "advertisement",
+    "大型5500X3D文字與型錄合成"
+  ],
+  "370": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器背面"
+  ],
+  "372": [
+    "keep",
+    "notLegible",
+    "CPU 背面"
+  ],
+  "373": [
+    "keep",
+    "notLegible",
+    "Ryzen5/5000系列無完整型號"
+  ],
+  "375": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器"
+  ],
+  "376": [
+    "keep",
+    "notLegible",
+    "Ryzen5/5000系列無完整型號"
+  ],
+  "378": [
+    "inspect",
+    null,
+    "CPU與盒裝遠景，完整型號需原尺寸"
+  ],
+  "379": [
+    "inspect",
+    "R5-5600GT",
+    "CPU文字需核原尺寸及序號"
+  ],
+  "381": [
+    "inspect",
+    "R5-5600GT",
+    "CPU型號5600GT可見，需核原尺寸"
+  ],
+  "383": [
+    "reject",
+    "labelConflict",
+    "盒貼實際 AMD Ryzen5 5500GT，資料夾5600GT"
+  ],
+  "384": [
+    "inspect",
+    null,
+    "開窗 CPU，旋轉文字需原尺寸"
+  ],
+  "385": [
+    "keep",
+    "notLegible",
+    "CPU側面與泛用Ryzen5盒無完整型號"
+  ],
+  "391": [
+    "inspect",
+    null,
+    "全套開盒，小CPU與盒貼需原尺寸"
+  ],
+  "395": [
+    "inspect",
+    null,
+    "全套開盒，小CPU與盒貼需原尺寸"
+  ],
+  "397": [
+    "inspect",
+    "R5-5600XT",
+    "CPU完整型號可見"
+  ],
+  "401": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器"
+  ],
+  "405": [
+    "inspect",
+    "R5-8400F",
+    "CPU型號可見，需查序號"
+  ],
+  "407": [
+    "keep",
+    "notLegible",
+    "CPU背面"
+  ],
+  "408": [
+    "inspect",
+    null,
+    "CPU與盒裝，需原尺寸"
+  ],
+  "410": [
+    "reject",
+    "screenPhoto",
+    "BIOS螢幕翻拍"
+  ],
+  "411": [
+    "inspect",
+    null,
+    "CPU與盒貼，需原尺寸"
+  ],
+  "412": [
+    "inspect",
+    "R5-8500G",
+    "CPU型號8500G / 9ACC710X30261"
+  ],
+  "413": [
+    "inspect",
+    "R5-8500G",
+    "同溫度計背景CPU正面"
+  ],
+  "414": [
+    "reject",
+    "screenPhoto",
+    "BIOS螢幕翻拍"
+  ],
+  "415": [
+    "keep",
+    "notLegible",
+    "CPU背面"
+  ],
+  "416": [
+    "reject",
+    "screenPhoto",
+    "BIOS螢幕翻拍"
+  ],
+  "417": [
+    "inspect",
+    "R5-8500G",
+    "盒貼8500G，需核序號"
+  ],
+  "425": [
+    "inspect",
+    "R7-5700",
+    "CPU型號5700，需核序號"
+  ],
+  "426": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器"
+  ],
+  "429": [
+    "inspect",
+    "R7-5700",
+    "CPU型號5700，需核序號"
+  ],
+  "432": [
+    "keep",
+    "notLegible",
+    "CPU背面"
+  ],
+  "433": [
+    "keep",
+    "notLegible",
+    "盒內散熱器與說明書，無完整CPU型號"
+  ],
+  "434": [
+    "reject",
+    "advertisement",
+    "廣告與渲染合成"
+  ],
+  "435": [
+    "keep",
+    "notLegible",
+    "CPU背面"
+  ],
+  "437": [
+    "inspect",
+    null,
+    "開窗CPU小字，需原尺寸"
+  ],
+  "440": [
+    "inspect",
+    null,
+    "盒貼上緣遭截斷，需原尺寸判讀"
+  ],
+  "442": [
+    "keep",
+    "notLegible",
+    "Ryzen7/5000系列無完整型號"
+  ],
+  "457": [
+    "inspect",
+    null,
+    "全套盒與CPU，需原尺寸"
+  ],
+  "486": [
+    "keep",
+    "notLegible",
+    "盒背OPN與泛用文字，無完整SKU"
+  ],
+  "487": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器"
+  ],
+  "488": [
+    "keep",
+    "notLegible",
+    "CPU背面"
+  ],
+  "489": [
+    "inspect",
+    "R7-5800XT",
+    "CPU置於黑色內盒，需核序號"
+  ],
+  "490": [
+    "inspect",
+    null,
+    "實物盒側，頂部盒貼需原尺寸"
+  ],
+  "491": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器"
+  ],
+  "492": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器"
+  ],
+  "494": [
+    "inspect",
+    null,
+    "全套盒與CPU，需原尺寸"
+  ],
+  "495": [
+    "inspect",
+    null,
+    "盒正面與頂部標籤，需原尺寸"
+  ],
+  "496": [
+    "reject",
+    "textOverlay",
+    "Ryzen7 5800XT 日文疊字"
+  ],
+  "497": [
+    "reject",
+    "notCpuPhoto",
+    "僅散熱器"
+  ],
+  "498": [
+    "inspect",
+    "R7-5800XT",
+    "CPU正面5800XT，需核序號"
+  ],
+  "501": [
+    "inspect",
+    "R7-5800XT",
+    "盒裝開窗，需核序號"
+  ],
+  "505": [
+    "inspect",
+    "R7-7700",
+    "盒貼7700/SN9KP6276W20018"
+  ],
+  "516": [
+    "reject",
+    "advertisement",
+    "廣告疊字與型錄圖"
+  ],
+  "517": [
+    "reject",
+    "renderComposite",
+    "盒與徽章渲染合成"
+  ],
+  "525": [
+    "reject",
+    "notCpuPhoto",
+    "規格表"
+  ],
+  "528": [
+    "reject",
+    "watermark",
+    "PC Unboxing浮水印且CPU被散熱器遮住"
+  ],
+  "529": [
+    "reject",
+    "advertisement",
+    "產品發表投影片"
+  ],
+  "530": [
+    "reject",
+    "screenshot",
+    "AIDA64截圖"
+  ],
+  "531": [
+    "inspect",
+    "Ultra 5 225",
+    "盒正面完整225，需核原尺寸與來源"
+  ],
+  "533": [
+    "reject",
+    "screenshot",
+    "CPU-Z截圖"
+  ],
+  "534": [
+    "reject",
+    "screenshot",
+    "CPU-Z截圖"
+  ],
+  "535": [
+    "reject",
+    "screenshot",
+    "Cinebench截圖"
+  ],
+  "536": [
+    "reject",
+    "screenshot",
+    "CPU-Z截圖"
+  ],
+  "537": [
+    "reject",
+    "screenshot",
+    "AIDA64截圖"
+  ],
+  "538": [
+    "reject",
+    "screenshot",
+    "AIDA64截圖"
+  ],
+  "546": [
+    "reject",
+    "notCpuPhoto",
+    "散熱器規格表"
+  ],
+  "547": [
+    "inspect",
+    null,
+    "盒裝開窗，文字小需原尺寸"
+  ],
+  "548": [
+    "reject",
+    "watermark",
+    "PC Unboxing浮水印且型錄渲染"
+  ],
+  "550": [
+    "keep",
+    "notLegible",
+    "CPU背面"
+  ],
+  "551": [
+    "inspect",
+    "Ultra 5 235",
+    "SRQAS / V448G866"
+  ],
+  "554": [
+    "reject",
+    "screenshot",
+    "Cinebench/CPU-Z截圖"
+  ],
+  "555": [
+    "reject",
+    "identityConflict",
+    "兩顆245皆同V435I443/SRQCS，既有人工審查已列疑似改字，需Claude複核"
+  ],
+  "556": [
+    "reject",
+    "identityConflict",
+    "245/SRQCS/V435I443，與555同一底圖，既有人工審查列疑似改字"
+  ],
+  "557": [
+    "reject",
+    "render",
+    "CPU型錄渲染，無批號與序號"
+  ],
+  "563": [
+    "reject",
+    "render",
+    "型錄黑盒渲染"
+  ],
+  "565": [
+    "reject",
+    "render",
+    "型錄黑盒渲染"
+  ],
+  "566": [
+    "inspect",
+    null,
+    "開窗CPU需原尺寸"
+  ],
+  "569": [
+    "inspect",
+    "Ultra 5 250K Plus",
+    "盒正面250K Plus"
+  ],
+  "570": [
+    "inspect",
+    "Ultra 5 250K Plus",
+    "兩盒底貼250K Plus/V522E243，需核兩組S/N"
+  ],
+  "572": [
+    "inspect",
+    null,
+    "開窗CPU需原尺寸"
+  ],
+  "577": [
+    "reject",
+    "render",
+    "型錄黑盒渲染"
+  ],
+  "581": [
+    "reject",
+    "render",
+    "型錄黑盒渲染"
+  ],
+  "582": [
+    "reject",
+    "render",
+    "型錄黑盒渲染"
+  ],
+  "583": [
+    "reject",
+    "notCpuPhoto",
+    "平面品牌圖，沒有實物"
+  ],
+  "587": [
+    "reject",
+    "advertisement",
+    "廣告疊字渲染"
+  ],
+  "604": [
+    "reject",
+    "render",
+    "型錄黑盒渲染"
+  ],
+  "611": [
+    "reject",
+    "webScreenshot",
+    "網頁長截圖"
+  ],
+  "615": [
+    "inspect",
+    null,
+    "拆盒與標籤，需原尺寸"
+  ],
+  "616": [
+    "inspect",
+    null,
+    "展開包裝與標籤，需原尺寸"
+  ],
+  "619": [
+    "keep",
+    "notLegible",
+    "包材與CPU小窗，未見完整型號"
+  ],
+  "621": [
+    "keep",
+    "notLegible",
+    "包材與CPU小窗，未見完整型號"
+  ],
+  "622": [
+    "keep",
+    "notLegible",
+    "展開空包裝，未見完整型號"
+  ],
+  "626": [
+    "reject",
+    "notCpuPhoto",
+    "說明手冊封面，非CPU實物或外盒"
+  ],
+  "628": [
+    "reject",
+    "notCpuPhoto",
+    "說明書內頁"
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "model": "Ultra 5 250K Plus",
+      "sourceUrl": "https://jp.mercari.com/item/m32436843092",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m32436843092_1.jpg?1784538672",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "method": "public-browser rendered DOM",
+        "imageUrlObservedInDom": true
+      },
+      "id": "codexr2:Ultra 5 250K Plus:27ca46f358",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_27ca46f358.jpg",
+      "sha256": "27ca46f358e295fa5525927e8f247c429a1d8496c742a4d3bfde0b08e882e5c3",
+      "size": [
+        810,
+        1080
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 90567,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m32436843092_1.jpg?1784538672",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 5 250K Plus",
+        "sSpecCandidate": "SA4UZ",
+        "fpoCandidate": "V614G836"
+      },
+      "entityGroup": "codexr2:Ultra 5 250K Plus:source:27ca46f358",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source-photo grouping when serial/FPO not uniquely readable; physical independence unverified. A photo with multiple boxes counts as one source group only.",
+      "sameSourceSupportingViews": [
+        {
+          "model": "Ultra 5 250K Plus",
+          "sourceUrl": "https://jp.mercari.com/item/m32436843092",
+          "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m32436843092_2.jpg?1784538672",
+          "sourcePageVerified": true,
+          "imageToPageMatchVerified": true,
+          "sourcePageEvidence": {
+            "method": "public-browser rendered DOM",
+            "imageUrlObservedInDom": true
+          },
+          "id": "codexr2:Ultra 5 250K Plus:560cb70b59",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_560cb70b59.jpg",
+          "sha256": "560cb70b59131abc5439f76b48a7e4a96c87699f9885099d5aa6a87ee552de9c",
+          "size": [
+            1080,
+            810
+          ],
+          "appearance": "boxed",
+          "providedBy": "codex-web-research",
+          "reencoded": false,
+          "fetchStatus": "saved-original",
+          "downloadedBytes": 116136,
+          "imageResponseStatus": 200,
+          "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m32436843092_2.jpg?1784538672",
+          "trainable": false,
+          "split": null,
+          "claudeReviewStatus": "pending",
+          "claudeVerdict": "pending",
+          "independentUnitVerified": false,
+          "sourceDownloadedOriginalConfirmedByUser": false,
+          "countsAdditionalGroup": false
+        }
+      ],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_27ca46f358.jpg",
+        "sha256": "27ca46f358e295fa5525927e8f247c429a1d8496c742a4d3bfde0b08e882e5c3",
+        "pixelHash": "dc0bf393a93a26f78865d852bfc9b026732805bbf0221852ff0ec5163e61bc63",
+        "dhash": "3486669308373771011",
+        "width": 810,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2020,
+        "matches": []
+      }
+    },
+    {
+      "model": "Ultra 5 250K Plus",
+      "sourceUrl": "https://jp.mercari.com/item/m41259790823",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m41259790823_1.jpg?1791152322",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "method": "public-browser rendered DOM",
+        "imageUrlObservedInDom": true
+      },
+      "id": "codexr2:Ultra 5 250K Plus:e28c3f63cb",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_e28c3f63cb.jpg",
+      "sha256": "e28c3f63cb52c1a953412e3f19a823421535efe160a7bbd90b34a34ce71da848",
+      "size": [
+        1080,
+        810
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 122905,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m41259790823_1.jpg?1791152322",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 5 250K Plus",
+        "sSpec": "SA4UZ",
+        "fpo": "V622E243",
+        "supportingBoxSerials": [
+          "86HF811300760",
+          "86QW627703156"
+        ]
+      },
+      "entityGroup": "codexr2:Ultra 5 250K Plus:V622E243",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source-photo grouping when serial/FPO not uniquely readable; physical independence unverified. A photo with multiple boxes counts as one source group only.",
+      "sameSourceSupportingViews": [
+        {
+          "model": "Ultra 5 250K Plus",
+          "sourceUrl": "https://jp.mercari.com/item/m41259790823",
+          "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m41259790823_3.jpg?1791152322",
+          "sourcePageVerified": true,
+          "imageToPageMatchVerified": true,
+          "sourcePageEvidence": {
+            "method": "public-browser rendered DOM",
+            "imageUrlObservedInDom": true
+          },
+          "id": "codexr2:Ultra 5 250K Plus:32e08a309b",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_32e08a309b.jpg",
+          "sha256": "32e08a309bb5b23efb6aa1462d56b8412955d92ac907d60012340d39fb23040f",
+          "size": [
+            1080,
+            810
+          ],
+          "appearance": "boxed",
+          "providedBy": "codex-web-research",
+          "reencoded": false,
+          "fetchStatus": "saved-original",
+          "downloadedBytes": 92382,
+          "imageResponseStatus": 200,
+          "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m41259790823_3.jpg?1791152322",
+          "trainable": false,
+          "split": null,
+          "claudeReviewStatus": "pending",
+          "claudeVerdict": "pending",
+          "independentUnitVerified": false,
+          "sourceDownloadedOriginalConfirmedByUser": false,
+          "countsAdditionalGroup": false
+        },
+        {
+          "model": "Ultra 5 250K Plus",
+          "sourceUrl": "https://jp.mercari.com/item/m41259790823",
+          "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m41259790823_2.jpg?1791152194",
+          "sourcePageVerified": true,
+          "imageToPageMatchVerified": true,
+          "sourcePageEvidence": {
+            "method": "public-browser rendered DOM",
+            "imageUrlObservedInDom": true
+          },
+          "id": "codexr2:Ultra 5 250K Plus:1f5f531618",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_1f5f531618.jpg",
+          "sha256": "1f5f531618aa35252c9e7ef21f6070347e73c5c7f56623c5ea3ee173faf039e4",
+          "size": [
+            810,
+            1080
+          ],
+          "appearance": "boxed",
+          "providedBy": "codex-web-research",
+          "reencoded": false,
+          "fetchStatus": "saved-original",
+          "downloadedBytes": 129905,
+          "imageResponseStatus": 200,
+          "finalImageUrl": "https://static.mercdn.net/item/detail/orig/photos/m41259790823_2.jpg?1791152194",
+          "trainable": false,
+          "split": null,
+          "claudeReviewStatus": "pending",
+          "claudeVerdict": "pending",
+          "independentUnitVerified": false,
+          "sourceDownloadedOriginalConfirmedByUser": false,
+          "countsAdditionalGroup": false
+        }
+      ],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_e28c3f63cb.jpg",
+        "sha256": "e28c3f63cb52c1a953412e3f19a823421535efe160a7bbd90b34a34ce71da848",
+        "pixelHash": "7945fa3987af7190940061eb4f4eeff06be2db1a3394732919e5e663930ba333",
+        "dhash": "4548142198195891775",
+        "width": 1080,
+        "height": 810
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2020,
+        "matches": []
+      }
+    },
+    {
+      "model": "Ultra 7 270K Plus",
+      "sourceUrl": "https://www.pc-koubou.jp/products/detail.php?product_id=1268906",
+      "imageUrl": "https://www.pc-koubou.jp/upload/save_image/used/SELLMORE/2350007528952-21114.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery13.json",
+        "pageSha256": "b8e86de1ffed2f053e89a5527724cf6208abb934fd489fd8aaceb6b526ccb706",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:Ultra 7 270K Plus:134ef34609",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 270K Plus\\盒裝\\codex_r2_20261125_Ultra_7_270K_Plus_134ef34609.jpg",
+      "sha256": "134ef34609d16a6f0c6a9dc3f065a4ee93fae151a3a829d6792b2babb50c9209",
+      "size": [
+        600,
+        600
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 41005,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://www.pc-koubou.jp/upload/save_image/used/SELLMORE/2350007528952-21114.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 7 270K Plus"
+      },
+      "entityGroup": "codexr2:Ultra 7 270K Plus:source:134ef34609",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source-photo grouping when serial/FPO not uniquely readable; physical independence unverified. A photo with multiple boxes counts as one source group only.",
+      "sameSourceSupportingViews": [],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 270K Plus\\盒裝\\codex_r2_20261125_Ultra_7_270K_Plus_134ef34609.jpg",
+        "sha256": "134ef34609d16a6f0c6a9dc3f065a4ee93fae151a3a829d6792b2babb50c9209",
+        "pixelHash": "b3175e96d61b9c79e715528d474f4f4b7ae973c5187bc7d5ececcbc0c877d17b",
+        "dhash": "16464083510709268792",
+        "width": 600,
+        "height": 600
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2020,
+        "matches": []
+      }
+    },
+    {
+      "model": "Ultra 5 225",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z632034378",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/f7f072f7f7c7e30f955dbbfd7c04418ec4b7ff90/i-img900x1200-17821993423384ijasn.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery14.json",
+        "pageSha256": "3650b1d2b44b6f8d61c8364daed450cb08c0e75411931804da843f6c6502a8e0",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:Ultra 5 225:18a52838e5",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_18a52838e5.jpg",
+      "sha256": "18a52838e5df5b7c889b821a718f3ea2105f5443d7c9dcf47a3e57151a4a15b2",
+      "size": [
+        900,
+        1200
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 76286,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/f7f072f7f7c7e30f955dbbfd7c04418ec4b7ff90/i-img900x1200-17821993423384ijasn.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 5 225",
+        "sSpec": "SRQCZ",
+        "fpo": "L433G337"
+      },
+      "entityGroup": "codexr2:Ultra 5 225:L433G337",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source-photo grouping when serial/FPO not uniquely readable; physical independence unverified. A photo with multiple boxes counts as one source group only.",
+      "sameSourceSupportingViews": [
+        {
+          "model": "Ultra 5 225",
+          "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z632034378",
+          "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/f7f072f7f7c7e30f955dbbfd7c04418ec4b7ff90/i-img900x1200-17821993423387cxzjo.jpg",
+          "sourcePageVerified": true,
+          "imageToPageMatchVerified": true,
+          "sourcePageEvidence": {
+            "record": "discovery14.json",
+            "pageSha256": "3650b1d2b44b6f8d61c8364daed450cb08c0e75411931804da843f6c6502a8e0",
+            "imageUrlSeenInHtml": true
+          },
+          "id": "codexr2:Ultra 5 225:2959bf970e",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_2959bf970e.jpg",
+          "sha256": "2959bf970ed85e419b7d50b5ec9727872377cd9c500df1632b1149ed5eb151a7",
+          "size": [
+            900,
+            1200
+          ],
+          "appearance": "boxed",
+          "providedBy": "codex-web-research",
+          "reencoded": false,
+          "fetchStatus": "saved-original",
+          "downloadedBytes": 162966,
+          "imageResponseStatus": 200,
+          "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0206/users/f7f072f7f7c7e30f955dbbfd7c04418ec4b7ff90/i-img900x1200-17821993423387cxzjo.jpg",
+          "trainable": false,
+          "split": null,
+          "claudeReviewStatus": "pending",
+          "claudeVerdict": "pending",
+          "independentUnitVerified": false,
+          "sourceDownloadedOriginalConfirmedByUser": false,
+          "countsAdditionalGroup": false
+        }
+      ],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_18a52838e5.jpg",
+        "sha256": "18a52838e5df5b7c889b821a718f3ea2105f5443d7c9dcf47a3e57151a4a15b2",
+        "pixelHash": "8105d068a2bea0a5031d4c6fc472045a2a52e5d09eb2fe76806c2502d1c33feb",
+        "dhash": "18382320524725296994",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2020,
+        "matches": []
+      }
+    },
+    {
+      "model": "i9-14900KS",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z533107266",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0112/users/fc3566cb76b8c6732dc4b4ed008721ab6f5885b3/i-img1200x1200-17665116047501o9cch.jpg",
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "record": "discovery15.json",
+        "pageSha256": "1cf1c8682145ac3fc48648c63ff2426bb933b5ab199ee4c39ce41e1ec17c0b06",
+        "imageUrlSeenInHtml": true
+      },
+      "id": "codexr2:i9-14900KS:7f12fbc76b",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_r2_20261125_i9-14900KS_7f12fbc76b.jpg",
+      "sha256": "7f12fbc76bbee72a8013398f88f3f7ed328491465c9eb8e5ef37209ba7743b0d",
+      "size": [
+        1200,
+        1200
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 185513,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0112/users/fc3566cb76b8c6732dc4b4ed008721ab6f5885b3/i-img1200x1200-17665116047501o9cch.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "i9-14900KS",
+        "sSpec": "SRN7R",
+        "fpo": "L417F285"
+      },
+      "entityGroup": "codexr2:i9-14900KS:L417F285",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Source-photo grouping when serial/FPO not uniquely readable; physical independence unverified. A photo with multiple boxes counts as one source group only.",
+      "sameSourceSupportingViews": [
+        {
+          "model": "i9-14900KS",
+          "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z533107266",
+          "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0112/users/fc3566cb76b8c6732dc4b4ed008721ab6f5885b3/i-img1200x1200-1766511604750zhybot.jpg",
+          "sourcePageVerified": true,
+          "imageToPageMatchVerified": true,
+          "sourcePageEvidence": {
+            "record": "discovery15.json",
+            "pageSha256": "1cf1c8682145ac3fc48648c63ff2426bb933b5ab199ee4c39ce41e1ec17c0b06",
+            "imageUrlSeenInHtml": true
+          },
+          "id": "codexr2:i9-14900KS:00252eb951",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_r2_20261125_i9-14900KS_00252eb951.jpg",
+          "sha256": "00252eb951b984ade25508d5b1d0c6c3f3efe1272e38431f0a449349c5643e88",
+          "size": [
+            1200,
+            1200
+          ],
+          "appearance": "boxed",
+          "providedBy": "codex-web-research",
+          "reencoded": false,
+          "fetchStatus": "saved-original",
+          "downloadedBytes": 151617,
+          "imageResponseStatus": 200,
+          "finalImageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0112/users/fc3566cb76b8c6732dc4b4ed008721ab6f5885b3/i-img1200x1200-1766511604750zhybot.jpg",
+          "trainable": false,
+          "split": null,
+          "claudeReviewStatus": "pending",
+          "claudeVerdict": "pending",
+          "independentUnitVerified": false,
+          "sourceDownloadedOriginalConfirmedByUser": false,
+          "countsAdditionalGroup": false
+        }
+      ],
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_r2_20261125_i9-14900KS_7f12fbc76b.jpg",
+        "sha256": "7f12fbc76bbee72a8013398f88f3f7ed328491465c9eb8e5ef37209ba7743b0d",
+        "pixelHash": "4b0eaa27884137fbbe690df0b1ac4cbede7198b6a3f026133dc3bc10fe57b685",
+        "dhash": "508082201854305392",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2020,
+        "matches": []
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false,
+  "sameModelIdentityReview": {
+    "legacyIndex": "legacy-b06-index-v002.json",
+    "serialsNotAllReadable": true,
+    "physicalIndependenceVerified": false,
+    "newFpoComparisons": {
+      "i9-14900KS": "L417F285 vs L335E982/L346F489/L350E654/X351P550/X352N876",
+      "Ultra 5 250K Plus": "V622E243 vs formal V621H877; first new source uncertain V614G836 grouped by source",
+      "Ultra 5 225": "L433G337 vs V434H707; no match"
+    },
+    "multiBoxPhotoPolicy": "m41259790823 is one source group; supporting two-box picture does not count as two groups"
+  }
+}

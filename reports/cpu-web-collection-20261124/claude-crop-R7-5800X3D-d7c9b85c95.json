@@ -1,0 +1,35 @@
+{
+  "id": "web20261124:R7-5800X3D:d7c9b85c95-label-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_20261124_R7-5800X3D_d7c9b85c95_label-crop.png",
+  "sha256": "db6dde1f002aeba546f62546c74452e9b117fe715af4d8688058ddf5f5f910cc",
+  "pixelHashRgbOnly": "2a120f1a3e00f2ca97fa1b0566751f2ada0048f9a3f99096f187411b608ccd44",
+  "width": 960,
+  "height": 930,
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    1080,
+    2280,
+    2040,
+    3210
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_20261124_R7-5800X3D_d7c9b85c95.jpg",
+  "parentSha256": "d7c9b85c95b72ee83ed3af44b664393bf45a95d60218083392157ad34ed2344c",
+  "purpose": "Keep the box label; drop the green retailer stock sticker, hand and sofa.",
+  "reading": {
+    "model": "R7-5800X3D",
+    "opn": "100-100000651WOF",
+    "serial": "9KP7114W20331"
+  },
+  "verdict": "pass-derivative",
+  "derivedFrom": "web20261124:R7-5800X3D:d7c9b85c95",
+  "mustShareSplitWith": "web20261124:R7-5800X3D:d7c9b85c95",
+  "entityGroup": "web20261124:R7-5800X3D:box:9KP7114W20331",
+  "countsAsIndependentCpu": false,
+  "independentUnitVerified": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "note": "Admit the crop only; the original carries a retailer stock sticker.",
+  "trainable": false,
+  "split": null
+}

@@ -1,0 +1,49 @@
+{
+  "supersedes": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\selection.json",
+  "oldSha256": "41265fd9868cf9266baf41562bcb0ad693a791830fb2a7513200f62436c3241d",
+  "removed": [
+    {
+      "id": "h6b03-023-i01",
+      "reason": [
+        "Another photo from same listing matches historical reference; conservative listing exclusion"
+      ],
+      "oldPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu-holdout6\\_challenge\\nonCpu\\h6b03-023-i01_a5e5b55796.jpg",
+      "imageFilePreserved": true
+    },
+    {
+      "id": "h6b02-089-i01",
+      "reason": [
+        "Main model maximum2 across core/borderline"
+      ],
+      "oldPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu-holdout6\\R5-7600X\\散片\\h6b02-089-i01_40677f1169.jpg",
+      "imageFilePreserved": true
+    }
+  ],
+  "added": [
+    "h6b04-054-i02",
+    "h6b03-028-i02",
+    "h6b04-050-i02"
+  ],
+  "changedReviewFields": [
+    {
+      "id": "h6b02-047-i01",
+      "changes": {
+        "evaluationBucket": {
+          "before": "challenge-notLegibleSupportedCpu",
+          "after": "challenge-borderline"
+        },
+        "reviewBorderline": {
+          "before": false,
+          "after": true
+        },
+        "reviewBorderlineReason": {
+          "before": null,
+          "after": "Glare hides model digits; portions of5500/OPN457 may be readable. Do not treat a correct SKU response as a core-negative failure."
+        }
+      }
+    }
+  ],
+  "mainCoreIdsUnchanged": true,
+  "reason": "Human unreadable-negative guard and conservative same-listing reference protection; no model outcomes used",
+  "oldFilesPreserved": true
+}

@@ -1,0 +1,234 @@
+{
+ "note": "Claude revisions for the legacy validation/test review (applied on top of legacy-valtest-review.json). Locked before any candidate training or test-set prediction.",
+ "revisedAt": "2026-11-22",
+ "revisions": [
+  {
+   "image": "i5-12600K/散片/i5-12600K_散片_012.jpg",
+   "blindIndex": 21,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO V134J040 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i9-13900KS/散片/i9-13900KS_散片_006.jpg",
+   "blindIndex": 30,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO X249G831 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "Ultra 5 245K/散片/Ultra 5 245K_散片_004.jpg",
+   "blindIndex": 114,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO L434G499 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i7-13700/散片/i7-13700_散片_001.jpg",
+   "blindIndex": 121,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO X247K407 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i5-14600K/散片/i5-14600K_散片_005.jpg",
+   "blindIndex": 143,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO X334P191 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i5-13600K/散片/i5-13600K_散片_007.jpg",
+   "blindIndex": 231,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO X233K601 as train #41/#464 and val/test #80 (edited copy); FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i9-14900KS/散片/i9-14900KS_散片_005.jpg",
+   "blindIndex": 250,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO L346F489 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i7-12700K/散片/i7-12700K_散片_005.jpg",
+   "blindIndex": 275,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO V135I283 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "Ultra 5 225F/散片/Ultra 5 225F_散片_001.jpg",
+   "blindIndex": 323,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO L442F205 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "Ultra 7 270K Plus/盒裝/Ultra 7 270K Plus_盒裝_003.jpg",
+   "blindIndex": 337,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO V611G791 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i3-14100/散片/i3-14100_盒裝_016.png",
+   "blindIndex": 350,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO X327F365 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i5-13400F/散片/i5-13400F_散片_006.jpg",
+   "blindIndex": 402,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO X316M038 as legacy; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i5-13600K/散片/i5-13600K_散片_006.jpg",
+   "blindIndex": 414,
+   "from": {
+    "trainable": true
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and same FPO X233K601 as train #41/#464 and val/test #80/#231; FPO is a lot code, not a unique serial, but the matching model + lot (and usually matching shot) makes it a likely same physical CPU. Train side is frozen, so this held-out image is conservatively removed from main metrics."
+  },
+  {
+   "image": "i5-12500/盒裝/i5-12500_盒裝_012.jpg",
+   "blindIndex": 273,
+   "from": {
+    "issueType": "watermark",
+    "trainable": false
+   },
+   "to": {
+    "issueType": "watermark-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule 2026-11-22: minor watermarks allowed when the model matches and the local OCR still reads the full SKU correctly (raw output in watermark-ocr-check.json). OCR read \"i5-12500\"."
+  },
+  {
+   "image": "R7-5700G/散片/R7-5700G_散片_005.jpg",
+   "blindIndex": 356,
+   "from": {
+    "issueType": "watermark",
+    "trainable": false
+   },
+   "to": {
+    "issueType": "watermark-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule 2026-11-22: minor watermarks allowed when the model matches and the local OCR still reads the full SKU correctly (raw output in watermark-ocr-check.json). OCR read \"AMD Ryzen 7 5700G\"."
+  },
+  {
+   "image": "i5-14400/散片/i5-14400_散片_004.jpg",
+   "blindIndex": 82,
+   "from": {
+    "trainable": false
+   },
+   "to": {
+    "issueType": "possible-same-unit-as-train",
+    "trainable": false
+   },
+   "reason": "Same model and FPO L410F052 as legacy-train #95 (missed by the earlier case-sensitive note search); stays out of main metrics regardless of the watermark rule."
+  },
+  {
+   "image": "i3-14100/散片/i3-14100_盒裝_028.jpg",
+   "blindIndex": 9,
+   "from": {
+    "verdict": "mismatch",
+    "issueType": "conflict-sspec",
+    "trainable": false
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "",
+    "trainable": true,
+    "observedModel": "i3-14100",
+    "evidenceRef": "https://www.intel.com/content/www/us/en/products/sku/236774/intel-core-i3-processor-14100-12m-cache-up-to-4-70-ghz/ordering.html"
+   },
+   "reason": "Codex msg 44: Intel ordering page lists SRMX1 as a valid i3-14100 S-spec, so i3-14100/SRMX1 is not a conflict."
+  },
+  {
+   "image": "i3-14100/散片/i3-14100_散片_025.jpg",
+   "blindIndex": 322,
+   "from": {
+    "verdict": "mismatch",
+    "issueType": "conflict-sspec",
+    "trainable": false
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "",
+    "trainable": true,
+    "observedModel": "i3-14100",
+    "evidenceRef": "https://www.intel.com/content/www/us/en/products/sku/236774/intel-core-i3-processor-14100-12m-cache-up-to-4-70-ghz/ordering.html"
+   },
+   "reason": "Codex msg 44: Intel ordering page lists SRMX1 as a valid i3-14100 S-spec, so i3-14100/SRMX1 is not a conflict."
+  }
+ ]
+}

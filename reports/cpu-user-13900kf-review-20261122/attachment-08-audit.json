@@ -1,0 +1,130 @@
+{
+  "attachmentNumber": 8,
+  "originalSource": "C:\\Users\\leo20\\AppData\\Local\\Temp\\codex-clipboard-43d8c08a-5e31-4015-a66a-7bcd31ae9de7.png",
+  "sourceUrl": "https://www.facebook.com/commerce/listing/1571142527524231",
+  "userOriginalDownloadConfirmed": true,
+  "imageAudit": {
+    "method": "Same implementation as prior batch. EXIF transpose in memory, RGB; SHA256(RGB bytes + str((width,height))); Pillow default resize; horizontal 9x8 luminance dHash, little-endian bit positions; MAE of 24x24 RGB uint8 arrays.",
+    "threshold": {
+      "dhashMax": 8,
+      "mae24LessThan": 18
+    },
+    "existingCount": 1502,
+    "batchOriginalsCount": 7,
+    "original": {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i9-13900KF\\user_20261123_13900kf_08_d3f26ec7d4_original.png",
+      "sha256": "d3f26ec7d4c76ffcbae737c5a926fe2d949ada63045f4013132a7715fac6e639",
+      "pixelHash": "e401a21b78e101f6f0913925e822eb530a15546fed284d8e5780ec6cb06c4804",
+      "dhash": "9187173811546085744",
+      "dhashHex": "7f7f65e7e6f9d970",
+      "width": 720,
+      "height": 960,
+      "existingMatches": [],
+      "batchMatches": []
+    },
+    "crop": {
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i9-13900KF\\user_20261123_13900kf_08_d3f26ec7d4_cpu-crop.png",
+      "sha256": "15bddb87c1e96d72ae6c9b9e521d66ed1b714495db8d318a08c3fb27ee014b05",
+      "pixelHash": "ba1e30ce62ce961af988f9407620e387884fcfb396dbc1be86181211a5554643",
+      "dhash": "2252759898216542577",
+      "dhashHex": "1f43693119713171",
+      "width": 229,
+      "height": 235,
+      "existingMatches": [],
+      "batchMatches": []
+    },
+    "knownParentChildIdentity": "Original and crop are one source photograph and one physical-CPU candidate regardless of fingerprint distance. Never split across datasets or count as two CPUs."
+  },
+  "fpoAudit": {
+    "fpo": "L324E903",
+    "historicalArtifactsChecked": [
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-topup2-20261122\\existing-identity-text.json",
+        "sha256": "e477218befeaeb1b050d0b878919402533acc22d9268b05c5dd11a17ffac5f68"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-vision\\ocr.json",
+        "sha256": "8f67557206cf467a6211562da275fe6e898f72852734869784508062fe7517cc"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261122-topup2-website\\old-image-identity-ocr.json",
+        "sha256": "9250a8054fece003e58c39956eed4c3534a1e37ad359cb2175e637525b7177bc"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261121-newbatch67\\legacy-train-review.json",
+        "sha256": "1af4fd2a251f1cfccb3f9727cb094047792f67d66a9bcf5a73987655446bf9e1"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261121-newbatch67\\legacy-valtest-review.json",
+        "sha256": "79af4826ff5de54858bdd5e95e230c030324bdbc0a862c617e583fb920f267ce"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261121-newbatch67\\legacy-train-review-revisions.json",
+        "sha256": "ff1992816f29058660854740ffb87849a570844bef80ff402f5825f3d87b3e47"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261121-newbatch67\\legacy-valtest-review-revisions.json",
+        "sha256": "96fb1d6c663d66432dbbc9f151d3858bd8b99c5ae36524c0519c64a7abf02a72"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261121-newbatch67\\manifest-new67.json",
+        "sha256": "008767d86d6915a11d9e007387aa16f26004fac6e6ae156b56f5c94647470af0"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261121-topup8\\manifest-topup8-claude.json",
+        "sha256": "850abd1a559ad2887ce4794d097c82fb9a87bdae8be3425db2675d37ea0ac931"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261122-topup2-website\\source-manifest.json",
+        "sha256": "6c81e64dfc4c4ccaddff463e805e7e7eab8aeb16b82109d2c77c9a1ff7b24b9c"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261122-topup2-website\\manifest-batch2-claude.json",
+        "sha256": "f963117680f1489f553c544a1b17ee30460fe6963277b4c509a4e030d61c3983"
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261122-topup2-website\\visual-readings.json",
+        "sha256": "75367eba0c2486fd5a875ae4d01f3bcd96d598e9dc4111ddb465f25ba7ffc116"
+      }
+    ],
+    "historicalMatches": [],
+    "batch1to7FpoMatches": [],
+    "status": "no-match-in-available-readings",
+    "limitation": "Historical FPO/serial readings are incomplete. No known match does not prove physical uniqueness. FPO is a batch identifier, not a unique CPU serial; the differing strings L324E903 and L324E752 must not be called serials or proof of a shared batch."
+  },
+  "crop": {
+    "id": "user13900kf-08-cpu-crop",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i9-13900KF\\user_20261123_13900kf_08_d3f26ec7d4_cpu-crop.png",
+    "sha256": "15bddb87c1e96d72ae6c9b9e521d66ed1b714495db8d318a08c3fb27ee014b05",
+    "pixelHash": "ba1e30ce62ce961af988f9407620e387884fcfb396dbc1be86181211a5554643",
+    "dhash": "2252759898216542577",
+    "dhashHex": "1f43693119713171",
+    "width": 229,
+    "height": 235,
+    "kind": "盒裝開窗裁切／待定",
+    "operation": "lossless rectangular crop only",
+    "cropBoxXYXY": [
+      185,
+      432,
+      414,
+      667
+    ],
+    "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+    "parentPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\i9-13900KF\\user_20261123_13900kf_08_d3f26ec7d4_original.png",
+    "parentSha256": "d3f26ec7d4c76ffcbae737c5a926fe2d949ada63045f4013132a7715fac6e639",
+    "entityGroup": "user13900kf-08:L324E903",
+    "userAuthorizedCrop": true,
+    "resized": false,
+    "retouched": false,
+    "pixelsPreservedExactly": true,
+    "classificationStatus": "pending-Claude; visible CPU crop does not prove fully exposed bare-package photograph",
+    "claudeReviewStatus": "pending",
+    "trainable": false,
+    "split": null
+  },
+  "originalRequestBackup": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-user-13900kf-review-20261122\\review-request-before-08-20261123.json",
+  "claudeReviewStatus": "pending",
+  "formalAdmission": false,
+  "trainable": false,
+  "split": null
+}

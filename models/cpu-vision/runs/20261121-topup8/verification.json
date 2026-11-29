@@ -1,0 +1,60 @@
+{
+  "originalImagesUnchanged": 1469,
+  "newImagesVerified": 17,
+  "imageCountAfter": 1486,
+  "newFilesDecodable": true,
+  "newVsExistingComparisons": 24973,
+  "newVsNewComparisons": 136,
+  "exactMatches": 0,
+  "nearMatches": 0,
+  "modelArtifactsUnchanged": [
+    {
+      "path": "models/cpu-vision/model.pt",
+      "expectedSha256": "19af836a437c64939c7c6caf530cdd91d6e72edc8d99130e41ecbdbfa7bdbc6c",
+      "actualSha256": "19af836a437c64939c7c6caf530cdd91d6e72edc8d99130e41ecbdbfa7bdbc6c"
+    },
+    {
+      "path": "models/cpu-vision/metadata.json",
+      "expectedSha256": "9261586167ed1b96d1f1d24bdb3a2fa46d21ca83dfe3f8eea7282fdd50fa54a6",
+      "actualSha256": "9261586167ed1b96d1f1d24bdb3a2fa46d21ca83dfe3f8eea7282fdd50fa54a6"
+    },
+    {
+      "path": "models/cpu-vision/report.json",
+      "expectedSha256": "109aca5a13cc2ce8391c8147146d0549dea87e9340859676ab1e95f02f90d522",
+      "actualSha256": "109aca5a13cc2ce8391c8147146d0549dea87e9340859676ab1e95f02f90d522"
+    },
+    {
+      "path": "models/cpu-vision/report.md",
+      "expectedSha256": "90eb9f636c1b34c5dbdc5a45bfb1f20e232b2f87ca5c156c0264b1975a052035",
+      "actualSha256": "90eb9f636c1b34c5dbdc5a45bfb1f20e232b2f87ca5c156c0264b1975a052035"
+    },
+    {
+      "path": "models/cpu-vision/report-web-upload.json",
+      "expectedSha256": "cdcaaa04a08a692cf27ec2e36460b6d041c3df2a73edf57602f6999635116f2d",
+      "actualSha256": "cdcaaa04a08a692cf27ec2e36460b6d041c3df2a73edf57602f6999635116f2d"
+    },
+    {
+      "path": "models/cpu-vision/label-review.json",
+      "expectedSha256": "4b06e0c394a01181371c31115dab4febd99dab0193001731551925cdd40f7194",
+      "actualSha256": "4b06e0c394a01181371c31115dab4febd99dab0193001731551925cdd40f7194"
+    },
+    {
+      "path": "models/cpu-vision/live-verification.json",
+      "expectedSha256": "2cd7c7da0450d77338585dc2fa27a054b58d1178a238b46d82b67cfab0de2ea7",
+      "actualSha256": "2cd7c7da0450d77338585dc2fa27a054b58d1178a238b46d82b67cfab0de2ea7"
+    },
+    {
+      "path": ".cache/cpu-vision/dataset.json",
+      "expectedSha256": "d05a86148b8044037981ba301058339e899ddd24cd356eb069f4e81bfc26450d",
+      "actualSha256": "d05a86148b8044037981ba301058339e899ddd24cd356eb069f4e81bfc26450d"
+    },
+    {
+      "path": ".cache/cpu-vision/ocr.json",
+      "expectedSha256": "8f67557206cf467a6211562da275fe6e898f72852734869784508062fe7517cc",
+      "actualSha256": "8f67557206cf467a6211562da275fe6e898f72852734869784508062fe7517cc"
+    }
+  ],
+  "packagesInstalled": false,
+  "DTrainingStarted": false,
+  "splitChanged": false
+}

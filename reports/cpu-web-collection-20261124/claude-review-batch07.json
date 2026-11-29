@@ -1,0 +1,18 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch07 (3 files)",
+  "method": "Re-hashed all 3 (match). Viewed the R7-5800X3D original and the proposed crop at full resolution; made and pixel-verified the lossless label crop; viewed all 9 old R7-5800X3D box photos.",
+  "rows": [
+    {"model": "R7-5800X3D", "appearance": "boxed", "sha256prefix": "d7c9b85c95", "reading": {"opn": "100-100000651WOF", "serial": "9KP7114W20331"}, "verdict": "pass-with-crop",
+     "reason": "Forum user's real photo of the box label. At full resolution the model line, part number (upside-down flap) and SN#:9KP7114W20331 are all legible; I agree with Codex's reading. Codex's box [1080,2280,2040,3210] keeps the whole label and excludes the green retailer stock sticker, hand and sofa; used as is (960x930), pixel-verified.",
+     "crop": "claude-crop-R7-5800X3D-d7c9b85c95.json, SHA db6dde1f002aeba546f62546c74452e9b117fe715af4d8688058ddf5f5f910cc",
+     "oldCheck": "9 old R7-5800X3D box photos are mostly box fronts; one shows a different label scene with the S/N partly hidden; none is this photo.",
+     "entityGroup": "web20261124:R7-5800X3D:box:9KP7114W20331"},
+    {"model": "i9-14900F", "sha256prefix": "0af7dda381", "verdict": "reject", "reason": "Agree with Codex: SRN3W L339E342 is the FPO of an existing formal i9-14900F photo and the fingerprint matched it."},
+    {"model": "i9-13900KS", "appearance": "boxed", "sha256prefix": "f162f8f546", "verdict": "reject", "reason": "Agree: bare chip only, no box label or window; does not fill the box quota."}
+  ],
+  "summary": {"pass": ["R7-5800X3D box (crop)"], "reject": ["i9-14900F", "i9-13900KS box"]},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. One crop PNG created next to its original (exclusive create)."]
+}

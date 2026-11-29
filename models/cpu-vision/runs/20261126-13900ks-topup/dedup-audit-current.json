@@ -1,0 +1,340 @@
+{
+  "utc": "2026-11-26T15:19:04.782525+00:00",
+  "formalCount": 1633,
+  "pendingCount": 659,
+  "candidateCount": 2,
+  "allImagesFreshlyDecoded": true,
+  "cacheUsed": false,
+  "threshold": {
+    "sameShaOrExifNormalizedPixels": true,
+    "dhashMax": 8,
+    "mae24RgbStrictlyLessThan": 18
+  },
+  "implementation": "EXIF transpose RGB; SHA256(RGB bytes+str(size)); default Pillow BICUBIC resize9x8 then L, horizontal dHash LSB-first; RGB24x24 default resize MAE.",
+  "rows": [
+    {
+      "id": "user20261126:i9-13900KS:27dc6ac454",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\user_20261126_13900KS_27dc6ac454.webp",
+        "sha256": "27dc6ac4546933fea9bbc6659802fa4c570cc033b03eca011157be7bc657ac5a",
+        "pixelHash": "169b5d23b16eccf2df5eaf3af300eb4e1819a7a44e31709d7df6b91888d598cb",
+        "dhash": "17339715203513899023",
+        "dhashHex": "f0a30b1b9be2d80f",
+        "width": 1253,
+        "height": 747
+      },
+      "matches": [],
+      "nearestFormalByDhash": [
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_049.jpg",
+          "sha256": "d180248ef2a889618c9bd7ba29aa3a6d20de31319c0ca5c165d678de1a3ab1d1",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 16,
+          "mae24Rgb": 55.07118055555556,
+          "matchesThreshold": false
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4100\\盒裝\\R3-4100_盒裝_003.jpg",
+          "sha256": "81b3de50fa6d8c147c483c956d0a771e35d798f856103f404bb1bddbdadf2947",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 47.817708333333336,
+          "matchesThreshold": false
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9700X\\盒裝\\R7-9700X_盒裝_008.jpg",
+          "sha256": "3d1a8f3ded413b352f394094480b7d1ba8875977e7db16dba96eb77e5a7c1597",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 55.616898148148145,
+          "matchesThreshold": false
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\盒裝\\R7-5700G_盒裝_001.jpg",
+          "sha256": "30689989add5112dac29e2a4347753c86924a3fbb6b8f7c27341089c089b7428",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 55.96585648148148,
+          "matchesThreshold": false
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\散片\\i7-14700KF_散片_006.png",
+          "sha256": "7151c5a18aabb7eeb70b31d3eb2f08a4888870994dc10d46971e000cedcdb99f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 20,
+          "mae24Rgb": 58.338541666666664,
+          "matchesThreshold": false
+        }
+      ],
+      "additionalPendingComparisons": [
+        {
+          "candidateId": "user20261126:i9-13900KS:27dc6ac454",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700F\\散片\\user_20261126_14700F_854f47e24f.webp",
+          "sha256": "854f47e24fe612e1865a7bb7fb57e642a0effd928e4a85662a326afd7805d814",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 28,
+          "mae24Rgb": 49.70659722222222,
+          "matchesThreshold": false
+        }
+      ]
+    },
+    {
+      "id": "user20261126:i9-13900KS:club386-60e4a8a762",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_60e4a8a762.jpg",
+        "sha256": "60e4a8a762ed712f428720411c325778a35c3b83d5ad1aa069cdab51fca12a7b",
+        "pixelHash": "423fbfb998582d90c988f498f4fd9696b4003e4eafd0d3a6a708c6c7f2546280",
+        "dhash": "17526235008605598139",
+        "dhashHex": "f339b1e1e1f3b1bb",
+        "width": 1500,
+        "height": 1000
+      },
+      "matches": [
+        {
+          "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+          "expectedSamePhoto": true,
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_5547b38af2.jpg",
+          "sha256": "5547b38af20c9baeaa22ed4d9ad3089d3448f609bb86d6f77d9df3c783a0eb28",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 1,
+          "mae24Rgb": 0.9837962962962963,
+          "matchesThreshold": true
+        },
+        {
+          "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+          "expectedSamePhoto": true,
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_7c3e978422.jpg",
+          "sha256": "7c3e9784223edfbad29d21c06ac7f250b18a717ab966ca2d906b3a8911a224de",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 1,
+          "mae24Rgb": 0.9872685185185185,
+          "matchesThreshold": true
+        },
+        {
+          "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+          "expectedSamePhoto": true,
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_7d3b2be6bf.jpg",
+          "sha256": "7d3b2be6bfc07af5d59a38e3ba74cf754e349643f01e3cfb4bef34fc3b205c0f",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 1,
+          "mae24Rgb": 0.984375,
+          "matchesThreshold": true
+        },
+        {
+          "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+          "expectedSamePhoto": true,
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_80a9e13230.jpg",
+          "sha256": "80a9e13230b9c186459ff47dda7251f24960903e02b6b5773aa6532fd889adb9",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 1,
+          "mae24Rgb": 0.9571759259259259,
+          "matchesThreshold": true
+        },
+        {
+          "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+          "expectedSamePhoto": true,
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_dde4f87604.jpg",
+          "sha256": "dde4f876041c7d0b4e259d201c7919e70df17b884e5121cbf0e25c8709832ced",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 1,
+          "mae24Rgb": 0.9699074074074074,
+          "matchesThreshold": true
+        },
+        {
+          "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+          "expectedSamePhoto": true,
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\user_20261126_13900KS_cbb24ec977.webp",
+          "sha256": "cbb24ec977f419c87bbbcbbe7c0a74fa458fe7278bea07fee37fe6895e2c808b",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 1,
+          "mae24Rgb": 0.1684027777777778,
+          "matchesThreshold": true
+        }
+      ],
+      "nearestFormalByDhash": [
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9500F\\散片\\R5-9500F_散片_002.jpg",
+          "sha256": "e5f50538bcf81c1df26da24fc2d11039f9d72a5bba53d57f3472ad29c8e56640",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 10,
+          "mae24Rgb": 85.05150462962963,
+          "matchesThreshold": false
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4100\\散片\\web_20261122_batch2_d129.jpg",
+          "sha256": "17f3164f09e6ecfd58629c8b0aa844d570ad8044909558aeb42c03fc366f7329",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 52.66203703703704,
+          "matchesThreshold": false
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100F\\散片\\web_20261116_n14100B.jpg",
+          "sha256": "33f44ac0f1107f36a6cf3fec0e9f26d7f3f174419f2497f9bc37e0c2789d18f0",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 17,
+          "mae24Rgb": 71.28935185185185,
+          "matchesThreshold": false
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600K\\盒裝\\i5-14600K_盒裝_003.jpg",
+          "sha256": "a49de59fe0c7a4274aeead7d5fa18d1c3524abe98a43fc3c6ec48dfccad77624",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 49.16319444444444,
+          "matchesThreshold": false
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X3D\\散片\\R7-5800X3D_散片_002.jpg",
+          "sha256": "c74611c60d9bd13c376bb6b062e7712e67c6e6f17153e355766ff61624a811fa",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 18,
+          "mae24Rgb": 50.24768518518518,
+          "matchesThreshold": false
+        }
+      ],
+      "additionalPendingComparisons": [
+        {
+          "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700F\\散片\\user_20261126_14700F_854f47e24f.webp",
+          "sha256": "854f47e24fe612e1865a7bb7fb57e642a0effd928e4a85662a326afd7805d814",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 28,
+          "mae24Rgb": 59.91261574074074,
+          "matchesThreshold": false
+        }
+      ]
+    }
+  ],
+  "candidatePair": {
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_60e4a8a762.jpg",
+    "sha256": "60e4a8a762ed712f428720411c325778a35c3b83d5ad1aa069cdab51fca12a7b",
+    "shaMatch": false,
+    "pixelMatch": false,
+    "dhashDistance": 32,
+    "mae24Rgb": 66.05555555555556,
+    "matchesThreshold": false
+  },
+  "expectedSamePhotoMatches": [
+    {
+      "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+      "expectedSamePhoto": true,
+      "scope": "pending",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_5547b38af2.jpg",
+      "sha256": "5547b38af20c9baeaa22ed4d9ad3089d3448f609bb86d6f77d9df3c783a0eb28",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 1,
+      "mae24Rgb": 0.9837962962962963,
+      "matchesThreshold": true
+    },
+    {
+      "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+      "expectedSamePhoto": true,
+      "scope": "pending",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_7c3e978422.jpg",
+      "sha256": "7c3e9784223edfbad29d21c06ac7f250b18a717ab966ca2d906b3a8911a224de",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 1,
+      "mae24Rgb": 0.9872685185185185,
+      "matchesThreshold": true
+    },
+    {
+      "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+      "expectedSamePhoto": true,
+      "scope": "pending",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_7d3b2be6bf.jpg",
+      "sha256": "7d3b2be6bfc07af5d59a38e3ba74cf754e349643f01e3cfb4bef34fc3b205c0f",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 1,
+      "mae24Rgb": 0.984375,
+      "matchesThreshold": true
+    },
+    {
+      "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+      "expectedSamePhoto": true,
+      "scope": "pending",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_80a9e13230.jpg",
+      "sha256": "80a9e13230b9c186459ff47dda7251f24960903e02b6b5773aa6532fd889adb9",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 1,
+      "mae24Rgb": 0.9571759259259259,
+      "matchesThreshold": true
+    },
+    {
+      "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+      "expectedSamePhoto": true,
+      "scope": "pending",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_dde4f87604.jpg",
+      "sha256": "dde4f876041c7d0b4e259d201c7919e70df17b884e5121cbf0e25c8709832ced",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 1,
+      "mae24Rgb": 0.9699074074074074,
+      "matchesThreshold": true
+    },
+    {
+      "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+      "expectedSamePhoto": true,
+      "scope": "pending",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\user_20261126_13900KS_cbb24ec977.webp",
+      "sha256": "cbb24ec977f419c87bbbcbbe7c0a74fa458fe7278bea07fee37fe6895e2c808b",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 1,
+      "mae24Rgb": 0.1684027777777778,
+      "matchesThreshold": true
+    }
+  ],
+  "unexpectedMatches": [],
+  "previousAudit": "dedup-audit.json",
+  "additionalReferencesDecodedDuringSameAdmission": [
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700F\\散片\\user_20261126_14700F_854f47e24f.webp",
+      "sha256": "854f47e24fe612e1865a7bb7fb57e642a0effd928e4a85662a326afd7805d814",
+      "pixelHash": "4828b139c1f5d19eb7196c5bf2eefcd25fdd4c82ea068768c8470403ff87cc17",
+      "dhash": "15679733286373365511",
+      "dhashHex": "d9999a5963271707",
+      "width": 1327,
+      "height": 686
+    }
+  ],
+  "referenceIntegrityVerifiedByProtectedHashes": true
+}

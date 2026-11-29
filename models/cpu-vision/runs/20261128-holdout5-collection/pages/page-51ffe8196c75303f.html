@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>1almond&#39;s blog - Blog - Level1Techs Forums</title>
+    <meta name="description" content="After a long time lurking, and watching a plethora of L1, LS, and NC videos, I’ve got the bug to build a server. After plenty of research, and asking some questions on this forum, I settled on LGA1700 + W680 for ECC su…">
+    <meta name="generator" content="Discourse 2026.7.7 - https://github.com/discourse/discourse version efa997f8d70894d016aff5f6383faef215682a81">
+<link rel="icon" type="image/png" href="https://forum.level1techs.com/uploads/default/optimized/4X/d/c/c/dcc30fcd7668c3666508943d587b2a40b729f370_2_32x32.png">
+<link rel="apple-touch-icon" type="image/png" href="https://forum.level1techs.com/uploads/default/optimized/4X/b/0/0/b000c440a9b791d12680d05e49ca5512f72f8fe0_2_180x180.jpeg">
+<meta name="theme-color" media="all" content="#163F59">
+
+<meta name="color-scheme" content="dark">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
+<link rel="canonical" href="https://forum.level1techs.com/t/1almonds-blog/207654" />
+
+<meta name="discourse-track-view-session-id" content="FMlEMZ64zDhHgVbv67DmSG0JYpkLjogg"><meta name="discourse-engagement-tracking-enabled" content="true">
+<link rel="search" type="application/opensearchdescription+xml" href="https://forum.level1techs.com/opensearch.xml" title="Level1Techs Forums Search">
+
+    
+    <link href="/stylesheets/color_definitions_level1-colors_24_10_ce30317cc9037d425e77a0b398bb45acaff5a49d.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" class="light-scheme" data-scheme-id="24"/>
+
+<link href="/stylesheets/common_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common"  />
+
+
+
+  <link href="/stylesheets/checklist_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="checklist"  />
+  <link href="/stylesheets/discourse-details_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-details"  />
+  <link href="/stylesheets/discourse-lazy-videos_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-lazy-videos"  />
+  <link href="/stylesheets/discourse-local-dates_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-local-dates"  />
+  <link href="/stylesheets/discourse-math_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-math"  />
+  <link href="/stylesheets/discourse-narrative-bot_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-narrative-bot"  />
+  <link href="/stylesheets/discourse-patreon_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-patreon"  />
+  <link href="/stylesheets/discourse-presence_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-presence"  />
+  <link href="/stylesheets/discourse-reactions_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-reactions"  />
+  <link href="/stylesheets/discourse-solved_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-solved"  />
+  <link href="/stylesheets/discourse-templates_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-templates"  />
+  <link href="/stylesheets/discourse-topic-voting_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-topic-voting"  />
+  <link href="/stylesheets/discourse-user-notes_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="discourse-user-notes"  />
+  <link href="/stylesheets/footnote_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="footnote"  />
+  <link href="/stylesheets/poll_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="poll"  />
+  <link href="/stylesheets/spoiler-alert_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="spoiler-alert"  />
+  <link href="/stylesheets/discourse-reactions_mobile_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="(width < 40rem)" rel="stylesheet" data-target="discourse-reactions_mobile"  />
+  <link href="/stylesheets/discourse-reactions_desktop_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-reactions_desktop"  />
+  <link href="/stylesheets/poll_desktop_345343559ea91893ddfd7912408fe09a96b7f474.css?__ws=forum.level1techs.com" media="(width >= 40rem)" rel="stylesheet" data-target="poll_desktop"  />
+
+  <link href="/stylesheets/common_theme_25_0d9086e5d6c1238135eb8cd7a4ee6f301983aa0b.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="25" data-theme-name="discotoc"/>
+<link href="/stylesheets/common_theme_17_7a888d41d862b57f28730c587fe516cb0ad6e8bd.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="17" data-theme-name="discourse-category-banners"/>
+<link href="/stylesheets/common_theme_18_476e65616d29c8b9a9e85ccc5f2405af85a2cd54.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="18" data-theme-name="header links theme component"/>
+<link href="/stylesheets/common_theme_24_1f4f911f58fa3d10a4c83e87e8a2304effef1753.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="24" data-theme-name="slick - gallery component"/>
+<link href="/stylesheets/common_theme_23_cd9e7cc760c6484e99936f39bd1f19731fe049ec.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="23" data-theme-name="tiles - gallery component"/>
+<link href="/stylesheets/common_theme_5_55bf293e416f2fe2c681eac14cee0469679bb045.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="5" data-theme-name="l1 navbar and css, dark"/>
+<link href="/stylesheets/common_theme_20_e0b4ac76a8d3ad28dcf08472be4424f4c35a39a3.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="20" data-theme-name="tags-style"/>
+<link href="/stylesheets/common_theme_10_f422fac0d9929902f56dc713d0cbb38ff7c7cac5.css?__ws=forum.level1techs.com" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="10" data-theme-name="level1 dark theme (default)"/>
+  <link href="/stylesheets/mobile_theme_10_bec3271a808dab0200a2e3f9c597c97069a03ae6.css?__ws=forum.level1techs.com" media="(width < 40rem)" rel="stylesheet" data-target="mobile_theme" data-theme-id="10" data-theme-name="level1 dark theme (default)"/>
+  <link href="/stylesheets/desktop_theme_10_4ab3f25ec4cfa16da5176b6ee64ae4c348b52d0c.css?__ws=forum.level1techs.com" media="(width >= 40rem)" rel="stylesheet" data-target="desktop_theme" data-theme-id="10" data-theme-name="level1 dark theme (default)"/>
+
+    
+    
+        <link rel="alternate nofollow" type="application/rss+xml" title="RSS feed of &#39;1almond&#39;s blog&#39;" href="https://forum.level1techs.com/t/1almonds-blog/207654.rss" />
+    <meta property="og:site_name" content="Level1Techs Forums" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://level1techs.us-east-1.linodeobjects.com/original/4X/a/c/5/ac52e9d0a3ef8cd0af0660fd3293563754a947c9.jpeg" />
+<meta property="og:image" content="https://level1techs.us-east-1.linodeobjects.com/original/4X/a/c/5/ac52e9d0a3ef8cd0af0660fd3293563754a947c9.jpeg" />
+<meta property="og:image:width" content="652" />
+<meta property="og:image:height" content="499" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:url" content="https://forum.level1techs.com/t/1almonds-blog/207654" />
+<meta name="twitter:url" content="https://forum.level1techs.com/t/1almonds-blog/207654" />
+<meta property="og:title" content="1almond&#39;s blog" />
+<meta name="twitter:title" content="1almond&#39;s blog" />
+<meta property="og:description" content="After a long time lurking, and watching a plethora of L1, LS, and NC videos, I’ve got the bug to build a server. After plenty of research, and asking some questions on this forum, I settled on LGA1700 + W680 for ECC support, and the node804 for small-ish form factor. (really because I hate lifting heavy things.)  This blog will detail the journey of building out a homeserver on W680 in the mATX form factor on the ASUS PRO W680m ACE SE motherboard.  There’s not a ton of people using W680 in thi..." />
+<meta name="twitter:description" content="After a long time lurking, and watching a plethora of L1, LS, and NC videos, I’ve got the bug to build a server. After plenty of research, and asking some questions on this forum, I settled on LGA1700 + W680 for ECC support, and the node804 for small-ish form factor. (really because I hate lifting heavy things.)  This blog will detail the journey of building out a homeserver on W680 in the mATX form factor on the ASUS PRO W680m ACE SE motherboard.  There’s not a ton of people using W680 in thi..." />
+<meta property="og:article:section" content="Communities" />
+<meta property="og:article:section:color" content="0E76BD" />
+<meta property="og:article:section" content="Blog" />
+<meta property="og:article:section:color" content="0E76BD" />
+<meta property="og:article:tag" content="homeserver" />
+<meta property="og:article:tag" content="truenas" />
+<meta property="og:article:tag" content="blog" />
+<meta name="twitter:label1" value="Reading time" />
+<meta name="twitter:data1" value="8 mins 🕑" />
+<meta name="twitter:label2" value="Likes" />
+<meta name="twitter:data2" value="22 ❤" />
+<meta property="article:published_time" content="2024-02-25T02:52:45+00:00" />
+<meta property="og:ignore_canonical" content="true" />
+
+
+    <script type="application/ld+json">{"@context":"http://schema.org","@type":"QAPage","name":"1almond's blog","datePublished":"2024-02-25T02:52:45.892Z","mainEntity":{"@type":"Question","answerCount":9,"author":{"@type":"Person","name":"1almond","url":"https://forum.level1techs.com/u/1almond"},"dateModified":"2024-02-25T02:54:21.837Z","datePublished":"2024-02-25T02:52:45.892Z","name":"1almond's blog","text":"[8gytd8]\n\nAfter a long time lurking, and watching a plethora of <a href=\"https://www.youtube.com/@Level1Techs\" rel=\"noopener nofollow ugc\">L1<\/a>, <a href=\"https://www.youtube.com/@LAWRENCESYSTEMS\" rel=\"noopener nofollow ugc\">LS<\/a>, and <a href=\"https://www.youtube.com/@NetworkChuck\" rel=\"noopener nofollow ugc\">NC<\/a> videos, I’ve got the bug to build a server. After plenty of research, and asking some questions on this forum, I settled on LGA1700 + W680 for ECC support, and the node804 for small-ish form factor. (really because I hate&hellip;","upvoteCount":8,"suggestedAnswer":[{"@type":"Answer","author":{"@type":"Person","name":"1almond","url":"https://forum.level1techs.com/u/1almond"},"dateModified":"2024-02-27T15:33:31.034Z","datePublished":"2024-02-25T23:10:39.686Z","text":"Unboxing everything and getting ready to go, here’s the parts and the reasons why I chose what I chose:\n\n<a class=\"lightbox\" href=\"https://level1techs.us-east-1.linodeobjects.com/original/4X/e/1/c/e1c82cd03874857d8f0e9e24f2722c204bc6ec17.jpeg\" data-download-href=\"/uploads/short-url/wdmiQhdMFreu9VO25UkFndifWN9.jpeg?dl=1\" title=\"Old faithful.\" rel=\"noopener nofollow ugc\">[Old faithful.]<\/a>\n\nProcessor: Intel i5 13500\n\nOnce I decided to go ECC RAM, <a href=\"https://ark.intel.com/content/www/us/en/ark/products/230580/intel-core-i5-13500-processor-24m-cache-up-to-4-80-ghz.html\" rel=\"noopener nofollow ugc\">viewing intel ARK<\/a>, it was either this or the <a href=\"https://ark.intel.com/content/www/us/en/ark/products/96144/intel-core-i5-12500-processor-18m-cache-up-to-4-60-ghz.html\" rel=\"noopener nofollow ugc\">12500<\/a> for the minimum CPU that supported ECC RAM. The 13500 gives you E-cor&hellip;","upvoteCount":0,"url":"https://forum.level1techs.com/t/1almonds-blog/207654/2"},{"@type":"Answer","author":{"@type":"Person","name":"1almond","url":"https://forum.level1techs.com/u/1almond"},"dateModified":"2024-02-26T13:13:23.813Z","datePublished":"2024-02-26T02:26:40.414Z","text":"The build\n\nOpening up the motherboard first, it came in an antistatic bag. There was also this really weird, sticker?\n\n<a class=\"lightbox\" href=\"https://level1techs.us-east-1.linodeobjects.com/original/4X/1/5/d/15db94ad0c1aa74497ec6098b79f06a041edb007.jpeg\" data-download-href=\"/uploads/short-url/37mtxFfeYZ33T8VtRDD6F3iamZV.jpeg?dl=1\" title=\"Motherboard\" rel=\"noopener nofollow ugc\">[Motherboard]<\/a><a class=\"lightbox\" href=\"https://level1techs.us-east-1.linodeobjects.com/original/4X/2/9/2/29281eeca8b9cbfb4d114e6b8b65f3db208f46f1.jpeg\" data-download-href=\"/uploads/short-url/5S5x9oHOnBMaMtu4WXjLFoK7RYJ.jpeg?dl=1\" title=\"Mystery Sticker\" rel=\"noopener nofollow ugc\">[Mystery Sticker]<\/a>\n\nNot sure what A33 5 0 6 7 means… perhaps it’s a QC thing? If anyone has a guess, leave a comment. For all I know, it could be the combo to someone’s&hellip;","upvoteCount":5,"url":"https://forum.level1techs.com/t/1almonds-blog/207654/3"},{"@type":"Answer","author":{"@type":"Person","name":"1almond","url":"https://forum.level1techs.com/u/1almond"},"dateModified":"2024-02-26T12:45:35.423Z","datePublished":"2024-02-26T12:45:35.399Z","text":"Initial Motherboard Setup\n\nJust time for a quick post before work – The system posts!\n\n<a class=\"lightbox\" href=\"https://level1techs.us-east-1.linodeobjects.com/original/4X/c/c/8/cc8cbcc16f6a8938de070e0e0a75299c25590c6d.jpeg\" data-download-href=\"/uploads/short-url/tbwVNLX8cnArALAOywQeKcyappH.jpeg?dl=1\" title=\"Woot!\" rel=\"noopener nofollow ugc\">[Woot!]<\/a>\n\nHere’s what the UEFI bios looks like for this board:\n\n<a class=\"lightbox\" href=\"https://level1techs.us-east-1.linodeobjects.com/original/4X/5/b/b/5bb824cf36999fe93893aa0385deb40b4b4646bf.jpeg\" data-download-href=\"/uploads/short-url/d5nYvX8HepYRmhy6rOQnsKDy7iD.jpeg?dl=1\" title=\"A lot of setting tabs\" rel=\"noopener nofollow ugc\">[A lot of setting tabs]<\/a>\n\nRunning memtest86 pro like I usually do for a new build, it doesn’t detect the ECC RAM!\n\n<a class=\"lightbox\" href=\"https://level1techs.us-east-1.linodeobjects.com/original/4X/0/0/4/0046f7ac5fa5760c76190b193b58deff19f21f85.jpeg\" data-download-href=\"/uploads/short-url/2s2V62LOtdX6Vu5zPH8ieHejWJ.jpeg?dl=1\" title=\"Ruh roh.\" rel=\"noopener nofollow ugc\">[Ruh roh.]<\/a>\n\nIf you run into this,&hellip;","upvoteCount":4,"url":"https://forum.level1techs.com/t/1almonds-blog/207654/4"},{"@type":"Answer","author":{"@type":"Person","name":"1almond","url":"https://forum.level1techs.com/u/1almond"},"dateModified":"2024-02-27T13:39:59.354Z","datePublished":"2024-02-27T12:53:08.679Z","text":"Installing TrueNAS was really easy.\n\nYou simply decide if you want core or scale (going scale here since I want linux.) and then <a href=\"https://www.truenas.com/docs/scale/gettingstarted/install/installingscale/\" rel=\"noopener nofollow ugc\">follow the appropriate guide<\/a>\n\nI did find <a href=\"https://narasimhan-v.github.io/2020/06/12/Managing-NVMe-Namespaces.html\" rel=\"noopener nofollow ugc\">this blog<\/a> for looking at nvme namespaces.\n\nUnfortunately, running the command to list nvme namespaces shows that the sabrent rocke&hellip;","upvoteCount":1,"url":"https://forum.level1techs.com/t/1almonds-blog/207654/5"},{"@type":"Answer","author":{"@type":"Person","name":"1almond","url":"https://forum.level1techs.com/u/1almond"},"dateModified":"2024-03-02T20:49:29.255Z","datePublished":"2024-03-01T13:08:34.274Z","text":"Sabrent NVMe heatsink came in! Installing it was kind of a mess. ASUS has a ‘Q’ screw that ‘helps’ install NVMe drives. However, the sabrent heatsink has a bottom section that helps wick heat from the bottom of the NVMe drive:\n\n<a class=\"lightbox\" href=\"https://level1techs.us-east-1.linodeobjects.com/original/4X/1/8/a/18a3cda60d64cbdb8592bdf927b9d004b1a41221.jpeg\" data-download-href=\"/uploads/short-url/3vYpbICrDQhCCoea8sKEMjZo1yN.jpeg?dl=1\" title=\"This bottom portion raises the NVME drive past the Q screw tip.\" rel=\"noopener nofollow ugc\">[This bottom portion raises the NVME drive past the Q screw tip.]<\/a>\n\nNorm&hellip;","upvoteCount":3,"url":"https://forum.level1techs.com/t/1almonds-blog/207654/6"},{"@type":"Answer","author":{"@type":"Person","name":"napalm","url":"https://forum.level1techs.com/u/napalm"},"dateModified":"2024-06-02T18:51:15.976Z","datePublished":"2024-06-02T18:51:15.961Z","text":"I have a very similar build to your but I’m using UNRAID. My mobo keeps showing error code FF. Which is reserved for future error codes. Did you get anything like that?","upvoteCount":0,"url":"https://forum.level1techs.com/t/1almonds-blog/207654/7"},{"@type":"Answer","author":{"@type":"Person","name":"1almond","url":"https://forum.level1techs.com/u/1almond"},"dateModified":"2024-07-20T13:35:48.822Z","datePublished":"2024-07-20T13:32:55.742Z","text":"Hey there, welcome to level1techs!\n\nI didn’t get the FF error on my server build. I’d recommend running memtest for a few days and look at the output.\n\nAlso, I’m not sure what CPU you’re rocking, but there seems to be <a href=\"https://www.youtube.com/watch?v=QzHcrbT5D_Y&amp;pp=ygUQd2VuZGVsIHN0YWJpbGl0eQ%3D%3D\" rel=\"noopener nofollow ugc\">some<\/a> <a href=\"https://www.youtube.com/watch?v=oAE4NWoyMZk&amp;pp=ygUQd2VuZGVsIHN0YWJpbGl0eQ%3D%3D\" rel=\"noopener nofollow ugc\">issues<\/a> with raptor lake CPUs <a href=\"https://www.youtube.com/watch?v=gTeubeCIwRw&amp;pp=ygUQd2VuZGVsIHN0YWJpbGl0eQ%3D%3D\" rel=\"noopener nofollow ugc\">arising<\/a> in terms of <a href=\"https://www.youtube.com/watch?v=5KHCLBqRrnY&amp;pp=ygUQd2VuZGVsIHN0YWJpbGl0eQ%3D%3D\" rel=\"noopener nofollow ugc\">stability<\/a>. Luckily, none of &hellip;","upvoteCount":1,"url":"https://forum.level1techs.com/t/1almonds-blog/207654/8"},{"@type":"Answer","author":{"@type":"Person","name":"datrmon","url":"https://forum.level1techs.com/u/datrmon"},"dateModified":"2025-06-13T11:47:06.666Z","datePublished":"2025-06-13T11:47:06.641Z","text":"Thanks for this detailed guide, I’m working on a similar build but with the non SE variant ATX motherboard. I’m new to PC building :laughing:. I also have an intel i5 13500 processor ordered but checking the ASUS support. It shows the 12th and 13th gen non k variant doesn’t support ECC.\n\nHave you si&hellip;","upvoteCount":0,"url":"https://forum.level1techs.com/t/1almonds-blog/207654/9"},{"@type":"Answer","author":{"@type":"Person","name":"SolarHyperion","url":"https://forum.level1techs.com/u/SolarHyperion"},"dateModified":"2026-01-26T05:45:09.833Z","datePublished":"2026-01-26T05:45:09.818Z","text":"Did you need to fuss with the memory settings in the BIOS for this build, or did you just keep the default “optimized” settings? I’m trying to get some non QVL ECC memory working, and noticed in the IPMI my memory is pulling 1.36v instead of its spec’ed 1.1v.","upvoteCount":0,"url":"https://forum.level1techs.com/t/1almonds-blog/207654/10"}]}}</script>
+  </head>
+  <body class="crawler ">
+    <div id="top-navbar">
+    <div class="container">
+        <span id="top-navbar-links" style="height:20px;">
+          <a href="http://level1techs.com"><i class="fa fa-arrow-left" aria-hidden="true"></i> Return to Level1Techs.com</a>
+        </span>
+    </div>
+</div>
+
+
+	<!-- COPY THIS TO YOUR WEBSITE -->
+	<div class="snow_wrapper">
+		<div class="snow_front"></div>
+		<div class="snow_front second"></div>
+
+		<div class="snow_mid"></div>
+		<div class="snow_mid second"></div>
+
+		<div class="snow_back"></div>
+		<div class="snow_back second"></div>
+	</div>
+	
+    <header>
+  <a href="/">Level1Techs Forums</a>
+</header>
+
+    <div id="main-outlet" class="wrap" role="main">
+        <div id="topic-title">
+    <h1>
+      <a href="/t/1almonds-blog/207654">1almond&#39;s blog</a>
+    </h1>
+
+      <div class="topic-category" itemscope itemtype="http://schema.org/BreadcrumbList">
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="/c/communities/75" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #0E76BD'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Communities</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="1" />
+          </span>
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="/c/communities/blog/84" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #0E76BD'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Blog</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="2" />
+          </span>
+      </div>
+
+      <div class="topic-category">
+        <div class='discourse-tags list-tags'>
+            <a href='https://forum.level1techs.com/tag/homeserver' class='discourse-tag' rel="tag">homeserver</a>, 
+            <a href='https://forum.level1techs.com/tag/truenas' class='discourse-tag' rel="tag">truenas</a>, 
+            <a href='https://forum.level1techs.com/tag/blog' class='discourse-tag' rel="tag">blog</a>
+        </div>
+      </div>
+  </div>
+
+  
+
+    <div itemscope="itemscope" itemtype="https://schema.org/QAPage">
+      <meta itemprop='name' content='1almond&#39;s blog'>
+      <link itemprop='url' href='https://forum.level1techs.com/t/1almonds-blog/207654'>
+      <meta itemprop='datePublished' content='2024-02-25T02:52:45Z'>
+      <meta itemprop='keywords' content='homeserver, truenas, blog'>
+
+        <div itemprop="mainEntity" itemscope="itemscope" itemtype="https://schema.org/Question">
+          <meta itemprop='answerCount' content='9'><meta itemprop='datePublished' content='2024-02-25T02:52:45Z'><meta itemprop='name' content='1almond&#39;s blog'><meta itemprop='upvoteCount' content='8'>
+
+
+          <div id='post_1' data-qa-question="true" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/1almond'><span itemprop="name">1almond</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/1almond'>
+                
+              </span>
+
+
+                <link itemprop="image" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/a/c/5/ac52e9d0a3ef8cd0af0660fd3293563754a947c9.jpeg">
+
+              <span class="crawler-post-infos">
+                  <time  datetime='2024-02-25T02:52:45Z' class='post-time'>
+                    February 25, 2024,  2:52am
+                  </time>
+                  <meta itemprop='dateModified' content='2024-02-25T02:54:21Z'>
+              <span itemprop="position">1</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p><img src="https://level1techs.us-east-1.linodeobjects.com/original/4X/a/c/5/ac52e9d0a3ef8cd0af0660fd3293563754a947c9.jpeg" alt="8gytd8" data-base62-sha1="oArLueef0XP0jaN5mXDwqgYM14d" width="326" height="249"></p>
+<p>After a long time lurking, and watching a plethora of <a href="https://www.youtube.com/@Level1Techs" rel="noopener nofollow ugc">L1</a>, <a href="https://www.youtube.com/@LAWRENCESYSTEMS" rel="noopener nofollow ugc">LS</a>, and <a href="https://www.youtube.com/@NetworkChuck" rel="noopener nofollow ugc">NC</a> videos, I’ve got the bug to build a server. After plenty of research, and asking some questions on this forum, I settled on LGA1700 + W680 for ECC support, and the node804 for small-<em>ish</em> form factor. (<em>really because I hate lifting heavy things</em>.)</p>
+<p>This blog will detail the journey of building out a homeserver on W680 in the mATX form factor on the ASUS PRO W680m ACE SE motherboard.</p>
+<p>There’s not a ton of people using W680 in this form factor, nor this board specifically, so hopefully this blog can be helpful for those looking to set up their own server in this form factor.</p>
+<p>The build starts tomorrow~<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/7/7/0/770454e03aa49ffcab09243b605159e02b06631b.jpeg" data-download-href="/uploads/short-url/gYS69CWVdOENMlrTVuGDw1qKs8H.jpeg?dl=1" title="The Parts Came In!!" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/7/7/0/770454e03aa49ffcab09243b605159e02b06631b_2_360x270.jpeg" alt="The Parts Came In!!" data-base62-sha1="gYS69CWVdOENMlrTVuGDw1qKs8H" width="360" height="270" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/7/7/0/770454e03aa49ffcab09243b605159e02b06631b_2_360x270.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/7/7/0/770454e03aa49ffcab09243b605159e02b06631b_2_540x405.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/7/7/0/770454e03aa49ffcab09243b605159e02b06631b_2_720x540.jpeg 2x" data-dominant-color="836148"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">The Parts Came In!!</span><span class="informations">1920×1440 290 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+            </div>
+
+
+                <div class='crawler-linkback-list'>
+                    <div>
+                      <a href="https://forum.level1techs.com/t/amd-4650g-pro-truenas-core-build/206493/12">AMD 4650G PRO TrueNas Core Build</a>
+                    </div>
+                </div>
+
+            
+
+
+          </div>
+          <div id='post_2' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/1almond'><span itemprop="name">1almond</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/1almond'>
+                
+              </span>
+
+
+                <link itemprop="image" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/e/1/c/e1c82cd03874857d8f0e9e24f2722c204bc6ec17.jpeg">
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2024-02-25T23:10:39Z' class='post-time'>
+                    February 25, 2024, 11:10pm
+                  </time>
+                  <meta itemprop='dateModified' content='2024-02-27T15:33:31Z'>
+              <span itemprop="position">2</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Unboxing everything and getting ready to go, here’s the parts and the reasons why I chose what I chose:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/e/1/c/e1c82cd03874857d8f0e9e24f2722c204bc6ec17.jpeg" data-download-href="/uploads/short-url/wdmiQhdMFreu9VO25UkFndifWN9.jpeg?dl=1" title="Old faithful." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/1/c/e1c82cd03874857d8f0e9e24f2722c204bc6ec17_2_309x412.jpeg" alt="Old faithful." data-base62-sha1="wdmiQhdMFreu9VO25UkFndifWN9" width="309" height="412" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/1/c/e1c82cd03874857d8f0e9e24f2722c204bc6ec17_2_309x412.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/1/c/e1c82cd03874857d8f0e9e24f2722c204bc6ec17_2_463x618.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/1/c/e1c82cd03874857d8f0e9e24f2722c204bc6ec17_2_618x824.jpeg 2x" data-dominant-color="836F64"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Old faithful.</span><span class="informations">1920×2560 244 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div><br>
+<strong>Processor:</strong> Intel i5 13500<br>
+<em>Once I decided to go ECC RAM, <a href="https://ark.intel.com/content/www/us/en/ark/products/230580/intel-core-i5-13500-processor-24m-cache-up-to-4-80-ghz.html" rel="noopener nofollow ugc">viewing intel ARK</a>, it was either this or the <a href="https://ark.intel.com/content/www/us/en/ark/products/96144/intel-core-i5-12500-processor-18m-cache-up-to-4-60-ghz.html" rel="noopener nofollow ugc">12500</a> for the minimum CPU that supported ECC RAM. The 13500 gives you E-cores, and the price difference between the two when I orded was nominal, about $20. Having built a 13500 + NHD-15S in ATX, I know they idle pretty well  and since this server is going to be idle outside of a scrub or software update (My other 13500 ATX build in a Corsair 4000D Airflow idles at 25C to 30C in my office which is kept at 23C.)</em></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/2/a/d/2ad6716ef0c1de102f83d621fc047bad1dc8316b.jpeg" data-download-href="/uploads/short-url/66XuKxQuTiwHGvABgzriQKtsPeb.jpeg?dl=1" title="Notice anything unique?" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/a/d/2ad6716ef0c1de102f83d621fc047bad1dc8316b_2_206x275.jpeg" alt="Notice anything unique?" data-base62-sha1="66XuKxQuTiwHGvABgzriQKtsPeb" width="206" height="275" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/a/d/2ad6716ef0c1de102f83d621fc047bad1dc8316b_2_206x275.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/a/d/2ad6716ef0c1de102f83d621fc047bad1dc8316b_2_309x412.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/a/d/2ad6716ef0c1de102f83d621fc047bad1dc8316b_2_412x550.jpeg 2x" data-dominant-color="5F5648"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Notice anything unique?</span><span class="informations">1920×2560 569 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><strong>Motherboard:</strong> ASUS WS 680M PRO ACE SE<br>
+<em>This one was a tough decision. It was down between this and the <a href="https://www.asrockind.com/en-gb/IMB-X1314" rel="noopener nofollow ugc">ASROCK INDUSTRIAL IMB-X1314</a>, or going to the <a href="https://www.asus.com/us/motherboards-components/motherboards/workstation/pro-ws-w680-ace/" rel="noopener nofollow ugc">full sized ATX version</a> in a <a href="https://www.fractal-design.com/products/cases/define/define-r5/black/" rel="noopener nofollow ugc">different case</a>, but I’ll talk about that in the case section. The IMB-X1314 has way more sata ports, an attractive PCIE layout with 2x16 slots, and ECC DDR4 support. What’s not to like, right? Well, the board itself bordered on unobtainable when ordering parts for one. Also, the DDR4 is not your standard run of the mill DDR4, it’s LONG RAM. If you thought the motherboard was unobtainable, just try finding ECC DDR4 LONG RAM! Lastly, <a href="https://www.amazon.com/gp/customer-reviews/R2PX8KUR9U1KKN/ref=cm_cr_dp_d_rvw_ttl?tag=level1techs-20" rel="noopener nofollow ugc">many</a> <a href="https://forums.servethehome.com/index.php?threads/lga-1700-alder-lake-servers.35719/post-353742" rel="noopener nofollow ugc">anecdotal</a> <a href="https://forums.servethehome.com/index.php?threads/lga-1700-alder-lake-servers.35719/post-361410" rel="noopener nofollow ugc">reports</a> of instability, and <a href="https://www.reddit.com/r/ASRock/comments/12z1pb3/updating_bios_on_asrock_rack_imbx1314/" rel="noopener nofollow ugc">general</a> issues of the asrock industrial w680 boards veered me away from the Asrock industrial boards. (That, and if RAM or the motherboard had to be replaced, it’d be difficult to get a replacement.)</em></p>
+<p><em>That’s not to say that the W680M PRO ACE SE is perfect either. Its CPU Socket is kinda weird coming from building gaming pcs. It’s rotated 90 degrees, along with the ram placement. The PCIe slots are kinda meh as well-- you’ve only got a single 16x slot to work with. There also have been reports of the onboard IMPI interfering with iGPU passthrough, but also reports that it’s possible to get it to work. Look forward to that here.</em></p>
+<p><em>One last thing about the motherboard, I picked mine up from <a href="https://www.bhphotovideo.com/c/product/1780994-REG/asus_pro_ws_w680m_ace_se.html" rel="noopener nofollow ugc">B&amp;H Photo</a> for $370. Sadly, the B&amp;H page for it is an absolute mess. The title says it’s ‘ASUS Pro WS W680M-ACE SE LGA 1700 ATX Motherboard’, even though the ‘M’ in the sku indicates mATX. The picture is of the full sized ATX board. The Specs say micro atx! Seriously, what a mess. I’ve messaged B&amp;H about this a few weeks ago and they still haven’t corrected it. If you are looking for the mATX board, <a href="https://www.bhphotovideo.com/c/product/1780994-REG/asus_pro_ws_w680m_ace_se.html/specs" rel="noopener nofollow ugc">this is the listing you want</a>, despite the ATX in the title. You can also find it on amazon, along with reviews of people saying they got one with bent pins, so I went with B&amp;H whom which I have a good track record with; they actually ship things with air bags!</em></p>
+<p><strong>RAM:</strong> Kingston KSM48E40BD8KM-32HM x2<br>
+<em>It was on the <a href="https://www.asus.com/us/motherboards-components/motherboards/workstation/pro-ws-w680m-ace-se/helpdesk_knowledge?model2Name=Pro-WS-W680M-ACE-SE" rel="noopener nofollow ugc">motherboard QVL list</a>, and <a href="https://www.newegg.com/kingston-32gb/p/N82E16820242792?Item=N82E16820242792" rel="noopener nofollow ugc">available from newegg</a>. Confusingly, it’s listed as ‘Registered’ ECC RAM on newegg, but unregistered on both <a href="https://www.kingston.com/en/memory/search?partid=KSM48E40BD8KM-32HM" rel="noopener nofollow ugc">kingston’s website</a> and on the memory QVL for a board that doesn’t support registered ECC RAM. The lone review on newegg says it works with the sisterboard to the W680M-ACE SE, the ATX W680 PRO, so we shooould be good. If it works, I’ll be buying an extra 64 gigs in the future to hit 128GB.</em></p>
+<p><strong>PSU:</strong> Corsair RM 750x<br>
+<em>It was available when ordering parts. It would’ve been better to go for a 500 watt PSU from a reputable company, but they were all sold out or being sold second hand by Ferengi for outrageous prices when I was shopping for parts. As a happy little side effect of the larger PSU, there should have headroom for a GPU in the future, if I want to add some AI capabilities to this build.</em></p>
+<p><strong>CASE:</strong> Fractal Design Node 804<br>
+<em>The big choice here was between a full ATX case like the <a href="https://www.fractal-design.com/products/cases/define/define-r5/black/" rel="noopener nofollow ugc">Fractal Design Define R5</a> or this one at mATX.  The weight difference without components in them is about 10 lbs. I ended up going for the mATX form factor after having vietnam style flashbacks of carrying my old NZXT Tempest EVO case up four flights of stairs with a compliment of HDD’s inside. Not fun times I’d like to relive again, especially with 1+ moves in the future. If you’re building W680, full ATX will give you access to more PCIe physical slots, so if you can lift 30-40 lbs fully loaded, maybe it’s worth it to you.</em></p>
+<p><em>Speaking to this case specifically, it has air vents on the top, some foam on the top to dampen sound, two removable drive cages, support for a slim CD Drive, and it can fit an NH-D15S inside! Sign me up.</em></p>
+<p><strong>OS Storage:</strong> 2x 250GB Crucial SSD’s<br>
+<em>These guys were cheap, and two of them will let me mirror TrueNAS. Since nothing else can fit on the OS drive (or should go on the OS drive), size really isn’t an issue since the extra space will be wasted.</em></p>
+<p><strong>Fast Storage:</strong> 2x Sabrent Rocket 4 Plus 2TB NVME drives<br>
+<em>They’re really fast. I have these in my main Gaming/AI rig and they are super! I might try that hardware partitioning that wendell talks about a lot in his videos, with these in a mirror and half of them devoted to speeding up truenas directory listing / small file storage, and half devoted to VM’s.</em><br>
+<strong>Edit from future me: They only support 1 NVME namespace, so they will be fully devoted to VMs.</strong></p>
+<p><strong>Bulk Storage:</strong> 2x WD Red Pro 20TB drives<br>
+<em>The plan here is to put them in a mirror, that way I can expand by adding more drives in the future, if need be. I missed out on a sale for these while debating which platform to go for, but I’ll be adding them as soon as I get them.</em></p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://forum.level1techs.com/t/1almonds-blog/207654/2'>
+          </div>
+          <div id='post_3' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/1almond'><span itemprop="name">1almond</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/1almond'>
+                
+              </span>
+
+
+                <link itemprop="image" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/1/5/d/15db94ad0c1aa74497ec6098b79f06a041edb007.jpeg">
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2024-02-26T02:26:40Z' class='post-time'>
+                    February 26, 2024,  2:26am
+                  </time>
+                  <meta itemprop='dateModified' content='2024-02-26T13:13:23Z'>
+              <span itemprop="position">3</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p><strong>The build</strong></p>
+<p>Opening up the motherboard first, it came in an antistatic bag. There was also this really weird, sticker?</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/1/5/d/15db94ad0c1aa74497ec6098b79f06a041edb007.jpeg" data-download-href="/uploads/short-url/37mtxFfeYZ33T8VtRDD6F3iamZV.jpeg?dl=1" title="Motherboard" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/5/d/15db94ad0c1aa74497ec6098b79f06a041edb007_2_206x275.jpeg" alt="Motherboard" data-base62-sha1="37mtxFfeYZ33T8VtRDD6F3iamZV" width="206" height="275" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/5/d/15db94ad0c1aa74497ec6098b79f06a041edb007_2_206x275.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/5/d/15db94ad0c1aa74497ec6098b79f06a041edb007_2_309x412.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/5/d/15db94ad0c1aa74497ec6098b79f06a041edb007_2_412x550.jpeg 2x" data-dominant-color="796C5E"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Motherboard</span><span class="informations">1920×2560 245 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/2/9/2/29281eeca8b9cbfb4d114e6b8b65f3db208f46f1.jpeg" data-download-href="/uploads/short-url/5S5x9oHOnBMaMtu4WXjLFoK7RYJ.jpeg?dl=1" title="Mystery Sticker" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/9/2/29281eeca8b9cbfb4d114e6b8b65f3db208f46f1_2_412x550.jpeg" alt="Mystery Sticker" data-base62-sha1="5S5x9oHOnBMaMtu4WXjLFoK7RYJ" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/9/2/29281eeca8b9cbfb4d114e6b8b65f3db208f46f1_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/9/2/29281eeca8b9cbfb4d114e6b8b65f3db208f46f1_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/9/2/29281eeca8b9cbfb4d114e6b8b65f3db208f46f1_2_824x1100.jpeg 2x" data-dominant-color="987D6D"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Mystery Sticker</span><span class="informations">1920×2560 167 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Not sure what A33 5 0 6 7 means… perhaps it’s a QC thing? If anyone has a guess, leave a comment. For all I know, it could be the combo to someone’s luggage at ASUS.</p>
+<p>The motherboard also came with the I/O shield.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/e/6/5/e655576e7ae0d4f4c323b5f7d4072c93d95cfa68.jpeg" data-download-href="/uploads/short-url/wRCF18IFUcUU3tQSOhuDXcDXXSg.jpeg?dl=1" title="io-shield" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/6/5/e655576e7ae0d4f4c323b5f7d4072c93d95cfa68_2_412x550.jpeg" alt="io-shield" data-base62-sha1="wRCF18IFUcUU3tQSOhuDXcDXXSg" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/6/5/e655576e7ae0d4f4c323b5f7d4072c93d95cfa68_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/6/5/e655576e7ae0d4f4c323b5f7d4072c93d95cfa68_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/6/5/e655576e7ae0d4f4c323b5f7d4072c93d95cfa68_2_824x1100.jpeg 2x" data-dominant-color="867261"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">io-shield</span><span class="informations">1920×2560 253 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>For a $370 motherboard in 2023, it’s a bit disappointing that it doesn’t come pre-installed.</p>
+<p>Since I’m going to be doing the LGA1700 bracket mod, here’s a picture of the back of the motherboard. The part of the CPU bracket that faces away from the motherboard is black:<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/e/0/a/e0a70b8e3ef6b4d180b143e5520233ae891fbba2.jpeg" data-download-href="/uploads/short-url/w3mQrNoeS883hVfLMM7pDYKZqz8.jpeg?dl=1" title="It sorta looks like it has a building on the back." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/0/a/e0a70b8e3ef6b4d180b143e5520233ae891fbba2_2_412x550.jpeg" alt="It sorta looks like it has a building on the back." data-base62-sha1="w3mQrNoeS883hVfLMM7pDYKZqz8" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/0/a/e0a70b8e3ef6b4d180b143e5520233ae891fbba2_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/0/a/e0a70b8e3ef6b4d180b143e5520233ae891fbba2_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/e/0/a/e0a70b8e3ef6b4d180b143e5520233ae891fbba2_2_824x1100.jpeg 2x" data-dominant-color="5C4B3D"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">It sorta looks like it has a building on the back.</span><span class="informations">1920×2560 493 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>You might be wondering, why even note this? When doing the mod on my main rig, I put the backplate on backwards, so I take pics of them every time now.</p>
+<p>One thing that has always worried me about this build was the lack of information about the heatsink height. I’ve asked ASUS Support about this, and the only answer I get is something along the lines of “Thank you for contacting us. I’ve elevated this ticket and will get back to you in 2 to 3 days.” for the past few weeks. ASUS must have a really, really tall tower.</p>
+<p>While not super scientific (or precise) here’s a rough measure of the height of the heatsink next to the CPU:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/1/4/4/144b84f181bb4abcf1e6d3114959076dacad16ed.jpeg" data-download-href="/uploads/short-url/2TxlCJ9lsPSkgWwahEJpP1MYEgJ.jpeg?dl=1" title="You now have info ASUS Support doesn't have! Congrats!" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/4/4/144b84f181bb4abcf1e6d3114959076dacad16ed_2_720x540.jpeg" alt="You now have info ASUS Support doesn't have! Congrats!" data-base62-sha1="2TxlCJ9lsPSkgWwahEJpP1MYEgJ" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/4/4/144b84f181bb4abcf1e6d3114959076dacad16ed_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/4/4/144b84f181bb4abcf1e6d3114959076dacad16ed_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/4/4/144b84f181bb4abcf1e6d3114959076dacad16ed_2_1440x1080.jpeg 2x" data-dominant-color="5F4D3E"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">You now have info ASUS Support doesn't have! Congrats!</span><span class="informations">1920×1440 213 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>When installing the anti-bend frame on my main gaming PC, the backplate fell off. To prevent that this time, I installed the secu-firm blackplate and screws for my DH-15S first this time, to see if they’d hold it into place. <em>(They did)</em></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/3/3/6/33666e9a3ed169d65afa880ac2856e16d6686522.jpeg" data-download-href="/uploads/short-url/7kHOg3xLw5ExctqUKPKQrcm5E4i.jpeg?dl=1" title="Lift up the arm, and keep it up!" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/3/6/33666e9a3ed169d65afa880ac2856e16d6686522_2_412x550.jpeg" alt="Lift up the arm, and keep it up!" data-base62-sha1="7kHOg3xLw5ExctqUKPKQrcm5E4i" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/3/6/33666e9a3ed169d65afa880ac2856e16d6686522_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/3/6/33666e9a3ed169d65afa880ac2856e16d6686522_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/3/6/33666e9a3ed169d65afa880ac2856e16d6686522_2_824x1100.jpeg 2x" data-dominant-color="615645"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Lift up the arm, and keep it up!</span><span class="informations">1920×2560 513 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>After that, I lifted up the lever like you normally would for installing a CPU. I completely forgot if it’s install the CPU and lower the arm for the bending frame or take the ILM off without lowering the lever, so for those of you with bad memory like me:</p>
+<p><strong>When installing the LGA1700 frame, lift the lever, place the CPU in the socket, give a little jiggle to make sure it’s secure, then with the lever still up, unscrew each of the ILM screws.</strong></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/7/9/4/7940016523261d21648a69e1ea718ba67df9afca.jpeg" data-download-href="/uploads/short-url/hiCU6H4wHYLyegpu50ZNL41oar8.jpeg?dl=1" title="CPU contacts pre-install - somewhat uniform, somewhat not. Don't get scared now." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/7/9/4/7940016523261d21648a69e1ea718ba67df9afca_2_412x550.jpeg" alt="CPU contacts pre-install - somewhat uniform, somewhat not. Don't get scared now." data-base62-sha1="hiCU6H4wHYLyegpu50ZNL41oar8" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/7/9/4/7940016523261d21648a69e1ea718ba67df9afca_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/7/9/4/7940016523261d21648a69e1ea718ba67df9afca_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/7/9/4/7940016523261d21648a69e1ea718ba67df9afca_2_824x1100.jpeg 2x" data-dominant-color="676055"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">CPU contacts pre-install - somewhat uniform, somewhat not. Don't get scared now.</span><span class="informations">1920×2560 333 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>You then put the contact frame over the socket, and insert the screw into each hole. You want to reverse the screws in each hole until they make a ‘click.’ Then, from the position they made the click in, screw 90 degrees in the opposite direction (Instead of unscrewing them, you’re now screwing them in.) You do this diagonally, and keep going until you can’t screw it in gently.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/2/6/6/2665092fad1290ec507bcaa418c17b81bd9df992.jpeg" data-download-href="/uploads/short-url/5tEBXwBKdo9mNYwcbC7q6QFyzv4.jpeg?dl=1" title="It matches! Too bad no one will ever see it... except for you!" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/6/6/2665092fad1290ec507bcaa418c17b81bd9df992_2_412x550.jpeg" alt="It matches! Too bad no one will ever see it... except for you!" data-base62-sha1="5tEBXwBKdo9mNYwcbC7q6QFyzv4" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/6/6/2665092fad1290ec507bcaa418c17b81bd9df992_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/6/6/2665092fad1290ec507bcaa418c17b81bd9df992_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/6/6/2665092fad1290ec507bcaa418c17b81bd9df992_2_824x1100.jpeg 2x" data-dominant-color="635645"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">It matches! Too bad no one will ever see it... except for you!</span><span class="informations">1920×2560 470 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>When planning out this build, I was pretty frightened that the CPU cooler would exhaust out the top, and screw with airflow. However, when putting the secufirm brackets on the top, they would not lay flat when mounted in this position:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/3/c/1/3c151066a23980caf74472d97db334c03074178f.jpeg" data-download-href="/uploads/short-url/8zvMdMPQk9sRNK5WcJGqDNbY2gT.jpeg?dl=1" title="That pesky m.2 heatsink" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/c/1/3c151066a23980caf74472d97db334c03074178f_2_412x550.jpeg" alt="That pesky m.2 heatsink" data-base62-sha1="8zvMdMPQk9sRNK5WcJGqDNbY2gT" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/c/1/3c151066a23980caf74472d97db334c03074178f_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/c/1/3c151066a23980caf74472d97db334c03074178f_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/c/1/3c151066a23980caf74472d97db334c03074178f_2_824x1100.jpeg 2x" data-dominant-color="66594A"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">That pesky m.2 heatsink</span><span class="informations">1920×2560 365 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>That pesky m.2 heatsink is in the way. You might be able to have the heatsink in this awkward position without it, but I do intend on using both m.2 slots.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/1/b/0/1b04641b8724a5137dae0a8fdb6dcc772612cc26.jpeg" data-download-href="/uploads/short-url/3R0izaJP9QhXuXwz56DKWnjqR9A.jpeg?dl=1" title="This orientation fits" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/b/0/1b04641b8724a5137dae0a8fdb6dcc772612cc26_2_412x550.jpeg" alt="This orientation fits" data-base62-sha1="3R0izaJP9QhXuXwz56DKWnjqR9A" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/b/0/1b04641b8724a5137dae0a8fdb6dcc772612cc26_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/b/0/1b04641b8724a5137dae0a8fdb6dcc772612cc26_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/b/0/1b04641b8724a5137dae0a8fdb6dcc772612cc26_2_824x1100.jpeg 2x" data-dominant-color="5C5245"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">This orientation fits</span><span class="informations">1920×2560 422 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Putting in ECC RAM was kinda strange, coming from building gaming PC’s in the past: Without the heatsink, it’s kinda awkward to push down from the top. What did work was grabbing the sides and pushing down that way. On this motherboard, with 2 sticks of RAM, you’ll want to use slots A2 and B2 like so:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/3/d/a/3dade942d9263fd2f5ac781154aa2360e3ca46a2.jpeg" data-download-href="/uploads/short-url/8NDJb1rNhDOwiNuv7wRYisXb5dg.jpeg?dl=1" title="RAM seated." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/d/a/3dade942d9263fd2f5ac781154aa2360e3ca46a2_2_412x550.jpeg" alt="RAM seated." data-base62-sha1="8NDJb1rNhDOwiNuv7wRYisXb5dg" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/d/a/3dade942d9263fd2f5ac781154aa2360e3ca46a2_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/d/a/3dade942d9263fd2f5ac781154aa2360e3ca46a2_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/d/a/3dade942d9263fd2f5ac781154aa2360e3ca46a2_2_824x1100.jpeg 2x" data-dominant-color="60554A"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">RAM seated.</span><span class="informations">1920×2560 584 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>It would’ve been nice for this $370 motherboard in 2023 to have levers on both sides of the RAM slot, but you’ll only have it at the top.</p>
+<p>The NVMe drive was installed to the slot right next to the CPU. There’s this small thermal square that ASUS recommends for single sided NVMe drives, but not dual sided. For the Sabrent Rocket 4 Plus drives, the 1TB is the only single sided NVMe, so I didn’t install the additional thermal square.</p>
+<p>Here’s one spot where I goofed: The motherboard doesn’t include a heatsink for the second NVMe drive, so I’ll be ordering a sabrent heatsink or something like that to cover it. I sound like a broken record at this point, but surely for a $370 motherboard in 2023, it would have been nice to include it.</p>
+<p>With just about everything installed on the motherboard, sans the NH-D15S, which I’ll install in the case later, it’s time to move on to the case.</p>
+<p><strong>The Case:</strong><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/1/e/c/1ec36eac38046b41abcf47cef1b2e13d2a6a0d92.jpeg" data-download-href="/uploads/short-url/4o92e4gUvuZLOlt3i4H01loH7YC.jpeg?dl=1" title="Node804 skeleton" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/e/c/1ec36eac38046b41abcf47cef1b2e13d2a6a0d92_2_720x540.jpeg" alt="Node804 skeleton" data-base62-sha1="4o92e4gUvuZLOlt3i4H01loH7YC" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/e/c/1ec36eac38046b41abcf47cef1b2e13d2a6a0d92_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/e/c/1ec36eac38046b41abcf47cef1b2e13d2a6a0d92_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/e/c/1ec36eac38046b41abcf47cef1b2e13d2a6a0d92_2_1440x1080.jpeg 2x" data-dominant-color="57483B"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Node804 skeleton</span><span class="informations">1920×1440 196 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>The Node804 has two main compartments. The first that you see above is where the motherboard sits, and the one in the back is where the bulk storage goes. Each compartment has room for 2 intake fans at the front, a fan at the back, and spots on the top for more cooling. (<em>Though in the storage side, the usefulness is questionable with the drive brackets in the way.</em>)</p>
+<p>The included fans seem to be hooked up to a fan controller, which you can switch from low speed, medium speed, and high speed with a physical switch.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/2/d/e/2dea3bd877b92e23d62c3c42709457e69228f15d.jpeg" data-download-href="/uploads/short-url/6ybkrpy11jgpoQ7BmEmkZtK3XgF.jpeg?dl=1" title="It's the fan controller, just hiding up there." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/d/e/2dea3bd877b92e23d62c3c42709457e69228f15d_2_412x550.jpeg" alt="It's the fan controller, just hiding up there." data-base62-sha1="6ybkrpy11jgpoQ7BmEmkZtK3XgF" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/d/e/2dea3bd877b92e23d62c3c42709457e69228f15d_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/d/e/2dea3bd877b92e23d62c3c42709457e69228f15d_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/d/e/2dea3bd877b92e23d62c3c42709457e69228f15d_2_824x1100.jpeg 2x" data-dominant-color="474036"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">It's the fan controller, just hiding up there.</span><span class="informations">1920×2560 294 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Since I’m going to control the fans in software, I was happy to see that the cable can be disconnected from the controller fairly easily by hand.</p>
+<p>Next came installing the motherboard standoffs, the PSU, and doing some basic cable labeling. The Node 804 has 2 places to mount sata SSD’s but they both have some caveats.</p>
+<p>The first position is at the front of the case, which makes cable management tricky, along with replacement in the future should one of them kick the dust.</p>
+<p>The second position is on the floor of the cpu compartment of the case. However, the SATA power cables make this difficult as the drives are lifted off of the bottom by the sata power cable.</p>
+<p>In the end, I chose the route of least resistance:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/8/3/4/834552aa500cc167f06cefe491f7bf68a26afa38.jpeg" data-download-href="/uploads/short-url/iJh4tQDIyjLbk4HdOnj9cWmCqTe.jpeg?dl=1" title="Yes, it really do be like that." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/8/3/4/834552aa500cc167f06cefe491f7bf68a26afa38_2_244x275.jpeg" alt="Yes, it really do be like that." data-base62-sha1="iJh4tQDIyjLbk4HdOnj9cWmCqTe" width="244" height="275" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/8/3/4/834552aa500cc167f06cefe491f7bf68a26afa38_2_244x275.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/8/3/4/834552aa500cc167f06cefe491f7bf68a26afa38_2_366x412.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/8/3/4/834552aa500cc167f06cefe491f7bf68a26afa38_2_488x550.jpeg 2x" data-dominant-color="684B52"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Yes, it really do be like that.</span><span class="informations">500×562 89.7 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<div class="spoiler">
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/c/3/3/c33e6c762fa3f85e6564907e7b70e428ec62b036.jpeg" data-download-href="/uploads/short-url/rRcQCZ7zjS5zooMBILhyTkyrOES.jpeg?dl=1" title="Who needs mount points?" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/3/3/c33e6c762fa3f85e6564907e7b70e428ec62b036_2_720x540.jpeg" alt="Who needs mount points?" data-base62-sha1="rRcQCZ7zjS5zooMBILhyTkyrOES" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/3/3/c33e6c762fa3f85e6564907e7b70e428ec62b036_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/3/3/c33e6c762fa3f85e6564907e7b70e428ec62b036_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/3/3/c33e6c762fa3f85e6564907e7b70e428ec62b036_2_1440x1080.jpeg 2x" data-dominant-color="4D443B"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Who needs mount points?</span><span class="informations">1920×1440 237 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+</div>
+<p>Yeah, it’s not pretty, but no one will see it. While we’re back here, lets talk actual cable management. I’ve found that you can tuck the CPU power cable behind the two HDD cages, by taking them out first, and then routing it through the top of the case. There’s even a tie down point up here. At the end, you end up with something that looks like this:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/6/c/a/6ca40d86583b54c52b6f152ce7c0e660be1337d3.jpeg" data-download-href="/uploads/short-url/fv52ZXU0JY7sM3HPwPYeT8PsSJ5.jpeg?dl=1" title="That cable's not going anywhere!" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/6/c/a/6ca40d86583b54c52b6f152ce7c0e660be1337d3_2_720x540.jpeg" alt="That cable's not going anywhere!" data-base62-sha1="fv52ZXU0JY7sM3HPwPYeT8PsSJ5" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/6/c/a/6ca40d86583b54c52b6f152ce7c0e660be1337d3_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/6/c/a/6ca40d86583b54c52b6f152ce7c0e660be1337d3_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/6/c/a/6ca40d86583b54c52b6f152ce7c0e660be1337d3_2_1440x1080.jpeg 2x" data-dominant-color="756C61"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">That cable's not going anywhere!</span><span class="informations">1920×1440 92.2 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>I’ve screwed in the HDD cages all the way and have removed them again to check for any scratches or dents in the CPU power cabling, but haven’t been able to see any, so it should be good to go. <em>(Your mileage may vary with this one depending on how thick your cables are.)</em></p>
+<p>Since I don’t have my bulk storage in yet, there’s nothing in this compartment that needs extraordinary cooling, so the exhaust fan on this side was moved to the cpu side of the case to help out as intake. Here’s what it looks with some amateur cable management right now:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/b/f/3/bf3834c0572bd76064b747b0a2614aa87c23f24a.jpeg" data-download-href="/uploads/short-url/rhBCiL9qTWiGDjpoGGfdfTF876a.jpeg?dl=1" title="cables-managed" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/b/f/3/bf3834c0572bd76064b747b0a2614aa87c23f24a_2_412x550.jpeg" alt="cables-managed" data-base62-sha1="rhBCiL9qTWiGDjpoGGfdfTF876a" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/b/f/3/bf3834c0572bd76064b747b0a2614aa87c23f24a_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/b/f/3/bf3834c0572bd76064b747b0a2614aa87c23f24a_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/b/f/3/bf3834c0572bd76064b747b0a2614aa87c23f24a_2_824x1100.jpeg 2x" data-dominant-color="52493B"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">cables-managed</span><span class="informations">1920×2560 518 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>OK, time to put on the CPU cooler. I’m going with the NH-D15S, since I heard that it can work on this motherboard, <em>and because it’s scientifically proven that owls are the coolest birds</em>.</p>
+<p>Here’s some <em>guerilla</em>-style photography to show how much clearance there is with the NH-D15S:<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/3/2/1/321fc9e57e9b828e91c69f345494aeccd594d9ad.jpeg" data-download-href="/uploads/short-url/79pYMGJybYnkcA3UIRuWCW8Nb5j.jpeg?dl=1" title="Side with the large heatsink" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/2/1/321fc9e57e9b828e91c69f345494aeccd594d9ad_2_720x540.jpeg" alt="Side with the large heatsink" data-base62-sha1="79pYMGJybYnkcA3UIRuWCW8Nb5j" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/2/1/321fc9e57e9b828e91c69f345494aeccd594d9ad_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/2/1/321fc9e57e9b828e91c69f345494aeccd594d9ad_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/3/2/1/321fc9e57e9b828e91c69f345494aeccd594d9ad_2_1440x1080.jpeg 2x" data-dominant-color="3A3128"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Side with the large heatsink</span><span class="informations">1920×1440 167 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/6/b/2/6b23ce4705c9a6ba8a84984ba1f0b18c1ed9ca50.jpeg" data-download-href="/uploads/short-url/fhNNM9pRehD2IZRCGVFQ4MgOt5S.jpeg?dl=1" title="RAM Clearance + the NVMe heatsink" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/6/b/2/6b23ce4705c9a6ba8a84984ba1f0b18c1ed9ca50_2_720x540.jpeg" alt="RAM Clearance + the NVMe heatsink" data-base62-sha1="fhNNM9pRehD2IZRCGVFQ4MgOt5S" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/6/b/2/6b23ce4705c9a6ba8a84984ba1f0b18c1ed9ca50_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/6/b/2/6b23ce4705c9a6ba8a84984ba1f0b18c1ed9ca50_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/6/b/2/6b23ce4705c9a6ba8a84984ba1f0b18c1ed9ca50_2_1440x1080.jpeg 2x" data-dominant-color="4D4335"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">RAM Clearance + the NVMe heatsink</span><span class="informations">1920×1440 153 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>And here’s what it looks like from the window of the case. There’s about maybe 3/4 of an inch between it and the window.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/f/e/f/fef2a388527f0da646b870b3955a6982519a8820.jpeg" data-download-href="/uploads/short-url/Ann7YOjGMjOgjikc97bbzdd46be.jpeg?dl=1" title="Normal Airflow Patterns! :D" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/f/e/f/fef2a388527f0da646b870b3955a6982519a8820_2_720x540.jpeg" alt="Normal Airflow Patterns! :D" data-base62-sha1="Ann7YOjGMjOgjikc97bbzdd46be" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/f/e/f/fef2a388527f0da646b870b3955a6982519a8820_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/f/e/f/fef2a388527f0da646b870b3955a6982519a8820_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/f/e/f/fef2a388527f0da646b870b3955a6982519a8820_2_1440x1080.jpeg 2x" data-dominant-color="59483D"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Normal Airflow Patterns! :D</span><span class="informations">4032×3024 672 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Whew! That was a lot of typing <img src="https://forum.level1techs.com/images/emoji/twitter/laughing.png?v=12" title=":laughing:" class="emoji" alt=":laughing:" loading="lazy" width="20" height="20"></p>
+<p>Next time I’ll be going over how the initial setup went and any pitfalls encountered. For now, time to get some sleep!</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='5'><meta itemprop='url' content='https://forum.level1techs.com/t/1almonds-blog/207654/3'>
+          </div>
+          <div id='post_4' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/1almond'><span itemprop="name">1almond</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/1almond'>
+                
+              </span>
+
+
+                <link itemprop="image" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/c/c/8/cc8cbcc16f6a8938de070e0e0a75299c25590c6d.jpeg">
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2024-02-26T12:45:35Z' class='post-time'>
+                    February 26, 2024, 12:45pm
+                  </time>
+                  <meta itemprop='dateModified' content='2024-02-26T12:45:35Z'>
+              <span itemprop="position">4</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p><strong>Initial Motherboard Setup</strong></p>
+<p>Just time for a quick post before work – The system posts!<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/c/c/8/cc8cbcc16f6a8938de070e0e0a75299c25590c6d.jpeg" data-download-href="/uploads/short-url/tbwVNLX8cnArALAOywQeKcyappH.jpeg?dl=1" title="Woot!" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/c/8/cc8cbcc16f6a8938de070e0e0a75299c25590c6d_2_720x540.jpeg" alt="Woot!" data-base62-sha1="tbwVNLX8cnArALAOywQeKcyappH" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/c/8/cc8cbcc16f6a8938de070e0e0a75299c25590c6d_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/c/8/cc8cbcc16f6a8938de070e0e0a75299c25590c6d_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/c/8/cc8cbcc16f6a8938de070e0e0a75299c25590c6d_2_1440x1080.jpeg 2x" data-dominant-color="443D44"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Woot!</span><span class="informations">1920×1440 238 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Here’s what the UEFI bios looks like for this board:<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/5/b/b/5bb824cf36999fe93893aa0385deb40b4b4646bf.jpeg" data-download-href="/uploads/short-url/d5nYvX8HepYRmhy6rOQnsKDy7iD.jpeg?dl=1" title="A lot of setting tabs" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/5/b/b/5bb824cf36999fe93893aa0385deb40b4b4646bf_2_720x540.jpeg" alt="A lot of setting tabs" data-base62-sha1="d5nYvX8HepYRmhy6rOQnsKDy7iD" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/5/b/b/5bb824cf36999fe93893aa0385deb40b4b4646bf_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/5/b/b/5bb824cf36999fe93893aa0385deb40b4b4646bf_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/5/b/b/5bb824cf36999fe93893aa0385deb40b4b4646bf_2_1440x1080.jpeg 2x" data-dominant-color="6E7390"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">A lot of setting tabs</span><span class="informations">1920×1440 147 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Running memtest86 pro like I usually do for a new build, <strong>it doesn’t detect the ECC RAM!</strong></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/0/0/4/0046f7ac5fa5760c76190b193b58deff19f21f85.jpeg" data-download-href="/uploads/short-url/2s2V62LOtdX6Vu5zPH8ieHejWJ.jpeg?dl=1" title="Ruh roh." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/0/0/4/0046f7ac5fa5760c76190b193b58deff19f21f85_2_720x540.jpeg" alt="Ruh roh." data-base62-sha1="2s2V62LOtdX6Vu5zPH8ieHejWJ" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/0/0/4/0046f7ac5fa5760c76190b193b58deff19f21f85_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/0/0/4/0046f7ac5fa5760c76190b193b58deff19f21f85_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/0/0/4/0046f7ac5fa5760c76190b193b58deff19f21f85_2_1440x1080.jpeg 2x" data-dominant-color="39342C"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Ruh roh.</span><span class="informations">1920×1440 277 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>If you run into this, <strong>don’t panic.</strong> (<em>Or maybe panic a little, but then calm down and keep reading.)</em> After doing some research, ASUS didn’t add ECC support for 13th gen until December, and your BIOS is likely older than that.</p>
+<p>Thankfully, there’s BIOS flashback on this board. Go to the <a href="https://www.asus.com/us/motherboards-components/motherboards/workstation/pro-ws-w680m-ace-se/helpdesk_bios?model2Name=Pro-WS-W680M-ACE-SE" rel="noopener nofollow ugc">Support section</a> for this motherboard on ASUS’ Website and find the latest bios:<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/1/1/a/11a0d5538d5a7a94baa5057fe669262c537dfae1.png" data-download-href="/uploads/short-url/2vWHrKmGHXqSfcbiur2cyi8xYtP.png?dl=1" title="BIOS" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/1/a/11a0d5538d5a7a94baa5057fe669262c537dfae1_2_720x252.png" alt="BIOS" data-base62-sha1="2vWHrKmGHXqSfcbiur2cyi8xYtP" width="720" height="252" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/1/a/11a0d5538d5a7a94baa5057fe669262c537dfae1_2_720x252.png, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/1/a/11a0d5538d5a7a94baa5057fe669262c537dfae1_2_1080x378.png 1.5x, https://level1techs.us-east-1.linodeobjects.com/original/4X/1/1/a/11a0d5538d5a7a94baa5057fe669262c537dfae1.png 2x" data-dominant-color="F8F9FA"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">BIOS</span><span class="informations">1271×445 28.2 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>I also downloaded the MEUpdateTool, but I’m not sure exactly how they expect you to run MEUpdateTool on a new PC with no operating system on it yet (yet alone how to run it on linux, because the downloaded tool is a .exe file)</p>
+<p><img src="https://level1techs.us-east-1.linodeobjects.com/original/4X/4/9/3/493fc2e0d0169a363d3f4d7a13c372ccb8708c98.png" alt="Why yes, ASUS, I'll run this .exe file on a pc with no OS /s" data-base62-sha1="arZsIrImNm0jnWfPy20HMEhBunC" width="682" height="213"></p>
+<p>Just skip it for now.</p>
+<p>One thing that you shouldn’t skip is using their converter program to rename the file properly: it shows up as an ‘image’ in windows, and not a disk image but an image image. After using the tool to rename it, and going to the flash tool in the motherboard, you’re greeted to this screen:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/2/8/4/284ee2ff81f6c355ca00aa4099c5011b6bf95dfe.jpeg" data-download-href="/uploads/short-url/5KA6ZFwoLNIAnglAb4VuacAeArk.jpeg?dl=1" title="SAVING THE GAME... DON'T TURN OFF THE POWER." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/8/4/284ee2ff81f6c355ca00aa4099c5011b6bf95dfe_2_720x540.jpeg" alt="SAVING THE GAME... DON'T TURN OFF THE POWER." data-base62-sha1="5KA6ZFwoLNIAnglAb4VuacAeArk" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/8/4/284ee2ff81f6c355ca00aa4099c5011b6bf95dfe_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/8/4/284ee2ff81f6c355ca00aa4099c5011b6bf95dfe_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/2/8/4/284ee2ff81f6c355ca00aa4099c5011b6bf95dfe_2_1440x1080.jpeg 2x" data-dominant-color="0C0CA3"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">SAVING THE GAME... DON'T TURN OFF THE POWER.</span><span class="informations">1920×1440 141 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>It took about 5 minutes to do it’s thing. Afterwards, it rebooted into the UEFI, where I made the following adjustments:</p>
+<ul>
+<li>Setup User &amp; Admin Accounts</li>
+<li>Disabled Armory Crate Installation on Boot</li>
+<li>Disabled ASUS Extreme Tuning Boost thing (The CPU one.)</li>
+</ul>
+<p>Saving and rebooting into MemTest86 Pro, <strong>ECC is now detected and working properly!</strong> <img src="https://forum.level1techs.com/images/emoji/twitter/man_dancing.png?v=12" title=":man_dancing:" class="emoji" alt=":man_dancing:" loading="lazy" width="20" height="20"></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/c/7/4/c74c2d7c5c1e9c54b14118723f8966fc51430768.jpeg" data-download-href="/uploads/short-url/sr4e2PFsR5CpiLuY7C8pWuzkykU.jpeg?dl=1" title="ECC!" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/7/4/c74c2d7c5c1e9c54b14118723f8966fc51430768_2_720x540.jpeg" alt="ECC!" data-base62-sha1="sr4e2PFsR5CpiLuY7C8pWuzkykU" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/7/4/c74c2d7c5c1e9c54b14118723f8966fc51430768_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/7/4/c74c2d7c5c1e9c54b14118723f8966fc51430768_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/c/7/4/c74c2d7c5c1e9c54b14118723f8966fc51430768_2_1440x1080.jpeg 2x" data-dominant-color="333237"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">ECC!</span><span class="informations">1920×1440 178 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Time to let this run for a while and start work.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='4'><meta itemprop='url' content='https://forum.level1techs.com/t/1almonds-blog/207654/4'>
+          </div>
+          <div id='post_5' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/1almond'><span itemprop="name">1almond</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/1almond'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2024-02-27T12:53:08Z' class='post-time'>
+                    February 27, 2024, 12:53pm
+                  </time>
+                  <meta itemprop='dateModified' content='2024-02-27T13:39:59Z'>
+              <span itemprop="position">5</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Installing TrueNAS was really easy.</p>
+<p>You simply decide if you want core or scale (<em>going scale here since I want linux.</em>) and then <a href="https://www.truenas.com/docs/scale/gettingstarted/install/installingscale/" rel="noopener nofollow ugc">follow the appropriate guide</a></p>
+<p>I did find <a href="https://narasimhan-v.github.io/2020/06/12/Managing-NVMe-Namespaces.html" rel="noopener nofollow ugc">this blog</a> for looking at nvme namespaces.</p>
+<p>Unfortunately, running the command to list nvme namespaces shows that the <strong>sabrent rocket 4 plus drives only support 1 namespace</strong> <img src="https://forum.level1techs.com/images/emoji/twitter/confused.png?v=12" title=":confused:" class="emoji" alt=":confused:" loading="lazy" width="20" height="20"> Guess They’ll just be a really fast full disk for VM’s.</p>
+<pre><code class="lang-auto"># nvme id-ctrl /dev/nvme0 | grep ^nn
+nn        : 1
+</code></pre>
+<p>I did order my NVMe heatsink and some additional noctua fans for when the drive compartment has drives in it, looking forward to getting them in tomorrow.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='1'><meta itemprop='url' content='https://forum.level1techs.com/t/1almonds-blog/207654/5'>
+          </div>
+          <div id='post_6' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/1almond'><span itemprop="name">1almond</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/1almond'>
+                
+              </span>
+
+
+                <link itemprop="image" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/1/8/a/18a3cda60d64cbdb8592bdf927b9d004b1a41221.jpeg">
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2024-03-01T13:08:34Z' class='post-time'>
+                    March 1, 2024,  1:08pm
+                  </time>
+                  <meta itemprop='dateModified' content='2024-03-02T20:49:29Z'>
+              <span itemprop="position">6</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Sabrent NVMe heatsink came in! Installing it was kind of a mess. ASUS has a ‘Q’ screw that ‘helps’ install NVMe drives. However, the sabrent heatsink has a bottom section that helps wick heat from the bottom of the NVMe drive:<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/1/8/a/18a3cda60d64cbdb8592bdf927b9d004b1a41221.jpeg" data-download-href="/uploads/short-url/3vYpbICrDQhCCoea8sKEMjZo1yN.jpeg?dl=1" title="This bottom portion raises the NVME drive past the Q screw tip." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/8/a/18a3cda60d64cbdb8592bdf927b9d004b1a41221_2_412x550.jpeg" alt="This bottom portion raises the NVME drive past the Q screw tip." data-base62-sha1="3vYpbICrDQhCCoea8sKEMjZo1yN" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/8/a/18a3cda60d64cbdb8592bdf927b9d004b1a41221_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/8/a/18a3cda60d64cbdb8592bdf927b9d004b1a41221_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/8/a/18a3cda60d64cbdb8592bdf927b9d004b1a41221_2_824x1100.jpeg 2x" data-dominant-color="71584D"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">This bottom portion raises the NVME drive past the Q screw tip.</span><span class="informations">1920×2560 159 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Normally , on their own these would be helpful things. Together, they do not work so well. In order to get the Q screw to actually hold down the NVMe, drive, I had to omit the bottom part of the heatsink for now: still doing some research on if it’s possible to remove the Q screw and substitute it for a regular nvme M screw.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/1/6/e/16e856bdcc8e1784a7ed3ebe898c8d8da98befc3.jpeg" data-download-href="/uploads/short-url/3gEhR5GrkyNURWTamM4YEIy5Zyr.jpeg?dl=1" title="top" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/6/e/16e856bdcc8e1784a7ed3ebe898c8d8da98befc3_2_412x550.jpeg" alt="top" data-base62-sha1="3gEhR5GrkyNURWTamM4YEIy5Zyr" width="412" height="550" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/6/e/16e856bdcc8e1784a7ed3ebe898c8d8da98befc3_2_412x550.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/6/e/16e856bdcc8e1784a7ed3ebe898c8d8da98befc3_2_618x825.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/1/6/e/16e856bdcc8e1784a7ed3ebe898c8d8da98befc3_2_824x1100.jpeg 2x" data-dominant-color="383129"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">top</span><span class="informations">1920×2560 465 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>So, right now the NVMe drive is installed with the Q screw, and the top of the heatsink is being held on by the thermal pads, and its weight. Not the best, but it’s functional. <em>(It does operate 10C hotter than the top NVMe)</em>…</p>
+<hr>
+<p>Back to software, I was able to install truenas scale’s cobia update! It went very smoothly!</p>
+<p>Something that didn’t go very smoothly was setting up a debian 12 VM with iGPU passthrough - <strong>I think this could be the issue people were talking about on the unraid forums with the onboard IPMI, I’ll let you all know if I find a solution for it.</strong></p>
+<p>What would happen is when setting up the VM with iGPU passthrough, during the last step, the GUI would throw a ‘too many concurrent calls.’ error and the VM would be created, but trying to start the VM would cause <strong>the infinite spinning circle of death</strong> <img src="https://forum.level1techs.com/images/emoji/twitter/ghost.png?v=12" title=":ghost:" class="emoji" alt=":ghost:" loading="lazy" width="20" height="20">! As a fun side bonus, the VM would attempt to start when booting the server, so the only solution was to reinstall truenas core fresh; <em>thankfully, the configuration import/export button exists and was a lifesaver here!</em></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/a/0/f/a0fb0890f882b50a4607b2d25817cbbe9b33102d.png" data-download-href="/uploads/short-url/mY6enKfFJLpBFptWM9HiAXUKQDX.png?dl=1" title="The harbinger of bad times ahead." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/a/0/f/a0fb0890f882b50a4607b2d25817cbbe9b33102d_2_720x396.png" alt="The harbinger of bad times ahead." data-base62-sha1="mY6enKfFJLpBFptWM9HiAXUKQDX" width="720" height="396" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/a/0/f/a0fb0890f882b50a4607b2d25817cbbe9b33102d_2_720x396.png, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/a/0/f/a0fb0890f882b50a4607b2d25817cbbe9b33102d_2_1080x594.png 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/a/0/f/a0fb0890f882b50a4607b2d25817cbbe9b33102d_2_1440x792.png 2x" data-dominant-color="0D0D0D"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">The harbinger of bad times ahead.</span><span class="informations">1883×1036 58.2 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>So, for now, instead of doing GPU passthrough, I followed <a href="https://forum.level1techs.com/t/truenas-scale-ultimate-home-setup-incl-tailscale/186444">@wendell 's guide</a> <a href="https://www.youtube.com/watch?v=R7BXEuKjJ0k" rel="noopener nofollow ugc">with video hand holding</a> and do have some good news to report! No creating a bridge, no black magic, was required atleast on truenas scale cobia, this w680 motherboard, and a debian12 VM in order to allow the VM to ping the host!</p>
+<p>I even managed to get a palworld server installed <img src="https://forum.level1techs.com/images/emoji/twitter/smiley.png?v=12" title=":smiley:" class="emoji" alt=":smiley:" loading="lazy" width="20" height="20"><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/4/a/6/4a68c5568a691473c3f8158564af42111fe1867b.jpeg" data-download-href="/uploads/short-url/aCfNNZwwkgrf4DgQlcEpUHXyPNh.jpeg?dl=1" title="Let's gooo!" rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/4/a/6/4a68c5568a691473c3f8158564af42111fe1867b_2_720x225.jpeg" alt="Let's gooo!" data-base62-sha1="aCfNNZwwkgrf4DgQlcEpUHXyPNh" width="720" height="225" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/4/a/6/4a68c5568a691473c3f8158564af42111fe1867b_2_720x225.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/4/a/6/4a68c5568a691473c3f8158564af42111fe1867b_2_1080x337.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/4/a/6/4a68c5568a691473c3f8158564af42111fe1867b_2_1440x450.jpeg 2x" data-dominant-color="152128"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Let's gooo!</span><span class="informations">3840×1200 256 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>Still, there are a few things I need to figure out:</p>
+<ol>
+<li><strong>Can the ASUS W680M PRO ACE SE’s Q screw be replaced?</strong></li>
+<li><strong>The W680M PRO ACE SE has 2x2.5GbE, but the TrueNAS Boot shows only 2x1000MiB. Where is this set?</strong><br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://level1techs.us-east-1.linodeobjects.com/original/4X/d/9/2/d929d03d47e3d810e1adff799d770c2a5762e8df.jpeg" data-download-href="/uploads/short-url/uZ7c9guTo9ZSRlyls7KZ635vKKb.jpeg?dl=1" title="There has to be a setting somewhere for this." rel="noopener nofollow ugc"><img src="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/d/9/2/d929d03d47e3d810e1adff799d770c2a5762e8df_2_720x540.jpeg" alt="There has to be a setting somewhere for this." data-base62-sha1="uZ7c9guTo9ZSRlyls7KZ635vKKb" width="720" height="540" srcset="https://level1techs.us-east-1.linodeobjects.com/optimized/4X/d/9/2/d929d03d47e3d810e1adff799d770c2a5762e8df_2_720x540.jpeg, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/d/9/2/d929d03d47e3d810e1adff799d770c2a5762e8df_2_1080x810.jpeg 1.5x, https://level1techs.us-east-1.linodeobjects.com/optimized/4X/d/9/2/d929d03d47e3d810e1adff799d770c2a5762e8df_2_1440x1080.jpeg 2x" data-dominant-color="342E33"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">There has to be a setting somewhere for this.</span><span class="informations">1920×1440 420 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></li>
+<li><strong>How can I safely allow my friends to connect to the palworld server?</strong></li>
+<li><strong>iGPU passthrough issues</strong></li>
+</ol>
+<p>See y’all next post.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='3'><meta itemprop='url' content='https://forum.level1techs.com/t/1almonds-blog/207654/6'>
+          </div>
+          <div id='post_7' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/napalm'><span itemprop="name">napalm</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/napalm'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2024-06-02T18:51:15Z' class='post-time'>
+                    June 2, 2024,  6:51pm
+                  </time>
+                  <meta itemprop='dateModified' content='2024-06-02T18:51:15Z'>
+              <span itemprop="position">7</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>I have a very similar build to your but I’m using UNRAID. My mobo keeps showing error code FF. Which is reserved for future error codes. Did you get anything like that?</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://forum.level1techs.com/t/1almonds-blog/207654/7'>
+          </div>
+          <div id='post_8' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/1almond'><span itemprop="name">1almond</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/1almond'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2024-07-20T13:32:55Z' class='post-time'>
+                    July 20, 2024,  1:32pm
+                  </time>
+                  <meta itemprop='dateModified' content='2024-07-20T13:35:48Z'>
+              <span itemprop="position">8</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Hey there, welcome to level1techs!</p>
+<p>I didn’t get the FF error on my server build. I’d recommend running memtest for a few days and look at the output.</p>
+<p>Also, I’m not sure what CPU you’re rocking, but there seems to be <a href="https://www.youtube.com/watch?v=QzHcrbT5D_Y&amp;pp=ygUQd2VuZGVsIHN0YWJpbGl0eQ%3D%3D" rel="noopener nofollow ugc">some</a> <a href="https://www.youtube.com/watch?v=oAE4NWoyMZk&amp;pp=ygUQd2VuZGVsIHN0YWJpbGl0eQ%3D%3D" rel="noopener nofollow ugc">issues</a> with raptor lake CPUs <a href="https://www.youtube.com/watch?v=gTeubeCIwRw&amp;pp=ygUQd2VuZGVsIHN0YWJpbGl0eQ%3D%3D" rel="noopener nofollow ugc">arising</a> in terms of <a href="https://www.youtube.com/watch?v=5KHCLBqRrnY&amp;pp=ygUQd2VuZGVsIHN0YWJpbGl0eQ%3D%3D" rel="noopener nofollow ugc">stability</a>. Luckily, none of that here (<em>from what I’ve found online, the 13500 is rebranded alder lake, but who knows how far the stability issues go.)</em> If you’re rocking the 13600K or above, this could be a contributing factor to your issues; we just don’t know yet.</p>
+<p>Might have a blog post update next week for the cool stuff going on with the server, been so swamped with work these past few months.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='1'><meta itemprop='url' content='https://forum.level1techs.com/t/1almonds-blog/207654/8'>
+          </div>
+          <div id='post_9' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/datrmon'><span itemprop="name">datrmon</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/datrmon'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2025-06-13T11:47:06Z' class='post-time'>
+                    June 13, 2025, 11:47am
+                  </time>
+                  <meta itemprop='dateModified' content='2025-06-13T11:47:06Z'>
+              <span itemprop="position">9</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Thanks for this detailed guide, I’m working on a similar build but with the non SE variant ATX motherboard. I’m new to PC building <img src="https://forum.level1techs.com/images/emoji/twitter/laughing.png?v=12" title=":laughing:" class="emoji" alt=":laughing:" loading="lazy" width="20" height="20">. I also have an intel i5 13500 processor ordered but checking the ASUS support. It shows the 12th and 13th gen non k variant doesn’t support ECC.</p>
+<p>Have you since modified your build or you found a way to make your ECC work now.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://forum.level1techs.com/t/1almonds-blog/207654/9'>
+          </div>
+          <div id='post_10' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.level1techs.com/u/SolarHyperion'><span itemprop="name">SolarHyperion</span></a>
+                  <meta itemprop='url' content='https://forum.level1techs.com/u/SolarHyperion'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2026-01-26T05:45:09Z' class='post-time'>
+                    January 26, 2026,  5:45am
+                  </time>
+                  <meta itemprop='dateModified' content='2026-01-26T05:45:09Z'>
+              <span itemprop="position">10</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Did you need to fuss with the memory settings in the BIOS for this build, or did you just keep the default “optimized” settings? I’m trying to get some non QVL ECC memory working, and noticed in the IPMI my memory is pulling 1.36v instead of its spec’ed 1.1v.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://forum.level1techs.com/t/1almonds-blog/207654/10'>
+          </div>
+
+        </div>
+    </div>
+
+
+    
+
+
+
+
+    </div>
+    <footer class="container wrap">
+  <nav class='crawler-nav'>
+    <ul>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/' itemprop="url">Home </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/categories' itemprop="url">Categories </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/guidelines' itemprop="url">Guidelines </a>
+        </span>
+      </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='/tos' itemprop="url">Terms of Service </a>
+          </span>
+        </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='/privacy' itemprop="url">Privacy Policy </a>
+          </span>
+        </li>
+    </ul>
+  </nav>
+  <p class='powered-by-link'>Powered by <a href="https://www.discourse.org">Discourse</a>, best viewed with JavaScript enabled</p>
+</footer>
+
+    
+    
+  </body>
+  
+</html>

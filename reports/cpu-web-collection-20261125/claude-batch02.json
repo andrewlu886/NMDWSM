@@ -1,0 +1,92 @@
+{
+  "finder": "claude",
+  "date": "2026-11-25",
+  "batch": "claude-batch02",
+  "rule": "user: box only needs the box to show the model name",
+  "rows": [
+    {
+      "id": "claude20261125:R7-8700F:a313d4a299",
+      "model": "R7-8700F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\claude_20261125_R7-8700F_a313d4a299.jpg",
+      "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+      "sourceUrl": "https://jp.mercari.com/item/m20553748442",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-marketplace real photo of retail box window; model text readable",
+      "reading": {
+        "model": "AMD Ryzen 7 8700F",
+        "opn": "100-000001590",
+        "serial": "soft, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R7-8700F:box:src-a313d4a299",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          16,
+          64.2,
+          "cpu訓練\\R5-8500G\\盒裝\\R5-8500G_盒裝_002.jpg"
+        ]
+      }
+    },
+    {
+      "id": "claude20261125:R5-4600G:cbafb20c5b",
+      "model": "R5-4600G",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b.jpg",
+      "sha256": "cbafb20c5bf73a9e878e600824b94bb154f9bf5734eb2b2b08b57c030a5a2b33",
+      "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+      "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+      "robots": {
+        "page": "robots-unavailable",
+        "image": "robots-unavailable"
+      },
+      "pageType": "shop real photo of box label; crop removes shop stickers on the upper box",
+      "reading": {
+        "model": "AMD Ryzen 5 4600G",
+        "serial": "too small, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R5-4600G:box:src-cbafb20c5b",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": "crop",
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+        "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+        "cropBoxXYXY": [
+          90,
+          460,
+          800,
+          800
+        ],
+        "size": [
+          710,
+          340
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          13,
+          62.8,
+          "cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_001.jpg"
+        ]
+      }
+    }
+  ]
+}

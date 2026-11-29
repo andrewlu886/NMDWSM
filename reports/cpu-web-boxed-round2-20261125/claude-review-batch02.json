@@ -1,0 +1,16 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch02 (5 files)",
+  "method": "Re-hashed all 5 (match). Viewed each original; zoomed the R5-5600XT SN line and the R7-9850X3D window.",
+  "rows": [
+    {"model": "R5-5600XT", "sha256prefix": "4ccbda45fc", "reading": {"model": "AMD Ryzen 5 5600XT", "sn": "9AEQ276S40188"}, "verdict": "pass", "reason": "Real photo of box label. Zoomed SN reads 9AEQ276S40188: the 4th character is Q (tail visible), not 0 as in Codex's reading; same 9AE+letter pattern as admitted boxes 9AES312T40678 and 9AER360T40523, all different.", "entityGroup": "box:9AEQ276S40188"},
+    {"model": "R5-8500G", "sha256prefix": "3e60801ccb", "reading": {"model": "AMD Ryzen 5 8500G", "sn": "9ACC710X30261", "opn": "100-000000931"}, "verdict": "pass", "reason": "Real photo of box label with the matching CPU in the tray (same SN on both). One group.", "entityGroup": "box:9ACC710X30261"},
+    {"model": "R7-9850X3D", "sha256prefix": "c907b02c2f", "reading": {"model": "AMD Ryzen 7 9850X3D (window)"}, "verdict": "pass", "reason": "Media studio photo of the real retail box on white. Model line in the window is soft but readable at full size; serial not readable; group by source photo.", "entityGroup": "box:src-c907b02c2f"},
+    {"model": "R9-9950X3D2", "sha256prefix": "d7ccba010c", "reading": {"model": "AMD Ryzen 9 9950X3D2 Dual Edition", "opn": "100-000001978", "lot": "2601PGY"}, "verdict": "pass", "reason": "Shop real photo of the box window; model, OPN and lot clear; serial not printed in view; group by source photo.", "entityGroup": "box:src-d7ccba010c"},
+    {"model": "i9-12900F", "sha256prefix": "46d656a3fa", "reading": {"model": "i9-12900F / LGA1700 on box front"}, "verdict": "pass", "reason": "Real photo of box front; model sticker clear. Group by source photo (bare angle X136Q487 from the same listing is supporting evidence only).", "entityGroup": "box:src-46d656a3fa"}
+  ],
+  "summary": {"pass": 5},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted."]
+}

@@ -1,0 +1,701 @@
+{
+  "date": "2026-11-25",
+  "reviewer": "codex",
+  "input": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-batch03.json",
+  "rows": [
+    {
+      "id": "claude20261125:R5-5600XT:269c5c2b7e",
+      "model": "R5-5600XT",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_269c5c2b7e.jpg",
+      "sha256": "269c5c2b7e68ad850f9acffcf06ac2bb030c4e18c8aba4ff456ef47568af8046",
+      "sourceUrl": "https://item.fril.jp/6f7bd40785d4dd825dd609e259abacba",
+      "imageUrl": "https://img.fril.jp/img/780319055/l/2647464335.jpg?1754262003",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "used-marketplace real photo of box label",
+      "reading": {
+        "model": "AMD Ryzen 5 5600XT",
+        "serial": "9AES312T40678"
+      },
+      "entityGroup": "claude20261125:R5-5600XT:box:9AES312T40678",
+      "groupingNote": "AMD full serial; different from 9AER360T40523.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          17,
+          76.2,
+          "cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_004.jpg"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_269c5c2b7e.jpg",
+        "sha256": "269c5c2b7e68ad850f9acffcf06ac2bb030c4e18c8aba4ff456ef47568af8046",
+        "pixelHash": "e771b92bbfcac883a0fa58f756bea79ab5c7ce525c2cc018cda4cfc7009ccb43",
+        "dhash": "1980314447174407049",
+        "dhashHex": "1b7b7d7f5f679389",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5600XT:269c5c2b7e",
+        "sourceUrl": "https://item.fril.jp/6f7bd40785d4dd825dd609e259abacba",
+        "imageUrl": "https://img.fril.jp/img/780319055/l/2647464335.jpg?1754262003",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://item.fril.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "9f715d0a66c0ef67fd155c097d2a236ff635e900b3edaf55122fe3f0bfa77f63",
+            "error": null
+          },
+          "finalUrl": "https://item.fril.jp/6f7bd40785d4dd825dd609e259abacba",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "3d1fe84d5fe02ef7743364af767db66850cdc1bbe643dc80bc13de1cffbd793b",
+          "bytes": 136092,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://img.fril.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "02d30f2c732bf0e3f4ba3b0e07b444b22703b73cb42dc2b1b24b2b8683feba0d",
+            "error": null
+          },
+          "finalUrl": "https://img.fril.jp/img/780319055/l/2647464335.jpg?1754262003",
+          "contentType": "image/jpeg",
+          "sha256": "269c5c2b7e68ad850f9acffcf06ac2bb030c4e18c8aba4ff456ef47568af8046",
+          "bytes": 243429,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "pass-proposed-by-finder",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": true,
+      "countsAsNewGroup": true,
+      "codexVerdict": "pass",
+      "verdict": "pass"
+    },
+    {
+      "id": "claude20261125:R5-5600XT:7ac4eed430",
+      "model": "R5-5600XT",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_7ac4eed430.jpg",
+      "sha256": "7ac4eed430ce7cc28b18f9602755fd5c6581e9d78816bfb8210159bbddb1b319",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/f1220453206",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0202/user/337500e56cc9a183e059a88db5bea373e9ae8eb92d69f393d04f5240ca2f4dab/i-img1200x900-17716527305120hzddj0240419.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of box label",
+      "reading": {
+        "model": "AMD Ryzen 5 5600XT",
+        "serial": "9AER360T40523"
+      },
+      "entityGroup": "claude20261125:R5-5600XT:box:9AER360T40523",
+      "groupingNote": "AMD full serial; different from 9AES312T40678.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          16,
+          59.9,
+          "cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_003.jpg"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_7ac4eed430.jpg",
+        "sha256": "7ac4eed430ce7cc28b18f9602755fd5c6581e9d78816bfb8210159bbddb1b319",
+        "pixelHash": "a4347a7282968a38db5fc5e4198b5b8adf47c7ce3231d56d96eadc8946b890b0",
+        "dhash": "9222453664108942463",
+        "dhashHex": "7ffcbcbeaeb6947f",
+        "width": 1200,
+        "height": 900
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5600XT:7ac4eed430",
+        "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/f1220453206",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0202/user/337500e56cc9a183e059a88db5bea373e9ae8eb92d69f393d04f5240ca2f4dab/i-img1200x900-17716527305120hzddj0240419.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "4c6cb4296e26809d74226ffa597046ced06f50f222ba01862c1a281341aa342d",
+            "error": null
+          },
+          "finalUrl": "https://auctions.yahoo.co.jp/jp/auction/f1220453206",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "ecc7e0e549fe8446fe82c6f8d7e3c9c68395db266ae12ab2cff8648fe9341f78",
+          "bytes": 135320,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0202/user/337500e56cc9a183e059a88db5bea373e9ae8eb92d69f393d04f5240ca2f4dab/i-img1200x900-17716527305120hzddj0240419.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "7ac4eed430ce7cc28b18f9602755fd5c6581e9d78816bfb8210159bbddb1b319",
+          "bytes": 76514,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "pass-proposed-by-finder",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": true,
+      "countsAsNewGroup": true,
+      "codexVerdict": "pass",
+      "verdict": "pass"
+    },
+    {
+      "id": "claude20261125:R5-5500X3D:576f1c11e8",
+      "model": "R5-5500X3D",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\claude_20261125_R5-5500X3D_576f1c11e8.jpg",
+      "sha256": "576f1c11e8a7d6581cefe98a47cc6972c07b54009c6a8339a9254d64367b6638",
+      "sourceUrl": "https://www.cmoney.tw/forum/article/176924576",
+      "imageUrl": "https://images.plurk.com/6ssqPCGVs6hBqdv8JTrcem.jpg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "forum real photo of box label",
+      "reading": {
+        "model": "AMD Ryzen 5 5500X3D",
+        "serial": null
+      },
+      "entityGroup": "claude20261125:R5-5500X3D:box:src-576f1c11e8",
+      "groupingNote": "Source-photo grouping per user rule; serial outside frame, physical independence unverified.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          18,
+          68.4,
+          "cpu訓練\\R9-9950X\\盒裝\\R9-9950X_盒裝_008.jpg"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\claude_20261125_R5-5500X3D_576f1c11e8.jpg",
+        "sha256": "576f1c11e8a7d6581cefe98a47cc6972c07b54009c6a8339a9254d64367b6638",
+        "pixelHash": "f3191eca3fc817030f71906931525730cc8076631d7acfb67fe391fb4be2d913",
+        "dhash": "6944623209333862672",
+        "dhashHex": "60604203c3473110",
+        "width": 1024,
+        "height": 767
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5500X3D:576f1c11e8",
+        "sourceUrl": "https://www.cmoney.tw/forum/article/176924576",
+        "imageUrl": "https://images.plurk.com/6ssqPCGVs6hBqdv8JTrcem.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.cmoney.tw",
+            "robotsStatus": 200,
+            "robotsSha256": "610f752bd92e82d992f47ae6dcf937b3a5a85847d9632791a18d471452e87559",
+            "error": null
+          },
+          "finalUrl": "https://www.cmoney.tw/forum/article/176924576",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "a5ca673e58994132b5176ad9599eb9bbb28d31bce05b3b772c816d32b5ed729b",
+          "bytes": 628187,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://images.plurk.com",
+            "robotsStatus": 200,
+            "robotsSha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+            "error": null
+          },
+          "finalUrl": "https://images.plurk.com/6ssqPCGVs6hBqdv8JTrcem.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "576f1c11e8a7d6581cefe98a47cc6972c07b54009c6a8339a9254d64367b6638",
+          "bytes": 276239,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "pass-proposed-by-finder",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": true,
+      "countsAsNewGroup": true,
+      "codexVerdict": "pass",
+      "verdict": "pass"
+    },
+    {
+      "id": "claude20261125:Ultra 5 245:8bb4e790c1",
+      "model": "Ultra 5 245",
+      "appearance": "bare",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1.jpg",
+      "sha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+      "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+      "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "real tray photo; crop keeps one chip (two chips share the same FPO)",
+      "reading": {
+        "model": "INTEL CORE ULTRA 5 / 245",
+        "sSpec": "SRQCS",
+        "fpo": "V435I443"
+      },
+      "entityGroup": "claude20261125:Ultra 5 245:V435I443",
+      "groupingNote": "Intel claimed model plus FPO; parent, crop, and second photographed chip must not count as separate groups.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": null,
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+        "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+        "cropBoxXYXY": [
+          515,
+          690,
+          905,
+          1160
+        ],
+        "size": [
+          390,
+          470
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          10,
+          38.6,
+          "cpu訓練\\i3-14100\\散片\\i3-14100_盒裝_016.png"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1.jpg",
+        "sha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+        "pixelHash": "0034280510769da6f481294ccfc97096d62fd1693f8e12b86885d99ac33b19cd",
+        "dhash": "3706800262758098195",
+        "dhashHex": "3371333313056513",
+        "width": 1024,
+        "height": 1228
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:Ultra 5 245:8bb4e790c1",
+        "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+        "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.allround-pc.com",
+            "robotsStatus": 200,
+            "robotsSha256": "f0fa90ae01e059e2b3d0218374877416b761cea6e2e384cb544e73d2f72cee05",
+            "error": null
+          },
+          "finalUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "01077260ff8023e0f26f94f69fc461721991317a1a6ae5f1ad696f7f28e8a3f7",
+          "bytes": 221805,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.allround-pc.com",
+            "robotsStatus": 200,
+            "robotsSha256": "f0fa90ae01e059e2b3d0218374877416b761cea6e2e384cb544e73d2f72cee05",
+            "error": null
+          },
+          "finalUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+          "contentType": "image/jpeg",
+          "sha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+          "bytes": 246888,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "reject-spec-code-conflict",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": false,
+      "countsAsNewGroup": false,
+      "codexVerdict": "reject-spec-code-conflict",
+      "verdict": "reject-spec-code-conflict",
+      "specEvidence": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-ultra245-spec-evidence.json",
+      "reason": "Reject this candidate for inconsistent printed model and officially assigned S-spec. No supported explanation for a legitimate 245 variant. Actual authenticity remains unresolved; do not relabel as 265T.",
+      "pixelEqualityVerified": null,
+      "claudeCrossReviewBridge": 177,
+      "authenticityUnresolved": true,
+      "eligible": false
+    },
+    {
+      "id": "claude20261125:Ultra 5 245:8bb4e790c1-cpu-crop",
+      "model": "Ultra 5 245",
+      "appearance": "bare",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+      "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+      "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+      "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "real tray photo; crop keeps one chip (two chips share the same FPO)",
+      "reading": {
+        "model": "INTEL CORE ULTRA 5 / 245",
+        "sSpec": "SRQCS",
+        "fpo": "V435I443"
+      },
+      "entityGroup": "claude20261125:Ultra 5 245:V435I443",
+      "groupingNote": "Intel claimed model plus FPO; parent, crop, and second photographed chip must not count as separate groups.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": null,
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+        "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+        "cropBoxXYXY": [
+          515,
+          690,
+          905,
+          1160
+        ],
+        "size": [
+          390,
+          470
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          10,
+          38.6,
+          "cpu訓練\\i3-14100\\散片\\i3-14100_盒裝_016.png"
+        ]
+      },
+      "cropBoxXYXY": [
+        515,
+        690,
+        905,
+        1160
+      ],
+      "size": [
+        390,
+        470
+      ],
+      "pixelEqualityVerified": true,
+      "countsAsIndependentCpu": false,
+      "derivedFrom": "claude20261125:Ultra 5 245:8bb4e790c1",
+      "mustShareSplitWith": "claude20261125:Ultra 5 245:8bb4e790c1",
+      "kind": "cpu-crop",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+        "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+        "pixelHash": "132cc92337174131ae9fb26adc91dfde2e58a229bcb3f03dffb3933a7bf7a30d",
+        "dhash": "9187201924615451953",
+        "dhashHex": "7f7f7f797c7d3531",
+        "width": 390,
+        "height": 470
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:Ultra 5 245:8bb4e790c1",
+        "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+        "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.allround-pc.com",
+            "robotsStatus": 200,
+            "robotsSha256": "f0fa90ae01e059e2b3d0218374877416b761cea6e2e384cb544e73d2f72cee05",
+            "error": null
+          },
+          "finalUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "01077260ff8023e0f26f94f69fc461721991317a1a6ae5f1ad696f7f28e8a3f7",
+          "bytes": 221805,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.allround-pc.com",
+            "robotsStatus": 200,
+            "robotsSha256": "f0fa90ae01e059e2b3d0218374877416b761cea6e2e384cb544e73d2f72cee05",
+            "error": null
+          },
+          "finalUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+          "contentType": "image/jpeg",
+          "sha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+          "bytes": 246888,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "reject-spec-code-conflict",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": false,
+      "countsAsNewGroup": false,
+      "codexVerdict": "reject-spec-code-conflict",
+      "verdict": "reject-spec-code-conflict",
+      "specEvidence": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-ultra245-spec-evidence.json",
+      "reason": "Reject this candidate for inconsistent printed model and officially assigned S-spec. No supported explanation for a legitimate 245 variant. Actual authenticity remains unresolved; do not relabel as 265T.",
+      "claudeCrossReviewBridge": 177,
+      "authenticityUnresolved": true,
+      "eligible": false
+    }
+  ],
+  "shaVerifiedFiles": 5,
+  "sourcePageAndRemoteImageChecks": 4,
+  "cropCheck": {
+    "parentSha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+    "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+    "cropBoxXYXY": [
+      515,
+      690,
+      905,
+      1160
+    ],
+    "size": [
+      390,
+      470
+    ],
+    "pixelEqualityVerified": true,
+    "resized": false,
+    "retouched": false
+  },
+  "sameModelComparisons": [
+    {
+      "model": "R5-5600XT",
+      "images": [
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\R5-5600XT_散片_001.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\R5-5600XT_散片_002.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\盒裝\\R5-5600XT_盒裝_001.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\盒裝\\R5-5600XT_盒裝_002.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\盒裝\\R5-5600XT_盒裝_003.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\盒裝\\R5-5600XT_盒裝_004.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\web_20261121_topup8_r5600a.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\web_20261121_topup8_r5600b.jpg"
+        },
+        {
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_269c5c2b7e.jpg"
+        },
+        {
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_7ac4eed430.jpg"
+        }
+      ],
+      "contactSheet": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-same-model-review173-R5-5600XT.png"
+    },
+    {
+      "model": "R5-5500X3D",
+      "images": [
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\R5-5500X3D_散片_001.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\R5-5500X3D_散片_002.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\R5-5500X3D_散片_003.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\R5-5500X3D_散片_004.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\R5-5500X3D_散片_005.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\盒裝\\R5-5500X3D_盒裝_001.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\盒裝\\R5-5500X3D_盒裝_002.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\盒裝\\R5-5500X3D_盒裝_003.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\盒裝\\R5-5500X3D_盒裝_004.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\web_20261122_batch2_c014.webp"
+        },
+        {
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\claude_20261125_R5-5500X3D_576f1c11e8.jpg"
+        },
+        {
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\codex_20261124_R5-5500X3D_87690deaee.webp"
+        }
+      ],
+      "contactSheet": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-same-model-review173-R5-5500X3D.png"
+    },
+    {
+      "model": "Ultra 5 245",
+      "images": [
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245\\散片\\web_20261116_u245a_gallery_0_hq.jpg"
+        },
+        {
+          "scope": "formal",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245\\散片\\web_20261116_245qs_bare_0.jpg"
+        },
+        {
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1.jpg"
+        },
+        {
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png"
+        },
+        {
+          "scope": "pending",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\codex_20261124_Ultra_5_245_692565a5b5.jpg"
+        }
+      ],
+      "contactSheet": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-same-model-review173-Ultra_5_245.png"
+    }
+  ],
+  "sameModelFormalImagesViewed": 20,
+  "sameModelPendingImagesViewed": 7,
+  "formalReferences": 1555,
+  "pendingReferencesIncludingCandidates": 146,
+  "thresholdMatches": 0,
+  "approvedNewAppearanceGroups": 3,
+  "uncertainAppearanceGroups": 0,
+  "admissionExecuted": false,
+  "trainingExecuted": false,
+  "supersedes": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-review-claude-batch03.json",
+  "claudeCrossReviewBridge": 177,
+  "rejectedAppearanceGroups": 1
+}

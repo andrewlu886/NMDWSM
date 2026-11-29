@@ -1,0 +1,537 @@
+{
+  "date": "2026-11-25",
+  "bridge": [
+    170,
+    171
+  ],
+  "rows": [
+    {
+      "id": "claude20261125:R7-5700:1132dc91e5",
+      "model": "R7-5700",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\claude_20261125_R7-5700_1132dc91e5.jpg",
+      "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+      "size": [
+        1000,
+        1000
+      ],
+      "sourceUrl": "https://www.olx.ua/d/uk/obyavlenie/groviy-komplekt-ryzen-7-5700-box-b450-plata-kuler-IDXZ2SK.html",
+      "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/3bggzh0pxoxv3-UA/image;s=1000x1000",
+      "pageType": "used-marketplace real photo of box window",
+      "robots": {
+        "page": "robots-unavailable",
+        "image": true
+      },
+      "reading": {
+        "opn": "100-000000743",
+        "lot": "2346SUS",
+        "serial": "9ABD868W30350"
+      },
+      "entityGroup": "claude20261125:R7-5700:box:9ABD868W30350",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          15,
+          51.2,
+          "cpu訓練\\R5-7600\\散片\\R5-7600_散片_007.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass-pending-codex",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\claude_20261125_R7-5700_1132dc91e5.jpg",
+        "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+        "pixelHash": "eb8a9d4cb50cabac9b955fc29dc636f5c1f2807be6ec1fe20334591c12ba8d53",
+        "dhash": "13974817590835405025",
+        "dhashHex": "c1f0868e9e9fe0e1",
+        "width": 1000,
+        "height": 1000
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 86,
+        "matches": []
+      },
+      "codexVerdict": "pass-user-decision-reported-by-claude",
+      "visualVerdict": "uncertain-readable-identifiers",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R7-5700:1132dc91e5",
+        "sourceUrl": "https://www.olx.ua/d/uk/obyavlenie/groviy-komplekt-ryzen-7-5700-box-b450-plata-kuler-IDXZ2SK.html",
+        "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/3bggzh0pxoxv3-UA/image;s=1000x1000",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": false,
+            "origin": "https://www.olx.ua",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null
+          },
+          "status": "not-fetched-policy-unavailable-or-disallowed"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://ireland.apollo.olxcdn.com",
+            "robotsStatus": 200,
+            "robotsSha256": "20f5d55761cb6f10f41bd157b0bcdfa84481deef50fca3c4b78944da65216b80",
+            "error": null
+          },
+          "finalUrl": "https://ireland.apollo.olxcdn.com/v1/files/3bggzh0pxoxv3-UA/image;s=1000x1000",
+          "contentType": "image/jpeg",
+          "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+          "bytes": 110117,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "codexReason": "OPN100-000000743, lot2346SUS and candidate serial9ABD868W30350 are faint; source item410Gone through web tool, page robots403 in local audit. CDN image alone does not establish publicly available source page. Not counted.",
+      "countsTowardQuota": false,
+      "imageToPageMatchVerified": false,
+      "userDecision": "三張都收",
+      "userDecisionEvidence": "AI Bridge main170, directly referenced by user in this turn",
+      "sourcePageVerified": false
+    },
+    {
+      "id": "claude20261125:R7-8700F:a313d4a299",
+      "model": "R7-8700F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\claude_20261125_R7-8700F_a313d4a299.jpg",
+      "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+      "sourceUrl": "https://jp.mercari.com/item/m20553748442",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-marketplace real photo of retail box window; model text readable",
+      "reading": {
+        "model": "AMD Ryzen 7 8700F",
+        "opn": "100-000001590",
+        "serial": "soft, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R7-8700F:box:src-a313d4a299",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          16,
+          64.2,
+          "cpu訓練\\R5-8500G\\盒裝\\R5-8500G_盒裝_002.jpg"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\claude_20261125_R7-8700F_a313d4a299.jpg",
+        "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+        "pixelHash": "3926003f536726416b1c62fb97054141536ec0f970bfa283fd423af64590a263",
+        "dhash": "13968349133409529900",
+        "dhashHex": "c1d98b878382b02c",
+        "width": 1079,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 114,
+        "matches": []
+      },
+      "codexVisualVerdict": "pass",
+      "codexDedupVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R7-8700F:a313d4a299",
+        "sourceUrl": "https://jp.mercari.com/item/m20553748442",
+        "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://static.mercdn.net",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+          "contentType": "image/jpeg",
+          "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+          "bytes": 122977,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "liveSourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainingExecuted": false,
+      "codexVerdict": "pass-user-decision-reported-by-claude",
+      "approvalStatus": "await-source-evidence-from-claude",
+      "codexReading": {
+        "model": "AMD Ryzen 7 8700F",
+        "opn": "100-000001590",
+        "serial": null,
+        "serialReadStatus": "not reliable; not used"
+      },
+      "notes": [
+        "Full retail box with window, 8700F readable.",
+        "Compared6 same-model formal images.",
+        "Live product page404; CDN200 and SHA matches. No claim that source page currently works."
+      ],
+      "userDecision": "三張都收",
+      "userDecisionEvidence": "AI Bridge main170, directly referenced by user in this turn",
+      "sourcePageVerified": false
+    },
+    {
+      "id": "claude20261125:R5-4600G:cbafb20c5b",
+      "model": "R5-4600G",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b.jpg",
+      "sha256": "cbafb20c5bf73a9e878e600824b94bb154f9bf5734eb2b2b08b57c030a5a2b33",
+      "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+      "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+      "robots": {
+        "page": "robots-unavailable",
+        "image": "robots-unavailable"
+      },
+      "pageType": "shop real photo of box label; crop removes shop stickers on the upper box",
+      "reading": {
+        "model": "AMD Ryzen 5 4600G",
+        "serial": "too small, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R5-4600G:box:src-cbafb20c5b",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": "crop",
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+        "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+        "cropBoxXYXY": [
+          90,
+          460,
+          800,
+          800
+        ],
+        "size": [
+          710,
+          340
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          13,
+          62.8,
+          "cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_001.jpg"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b.jpg",
+        "sha256": "cbafb20c5bf73a9e878e600824b94bb154f9bf5734eb2b2b08b57c030a5a2b33",
+        "pixelHash": "8b93dd43b2769047f7ed89f050aef993b3059c4268d55a9207dbcc56a6259021",
+        "dhash": "15919352170624346236",
+        "dhashHex": "dcece6747068687c",
+        "width": 800,
+        "height": 800
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 114,
+        "matches": []
+      },
+      "codexVisualVerdict": "pass",
+      "codexDedupVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-4600G:cbafb20c5b",
+        "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+        "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.static-src.com",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "cbafb20c5bf73a9e878e600824b94bb154f9bf5734eb2b2b08b57c030a5a2b33",
+          "bytes": 54179,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "liveSourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainingExecuted": false,
+      "codexVerdict": "pass-user-decision-reported-by-claude",
+      "approvalStatus": "await-source-evidence-from-claude",
+      "codexReading": {
+        "model": "AMD Ryzen 5 4600G",
+        "serial": null,
+        "serialReadStatus": "too small; not used"
+      },
+      "notes": [
+        "Compared9 same-model formal images.",
+        "Model4600G readable on retail label.",
+        "Live source page403; CDN200 and SHA matches.",
+        "Crop removes upper-box shop overlay, no clone/fill/repainting."
+      ],
+      "originalEligibleForAdmission": false,
+      "userDecision": "三張都收",
+      "userDecisionEvidence": "AI Bridge main170, directly referenced by user in this turn",
+      "sourcePageVerified": false
+    },
+    {
+      "id": "claude20261125:R5-4600G:cbafb20c5b-label-crop",
+      "model": "R5-4600G",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+      "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+      "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+      "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+      "robots": {
+        "page": "robots-unavailable",
+        "image": "robots-unavailable"
+      },
+      "pageType": "shop real photo of box label; crop removes shop stickers on the upper box",
+      "reading": {
+        "model": "AMD Ryzen 5 4600G",
+        "serial": "too small, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R5-4600G:box:src-cbafb20c5b",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": "crop",
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+        "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+        "cropBoxXYXY": [
+          90,
+          460,
+          800,
+          800
+        ],
+        "size": [
+          710,
+          340
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          13,
+          62.8,
+          "cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_001.jpg"
+        ]
+      },
+      "derivedFrom": "claude20261125:R5-4600G:cbafb20c5b",
+      "mustShareSplitWith": "claude20261125:R5-4600G:cbafb20c5b",
+      "countsAsIndependentCpu": false,
+      "cropVerification": {
+        "pixelEquality": true,
+        "size": [
+          710,
+          340
+        ],
+        "cropBoxXYXY": [
+          90,
+          460,
+          800,
+          800
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+        "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+        "pixelHash": "9dc399d1e752baf6109b4a01285f6a0f6d2eb9cf4af581adaa55dbf8ba6fbcdd",
+        "dhash": "18365396598134078314",
+        "dhashHex": "fedefee6e6f2fb6a",
+        "width": 710,
+        "height": 340
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 114,
+        "matches": []
+      },
+      "codexVisualVerdict": "pass",
+      "codexDedupVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-4600G:cbafb20c5b",
+        "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+        "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.static-src.com",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "cbafb20c5bf73a9e878e600824b94bb154f9bf5734eb2b2b08b57c030a5a2b33",
+          "bytes": 54179,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "liveSourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainingExecuted": false,
+      "codexVerdict": "pass-user-decision-reported-by-claude",
+      "approvalStatus": "await-source-evidence-from-claude",
+      "codexReading": {
+        "model": "AMD Ryzen 5 4600G",
+        "serial": null,
+        "serialReadStatus": "too small; not used"
+      },
+      "notes": [
+        "Compared9 same-model formal images.",
+        "Model4600G readable on retail label.",
+        "Live source page403; CDN200 and SHA matches.",
+        "Crop removes upper-box shop overlay, no clone/fill/repainting."
+      ],
+      "kind": "boxed-label-crop",
+      "parentIncludedInFutureAdmission": false,
+      "userDecision": "三張都收",
+      "userDecisionEvidence": "AI Bridge main170, directly referenced by user in this turn",
+      "sourcePageVerified": false
+    },
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+      "galleryEvidence": "Public source gallery URLs observed through web page image links",
+      "urlCorrection": "Use canonical timestamp query from source metadata; remove spurious terminal equals in web extraction.",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+        "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://jp.mercari.com",
+            "robotsStatus": 200,
+            "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+            "error": null
+          },
+          "finalUrl": "https://jp.mercari.com/item/m21352605642",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "03df754acede4cd21f7a67bd28225bf2409db7d5bc078e2f14751f5e357df46f",
+          "bytes": 536839,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": false
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://static.mercdn.net",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+          "contentType": "image/jpeg",
+          "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+          "bytes": 71961,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900KS:e7a81a54be",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e7a81a54be.jpg",
+      "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+      "size": [
+        1080,
+        1080
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 71961,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass-same-entity-extra-view",
+      "claudeVerdict": "pass-same-entity-extra-view",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e7a81a54be.jpg",
+        "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+        "pixelHash": "47d5a599eadb46590ba772040713056585079feda81137e2e52990837a2bbc05",
+        "dhash": "3402254001192841906",
+        "dhashHex": "2f373bfcf8c032b2",
+        "width": 1080,
+        "height": 1080
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e7a81a54be.jpg",
+        "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+        "pixelHash": "47d5a599eadb46590ba772040713056585079feda81137e2e52990837a2bbc05",
+        "dhash": "3402254001192841906",
+        "dhashHex": "2f373bfcf8c032b2",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 111,
+        "matches": []
+      },
+      "selectionReason": "Readable boxed label i9-12900KS/SRLDD/X208M159/SN U2HM859701621; source bare photo matches formal bare003, so not a new entity.",
+      "verdict": "pass-same-entity-extra-view",
+      "entityGroup": "oldgroup:533",
+      "mustShareSplitWith": "oldgroup:533",
+      "countsAsIndependentCpu": false,
+      "countsAsNewGroup": false,
+      "requiredSplitIfAdmitted": "train",
+      "userDecision": "收，能用",
+      "userDecisionEvidence": "Bridge main171, directly referenced by user"
+    }
+  ],
+  "approvedNewGroupsBeforeThisSearch": 9,
+  "sameEntityExtraViews": 1,
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

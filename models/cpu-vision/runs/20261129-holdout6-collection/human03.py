@@ -1,0 +1,56 @@
+from review_helpers6 import annotate
+C={
+ 'h6b03-004-i03':('i5-12400F','散片','main',{'model':'i5-12400F','sSpec':'SRL5Z','fpo':'X431J814'},'CPU mounted on Gigabyte board, side framing'),
+ 'h6b03-005-i01':('i5-12400F','散片','main',{'model':'i5-12400F','sSpec':'SRL4W','fpo':'V226C751'},'CPU on black textured desk under purple ambient light'),
+ 'h6b03-005-i02':('i5-12400F','散片','notLegibleSupportedCpu',{'fpo':'V226C751'},'Rear contact side of the same CPU; no model text visible'),
+ 'h6b03-006-i01':('i5-12400F','散片','main',{'model':'i5-12400F','sSpec':'SRL4W','fpo':'X228L650'},'Angled loose CPU on white surface'),
+ 'h6b03-007-i02':('i5-12400F','散片','main',{'model':'i5-12400F','sSpec':'SRL4W','fpo':'X213N777'},'Used CPU in ASUS socket; stains below label'),
+ 'h6b03-009-i01':('i5-12400','散片','main',{'model':'i5-12400','sSpec':'SRL5Y','fpo':'X323K464'},'Loose CPU on gray woven fabric'),
+ 'h6b03-012-i01':('i5-12400F','盒裝','main',{'model':'i5-12400F','fpo':'X240L120'},'Retail carton on dark brown textured surface; group with CPU in same listing'),
+ 'h6b03-012-i02':('i5-12400F','散片','main',{'model':'i5-12400F','sSpec':'SRL4W','fpo':'X240L120'},'Plastic clamshell over retail box with stock cooler behind'),
+ 'h6b03-013-i01':('i5-14600KF','盒裝','main',{'model':'i5-14600KF'},'Retail box upright on off-white surface'),
+ 'h6b03-016-i01':('R7-5800X3D','盒裝','notLegibleSupportedCpu',{},'AMD AM4 anniversary retail carton under blue/purple lighting; model-specific sticker not visible'),
+ 'h6b03-025-i01':('i9-12900KF','散片','main',{'model':'i9-12900KF','sSpec':'SRL4J','fpo':'X143M400'},'CPU in clamshell on wood; physical handwritten price on plastic'),
+ 'h6b03-029-i03':('R5-5600','盒裝','main',{'model':'AMD Ryzen 5 5600','serialUncertain':'9ASY409M00366'},'Actual AMD box label visible. Same listing also shows a different 3600 CPU, not assumed same unit'),
+ 'h6b03-029-i01':('R5-5600','盒裝','notLegibleSupportedCpu',{},'Front of same retail carton, only family and series visible'),
+ 'h6b03-031-i01':('R3-3200G','散片','main',{'model':'AMD Ryzen 3 3200G','opn':'YD3200C5M4MFH','serialUncertain':'9AC2271D0070'},'CPU in clamshell on scratched gray tabletop; serial not confidently resolved'),
+}
+# These physical objects have no exposed CPU or CPU retail label. Search titles
+# are deliberately not used as CPU ground truth.
+non={
+ 'h6b03-002-i02':'Power-supply carton on desk, CPU box cut off beyond readable region',
+ 'h6b03-003-i01':'RGB computer case with toy vehicle on top; no exposed CPU',
+ 'h6b03-004-i04':'Motherboard I/O edge held in hand; CPU top not visible',
+ 'h6b03-008-i01':'Monitor switched off beside desktop tower',
+ 'h6b03-010-i01':'CPU covered by mounted stock fan on motherboard',
+ 'h6b03-014-i01':'Dell tower sitting on cartons',
+ 'h6b03-017-i01':'RGB tower case photographed in living room',
+ 'h6b03-018-i01':'Laptop with black screen on bed',
+ 'h6b03-019-i01':'Dell tower exterior, no exposed CPU',
+ 'h6b03-020-i01':'Dell compact desktop exterior on fabric',
+ 'h6b03-021-i01':'Dell tower exterior on wood floor',
+ 'h6b03-022-i01':'Small HP computer with external power adapter on wooden floor',
+ 'h6b03-023-i01':'Mini Dell desktop standing on carpet',
+ 'h6b03-026-i03':'Four physical RAM DIMMs on white surface',
+ 'h6b03-027-i01':'Compact desktop case front on carpet',
+ 'h6b03-028-i02':'Green-lit computer case exterior',
+ 'h6b03-030-i02':'Closed Acer laptop lid on desk',
+ 'h6b03-032-i01':'RGB computer case through glass panel',
+ 'h6b03-033-i01':'Motherboard with AMD fan covering processor',
+ 'h6b03-034-i01':'Empty dark PC tower case on wood floor',
+ 'h6b03-035-i01':'Lenovo tiny desktop on wood desk',
+ 'h6b03-036-i01':'Lenovo silver desktop tower on patterned blanket',
+ 'h6b03-037-i01':'Dell mini desktop on black pad; same-photo gallery reappears as listing 038, merge source/unit',
+}
+for k,n in non.items():C[k]=('nonCpu','other','nonCpu',{'object':n},n)
+annotate('03',C,{
+ 'h6b03-011-i01':'Catalog-render-like case without verifiable real-photo texture, exclude uncertain rendering',
+ 'h6b03-011-i02':'Digital logo/banner',
+ 'h6b03-029-i02':'Screen photograph, excluded',
+ 'h6b03-029-i04':'Different CPU (R5-3600) in mixed-model listing; reserve outside fixed quota to avoid uncertain unit linkage',
+ 'h6b03-034-i03':'Paper listing information, no CPU object',
+ 'h6b03-036-i02':'Screen photograph, excluded',
+ 'h6b03-038-i01':'Same photo/unit/source as listing h6b03-037',
+ 'h6b03-038-i02':'Same photo/unit/source as listing h6b03-037',
+ 'h6b03-038-i03':'Same photo/unit/source as listing h6b03-037',
+})

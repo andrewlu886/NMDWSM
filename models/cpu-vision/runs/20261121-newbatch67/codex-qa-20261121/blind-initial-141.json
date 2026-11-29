@@ -1,0 +1,752 @@
+{
+  "m000": {
+    "observedModel": "multiple_or_uncertain",
+    "readText": "Top box i9-13900 LGA1700; bottom CPU text too small in full view",
+    "issue": "multi",
+    "note": "Multiple boxes, require label crops."
+  },
+  "m001": {
+    "observedModel": "R9-9950X",
+    "readText": "AMD Ryzen 9 9950X",
+    "issue": "single-readable",
+    "note": "No X3D visible on model line."
+  },
+  "m002": {
+    "observedModel": "i3-14100",
+    "readText": "i3-14100; SRMX2; X339N874",
+    "issue": "sspec-check",
+    "note": "Printed SKU unambiguous; verify SRMX2 officially."
+  },
+  "m003": {
+    "observedModel": "conflict",
+    "readText": "AMD Ryzen 5 3600; 6 Core 12 Thread; Discrete Graphics Required; box RYZEN 3 / Radeon Graphics / 2nd Gen",
+    "issue": "conflict",
+    "note": "Top sticker versus generic box markings inconsistent; no unique unconflicted SKU."
+  },
+  "m004": {
+    "observedModel": "R5-2400G",
+    "readText": "AMD Ryzen 5 2400G",
+    "issue": "single-readable",
+    "note": "Visible CPU model through window."
+  },
+  "m005": {
+    "observedModel": "i7-14700",
+    "readText": "i7-14700; SRN3Y; X338Q965",
+    "issue": "sspec-check",
+    "note": "Printed non-K/F SKU; verify official code."
+  },
+  "m006": {
+    "observedModel": "i7-13700K",
+    "readText": "i7-13700K; SRMB8; L234E045",
+    "issue": "single-readable",
+    "note": "K suffix clear."
+  },
+  "m007": {
+    "observedModel": "i3-14100",
+    "readText": "i3-14100; no S-spec/FPO visible; e4",
+    "issue": "suspected-edit",
+    "note": "SKU readable, unusually blank ID region alone is not proof of editing; keep integrity concern pending provenance."
+  },
+  "m008": {
+    "observedModel": "R9-5900X",
+    "readText": "AMD Ryzen 9 5900X; 100-000000061",
+    "issue": "single-readable",
+    "note": "Ryzen9 rather than5."
+  },
+  "m009": {
+    "observedModel": "i7-14700KF",
+    "readText": "i7-14700KF; SRN3Y; L404E675",
+    "issue": "sspec-check",
+    "note": "KF suffix directly readable."
+  },
+  "m010": {
+    "observedModel": "R9-9950X3D",
+    "readText": "AMD Ryzen 9 9950X3D; 100-000000719; CF2506PGE",
+    "issue": "single-readable",
+    "note": "Ryzen9 SKU clear."
+  },
+  "m011": {
+    "observedModel": "unknown",
+    "readText": "INTEL CORE; SRL4T; V135I018; model/family number absent",
+    "issue": "suspected-edit",
+    "note": "Need official S-spec mapping; blank model line does not alone prove editing."
+  },
+  "m012": {
+    "observedModel": "R5-9600X",
+    "readText": "AMD Ryzen 5 9600X; 9000 Series box",
+    "issue": "single-readable",
+    "note": "Crop if needed to verify X."
+  },
+  "m013": {
+    "observedModel": "Ultra 9 285",
+    "readText": "INTEL CORE ULTRA 9; 285; SRQD5; X433N188",
+    "issue": "sspec-check",
+    "note": "Printed non-K model and S-spec need official cross-check."
+  },
+  "m014": {
+    "observedModel": "R5-9600X",
+    "readText": "AMD Ryzen 5 9600X; 9000 Series",
+    "issue": "single-readable",
+    "note": "Model readable through window."
+  },
+  "m015": {
+    "observedModel": "multiple_or_uncertain",
+    "readText": "Two boxes i9-13900; third box 12TH GEN UNLOCKED with small sticker",
+    "issue": "multi",
+    "note": "Contains different generation/box; crop third SKU."
+  },
+  "m016": {
+    "observedModel": "i9-12900 + i9-12900F",
+    "readText": "Left i9-12900; right i9-12900F",
+    "issue": "multi",
+    "note": "Two different SKUs visibly present."
+  },
+  "m017": {
+    "observedModel": "i5-11600K",
+    "readText": "i5-11600K; LGA1200; 11TH GEN",
+    "issue": "single-readable",
+    "note": "Box front full SKU clear."
+  },
+  "m018": {
+    "observedModel": "i5-14600K",
+    "readText": "i5-14600K; SRN43; X334P191",
+    "issue": "single-readable",
+    "note": "K present."
+  },
+  "m019": {
+    "observedModel": "i9-13900F",
+    "readText": "i9-13900F; LGA1700; Discrete Graphics Required",
+    "issue": "single-readable",
+    "note": "Full F model on front sticker."
+  },
+  "m020": {
+    "observedModel": "R7-5800XT + R7-3800X?",
+    "readText": "Left AMD Ryzen7 5800XT; right AMD Ryzen7 3800X (faint)",
+    "issue": "multi",
+    "note": "Two CPU boxes different model text; crop right model."
+  },
+  "m021": {
+    "observedModel": "i5-12600KF",
+    "readText": "i5-12600KF; SRL4U; V138K052",
+    "issue": "single-readable",
+    "note": "CPU through window."
+  },
+  "m022": {
+    "observedModel": "R9-7950X",
+    "readText": "Ryzen9 7950X;100-000000514; AMD logo/line visibly covered by flat rectangles",
+    "issue": "suspected-edit",
+    "note": "Visible rectangular masking, integrity exclusion; cannot establish an authentic photographed label."
+  },
+  "m023": {
+    "observedModel": "i9-13900K",
+    "readText": "i9-13900K; SRMBH; X247K486",
+    "issue": "single-readable",
+    "note": "No F suffix."
+  },
+  "m024": {
+    "observedModel": "i7-13700K + unknown AMD Ryzen9",
+    "readText": "Left box i7-13700K; right AMD Ryzen9 7000 Series, CPU small unclear",
+    "issue": "multi",
+    "note": "Different brands and CPUs in one scene."
+  },
+  "m025": {
+    "observedModel": "Ultra 5 250K Plus + Ultra 5 250KF Plus",
+    "readText": "250K Plus;250KF Plus; LGA1851",
+    "issue": "multi",
+    "note": "Two complete different suffix SKUs."
+  },
+  "m026": {
+    "observedModel": "i9-14900KF",
+    "readText": "i9-14900KF; S-spec/FPO not visible",
+    "issue": "suspected-edit",
+    "note": "Blank ID area alone cannot prove image editing, preserve integrity uncertainty."
+  },
+  "m027": {
+    "observedModel": "i7-13700F",
+    "readText": "i7-13700F; SRMBB; no FPO visible",
+    "issue": "suspected-edit",
+    "note": "Readable model; ID inconsistency/provenance needs verification."
+  },
+  "m028": {
+    "observedModel": "i5-13400F",
+    "readText": "Foreground i5-13400F; SRMBN; X243J942; background Intel+AMD CPUs out of focus",
+    "issue": "multi-background-unreadable",
+    "note": "Only main subject full SKU readable; other distinct SKUs not readable. Faint watermark bottom-right."
+  },
+  "m029": {
+    "observedModel": "unknown",
+    "readText": "AMD Ryzen7 only; no numeric model visible",
+    "issue": "unreadable",
+    "note": "Missing model digits; cannot assert exact SKU or prove edit from absence alone."
+  },
+  "m030": {
+    "observedModel": "i7-12700F",
+    "readText": "i7-12700F; SRL4P; V138J753",
+    "issue": "sspec-check",
+    "note": "Need compare official S-spec and related photograph; shared FPO alone not unique serial proof."
+  },
+  "m031": {
+    "observedModel": "i7-14700K + i7-14700KF",
+    "readText": "i7-14700K; i7-14700KF",
+    "issue": "multi",
+    "note": "Two different box labels clear."
+  },
+  "m032": {
+    "observedModel": "i9-13900KF",
+    "readText": "i9-13900KF; SRL4H; V134I690",
+    "issue": "sspec-check",
+    "note": "Verify official SRL4H; SKU clear."
+  },
+  "m033": {
+    "observedModel": "i7-12700K + i7-12700KF",
+    "readText": "i7-12700K; i7-12700KF",
+    "issue": "multi",
+    "note": "Both suffixes distinct on boxes."
+  },
+  "m034": {
+    "observedModel": "i9-13900KF",
+    "readText": "i9-13900KF; SRL4H; V134I690",
+    "issue": "sspec-check",
+    "note": "Same code/FPO as m032; official mapping needed."
+  },
+  "m035": {
+    "observedModel": "i5-14400",
+    "readText": "i5-14400; no S-spec/FPO visible",
+    "issue": "suspected-edit",
+    "note": "Readable SKU, unusually blank lower text area not sufficient proof of editing alone."
+  },
+  "m036": {
+    "observedModel": "i5-12400",
+    "readText": "i5-12400; no S-spec/FPO visible",
+    "issue": "suspected-edit",
+    "note": "Readable SKU; authenticity/provenance uncertain."
+  },
+  "m037": {
+    "observedModel": "R5-2600",
+    "readText": "AMD Ryzen5 2600",
+    "issue": "single-readable",
+    "note": "Full model on IHS clear."
+  },
+  "m038": {
+    "observedModel": "i9-13900",
+    "readText": "i9-13900; SRL4H; V134I690",
+    "issue": "sspec-check",
+    "note": "Full SKU readable, verify code."
+  },
+  "c000": {
+    "observedModel": "i5-13600K",
+    "readText": "Box i5-13600K; CPU label faint",
+    "issue": "single-readable"
+  },
+  "c001": {
+    "observedModel": "R7-5800X3D",
+    "readText": "AMD Ryzen7 5800X3D; 100-000000651; serial/QR partially pixelated",
+    "issue": "serial-redacted"
+  },
+  "c002": {
+    "observedModel": "Ultra 5 225F",
+    "readText": "INTEL CORE ULTRA5;225F;SRQD2;L443E553",
+    "issue": "single-readable"
+  },
+  "c003": {
+    "observedModel": "i5-13500",
+    "readText": "i5-13500;LGA1700",
+    "issue": "single-readable"
+  },
+  "c004": {
+    "observedModel": "i3-12100",
+    "readText": "i3-12100;LGA1700",
+    "issue": "single-readable"
+  },
+  "c005": {
+    "observedModel": "R7-9700X",
+    "readText": "IHS AMD Ryzen7 9700X; retailer label also9700X",
+    "issue": "single-readable"
+  },
+  "c006": {
+    "observedModel": "R5-5600X",
+    "readText": "AMD Ryzen5 5600X",
+    "issue": "single-readable"
+  },
+  "c007": {
+    "observedModel": "i9-12900K",
+    "readText": "i9-12900K; SRL4H; X152M356",
+    "issue": "single-readable"
+  },
+  "c008": {
+    "observedModel": "i7-14700K",
+    "readText": "i7-14700K; LGA1700",
+    "issue": "single-readable"
+  },
+  "c009": {
+    "observedModel": "R7-7800X3D",
+    "readText": "AMD Ryzen7 7800X3D",
+    "issue": "single-readable"
+  },
+  "c010": {
+    "observedModel": "R5-8400F",
+    "readText": "AMD Ryzen5 8400F",
+    "issue": "single-readable"
+  },
+  "c011": {
+    "observedModel": "Ultra 7 265K",
+    "readText": "INTEL CORE ULTRA7;265K;SRQCW;L434G827",
+    "issue": "single-readable"
+  },
+  "c012": {
+    "observedModel": "i9-14900KS",
+    "readText": "i9-14900KS; SRN7R;X351P550",
+    "issue": "single-readable"
+  },
+  "c013": {
+    "observedModel": "i5-13400F",
+    "readText": "i5-13400F; SRMBN;X241M243",
+    "issue": "single-readable"
+  },
+  "c014": {
+    "observedModel": "R5-3600",
+    "readText": "AMD Ryzen5 3600",
+    "issue": "single-readable"
+  },
+  "c015": {
+    "observedModel": "R5-4600G",
+    "readText": "AMD Ryzen5 4600G;100-000000147",
+    "issue": "single-readable"
+  },
+  "c016": {
+    "observedModel": "i5-14400F",
+    "readText": "Box i5-14400F;LGA1700",
+    "issue": "single-readable"
+  },
+  "c017": {
+    "observedModel": "R5-4500",
+    "readText": "AMD Ryzen5 4500;100-000000644",
+    "issue": "single-readable"
+  },
+  "c018": {
+    "observedModel": "i3-14100",
+    "readText": "i3-14100;LGA1700",
+    "issue": "single-readable"
+  },
+  "c019": {
+    "observedModel": "i7-13700",
+    "readText": "i7-13700;SRMBA;X247K407",
+    "issue": "single-readable"
+  },
+  "c020": {
+    "observedModel": "i5-14600K",
+    "readText": "i5-14600K; SRN43",
+    "issue": "single-readable"
+  },
+  "c021": {
+    "observedModel": "i5-14500",
+    "readText": "i5-14500;LGA1700",
+    "issue": "single-readable"
+  },
+  "c022": {
+    "observedModel": "i5-12500",
+    "readText": "i5-12500; SRL5V; X224M108",
+    "issue": "single-readable"
+  },
+  "c023": {
+    "observedModel": "i5-12400",
+    "readText": "i5-12400;SRL5Y;X333G015",
+    "issue": "single-readable"
+  },
+  "c024": {
+    "observedModel": "R3-4350G-PRO",
+    "readText": "AMD Ryzen3 PRO4350G",
+    "issue": "single-readable"
+  },
+  "c025": {
+    "observedModel": "i9-14900KF",
+    "readText": "i9-14900KF;LGA1700",
+    "issue": "single-readable"
+  },
+  "c026": {
+    "observedModel": "i7-13700KF",
+    "readText": "i7-13700KF;LGA1700",
+    "issue": "single-readable"
+  },
+  "c027": {
+    "observedModel": "i9-14900K",
+    "readText": "i9-14900K;LGA1700",
+    "issue": "single-readable"
+  },
+  "c028": {
+    "observedModel": "i3-13100",
+    "readText": "i3-13100;LGA1700",
+    "issue": "single-readable"
+  },
+  "c029": {
+    "observedModel": "Ultra 5 245KF",
+    "readText": "245KF;LGA1851;ULTRA5",
+    "issue": "single-readable"
+  },
+  "c030": {
+    "observedModel": "R5-8500G",
+    "readText": "AMD Ryzen5 8500G;100-000000931",
+    "issue": "watermark",
+    "note": "TechPowerUp watermark visibly overlaps/near image."
+  },
+  "c031": {
+    "observedModel": "i7-12700K",
+    "readText": "Box i7-12700K;LGA1700",
+    "issue": "single-readable"
+  },
+  "c032": {
+    "observedModel": "R5-5500",
+    "readText": "AMD Ryzen5 5500;100-000000457",
+    "issue": "single-readable"
+  },
+  "c033": {
+    "observedModel": "R9-7900X",
+    "readText": "IHS AMD Ryzen9 7900X",
+    "issue": "single-readable"
+  },
+  "c034": {
+    "observedModel": "R7-9800X3D",
+    "readText": "AMD Ryzen7 9800X3D",
+    "issue": "single-readable"
+  },
+  "c035": {
+    "observedModel": "R7-5700X",
+    "readText": "AMD Ryzen7 5700X;100-000000926",
+    "issue": "single-readable"
+  },
+  "c036": {
+    "observedModel": "R7-7700",
+    "readText": "AMD Ryzen7 7700",
+    "issue": "single-readable"
+  },
+  "c037": {
+    "observedModel": "i9-13900F",
+    "readText": "i9-13900F;LGA1700",
+    "issue": "single-readable"
+  },
+  "c038": {
+    "observedModel": "i7-14700",
+    "readText": "Box i7-14700; LGA1700",
+    "issue": "single-readable"
+  },
+  "c039": {
+    "observedModel": "R5-7600",
+    "readText": "AMD Ryzen5 7600;100-000001015",
+    "issue": "single-readable"
+  },
+  "c040": {
+    "observedModel": "R9-5900X",
+    "readText": "AMD Ryzen9 5900X",
+    "issue": "single-readable"
+  },
+  "c041": {
+    "observedModel": "i7-12700KF",
+    "readText": "Box i7-12700KF; CPU faint ...KF",
+    "issue": "single-readable"
+  },
+  "c042": {
+    "observedModel": "R3-4100",
+    "readText": "AMD Ryzen3 4100;100-000000510",
+    "issue": "single-readable"
+  },
+  "c043": {
+    "observedModel": "R7-8700F",
+    "readText": "AMD Ryzen7 8700F;100-000001590",
+    "issue": "single-readable"
+  },
+  "c044": {
+    "observedModel": "Ultra 9 285K",
+    "readText": "INTEL CORE ULTRA9;285K;SRQD5;L433G185",
+    "issue": "single-readable"
+  },
+  "c045": {
+    "observedModel": "Ultra 5 235",
+    "readText": "INTEL CORE ULTRA5;235;SRQAS;V548G750",
+    "issue": "single-readable",
+    "note": "Very faint line; verify crop before finalize."
+  },
+  "c046": {
+    "observedModel": "i5-13600KF",
+    "readText": "i5-13600KF;LGA1700",
+    "issue": "single-readable"
+  },
+  "c047": {
+    "observedModel": "R9-7950X",
+    "readText": "AMD Ryzen9 7950X;100-000000514",
+    "issue": "single-readable"
+  },
+  "c048": {
+    "observedModel": "R7-9850X3D",
+    "readText": "AMD Ryzen7 9850X3D;100-000001973",
+    "issue": "single-readable"
+  },
+  "c049": {
+    "observedModel": "i5-12400F",
+    "readText": "i5-12400F;LGA1700",
+    "issue": "single-readable"
+  },
+  "c050": {
+    "observedModel": "R7-5700G",
+    "readText": "AMD Ryzen7 5700G; with Radeon Graphics",
+    "issue": "single-readable"
+  },
+  "c051": {
+    "observedModel": "i7-12700F",
+    "readText": "Box i7-12700F;LGA1700",
+    "issue": "single-readable"
+  },
+  "c052": {
+    "observedModel": "i9-12900KF",
+    "readText": "Box i9-12900KF;LGA1700",
+    "issue": "single-readable"
+  },
+  "c053": {
+    "observedModel": "Ultra ? 270K Plus",
+    "readText": "INTEL CORE ULTRA;270K PLUS;SAWW6;V611G791",
+    "issue": "needs-crop",
+    "note": "Family numeral needs confirmation."
+  },
+  "c054": {
+    "observedModel": "Ultra 5 250KF Plus",
+    "readText": "INTEL CORE ULTRA5;250KF PLUS;SA4V3;V607F647",
+    "issue": "single-readable"
+  },
+  "c055": {
+    "observedModel": "R9-9900X3D",
+    "readText": "AMD Ryzen9 9900X3D;100-000001368",
+    "issue": "single-readable"
+  },
+  "c056": {
+    "observedModel": "i7-14700F",
+    "readText": "i7-14700F;LGA1700",
+    "issue": "single-readable"
+  },
+  "c057": {
+    "observedModel": "R5-7600X",
+    "readText": "AMD Ryzen5 7600X",
+    "issue": "single-readable"
+  },
+  "c058": {
+    "observedModel": "R5-5500GT",
+    "readText": "AMD Ryzen5 5500GT",
+    "issue": "single-readable"
+  },
+  "c059": {
+    "observedModel": "i5-14400",
+    "readText": "i5-14400;SRN3Q;V343H780",
+    "issue": "single-readable"
+  },
+  "c060": {
+    "observedModel": "R9-7900",
+    "readText": "AMD Ryzen9 7900;100-000000514;BQ2226PGY;9KN1301S20050",
+    "issue": "opn-check",
+    "note": "Check AMD OPN mapping; 514 may correspond different SKU; cannot silently trust model text."
+  },
+  "c061": {
+    "observedModel": "i5-12600K",
+    "readText": "i5-12600K;LGA1700",
+    "issue": "single-readable"
+  },
+  "c062": {
+    "observedModel": "R5-5600GT",
+    "readText": "AMD Ryzen5 5600GT",
+    "issue": "single-readable"
+  },
+  "c063": {
+    "observedModel": "R7-5800X",
+    "readText": "AMD Ryzen7 5800X",
+    "issue": "single-readable"
+  },
+  "c064": {
+    "observedModel": "R5-3400G",
+    "readText": "AMD Ryzen5 3400G",
+    "issue": "single-readable"
+  },
+  "c065": {
+    "observedModel": "Ultra 7 265KF",
+    "readText": "INTEL CORE ULTRA7;265KF;SRQCU;L441E713",
+    "issue": "single-readable"
+  },
+  "c066": {
+    "observedModel": "i5-12600KF",
+    "readText": "i5-12600KF;SRL4U;X139M620",
+    "issue": "single-readable"
+  },
+  "c067": {
+    "observedModel": "i7-13700F",
+    "readText": "i7-13700F;LGA1700",
+    "issue": "single-readable"
+  },
+  "c068": {
+    "observedModel": "i9-12900KS",
+    "readText": "i9-12900KS;SRLDD;X208M159",
+    "issue": "single-readable"
+  },
+  "c069": {
+    "observedModel": "R9-9950X3D",
+    "readText": "AMD Ryzen9 9950X3D",
+    "issue": "single-readable"
+  },
+  "c070": {
+    "observedModel": "R7-5700X3D",
+    "readText": "AMD Ryzen7 5700X3D",
+    "issue": "single-readable"
+  },
+  "c071": {
+    "observedModel": "R7-5800XT",
+    "readText": "AMD Ryzen7 5800XT",
+    "issue": "single-readable"
+  },
+  "c072": {
+    "observedModel": "R5-5600G",
+    "readText": "AMD Ryzen5 5600G",
+    "issue": "single-readable"
+  },
+  "c073": {
+    "observedModel": "R5-8600G",
+    "readText": "AMD Ryzen5 8600G;100-000001237",
+    "issue": "single-readable"
+  },
+  "c074": {
+    "observedModel": "R9-7900X3D",
+    "readText": "AMD Ryzen9 7900X3D",
+    "issue": "single-readable"
+  },
+  "c075": {
+    "observedModel": "i9-13900K",
+    "readText": "i9-13900K;SRMBH;X233K604",
+    "issue": "single-readable"
+  },
+  "c076": {
+    "observedModel": "i3-13100F",
+    "readText": "i3-13100F;LGA1700",
+    "issue": "single-readable"
+  },
+  "c077": {
+    "observedModel": "i9-13900",
+    "readText": "i9-13900;SRMB6;X246J584",
+    "issue": "single-readable"
+  },
+  "c078": {
+    "observedModel": "Ultra 5 250K Plus",
+    "readText": "INTEL CORE ULTRA5;250K PLUS;SA4UZ;V552G556",
+    "issue": "single-readable"
+  },
+  "c079": {
+    "observedModel": "R7-7700X",
+    "readText": "AMD Ryzen7 7700X;100-000000591",
+    "issue": "single-readable"
+  },
+  "c080": {
+    "observedModel": "R5-7500F",
+    "readText": "AMD Ryzen5 7500F",
+    "issue": "single-readable"
+  },
+  "c081": {
+    "observedModel": "i9-13900KF",
+    "readText": "i9-13900KF;LGA1700",
+    "issue": "single-readable"
+  },
+  "c082": {
+    "observedModel": "i7-13700K",
+    "readText": "i7-13700K;LGA1700",
+    "issue": "single-readable"
+  },
+  "c083": {
+    "observedModel": "i9-12900",
+    "readText": "i9-12900;SRL4K;V137J830",
+    "issue": "single-readable"
+  },
+  "c084": {
+    "observedModel": "Ultra 5 245K",
+    "readText": "INTEL CORE ULTRA5;245K;SRQCT;L434G499",
+    "issue": "single-readable"
+  },
+  "c085": {
+    "observedModel": "i9-12900F",
+    "readText": "i9-12900F;SRL4L;V226D501",
+    "issue": "single-readable"
+  },
+  "c086": {
+    "observedModel": "i5-14600KF",
+    "readText": "i5-14600KF;LGA1700",
+    "issue": "single-readable"
+  },
+  "c087": {
+    "observedModel": "i7-14700KF",
+    "readText": "i7-14700KF;LGA1700",
+    "issue": "single-readable"
+  },
+  "c088": {
+    "observedModel": "R5-9600",
+    "readText": "AMD Ryzen5 9600;100-000000718",
+    "issue": "single-readable"
+  },
+  "c089": {
+    "observedModel": "i9-13900KS",
+    "readText": "i9-13900KS;SRMBX;X247K947",
+    "issue": "single-readable"
+  },
+  "c090": {
+    "observedModel": "R9-9950X",
+    "readText": "AMD Ryzen9 9950X;100-000001277",
+    "issue": "single-readable"
+  },
+  "c091": {
+    "observedModel": "R5-9500F",
+    "readText": "AMD Ryzen5 9500F;100-000001406",
+    "issue": "single-readable"
+  },
+  "c092": {
+    "observedModel": "R7-4750G-PRO",
+    "readText": "AMD Ryzen7 PRO4750G;100-000000145",
+    "issue": "single-readable"
+  },
+  "c093": {
+    "observedModel": "R3-3100",
+    "readText": "AMD Ryzen3 3100",
+    "issue": "single-readable",
+    "note": "Low resolution but model line readable; crop to verify."
+  },
+  "c094": {
+    "observedModel": "R5-5500X3D",
+    "readText": "AMD Ryzen5 5500X3D;100-00000150A",
+    "issue": "single-readable"
+  },
+  "c095": {
+    "observedModel": "R9-7950X3D",
+    "readText": "AMD Ryzen9 7950X3D;100-000000908",
+    "issue": "single-readable"
+  },
+  "c096": {
+    "observedModel": "R5-5600",
+    "readText": "Top AMD retail label AMD Ryzen5 5600",
+    "issue": "single-readable"
+  },
+  "c097": {
+    "observedModel": "i7-12700",
+    "readText": "i7-12700;LGA1700",
+    "issue": "single-readable"
+  },
+  "c098": {
+    "observedModel": "R9-9900X",
+    "readText": "AMD Ryzen9 9900X;100-000000662",
+    "issue": "single-readable"
+  },
+  "c099": {
+    "observedModel": "R7-9800X3D",
+    "readText": "AMD Ryzen7 9800X3D",
+    "issue": "single-readable"
+  },
+  "c100": {
+    "observedModel": "R5-9600X",
+    "readText": "AMD Ryzen5 9600X; with Radeon Graphics",
+    "issue": "single-readable",
+    "note": "Non-model IDs digitally covered."
+  },
+  "c101": {
+    "observedModel": "i5-13400",
+    "readText": "i5-13400;SRMBP;X237D097",
+    "issue": "single-readable"
+  }
+}

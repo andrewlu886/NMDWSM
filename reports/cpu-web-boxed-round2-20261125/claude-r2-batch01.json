@@ -1,0 +1,202 @@
+{
+  "finder": "claude",
+  "date": "2026-11-25",
+  "batch": "claude-r2-batch01",
+  "authority": "user #188: Claude searches only models Codex could not find (codex-fallback-01)",
+  "rows": [
+    {
+      "id": "claude20261125:R5-9600:aa90cffbd6",
+      "model": "R5-9600",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_aa90cffbd6.jpg",
+      "sha256": "aa90cffbd61656db118aedc56d1b1b7f5eb7e88260efe2f00dafefa159038986",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/h1229040920",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0205/user/a89b4b668fa25e1f1f84d4ff3be2f93549a9600c7c17f0548db5431eafe9299d/i-img1200x900-1778119242793375yey4te8.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of retail box window",
+      "reading": {
+        "model": "AMD Ryzen 5 9600 (window)",
+        "serial": "not readable"
+      },
+      "entityGroup": "claude20261125:R5-9600:box:src-aa90cffbd6",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2003,
+        "hits": [
+          [
+            "cpu訓練\\R5-9600\\盒裝\\R5-9600_盒裝_004.jpg",
+            0,
+            0.0
+          ]
+        ],
+        "nearest": [
+          0,
+          0.0,
+          "cpu訓練\\R5-9600\\盒裝\\R5-9600_盒裝_004.jpg"
+        ]
+      },
+      "claudeVerdict": "reject-duplicate",
+      "reason": "SHA-identical to formal R5-9600_盒裝_004; do not admit or count"
+    },
+    {
+      "id": "claude20261125:R5-9600:f797f0e025",
+      "model": "R5-9600",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_f797f0e025.jpg",
+      "sha256": "f797f0e025ea76a4f6af03546917684661eb530ee3473965b46702ab1904ccff",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/q1216202349",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0201/user/985130e487ef8c4395d8c6a472d24aff826c580c5346e7100d169ad14c39a905/i-img1200x1200-17685573121203rjpfvy8833.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of retail box window",
+      "reading": {
+        "model": "AMD Ryzen 5 9600 (window)",
+        "opn": "100-000000718",
+        "serial": "about 9AMJ394R50163, small"
+      },
+      "entityGroup": "claude20261125:R5-9600:box:src-f797f0e025",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2003,
+        "hits": [],
+        "nearest": [
+          12,
+          63.3,
+          "cpu訓練\\i7-12700\\盒裝\\i7-12700_盒裝_001.jpg"
+        ]
+      },
+      "claudeVerdict": "pass-pending-codex"
+    },
+    {
+      "id": "claude20261125:Ultra 5 250KF Plus:534d26b10a",
+      "model": "Ultra 5 250KF Plus",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\claude_20261125_Ultra 5 250KF Plus_534d26b10a.jpg",
+      "sha256": "534d26b10ac257019e5d0e09d09e78cc0dd6f2a5dd2630aaf4bbb1ae4094845c",
+      "sourceUrl": "https://www.noteforum.co.kr/newsall/view/58976",
+      "imageUrl": "https://www.noteforum.co.kr/__main/dta/202604/6al0oe22u14.jpg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "review site real photo; crop keeps only the first photo panel of a stitched composite (box, tray, CPU, manual)",
+      "reading": {
+        "model": "Ultra 5 250KF Plus / LGA1851 on box"
+      },
+      "entityGroup": "claude20261125:Ultra 5 250KF Plus:box:src-534d26b10a",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": "crop",
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\claude_20261125_Ultra 5 250KF Plus_534d26b10a_label-crop.png",
+        "sha256": "3d98288124484789f9868d84c2ef3897b137e0dbfb1daf26f8a184554d44e8af",
+        "cropBoxXYXY": [
+          0,
+          0,
+          860,
+          539
+        ],
+        "size": [
+          860,
+          539
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 2003,
+        "hits": [],
+        "nearest": [
+          14,
+          56.7,
+          "新增資料夾 (2)\\R5-5500X3D\\盒裝\\codex_r2_20261125_R5-5500X3D_252eb30fd7.jpg"
+        ]
+      },
+      "claudeVerdict": "pass-pending-codex"
+    },
+    {
+      "id": "claude20261125:R5-9600:e83e69cbdb",
+      "model": "R5-9600",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e83e69cbdb.jpg",
+      "sha256": "e83e69cbdb27d6bc0d80e3d9a69cc69b55471ea6e7d4f2eab4948389d5ae59df",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/w1222177772",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0203/user/bc2ecc85065aa71e29b1f43c451b2a31c53adbaab2c80143e667772bf7857565/i-img1200x800-17729459880045q8jou657875.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of box label",
+      "reading": {
+        "model": "AMD Ryzen 5 9600 (box label)",
+        "serial": "not in view"
+      },
+      "entityGroup": "claude20261125:R5-9600:box:src-e83e69cbdb",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2019,
+        "hits": [],
+        "nearest": [
+          16,
+          142.4,
+          "新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_583e2cec5d.jpg"
+        ]
+      },
+      "claudeVerdict": "pass-pending-codex"
+    },
+    {
+      "id": "claude20261125:R5-9600:e1d89bc3c6",
+      "model": "R5-9600",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e1d89bc3c6.jpg",
+      "sha256": "e1d89bc3c6957b2156a8064872e98c7626541c632f87cb31b0c8387026f447d4",
+      "sourceUrl": "https://store.shopping.yahoo.co.jp/joshin/0730143316934-44-22814.html",
+      "imageUrl": "https://review-shopping.c.yimg.jp/images/joshin_0730143316934-44-22814/d764ea05-ee52-4ce2-adde-ed044ab824d9.JPG",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "shop customer-review real photo of box window",
+      "reading": {
+        "model": "AMD Ryzen 5 9600 (window)",
+        "serial": "small"
+      },
+      "entityGroup": "claude20261125:R5-9600:box:src-e1d89bc3c6",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2019,
+        "hits": [],
+        "nearest": [
+          11,
+          58.3,
+          "cpu訓練\\R3-3200G\\盒裝\\R3-3200G_盒裝_005.jpg"
+        ]
+      },
+      "claudeVerdict": "pass-pending-codex"
+    }
+  ]
+}

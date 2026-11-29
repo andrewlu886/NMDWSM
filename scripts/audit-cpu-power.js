@@ -58,10 +58,11 @@ async function main() {
       sourceImages: records.reduce((n,r)=>n+r.imageCount,0), rawPowerRows: rawPower.length, effectivePowerRows: power.length,
       missing: missing.length, missingImageModels: images.length, missingDatabaseOnly: dbOnly.length,
       tdpOnly: records.filter(r=>r.status==='僅有 TDP').length, invalidPower: records.filter(r=>r.status==='瓦數缺漏或格式無效').length };
-    const report = { date: '2026-11-15', source, summary, records };
+    const date = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Taipei' });
+    const report = { date, source, summary, records };
     fs.mkdirSync(path.join(root,'reports'), {recursive:true});
     fs.writeFileSync(path.join(root,'reports/cpu-power-audit.json'), JSON.stringify(report,null,2));
-    let md = '# CPU 功耗缺漏盤點（2026-11-15）\n\n';
+    let md = `# CPU 功耗缺漏盤點（${date}）\n\n`;
     md += `範圍：原始圖片資料夾、現行圖片索引、SQLite 全部 CPU 型號及參考價格、功耗表，以及網站功耗補充資料。唯讀盤點，未修改資料庫。\n\n`;
     md += `共 ${summary.uniqueModels} 個不重複型號；圖片涵蓋 ${summary.imageModels} 個型號、原始資料夾 ${summary.sourceImages} 張圖片。功耗表 ${rawPower.length} 筆，加上補充資料共 ${power.length} 筆。缺少可用功耗共 ${missing.length} 個型號，其中圖片涵蓋 ${images.length} 個、資料庫另外 ${dbOnly.length} 個。\n\n`;
     md += '完整型號精確比對，保留 K／KF／F／X／XT／X3D／PRO／Plus 等差異。圖片型號以目錄與索引標籤盤點，不表示每張圖片都已核實。CPU 價格表與別名表透過型號主表關聯，別名不另算 SKU。\n\n';
@@ -69,7 +70,10 @@ async function main() {
       md += `## ${title}（${list.length}）\n\n`;
       md += list.length ? '| 型號 | 來源 | 原始圖片張數 | 狀態 |\n|---|---|---:|---|\n' + list.map(r=>`| ${r.model} | ${r.sources.join('、')} | ${r.imageCount} | ${r.status} |`).join('\n')+'\n\n' : '無。\n\n';
     }
-    md += '## 已補充與比對限制\n\ni7-14700 已由網站補充資料提供 219 W 最大功耗，因此不列為缺漏；SQLite 原始功耗表仍未新增該筆。\n\n盤點不將建議電源供應器瓦數當作 CPU 功耗，也不從同系列相近型號推算。僅 TDP 的型號與完全缺漏分開列出。JSON 同時記錄目前網站 resolveModel 的結果，供發現命名差異使用。\n';
+    const supplementOnly = power.filter(row => row.source && !rawPower.some(raw => key(raw['CPU 型號']) === key(row['CPU 型號'])));
+    md += '## 已補充與比對限制\n\n' + (supplementOnly.length
+      ? supplementOnly.map(row => `${canonical(row['CPU 型號'])} 由網站補充資料提供 ${row['最大銳頻功耗 PL2/PPT (W)']} 最大功耗，因此不列為缺漏；SQLite 原始功耗表尚未新增該筆。`).join('\n') + '\n\n'
+      : '所有功耗資料皆已收錄於 SQLite 功耗表，網站補充資料目前沒有額外提供的型號。\n\n') + '盤點不將建議電源供應器瓦數當作 CPU 功耗，也不從同系列相近型號推算。僅 TDP 的型號與完全缺漏分開列出。JSON 同時記錄目前網站 resolveModel 的結果，供發現命名差異使用。\n';
     fs.writeFileSync(path.join(root,'reports/cpu-power-audit.md'),md);
     console.log(JSON.stringify({summary,missingImages:images.map(r=>r.model),missingDb:dbOnly.map(r=>r.model),tdpOnly:records.filter(r=>r.status==='僅有 TDP').map(r=>r.model),runtimeMismatch:records.filter(r=>r.status==='有最大功耗'&&r.runtimeStatus!=='matched').map(r=>({model:r.model,status:r.runtimeStatus}))},null,2));
   } finally { db.close(); }

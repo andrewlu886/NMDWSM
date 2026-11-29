@@ -1,0 +1,296 @@
+{
+  "promptHash": "4ce193d3bbcbab76",
+  "codesFile": "models\\cpu-vision\\runs\\20261122-train-v4\\official-sku-codes.json",
+  "gemmaLatencyMs": {
+    "n": 350,
+    "p50": 1672,
+    "p95": 4766
+  },
+  "results": {
+    "live+v3": {
+      "validation": {
+        "samples": 193,
+        "accepted": 96,
+        "correct": 96,
+        "wrong": 0,
+        "reason:low_confidence_suffix": 33,
+        "gemmaFailed": 0,
+        "reason:accepted": 96,
+        "reason:no_readable_sku": 60,
+        "reason:visual_disagrees": 2,
+        "reason:model_text_vs_code_conflict": 1,
+        "reason:sku_not_supported": 1,
+        "coverage": 0.49740932642487046
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 68,
+        "correct": 68,
+        "wrong": 0,
+        "reason:accepted": 68,
+        "gemmaFailed": 1,
+        "reason:low_confidence_suffix": 25,
+        "reason:no_readable_sku": 44,
+        "reason:visual_disagrees": 1,
+        "coverage": 0.4927536231884058
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "reason:no_readable_sku": 7,
+        "gemmaFailed": 0,
+        "reason:sku_not_supported": 2,
+        "coverage": 0.0
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "reason:accepted": 11,
+        "gemmaFailed": 0,
+        "coverage": 1.0
+      }
+    },
+    "live+v3+gemma": {
+      "validation": {
+        "samples": 193,
+        "accepted": 110,
+        "correct": 110,
+        "wrong": 0,
+        "reason:low_confidence_suffix": 18,
+        "gemmaFailed": 0,
+        "reason:accepted": 95,
+        "reason:gemma_rescue": 15,
+        "reason:no_readable_sku": 60,
+        "reason:visual_disagrees": 2,
+        "reason:model_text_vs_code_conflict": 1,
+        "reason:gemma_veto": 1,
+        "reason:sku_not_supported": 1,
+        "coverage": 0.5699481865284974
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 76,
+        "correct": 76,
+        "wrong": 0,
+        "reason:accepted": 68,
+        "gemmaFailed": 1,
+        "reason:gemma_rescue": 8,
+        "reason:no_readable_sku": 43,
+        "reason:low_confidence_suffix": 18,
+        "reason:visual_disagrees": 1,
+        "coverage": 0.5507246376811594
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "reason:no_readable_sku": 7,
+        "gemmaFailed": 0,
+        "reason:sku_not_supported": 2,
+        "coverage": 0.0
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "reason:accepted": 11,
+        "gemmaFailed": 0,
+        "coverage": 1.0
+      }
+    },
+    "live+strict": {
+      "validation": {
+        "samples": 193,
+        "accepted": 47,
+        "correct": 47,
+        "wrong": 0,
+        "reason:one_engine_unreadable": 144,
+        "gemmaFailed": 0,
+        "reason:both_engines": 47,
+        "reason:visual_disagrees": 1,
+        "reason:engines_disagree": 1,
+        "coverage": 0.24352331606217617
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 34,
+        "correct": 34,
+        "wrong": 0,
+        "reason:visual_disagrees": 2,
+        "gemmaFailed": 1,
+        "reason:both_engines": 34,
+        "reason:one_engine_unreadable": 102,
+        "coverage": 0.2463768115942029
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "reason:one_engine_unreadable": 8,
+        "gemmaFailed": 0,
+        "reason:engines_disagree": 1,
+        "coverage": 0.0
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 7,
+        "correct": 7,
+        "wrong": 0,
+        "reason:both_engines": 7,
+        "gemmaFailed": 0,
+        "reason:one_engine_unreadable": 4,
+        "coverage": 0.6363636363636364
+      }
+    },
+    "v4+v3": {
+      "validation": {
+        "samples": 193,
+        "accepted": 97,
+        "correct": 97,
+        "wrong": 0,
+        "reason:low_confidence_suffix": 36,
+        "gemmaFailed": 0,
+        "reason:accepted": 97,
+        "reason:no_readable_sku": 57,
+        "reason:visual_disagrees": 2,
+        "reason:model_text_vs_code_conflict": 1,
+        "coverage": 0.5025906735751295
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 69,
+        "correct": 69,
+        "wrong": 0,
+        "reason:accepted": 69,
+        "gemmaFailed": 1,
+        "reason:low_confidence_suffix": 25,
+        "reason:no_readable_sku": 44,
+        "coverage": 0.5
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 4,
+        "correct": 4,
+        "wrong": 0,
+        "reason:accepted": 4,
+        "gemmaFailed": 0,
+        "reason:visual_disagrees": 1,
+        "reason:low_confidence_suffix": 3,
+        "reason:no_readable_sku": 1,
+        "coverage": 0.4444444444444444
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "reason:accepted": 11,
+        "gemmaFailed": 0,
+        "coverage": 1.0
+      }
+    },
+    "v4+v3+gemma": {
+      "validation": {
+        "samples": 193,
+        "accepted": 112,
+        "correct": 112,
+        "wrong": 0,
+        "reason:low_confidence_suffix": 20,
+        "gemmaFailed": 0,
+        "reason:accepted": 96,
+        "reason:gemma_rescue": 16,
+        "reason:no_readable_sku": 57,
+        "reason:visual_disagrees": 2,
+        "reason:model_text_vs_code_conflict": 1,
+        "reason:gemma_veto": 1,
+        "coverage": 0.5803108808290155
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 78,
+        "correct": 78,
+        "wrong": 0,
+        "reason:accepted": 69,
+        "gemmaFailed": 1,
+        "reason:gemma_rescue": 9,
+        "reason:no_readable_sku": 43,
+        "reason:low_confidence_suffix": 17,
+        "coverage": 0.5652173913043478
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 5,
+        "correct": 5,
+        "wrong": 0,
+        "reason:accepted": 4,
+        "gemmaFailed": 0,
+        "reason:visual_disagrees": 1,
+        "reason:gemma_rescue": 1,
+        "reason:low_confidence_suffix": 2,
+        "reason:no_readable_sku": 1,
+        "coverage": 0.5555555555555556
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "reason:accepted": 11,
+        "gemmaFailed": 0,
+        "coverage": 1.0
+      }
+    },
+    "v4+strict": {
+      "validation": {
+        "samples": 193,
+        "accepted": 47,
+        "correct": 47,
+        "wrong": 0,
+        "reason:one_engine_unreadable": 144,
+        "gemmaFailed": 0,
+        "reason:both_engines": 47,
+        "reason:visual_disagrees": 1,
+        "reason:engines_disagree": 1,
+        "coverage": 0.24352331606217617
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 35,
+        "correct": 35,
+        "wrong": 0,
+        "reason:visual_disagrees": 1,
+        "gemmaFailed": 1,
+        "reason:both_engines": 35,
+        "reason:one_engine_unreadable": 102,
+        "coverage": 0.2536231884057971
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 3,
+        "correct": 3,
+        "wrong": 0,
+        "reason:both_engines": 3,
+        "gemmaFailed": 0,
+        "reason:one_engine_unreadable": 6,
+        "coverage": 0.3333333333333333
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 7,
+        "correct": 7,
+        "wrong": 0,
+        "reason:both_engines": 7,
+        "gemmaFailed": 0,
+        "reason:one_engine_unreadable": 4,
+        "coverage": 0.6363636363636364
+      }
+    }
+  }
+}

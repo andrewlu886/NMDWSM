@@ -1,0 +1,36 @@
+{
+  "id": "user20261125:Ultra 5 245:54aab115de-cpu-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\user_20261125_u245_54aab115de_cpu-crop.png",
+  "sha256": "386c9b01a506423ce1e83a706830259f3973b151db51b0518186159b62deb473",
+  "width": 650,
+  "height": 750,
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    180,
+    380,
+    830,
+    1130
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\user_20261125_u245_54aab115de.webp",
+  "parentSha256": "54aab115de4f0b76bc47f9ce8cfabf9f6ed6759f36106d950a75c543c7ab6218",
+  "sourceUrl": "https://www.chiphell.com/thread-2729877-1-1.html",
+  "providedBy": "user (pasted in chat)",
+  "purpose": "Remove the chiphell site watermark at bottom right; keep the full CPU.",
+  "userInstruction": "好 (crop out the watermark and send to Codex)",
+  "reading": {
+    "model": "Ultra 5 245",
+    "sSpec": "SRVFE",
+    "fpo": "V522F643"
+  },
+  "verdict": "pass-derivative",
+  "admitOnly": "crop",
+  "oldCheck": "Old Ultra 5 245 bare FPOs V448H036 (SRVFE) and V517H602 (SRVFE); no match. S-spec SRVFE matches Intel official 245 ordering page.",
+  "entityGroup": "user20261125:Ultra 5 245:V522F643",
+  "countsAsIndependentCpu": false,
+  "independentUnitVerified": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "trainable": false,
+  "split": null
+}

@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700F\\散片\\user_20261126_14700F_854f47e24f.webp",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700F\\散片\\user_20261126_14700F_854f47e24f.webp",
+        "sha256": "854f47e24fe612e1865a7bb7fb57e642a0effd928e4a85662a326afd7805d814",
+        "pixelHash": "4828b139c1f5d19eb7196c5bf2eefcd25fdd4c82ea068768c8470403ff87cc17",
+        "dhash": "15679733286373365511",
+        "dhashHex": "d9999a5963271707",
+        "width": 1327,
+        "height": 686
+      },
+      "previouslyIncludedInReferenceSet": false,
+      "candidateChecks": [
+        {
+          "candidateId": "user20261126:i9-13900KS:27dc6ac454",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700F\\散片\\user_20261126_14700F_854f47e24f.webp",
+          "sha256": "854f47e24fe612e1865a7bb7fb57e642a0effd928e4a85662a326afd7805d814",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 28,
+          "mae24Rgb": 49.70659722222222,
+          "matchesThreshold": false
+        },
+        {
+          "candidateId": "user20261126:i9-13900KS:club386-60e4a8a762",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700F\\散片\\user_20261126_14700F_854f47e24f.webp",
+          "sha256": "854f47e24fe612e1865a7bb7fb57e642a0effd928e4a85662a326afd7805d814",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 28,
+          "mae24Rgb": 59.91261574074074,
+          "matchesThreshold": false
+        }
+      ]
+    }
+  ],
+  "reason": "Other pending file appeared during first audit; not changed or admitted by this task.",
+  "matches": []
+}

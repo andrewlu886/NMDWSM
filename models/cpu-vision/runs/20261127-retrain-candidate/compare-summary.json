@@ -1,0 +1,193 @@
+{
+ "summary": {
+  "fixedComparisonTest|散片": {
+   "n": 62,
+   "live": [
+    62,
+    13,
+    13,
+    3.8
+   ],
+   "cand": [
+    62,
+    14,
+    14,
+    3.8
+   ]
+  },
+  "fixedComparisonTest|盒裝": {
+   "n": 76,
+   "live": [
+    76,
+    17,
+    17,
+    4.8
+   ],
+   "cand": [
+    76,
+    17,
+    17,
+    4.8
+   ]
+  },
+  "fixedComparisonTest|ALL": {
+   "n": 138,
+   "live": [
+    138,
+    30,
+    30,
+    4.4
+   ],
+   "cand": [
+    138,
+    31,
+    31,
+    4.3
+   ]
+  },
+  "approvedReferenceDiagnostic|散片": {
+   "n": 40,
+   "live": [
+    40,
+    12,
+    12,
+    4.3
+   ],
+   "cand": [
+    40,
+    12,
+    12,
+    4.3
+   ]
+  },
+  "approvedReferenceDiagnostic|盒裝": {
+   "n": 4,
+   "live": [
+    4,
+    3,
+    3,
+    4.3
+   ],
+   "cand": [
+    4,
+    3,
+    3,
+    4.3
+   ]
+  },
+  "approvedReferenceDiagnostic|ALL": {
+   "n": 44,
+   "live": [
+    44,
+    15,
+    15,
+    4.3
+   ],
+   "cand": [
+    44,
+    15,
+    15,
+    4.3
+   ]
+  },
+  "newClassTest|散片": {
+   "n": 7,
+   "live": [
+    0,
+    0,
+    0,
+    0.0
+   ],
+   "cand": [
+    7,
+    3,
+    3,
+    4.1
+   ]
+  },
+  "newClassTest|盒裝": {
+   "n": 2,
+   "live": [
+    0,
+    0,
+    0,
+    0.0
+   ],
+   "cand": [
+    2,
+    0,
+    0,
+    1.4
+   ]
+  },
+  "newClassTest|ALL": {
+   "n": 9,
+   "live": [
+    0,
+    0,
+    0,
+    0.0
+   ],
+   "cand": [
+    9,
+    3,
+    3,
+    3.5
+   ]
+  },
+  "holdout2|散片": {
+   "n": 11,
+   "live": [
+    11,
+    5,
+    5,
+    4.2
+   ],
+   "cand": [
+    11,
+    5,
+    5,
+    4.2
+   ]
+  },
+  "holdout2|ALL": {
+   "n": 11,
+   "live": [
+    11,
+    5,
+    5,
+    4.2
+   ],
+   "cand": [
+    11,
+    5,
+    5,
+    4.2
+   ]
+  }
+ },
+ "wrongAccepted": [],
+ "regressions": [],
+ "improvements": [
+  [
+   "fixedComparisonTest",
+   "R5-5600",
+   "散片"
+  ],
+  [
+   "newClassTest",
+   "i9-14900F",
+   "散片"
+  ],
+  [
+   "newClassTest",
+   "i5-12600",
+   "散片"
+  ],
+  [
+   "newClassTest",
+   "i5-13600",
+   "散片"
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "label": "i5-12400F",
+    "sourceUrl": "https://jp.mercari.com/search?keyword=i5%2012400F",
+    "itemPattern": "/item/m\\d+"
+  },
+  {
+    "label": "R7-7700",
+    "sourceUrl": "https://www.kleinanzeigen.de/s-multimedia-elektronik/ryzen-7700/k0c161",
+    "itemPattern": "/s-anzeige/"
+  },
+  {
+    "label": "R7-7800X3D",
+    "sourceUrl": "https://www.willhaben.at/iad/kaufen-und-verkaufen/marktplatz?keyword=Ryzen%207800X3D",
+    "itemPattern": "/iad/kaufen-und-verkaufen/d/"
+  },
+  {
+    "label": "R7-9700X",
+    "sourceUrl": "https://allegrolokalnie.pl/oferty/q/ryzen%209700x",
+    "itemPattern": "/oferta/"
+  },
+  {
+    "label": "R5-7600",
+    "sourceUrl": "https://forum.donanimhaber.com/ryzen-7600-kapali-kutu-kullanilmamis--155817812",
+    "itemPattern": "/.*--\\d+"
+  }
+]

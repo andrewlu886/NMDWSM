@@ -1,0 +1,168 @@
+{
+  "rule": "SHA256 or EXIF-transposed RGB pixel hash or (64-bit dHash <= 8 AND RGB 24x24 MAE < 18)",
+  "references": {
+    "formal": 1637,
+    "blind": 194
+  },
+  "candidates": [
+    {
+      "id": 94,
+      "sha256": "0bc15942af26449b07a91a34cd85d2a8bbfe8c1222f77a246bb404d3eeb74dce",
+      "referenceImagesCompared": 1831,
+      "matches": []
+    },
+    {
+      "id": 96,
+      "sha256": "1f4f2af66c409ade0344ccb59cb35d8da3cd2eb1ef9c36af5e3464b8d2de3781",
+      "referenceImagesCompared": 1831,
+      "matches": []
+    },
+    {
+      "id": 107,
+      "sha256": "595c1c1b78f77a9d9eae625ae3cf88bc30a631b8f427e1b88e6ca055110bcb44",
+      "referenceImagesCompared": 1831,
+      "matches": []
+    },
+    {
+      "id": 171,
+      "sha256": "18a4b1868bb8fe9aeb9813f41d3a4e42bc990f9bfca2e5b1fda708d80f050bd2",
+      "referenceImagesCompared": 1831,
+      "matches": []
+    },
+    {
+      "id": 220,
+      "sha256": "fc9326a6d0005a78f9865169176c5a43370fbfffc78c66112898cbd014bcf1c0",
+      "referenceImagesCompared": 1831,
+      "matches": []
+    },
+    {
+      "id": 457,
+      "sha256": "b7b0862f30a4a837e518332b65cbc0c49ea92c8e5c6acb936a0ac1d7f507ed6a",
+      "referenceImagesCompared": 1831,
+      "matches": []
+    }
+  ],
+  "candidatePairs": [
+    {
+      "a": 94,
+      "b": 96,
+      "dHashDistance": 25,
+      "rgb24Mae": 21.32118,
+      "fingerprintMatch": false,
+      "sameGroup": true
+    },
+    {
+      "a": 94,
+      "b": 107,
+      "dHashDistance": 34,
+      "rgb24Mae": 39.49711,
+      "fingerprintMatch": false,
+      "sameGroup": true
+    },
+    {
+      "a": 94,
+      "b": 171,
+      "dHashDistance": 23,
+      "rgb24Mae": 48.50694,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 94,
+      "b": 220,
+      "dHashDistance": 18,
+      "rgb24Mae": 30.52257,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 94,
+      "b": 457,
+      "dHashDistance": 27,
+      "rgb24Mae": 45.17824,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 96,
+      "b": 107,
+      "dHashDistance": 27,
+      "rgb24Mae": 37.21991,
+      "fingerprintMatch": false,
+      "sameGroup": true
+    },
+    {
+      "a": 96,
+      "b": 171,
+      "dHashDistance": 20,
+      "rgb24Mae": 52.07118,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 96,
+      "b": 220,
+      "dHashDistance": 27,
+      "rgb24Mae": 31.99884,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 96,
+      "b": 457,
+      "dHashDistance": 22,
+      "rgb24Mae": 43.49132,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 107,
+      "b": 171,
+      "dHashDistance": 33,
+      "rgb24Mae": 62.94039,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 107,
+      "b": 220,
+      "dHashDistance": 26,
+      "rgb24Mae": 37.87616,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 107,
+      "b": 457,
+      "dHashDistance": 29,
+      "rgb24Mae": 60.48206,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 171,
+      "b": 220,
+      "dHashDistance": 19,
+      "rgb24Mae": 54.22743,
+      "fingerprintMatch": false,
+      "sameGroup": true
+    },
+    {
+      "a": 171,
+      "b": 457,
+      "dHashDistance": 18,
+      "rgb24Mae": 58.23148,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    },
+    {
+      "a": 220,
+      "b": 457,
+      "dHashDistance": 25,
+      "rgb24Mae": 46.4265,
+      "fingerprintMatch": false,
+      "sameGroup": false
+    }
+  ],
+  "sameGroupHandling": "same-group multi-view records kept together, never independent units"
+}

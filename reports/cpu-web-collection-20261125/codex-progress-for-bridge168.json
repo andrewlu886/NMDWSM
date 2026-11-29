@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-25",
+  "bridgeRead": [
+    166,
+    167,
+    168
+  ],
+  "intelModels": {
+    "i9-12900K": {
+      "acceptedGroups": 1,
+      "status": "accepted-by-user-as-relayed-in166",
+      "sha256Prefix": "b4e3ad5ffe",
+      "groupKey": "S/N U55T8R6303375",
+      "provenanceNote": "Source page403 remains recorded; user reportedly chose accept. No admission."
+    },
+    "i9-12900KS": {
+      "acceptedNewGroups": 0,
+      "status": "still-needs-new-outer-box-model-photo",
+      "innerWaferCandidate": "65a3c4fc96 excluded per166/167; do not crop",
+      "existingUnitBoxView": "e7a81a54be has complete model label but X208M159 links same-source bare image to formal bare003, so not a new CPU/group."
+    },
+    "i9-13900KS": {
+      "acceptedGroups": 0,
+      "status": "not-found-in-current-pass; front lacks13900KS and near-duplicates old boxed001"
+    },
+    "i9-12900": {
+      "acceptedGroups": 0,
+      "status": "not-found-in-current-pass"
+    },
+    "Ultra 5 235": {
+      "acceptedGroups": 0,
+      "newCandidatesSubmitted": 1,
+      "status": "codex-batch02 pending-Claude",
+      "sha256Prefix": "da4b85945b"
+    },
+    "Ultra 5 250KF Plus": {
+      "acceptedGroups": 0,
+      "status": "not-found-in-current-pass"
+    }
+  },
+  "originalsAlreadyCollected": 25,
+  "nextBatch": "codex-batch02.json ready now",
+  "eta": {
+    "existingCandidateRecheck": "completed in this turn; next batch submitted with reply",
+    "remainingFourModelSearch": "About30-60 minutes of active search to report a further search pass; not a guaranteed time to find all four.",
+    "allModelsFoundCompletion": "No reliable guarantee: depends on available compliant source photos."
+  },
+  "claudeBatch02Review": "codex-review-claude-batch02.json",
+  "trainingExecuted": false,
+  "admissionExecuted": false
+}

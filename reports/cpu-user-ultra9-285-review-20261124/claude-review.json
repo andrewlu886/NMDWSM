@@ -1,0 +1,36 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "user Ultra 9 285 bare chips",
+  "method": "Re-hashed 3 originals and pending copies (all match). Viewed every original (PNG copies in scratchpad for viewing only), zoomed the marking areas of #2 and #3.",
+  "rows": [
+    {
+      "number": 1, "file": "1.webp", "sha256": "5bee7dc99fea4409772f4d044c063e171abbbbdb23006c4a01ddcba3b3c41d61",
+      "reading": {"model": "Ultra 9 285", "sspec": "SRQD4", "fpo": "X513N699"},
+      "realPhoto": true, "verdict": "pass",
+      "reason": "Seller photo in a clear tray; slightly dim but every line is sharp. Full chip in frame. No marks or personal data.",
+      "entityGroup": "useru9285:X513N699"
+    },
+    {
+      "number": 2, "file": "2.jpg", "sha256": "1e2d2091dd42cf5fe1f610d295115fef0b013930acd703006f2e13054a5e957d",
+      "reading": {"model": "Ultra 9 285", "sspec": "SRQD4", "fpo": "L503F191"},
+      "realPhoto": true, "verdict": "pass",
+      "reason": "Media review photo, angled on red satin. Natural perspective, lighting and reflections; PCB print and markings are consistent, no sign of a shared template or altered text. Markings readable when zoomed. 800x533, chip fills a good part of the frame.",
+      "note": "Old bare group 285-L503F562 shares the L503F prefix but the full FPO differs (191 vs 562), so it is a different group.",
+      "entityGroup": "useru9285:L503F191"
+    },
+    {
+      "number": 3, "file": "3.jpg", "sha256": "ee89907db6a387a1b822658283d0a1adaabd60068dcb2c0a87b96a1314dfc6ab",
+      "reading": {"model": "Ultra 9 285", "sspec": "SRQD4", "fpo": "L448G648"},
+      "realPhoto": true, "verdict": "pass",
+      "reason": "Media studio photo next to the Intel stock cooler. Chip is small (about 190x220 px) but all lines are legible in the original at zoom; the FPO reading comes from the original, not from the crop.",
+      "crop": "claude-crop-03.json (lossless, 225x246, pass-derivative, same group)",
+      "entityGroup": "useru9285:L448G648"
+    }
+  ],
+  "disagreementsWithCodexInitialRead": [],
+  "summary": {"pass": [1, 2, 3], "uncertain": [], "reject": [], "distinctFpoGroups": 3},
+  "oldSameLabel": "Old bare groups 285-L503F562 and 285-L451G685; no new FPO matches.",
+  "independentUnitVerified": false,
+  "notes": ["Crop for #3 was requested by the user via Codex (bridge #108).", "No source sites opened; nothing admitted or trained."]
+}

@@ -1,0 +1,2525 @@
+{
+ "schemaVersion": 1,
+ "reviewer": "claude",
+ "reviewedUtc": "2026-11-28",
+ "selectionFile": "selection.json",
+ "selectionSha256": "7e035fe69c526030ceebfdbceac75582b1099c42af77c8909ed0bddf6106a7a8",
+ "method": [
+  "sha256 of all 276 copies re-hashed: all match selection.json",
+  "every image viewed in 4-up sheets (~780px tiles); small-text items zoomed at native pixels",
+  "123 recorded S-spec/OPN values checked against official-sku-codes.json: 99 match the label, 0 contradict; 24 not in the table (unsupported-stratum SKUs, plus the 3200G OPN transcription nit)",
+  "independent near-duplicate screen (256-bit dHash <=48 or 32x32 grey MAE <12) against 2367 reference paths (formal 1637-row plan, blind set and auto pool, holdout3, holdout4, everything under 新增資料夾 (2)\\cpu; 0 unreadable): 2 weak threshold hits (h5b04-219/221 Ultra 5 230F/235T vs a formal Ultra 5 245 image, hamming 48, MAE 48.6, different SKU), no genuine hit; 0 near-duplicate pairs across unit groups inside the set",
+  "FPO/serial collision check across unit groups: none"
+ ],
+ "items": [
+  {
+   "id": "h5b04-340-i04",
+   "label": "R7-5800X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-5800X3D:serial:9KQ8244X20372",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b03-061-i01",
+   "label": "R7-4750G-PRO",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-4750G-PRO:serial:9HZ1299M10168",
+   "sourceGroup": "kleinanzeigen.de:public-owner:a8e9881f5a35f4f9",
+   "note": ""
+  },
+  {
+   "id": "h5b03-081-i02",
+   "label": "R9-9950X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:081",
+   "sourceGroup": "kleinanzeigen.de:public-owner:8fb24c0c7934b9f9",
+   "note": ""
+  },
+  {
+   "id": "h5b05-161-i02",
+   "label": "Ultra 7 265K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 7 265K:fpo:X544K658",
+   "sourceGroup": "kleinanzeigen.de:public-owner:23cb66a5a734b914",
+   "note": ""
+  },
+  {
+   "id": "h5b03-035-i04",
+   "label": "R9-7950X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-7950X3D:serial:9KT0956R30021",
+   "sourceGroup": "kleinanzeigen.de:public-owner:6a5aa7485eb446e1",
+   "note": ""
+  },
+  {
+   "id": "h5b04-102-i01",
+   "label": "R9-9900X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-9900X:serial:Y988559S40052",
+   "sourceGroup": "android.com.pl",
+   "note": ""
+  },
+  {
+   "id": "h5b03-029-i01",
+   "label": "i3-13100F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i3-13100F:fpo:X545D972",
+   "sourceGroup": "kleinanzeigen.de:public-owner:75e120a14b5ee62a",
+   "note": ""
+  },
+  {
+   "id": "h5b04-030-i01",
+   "label": "i7-13700KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b04-030",
+   "sourceGroup": "HDYYTechnology-all-language-sites",
+   "note": ""
+  },
+  {
+   "id": "h5b03-038-i02",
+   "label": "i7-12700K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i7-12700K:fpo:V134J921",
+   "sourceGroup": "kleinanzeigen.de:public-owner:406e848c8aac68f6",
+   "note": ""
+  },
+  {
+   "id": "h5b04-426-i01",
+   "label": "R5-8500G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:426",
+   "sourceGroup": "tecnogamerec.sumerlabs.com",
+   "note": ""
+  },
+  {
+   "id": "h5b04-318-i01",
+   "label": "R5-3600",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:318",
+   "sourceGroup": "emag.hu",
+   "note": ""
+  },
+  {
+   "id": "h5b05-089-i02",
+   "label": "i5-13400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13400F:fpo:V333H578",
+   "sourceGroup": "kleinanzeigen.de:public-owner:5163745e888dccb3",
+   "note": ""
+  },
+  {
+   "id": "h5b05-106-i02",
+   "label": "R5-3400G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:106",
+   "sourceGroup": "kleinanzeigen.de:public-owner:9261f259c9796583",
+   "note": ""
+  },
+  {
+   "id": "h5b04-174-i01",
+   "label": "i3-13100F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i3-13100F:fpo:X249H818",
+   "sourceGroup": "songphuong.vn",
+   "note": ""
+  },
+  {
+   "id": "h5b04-045-i02",
+   "label": "R5-8600G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-8600G:serial:9ABI876W30522",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b03-127-i03",
+   "label": "i5-13600KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13600KF:fpo:X330L463",
+   "sourceGroup": "kleinanzeigen.de:public-owner:23a920d71c7d670a",
+   "note": ""
+  },
+  {
+   "id": "h5b04-365-i02",
+   "label": "R9-9900X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-9900X3D:serial:9MQ8446S50030",
+   "sourceGroup": "PayMore-all-stores",
+   "note": ""
+  },
+  {
+   "id": "h5b04-290-i02",
+   "label": "R9-5900X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-5900X:serial:9JM6959010244",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b03-070-i01",
+   "label": "i5-13500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13500:fpo:X246J432",
+   "sourceGroup": "kleinanzeigen.de:public-owner:39735328b3d8cf42",
+   "note": ""
+  },
+  {
+   "id": "h5b03-010-i01",
+   "label": "R5-5600X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:010-cpu",
+   "sourceGroup": "kleinanzeigen.de:public-owner:876ce103b68782a8",
+   "note": ""
+  },
+  {
+   "id": "h5b05-060-i02",
+   "label": "Ultra 7 265KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 7 265KF:fpo:L433G293",
+   "sourceGroup": "kleinanzeigen.de:public-owner:bb2d57baf4715bc6",
+   "note": ""
+  },
+  {
+   "id": "h5b05-227-i01",
+   "label": "i9-12900K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-12900K:fpo:X135M665",
+   "sourceGroup": "kleinanzeigen.de:public-owner:5442ee9519a2f17c",
+   "note": "i9-12900K / SRL4H / X135M665 faint but complete (Codex priority item)"
+  },
+  {
+   "id": "h5b04-380-i01",
+   "label": "Ultra 7 270K Plus",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:380",
+   "sourceGroup": "enuri.com",
+   "note": ""
+  },
+  {
+   "id": "h5b03-143-i01",
+   "label": "R9-7900X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-7900X:serial:9KN1231S20064",
+   "sourceGroup": "willhaben.at:public-owner:e9fb302a1457e2c5",
+   "note": ""
+  },
+  {
+   "id": "h5b03-133-i01",
+   "label": "i5-13600K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13600K:fpo:X309M219",
+   "sourceGroup": "kleinanzeigen.de:public-owner:3dbe26961445c91e",
+   "note": ""
+  },
+  {
+   "id": "h5b04-405-i01",
+   "label": "R7-9800X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-9800X3D:serial:F411254U40003",
+   "sourceGroup": "multiplayer.it",
+   "note": ""
+  },
+  {
+   "id": "h5b03-056-i01",
+   "label": "R3-3200G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:056",
+   "sourceGroup": "kleinanzeigen.de:public-owner:cabb004a5b947dc7",
+   "note": "OPN nit: recorded YD3200C5M4MFI; the official 3200G OPN is YD3200C5M4MFH"
+  },
+  {
+   "id": "h5b03-109-i01",
+   "label": "i9-13900K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-13900K:fpo:X235K434",
+   "sourceGroup": "kleinanzeigen.de:public-owner:3d54b0093662041e",
+   "note": ""
+  },
+  {
+   "id": "h5b03-006-i01",
+   "label": "Ultra 9 285K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 9 285K:fpo:L541F445",
+   "sourceGroup": "kleinanzeigen.de:public-owner:29d656f12a9eace2",
+   "note": ""
+  },
+  {
+   "id": "h5b03-093-i04",
+   "label": "R9-7900",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:093",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2ea175bf87f00a9e",
+   "note": ""
+  },
+  {
+   "id": "h5b04-283-i01",
+   "label": "i5-12400",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:283",
+   "sourceGroup": "ibb.co",
+   "note": ""
+  },
+  {
+   "id": "h5b03-064-i01",
+   "label": "R7-5700X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-5700X3D:serial:9MA7138N40099",
+   "sourceGroup": "kleinanzeigen.de:public-owner:bc737a75cdf8f943",
+   "note": ""
+  },
+  {
+   "id": "h5b05-059-i01",
+   "label": "R7-5800X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:059",
+   "sourceGroup": "kleinanzeigen.de:public-owner:46d7f3d7a3a5732e",
+   "note": ""
+  },
+  {
+   "id": "h5b05-101-i02",
+   "label": "R5-3400G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-3400G:serial:9JE4220U00439",
+   "sourceGroup": "kleinanzeigen.de:public-owner:d172c6421273b056",
+   "note": ""
+  },
+  {
+   "id": "h5b04-340-i02",
+   "label": "R7-5800X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-5800X3D:serial:9KQ8244X20372",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b03-190-i01",
+   "label": "R7-9850X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-9850X3D:serial:FE18569V50096",
+   "sourceGroup": "hardwarezone.com.sg",
+   "note": ""
+  },
+  {
+   "id": "h5b03-135-i01",
+   "label": "i5-13600K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13600K:fpo:X313M659",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2c854e2e86ac6d5a",
+   "note": ""
+  },
+  {
+   "id": "h5b03-130-i01",
+   "label": "i5-13600KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13600KF:fpo:X249L552",
+   "sourceGroup": "kleinanzeigen.de:public-owner:1f351e17afe8ff2e",
+   "note": ""
+  },
+  {
+   "id": "h5b05-236-i01",
+   "label": "i9-14900K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:236",
+   "sourceGroup": "kleinanzeigen.de:public-owner:1c68feaa7f8f255e",
+   "note": ""
+  },
+  {
+   "id": "h5b05-016-i01",
+   "label": "i7-13700K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i7-13700K:fpo:X238L391",
+   "sourceGroup": "kleinanzeigen.de:public-owner:d56ae72a7cef9ea4",
+   "note": ""
+  },
+  {
+   "id": "h5b04-018-i01",
+   "label": "i5-13500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13500:fpo:X237F382",
+   "sourceGroup": "HDYYTechnology-all-language-sites",
+   "note": ""
+  },
+  {
+   "id": "h5b01-04-i04",
+   "label": "i7-12700K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i7-12700K:fpo:V149I617",
+   "sourceGroup": "pcmasters.de",
+   "note": ""
+  },
+  {
+   "id": "h5b05-129-i01",
+   "label": "Ultra 5 250K Plus",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 250K Plus:fpo:V628H706",
+   "sourceGroup": "kleinanzeigen.de:public-owner:15e88f79fd7ddc50",
+   "note": ""
+  },
+  {
+   "id": "h5b04-208-i01",
+   "label": "Ultra 7 265KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:208",
+   "sourceGroup": "ainews.littlegleam.com",
+   "note": ""
+  },
+  {
+   "id": "h5b04-333-i01",
+   "label": "i5-12400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:333",
+   "sourceGroup": "thaipick.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-008-i02",
+   "label": "i9-14900KS",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-14900KS:fpo:X340M992",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2583599ffc0e1d5f",
+   "note": ""
+  },
+  {
+   "id": "h5b03-051-i03",
+   "label": "i7-14700K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i7-14700K:fpo:L337D848",
+   "sourceGroup": "kleinanzeigen.de:public-owner:96da55201c71e64b",
+   "note": ""
+  },
+  {
+   "id": "h5b04-206-i01",
+   "label": "R7-5800X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:206",
+   "sourceGroup": "tori.fi",
+   "note": ""
+  },
+  {
+   "id": "h5b05-198-i01",
+   "label": "i3-12100",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:198",
+   "sourceGroup": "kleinanzeigen.de:public-owner:785c823d0986964c",
+   "note": ""
+  },
+  {
+   "id": "h5b05-107-i02",
+   "label": "R9-7950X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-7950X:serial:9LS2346W20249",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2dc0e94b6ff514be",
+   "note": ""
+  },
+  {
+   "id": "h5b04-113-i01",
+   "label": "i9-14900KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:113",
+   "sourceGroup": "playground.ru",
+   "note": ""
+  },
+  {
+   "id": "h5b04-178-i01",
+   "label": "R5-5500X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:178",
+   "sourceGroup": "playground.ru",
+   "note": ""
+  },
+  {
+   "id": "h5b04-268-i01",
+   "label": "i7-14700",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:268",
+   "sourceGroup": "FuturePublishing",
+   "note": ""
+  },
+  {
+   "id": "h5b02-006-i02",
+   "label": "R5-7600",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-7600:serial:9LS3834W20304",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b05-049-i01",
+   "label": "R7-5700G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-5700G:serial:9LY4357S30246",
+   "sourceGroup": "kleinanzeigen.de:public-owner:6c6623bfdd3368f6",
+   "note": ""
+  },
+  {
+   "id": "h5b03-025-i01",
+   "label": "R5-5600G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-5600G:serial:9JR4084W10386",
+   "sourceGroup": "kleinanzeigen.de:public-owner:9c48a6752e5a4728",
+   "note": ""
+  },
+  {
+   "id": "h5b04-169-i01",
+   "label": "R9-7900X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:169",
+   "sourceGroup": "hardzone.es",
+   "note": ""
+  },
+  {
+   "id": "h5b04-009-i01",
+   "label": "R7-5700X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b04-009",
+   "sourceGroup": "finn.no",
+   "note": ""
+  },
+  {
+   "id": "h5b04-396-i01",
+   "label": "i5-13400",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:396",
+   "sourceGroup": "forum.donanimhaber.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-247-i01",
+   "label": "i7-12700KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:247",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2249fd5cbc70a0a2",
+   "note": ""
+  },
+  {
+   "id": "h5b05-024-i03",
+   "label": "i5-12600KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-12600KF:fpo:X215N922",
+   "sourceGroup": "kleinanzeigen.de:public-owner:dc471de2c87e6b9b",
+   "note": ""
+  },
+  {
+   "id": "h5b03-209-i01",
+   "label": "R5-7600X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-7600X:serial:9ALJ790D50034",
+   "sourceGroup": "njuskalo.hr",
+   "note": ""
+  },
+  {
+   "id": "h5b04-408-i01",
+   "label": "R5-4500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-4500:serial:9MF4696Q40160",
+   "sourceGroup": "paypayfleamarket.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b05-241-i02",
+   "label": "i9-13900KS",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-13900KS:fpo:X247K356",
+   "sourceGroup": "kleinanzeigen.de:public-owner:3b6047227e9e4980",
+   "note": ""
+  },
+  {
+   "id": "h5b03-114-i01",
+   "label": "R9-9900X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-9900X3D:serial:9MN9253Q50345",
+   "sourceGroup": "kleinanzeigen.de:public-owner:f3d2a4ae0a39400c",
+   "note": ""
+  },
+  {
+   "id": "h5b05-131-i02",
+   "label": "R7-7800X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:131",
+   "sourceGroup": "kleinanzeigen.de:public-owner:7243e593273fda8f",
+   "note": ""
+  },
+  {
+   "id": "h5b03-018-i02",
+   "label": "R7-7700X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:018",
+   "sourceGroup": "kleinanzeigen.de:public-owner:136a9f62426d989e",
+   "note": ""
+  },
+  {
+   "id": "h5b05-169-i04",
+   "label": "R7-9700X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:169",
+   "sourceGroup": "kleinanzeigen.de:public-owner:0a9575ba972204db",
+   "note": ""
+  },
+  {
+   "id": "h5b04-149-i01",
+   "label": "i9-14900KS",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-14900KS:fpo:X352N345",
+   "sourceGroup": "computerbase.de",
+   "note": ""
+  },
+  {
+   "id": "h5b05-065-i03",
+   "label": "Ultra 5 225",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 225:fpo:X441L217",
+   "sourceGroup": "kleinanzeigen.de:public-owner:8d9acd5ad1dcae6e",
+   "note": ""
+  },
+  {
+   "id": "h5b04-387-i01",
+   "label": "Ultra 7 270K Plus",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:387",
+   "sourceGroup": "nguyentanpc.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-146-i01",
+   "label": "Ultra 5 225F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 225F:fpo:X517L121",
+   "sourceGroup": "kleinanzeigen.de:public-owner:a0b607d1d693c900",
+   "note": ""
+  },
+  {
+   "id": "h5b04-307-i01",
+   "label": "i5-12600K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:307",
+   "sourceGroup": "HDYYTechnology-all-language-sites",
+   "note": ""
+  },
+  {
+   "id": "h5b04-038-i01",
+   "label": "R9-9950X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-9950X3D:serial:F411549K40172",
+   "sourceGroup": "hardwarezone.com.sg",
+   "note": ""
+  },
+  {
+   "id": "h5b03-046-i01",
+   "label": "R5-7600X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:046",
+   "sourceGroup": "kleinanzeigen.de:public-owner:310bc70ea3c6fe63",
+   "note": ""
+  },
+  {
+   "id": "h5b05-047-i01",
+   "label": "Ultra 5 250K Plus",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 250K Plus:fpo:V552G541",
+   "sourceGroup": "kleinanzeigen.de:public-owner:bc6cff41b02fbf78",
+   "note": ""
+  },
+  {
+   "id": "h5b05-113-i01",
+   "label": "i5-12400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-12400F:fpo:X228L650",
+   "sourceGroup": "kleinanzeigen.de:public-owner:4a2fd0010df9844b",
+   "note": ""
+  },
+  {
+   "id": "h5b04-039-i01",
+   "label": "i5-14400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b04-039",
+   "sourceGroup": "paypayfleamarket.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b04-348-i01",
+   "label": "R7-9700X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:348",
+   "sourceGroup": "pc-koubou.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b03-028-i01",
+   "label": "i3-13100",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i3-13100:fpo:X248J371",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2b300006830522a7",
+   "note": ""
+  },
+  {
+   "id": "h5b03-102-i01",
+   "label": "i5-14400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-14400F:fpo:X429N144",
+   "sourceGroup": "kleinanzeigen.de:public-owner:6c9c2343eb5696d1",
+   "note": ""
+  },
+  {
+   "id": "h5b03-112-i02",
+   "label": "i9-13900KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-13900KF:fpo:X347Q580",
+   "sourceGroup": "kleinanzeigen.de:public-owner:ce5ae0cbaff268b5",
+   "note": ""
+  },
+  {
+   "id": "h5b05-181-i01",
+   "label": "i9-14900K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-14900K:fpo:X338R175",
+   "sourceGroup": "kleinanzeigen.de:public-owner:6ca2b062af17e7bc",
+   "note": ""
+  },
+  {
+   "id": "h5b05-073-i04",
+   "label": "i5-14600K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:073",
+   "sourceGroup": "kleinanzeigen.de:public-owner:fb542662599c2508",
+   "note": ""
+  },
+  {
+   "id": "h5b01-15-i06",
+   "label": "i5-12400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:techenclave:419575-cpu",
+   "sourceGroup": "techenclave.com",
+   "note": ""
+  },
+  {
+   "id": "h5b03-075-i01",
+   "label": "i7-13700KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i7-13700KF:fpo:X236F906",
+   "sourceGroup": "kleinanzeigen.de:public-owner:b55687128863936c",
+   "note": ""
+  },
+  {
+   "id": "h5b05-097-i02",
+   "label": "R3-4100",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:097",
+   "sourceGroup": "kleinanzeigen.de:public-owner:67b36eb6fb71ebcd",
+   "note": ""
+  },
+  {
+   "id": "h5b04-132-i01",
+   "label": "i7-14700F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:132",
+   "sourceGroup": "ameblo.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b05-080-i02",
+   "label": "R5-9600X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-9600X:serial:9KT9810V50364",
+   "sourceGroup": "kleinanzeigen.de:public-owner:e749ec96274cc133",
+   "note": ""
+  },
+  {
+   "id": "h5b05-218-i02",
+   "label": "R5-4500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:218",
+   "sourceGroup": "kleinanzeigen.de:public-owner:699d0d40e7a4e3d9",
+   "note": "possible same unit as h5b05-220-i02 (R5-4500 box label close-ups on adjacent pages, near-identical framing); this one has no serial, so a distinct unit cannot be proven"
+  },
+  {
+   "id": "h5b05-163-i02",
+   "label": "Ultra 7 265K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 7 265K:fpo:V611G900",
+   "sourceGroup": "kleinanzeigen.de",
+   "note": ""
+  },
+  {
+   "id": "h5b04-060-i02",
+   "label": "i9-13900KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b04-060",
+   "sourceGroup": "en.gamegpu.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-192-i01",
+   "label": "R5-7500F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-7500F:serial:9LU9811Q30426",
+   "sourceGroup": "kleinanzeigen.de:public-owner:b97df61f5efa4ba8",
+   "note": ""
+  },
+  {
+   "id": "h5b04-312-i01",
+   "label": "Ultra 5 225F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:312",
+   "sourceGroup": "cellphones.com.vn",
+   "note": ""
+  },
+  {
+   "id": "h5b04-454-i01",
+   "label": "i5-12500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:454",
+   "sourceGroup": "HDYYTechnology-all-language-sites",
+   "note": ""
+  },
+  {
+   "id": "h5b05-222-i01",
+   "label": "R5-5600GT",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-5600GT:serial:9MN7438P50146",
+   "sourceGroup": "kleinanzeigen.de:public-owner:39ef3332ed5ce2e6",
+   "note": ""
+  },
+  {
+   "id": "h5b04-186-i01",
+   "label": "i5-12600KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:186",
+   "sourceGroup": "HDYYTechnology-all-language-sites",
+   "note": ""
+  },
+  {
+   "id": "h5b04-392-i01",
+   "label": "i5-13400",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13400:fpo:L233E395",
+   "sourceGroup": "songphuong.vn",
+   "note": ""
+  },
+  {
+   "id": "h5b04-415-i01",
+   "label": "R5-5600GT",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-5600GT:serial:9ABJ321X30010",
+   "sourceGroup": "vitinhnaman.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-244-i01",
+   "label": "R3-4350G-PRO",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R3-4350G-PRO:serial:4514318R00191",
+   "sourceGroup": "kleinanzeigen.de:public-owner:f054c2b67b5c7964",
+   "note": ""
+  },
+  {
+   "id": "h5b04-456-i01",
+   "label": "i5-12500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:456",
+   "sourceGroup": "biggo.com.tw",
+   "note": ""
+  },
+  {
+   "id": "h5b05-156-i03",
+   "label": "i9-12900KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-12900KF:fpo:V203I056",
+   "sourceGroup": "kleinanzeigen.de:public-owner:ab38632b5061b645",
+   "note": ""
+  },
+  {
+   "id": "h5b04-244-i02",
+   "label": "R5-5600X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:244",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b04-425-i01",
+   "label": "R5-8500G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:425",
+   "sourceGroup": "weekly.ascii.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b05-060-i04",
+   "label": "Ultra 7 265F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 7 265F:fpo:L447E443",
+   "sourceGroup": "kleinanzeigen.de:public-owner:bb2d57baf4715bc6",
+   "note": ""
+  },
+  {
+   "id": "h5b03-115-i03",
+   "label": "R9-9900X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:115",
+   "sourceGroup": "kleinanzeigen.de:public-owner:48f1762db5e1590a",
+   "note": ""
+  },
+  {
+   "id": "h5b05-076-i01",
+   "label": "i7-14700KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i7-14700KF:fpo:X443L813",
+   "sourceGroup": "kleinanzeigen.de:public-owner:c9988d0c02bda3c3",
+   "note": ""
+  },
+  {
+   "id": "h5b05-208-i01",
+   "label": "Ultra 7 265KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 7 265KF:fpo:X507P607",
+   "sourceGroup": "kleinanzeigen.de:public-owner:8d49c562a58b9960",
+   "note": ""
+  },
+  {
+   "id": "h5b05-208-i03",
+   "label": "Ultra 7 265KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 7 265KF:fpo:X507P607",
+   "sourceGroup": "kleinanzeigen.de:public-owner:8d49c562a58b9960",
+   "note": ""
+  },
+  {
+   "id": "h5b04-167-i01",
+   "label": "i7-13700",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i7-13700:fpo:X233K583",
+   "sourceGroup": "mall.iopenmall.tw",
+   "note": ""
+  },
+  {
+   "id": "h5b04-230-i01",
+   "label": "i7-14700KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:230",
+   "sourceGroup": "maytinhdaiviet.com",
+   "note": ""
+  },
+  {
+   "id": "h5b03-068-i01",
+   "label": "R7-7700X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:068",
+   "sourceGroup": "kleinanzeigen.de:public-owner:5b8a72605ea94be5",
+   "note": ""
+  },
+  {
+   "id": "h5b04-090-i01",
+   "label": "R9-9950X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b04-090",
+   "sourceGroup": "pikamc.vn",
+   "note": ""
+  },
+  {
+   "id": "h5b05-061-i01",
+   "label": "Ultra 5 225",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:061",
+   "sourceGroup": "kleinanzeigen.de:public-owner:b14b6140804b2276",
+   "note": ""
+  },
+  {
+   "id": "h5b05-220-i02",
+   "label": "R5-4500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-4500:serial:9MJ3635W40276",
+   "sourceGroup": "kleinanzeigen.de:public-owner:9f592048344bd5cf",
+   "note": ""
+  },
+  {
+   "id": "h5b04-201-i01",
+   "label": "R7-5700G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:201",
+   "sourceGroup": "whitacirno.blog.fc2.com",
+   "note": ""
+  },
+  {
+   "id": "h5b03-222-i01",
+   "label": "i7-14700K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b03-222",
+   "sourceGroup": "youtube.com",
+   "note": ""
+  },
+  {
+   "id": "h5b04-079-i01",
+   "label": "i7-12700",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b04-079",
+   "sourceGroup": "biggo.com.tw",
+   "note": ""
+  },
+  {
+   "id": "h5b05-155-i01",
+   "label": "i9-12900KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-12900KF:fpo:V204I892",
+   "sourceGroup": "kleinanzeigen.de:public-owner:c548a49b5f9682a1",
+   "note": ""
+  },
+  {
+   "id": "h5b05-095-i03",
+   "label": "R7-5700",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:095",
+   "sourceGroup": "kleinanzeigen.de:public-owner:f351817662d5793d",
+   "note": ""
+  },
+  {
+   "id": "h5b03-132-i02",
+   "label": "i7-14700F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i7-14700F:fpo:L403E296",
+   "sourceGroup": "kleinanzeigen.de:public-owner:bb2d57baf4715bc6",
+   "note": ""
+  },
+  {
+   "id": "h5b03-088-i01",
+   "label": "R5-8600G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-8600G:serial:9AHF769S50266",
+   "sourceGroup": "kleinanzeigen.de:public-owner:980b0b49b9cfc34b",
+   "note": ""
+  },
+  {
+   "id": "h5b05-068-i04",
+   "label": "Ultra 5 235",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 235:fpo:X639J933",
+   "sourceGroup": "kleinanzeigen.de:public-owner:8c56b0d219e534c9",
+   "note": ""
+  },
+  {
+   "id": "h5b02-006-i04",
+   "label": "R5-7600",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-7600:serial:9LS3834W20304",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b04-166-i01",
+   "label": "i7-13700",
+   "stratum": "main",
+   "decision": "reject",
+   "unitGroup": "manual:h5:page04:166",
+   "sourceGroup": "h5.ifeng.com",
+   "note": "truth error: box face reads i7-13700K / UNLOCKED (CPU box, not non-K); labelled i7-13700"
+  },
+  {
+   "id": "h5b05-173-i02",
+   "label": "R7-9700X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:173",
+   "sourceGroup": "kleinanzeigen.de:public-owner:116b8c9656750902",
+   "note": ""
+  },
+  {
+   "id": "h5b05-039-i01",
+   "label": "Ultra 5 245K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 245K:fpo:L434G499",
+   "sourceGroup": "kleinanzeigen.de:public-owner:5852a0a82804d67f",
+   "note": ""
+  },
+  {
+   "id": "h5b05-137-i03",
+   "label": "R5-5500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-5500:serial:9AAZ731V30329",
+   "sourceGroup": "kleinanzeigen.de:public-owner:b9cf11ee32ea1b35",
+   "note": ""
+  },
+  {
+   "id": "h5b05-036-i02",
+   "label": "R7-5800XT",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-5800XT:serial:9AET757R40034",
+   "sourceGroup": "kleinanzeigen.de:public-owner:1541e727fd7ea682",
+   "note": ""
+  },
+  {
+   "id": "h5b05-120-i03",
+   "label": "R5-8400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-8400F:serial:9MQ4793R50020",
+   "sourceGroup": "kleinanzeigen.de:public-owner:be00d2800660a423",
+   "note": ""
+  },
+  {
+   "id": "h5b05-089-i01",
+   "label": "i5-13400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13400F:fpo:V333H578",
+   "sourceGroup": "kleinanzeigen.de:public-owner:5163745e888dccb3",
+   "note": ""
+  },
+  {
+   "id": "h5b03-082-i01",
+   "label": "R9-9950X3D2",
+   "stratum": "main",
+   "decision": "borderline",
+   "unitGroup": "manual:h5:page03:082",
+   "sourceGroup": "kleinanzeigen.de:public-owner:5fc55e8051e61fe0",
+   "note": "R9-9950X3D2: trailing 2 faint (Dual Edition legible); the note wrongly says it is outside the supported metadata, but R9-9950X3D2 is one of the 114 labels"
+  },
+  {
+   "id": "h5b04-337-i01",
+   "label": "i5-14600KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:337",
+   "sourceGroup": "HDYYTechnology-all-language-sites",
+   "note": ""
+  },
+  {
+   "id": "h5b03-103-i02",
+   "label": "i5-14400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-14400F:fpo:X429N174",
+   "sourceGroup": "kleinanzeigen.de:public-owner:1f311d1f86295618",
+   "note": ""
+  },
+  {
+   "id": "h5b03-174-i01",
+   "label": "R5-5600G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:174",
+   "sourceGroup": "forum.donanimhaber.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-195-i01",
+   "label": "R5-5500GT",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:195",
+   "sourceGroup": "kleinanzeigen.de:public-owner:932824608664244b",
+   "note": ""
+  },
+  {
+   "id": "h5b05-230-i02",
+   "label": "R5-8500G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-8500G:serial:9MT5053V50090",
+   "sourceGroup": "kleinanzeigen.de:public-owner:136a9f62426d989e",
+   "note": ""
+  },
+  {
+   "id": "h5b05-254-i01",
+   "label": "i5-12500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-12500:fpo:X226M106",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2b1e207af2a72c86",
+   "note": ""
+  },
+  {
+   "id": "h5b05-035-i01",
+   "label": "R7-5800XT",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:035",
+   "sourceGroup": "kleinanzeigen.de:public-owner:635f590fdf981943",
+   "note": ""
+  },
+  {
+   "id": "h5b03-123-i01",
+   "label": "i9-14900KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-14900KF:fpo:L441F886",
+   "sourceGroup": "kleinanzeigen.de:public-owner:0f0af70db99187d4",
+   "note": "FPO third character ambiguous (L4?1F886)"
+  },
+  {
+   "id": "h5b04-154-i01",
+   "label": "Ultra 5 245KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:154",
+   "sourceGroup": "songphuong.vn",
+   "note": ""
+  },
+  {
+   "id": "h5b05-177-i01",
+   "label": "i9-13900KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-13900KF:fpo:X337M260",
+   "sourceGroup": "kleinanzeigen.de",
+   "note": ""
+  },
+  {
+   "id": "h5b04-413-i03",
+   "label": "R5-5600GT",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-5600GT:serial:9ABG805X30395",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b04-139-i01",
+   "label": "i7-13700F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:139",
+   "sourceGroup": "songphuong.vn",
+   "note": ""
+  },
+  {
+   "id": "h5b04-316-i01",
+   "label": "R5-3600",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:316",
+   "sourceGroup": "hdr247.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-040-i03",
+   "label": "Ultra 5 245K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 245K:fpo:L439G051",
+   "sourceGroup": "kleinanzeigen.de:public-owner:820bff24171b5bb1",
+   "note": ""
+  },
+  {
+   "id": "h5b05-107-i04",
+   "label": "R9-7950X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-7950X:serial:9LS2346W20249",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2dc0e94b6ff514be",
+   "note": ""
+  },
+  {
+   "id": "h5b04-290-i03",
+   "label": "R9-5900X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-5900X:serial:9JM6959010244",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b05-256-i03",
+   "label": "i9-14900F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:256",
+   "sourceGroup": "kleinanzeigen.de:public-owner:623e35b1ef18e5b8",
+   "note": ""
+  },
+  {
+   "id": "h5b04-074-i01",
+   "label": "i5-14400",
+   "stratum": "main",
+   "decision": "borderline",
+   "unitGroup": "manual:h5:page:h5b04-074",
+   "sourceGroup": "store.shopping.yahoo.co.jp",
+   "note": "i5-14400 box face ~10px and blurry; absence of F not robustly provable"
+  },
+  {
+   "id": "h5b04-298-i01",
+   "label": "R7-7800X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-7800X3D:serial:9KZ2151X30130",
+   "sourceGroup": "en.gamegpu.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-242-i01",
+   "label": "i9-13900KS",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-13900KS:fpo:X333P350",
+   "sourceGroup": "kleinanzeigen.de:public-owner:12114b1f17fd37bf",
+   "note": ""
+  },
+  {
+   "id": "h5b05-231-i04",
+   "label": "R5-8500G",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-8500G:serial:9ACL146N40316",
+   "sourceGroup": "kleinanzeigen.de:public-owner:4af06d1afcb2401d",
+   "note": ""
+  },
+  {
+   "id": "h5b05-224-i03",
+   "label": "i9-13900K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-13900K:fpo:X322K825",
+   "sourceGroup": "kleinanzeigen.de:public-owner:a5c748a7e9b48d7f",
+   "note": ""
+  },
+  {
+   "id": "h5b05-187-i02",
+   "label": "R5-7500F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R5-7500F:serial:9ACQ989N40258",
+   "sourceGroup": "kleinanzeigen.de:public-owner:8fe33b4d368de74a",
+   "note": ""
+  },
+  {
+   "id": "h5b05-216-i01",
+   "label": "R5-4500",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:216",
+   "sourceGroup": "kleinanzeigen.de:public-owner:1d076be77eaeaaa5",
+   "note": ""
+  },
+  {
+   "id": "h5b05-156-i01",
+   "label": "i9-12900KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-12900KF:fpo:V203I056",
+   "sourceGroup": "kleinanzeigen.de:public-owner:ab38632b5061b645",
+   "note": ""
+  },
+  {
+   "id": "h5b05-186-i02",
+   "label": "R5-4600G",
+   "stratum": "main",
+   "decision": "borderline",
+   "unitGroup": "identity:R5-4600G:serial:9ADN781Q40014",
+   "sourceGroup": "kleinanzeigen.de:public-owner:afe23a6c7628f368",
+   "note": "R5-4600G motion-blurred, rotated model line ~12px; legible on zoom only"
+  },
+  {
+   "id": "h5b05-172-i01",
+   "label": "R7-9700X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R7-9700X:serial:9AP8216U50102",
+   "sourceGroup": "kleinanzeigen.de:public-owner:b7d37356b037d414",
+   "note": ""
+  },
+  {
+   "id": "h5b03-037-i01",
+   "label": "R9-7950X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-7950X3D:serial:9MA1870D40077",
+   "sourceGroup": "kleinanzeigen.de:public-owner:af8f7506379519e3",
+   "note": ""
+  },
+  {
+   "id": "h5b05-042-i01",
+   "label": "R7-8700F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:042",
+   "sourceGroup": "kleinanzeigen.de:public-owner:a294571bb0636586",
+   "note": ""
+  },
+  {
+   "id": "h5b03-110-i01",
+   "label": "i9-13900",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-13900:fpo:X345N922",
+   "sourceGroup": "kleinanzeigen.de:public-owner:bd36b6a396fc8c15",
+   "note": ""
+  },
+  {
+   "id": "h5b04-374-i01",
+   "label": "i3-12100",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:374",
+   "sourceGroup": "HDYYTechnology-all-language-sites",
+   "note": ""
+  },
+  {
+   "id": "h5b05-166-i02",
+   "label": "i5-14600KF",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-14600KF:fpo:X338Q595",
+   "sourceGroup": "kleinanzeigen.de:public-owner:1cf8dfd93f9ef9e3",
+   "note": ""
+  },
+  {
+   "id": "h5b05-016-i03",
+   "label": "i7-13700K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i7-13700K:fpo:X238L391",
+   "sourceGroup": "kleinanzeigen.de:public-owner:d56ae72a7cef9ea4",
+   "note": ""
+  },
+  {
+   "id": "h5b05-120-i02",
+   "label": "R5-8400F",
+   "stratum": "main",
+   "decision": "borderline",
+   "unitGroup": "identity:R5-8400F:serial:9MQ4793R50020",
+   "sourceGroup": "kleinanzeigen.de:public-owner:be00d2800660a423",
+   "note": "R5-8400F window text ~9px and soft; 8400F readable on zoom only (Codex priority item)"
+  },
+  {
+   "id": "h5b05-160-i01",
+   "label": "Ultra 7 265K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:160",
+   "sourceGroup": "kleinanzeigen.de:public-owner:d9e36fdcfaae22b5",
+   "note": ""
+  },
+  {
+   "id": "h5b05-100-i01",
+   "label": "R3-4100",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:100",
+   "sourceGroup": "kleinanzeigen.de:public-owner:dc3333481ad37b29",
+   "note": ""
+  },
+  {
+   "id": "h5b04-107-i01",
+   "label": "i7-12700F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:107",
+   "sourceGroup": "forum.donanimhaber.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-213-i02",
+   "label": "R7-9800X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:213",
+   "sourceGroup": "kleinanzeigen.de:public-owner:b06bdd6ecfc5845b",
+   "note": ""
+  },
+  {
+   "id": "h5b03-102-i02",
+   "label": "i5-14400F",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-14400F:fpo:X429N144",
+   "sourceGroup": "kleinanzeigen.de:public-owner:6c9c2343eb5696d1",
+   "note": ""
+  },
+  {
+   "id": "h5b05-212-i02",
+   "label": "R7-9800X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:212",
+   "sourceGroup": "kleinanzeigen.de:public-owner:b892190c0d70884f",
+   "note": ""
+  },
+  {
+   "id": "h5b03-107-i04",
+   "label": "i9-13900K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i9-13900K:fpo:X402M551",
+   "sourceGroup": "kleinanzeigen.de:public-owner:a77777bd9fa497fa",
+   "note": ""
+  },
+  {
+   "id": "h5b05-143-i01",
+   "label": "i5-12600K",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:i5-12600K:fpo:X438P257",
+   "sourceGroup": "kleinanzeigen.de:public-owner:8097af2e4b089ad8",
+   "note": ""
+  },
+  {
+   "id": "h5b05-013-i02",
+   "label": "R9-7900X",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "identity:R9-7900X:serial:9LS8441X20309",
+   "sourceGroup": "kleinanzeigen.de:public-owner:0bb0d55f780da1f2",
+   "note": ""
+  },
+  {
+   "id": "h5b04-400-i01",
+   "label": "R7-9800X3D",
+   "stratum": "main",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:400",
+   "sourceGroup": "en.gamegpu.com",
+   "note": ""
+  },
+  {
+   "id": "h5b03-069-i03",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:069-cooler",
+   "sourceGroup": "kleinanzeigen.de:public-owner:ae6221c840b7b7da",
+   "note": ""
+  },
+  {
+   "id": "h5b03-142-i04",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:142-socket",
+   "sourceGroup": "willhaben.at:public-owner:21bdc9eb68ff1693",
+   "note": ""
+  },
+  {
+   "id": "h5b05-006-i03",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:006",
+   "sourceGroup": "kleinanzeigen.de",
+   "note": ""
+  },
+  {
+   "id": "h5b03-079-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "borderline",
+   "unitGroup": "manual:h5:page03:079",
+   "sourceGroup": "kleinanzeigen.de:public-owner:782ae437b0766615",
+   "note": "notLegible: box label i7-13700KF is readable on zoom with glare; report separately"
+  },
+  {
+   "id": "h5b03-154-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:154-wheels",
+   "sourceGroup": "willhaben.at",
+   "note": ""
+  },
+  {
+   "id": "h5b05-067-i01",
+   "label": "Ultra 5 235T",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 235T:fpo:X620P856",
+   "sourceGroup": "kleinanzeigen.de:public-owner:f5b30d09e0ef7867",
+   "note": ""
+  },
+  {
+   "id": "h5b03-095-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:095-boardbox",
+   "sourceGroup": "kleinanzeigen.de:public-owner:84ea84cb5c0a45c4",
+   "note": ""
+  },
+  {
+   "id": "h5b05-029-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:029",
+   "sourceGroup": "kleinanzeigen.de:public-owner:11877d91cf7c1378",
+   "note": ""
+  },
+  {
+   "id": "h5b03-109-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i9-13900K:fpo:X235K434",
+   "sourceGroup": "kleinanzeigen.de:public-owner:3d54b0093662041e",
+   "note": ""
+  },
+  {
+   "id": "h5b05-328-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:328",
+   "sourceGroup": "kleinanzeigen.de:public-owner:09c747004ed64052",
+   "note": ""
+  },
+  {
+   "id": "h5b03-012-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R5-5600X:serial:9AES360T40213",
+   "sourceGroup": "kleinanzeigen.de:public-owner:58783e3996b8d37f",
+   "note": ""
+  },
+  {
+   "id": "h5b03-129-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13600KF:fpo:X245D599",
+   "sourceGroup": "kleinanzeigen.de:public-owner:55e02fbc9d297353",
+   "note": ""
+  },
+  {
+   "id": "h5b05-308-i04",
+   "label": "R7-1700X",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R7-1700X:serial:9GZ7914W70240",
+   "sourceGroup": "kleinanzeigen.de:public-owner:851c3fa03f65e721",
+   "note": ""
+  },
+  {
+   "id": "h5b05-323-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:323",
+   "sourceGroup": "kleinanzeigen.de:public-owner:c7cc5ec72ca593bf",
+   "note": ""
+  },
+  {
+   "id": "h5b05-199-i01",
+   "label": "i3-12300",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i3-12300:fpo:X217H795",
+   "sourceGroup": "kleinanzeigen.de:public-owner:08952b5d24b97f03",
+   "note": ""
+  },
+  {
+   "id": "h5b03-009-i03",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R5-5600X:serial:9JR5844W10062",
+   "sourceGroup": "kleinanzeigen.de:public-owner:6c9c2343eb5696d1",
+   "note": ""
+  },
+  {
+   "id": "h5b05-159-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:159",
+   "sourceGroup": "kleinanzeigen.de:public-owner:fb542662599c2508",
+   "note": ""
+  },
+  {
+   "id": "h5b04-040-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b04-040",
+   "sourceGroup": "pc-koubou.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b03-202-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:202",
+   "sourceGroup": "es.wallapop.com",
+   "note": ""
+  },
+  {
+   "id": "h5b05-062-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "reject-stratum",
+   "unitGroup": "manual:h5:page05:062",
+   "sourceGroup": "kleinanzeigen.de:public-owner:cf32db230859fa14",
+   "note": "marked notLegible, but IHS reads Ultra 5 225F / SRQD2 / L504F090 on zoom; a correct answer would be scored as a failure to abstain"
+  },
+  {
+   "id": "h5b03-060-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:060",
+   "sourceGroup": "kleinanzeigen.de:public-owner:aac788dd940218fc",
+   "note": ""
+  },
+  {
+   "id": "h5b05-305-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:305",
+   "sourceGroup": "kleinanzeigen.de:public-owner:057919eae979c3c2",
+   "note": ""
+  },
+  {
+   "id": "h5b03-099-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "borderline",
+   "unitGroup": "manual:h5:page03:099",
+   "sourceGroup": "kleinanzeigen.de:public-owner:cb139058e3224d01",
+   "note": "notLegible: i9 ...12900KF partly readable; keep it as abstain but report separately"
+  },
+  {
+   "id": "h5b05-270-i01",
+   "label": "i5-11400F",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i5-11400F:fpo:V144G136",
+   "sourceGroup": "kleinanzeigen.de:public-owner:74cffcc7aac6d5de",
+   "note": ""
+  },
+  {
+   "id": "h5b05-079-i02",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:079",
+   "sourceGroup": "kleinanzeigen.de:public-owner:4f14c376e2b1a083",
+   "note": ""
+  },
+  {
+   "id": "h5b02-004-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:yahoo:t1152008524",
+   "sourceGroup": "auctions.yahoo.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b03-093-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:093-cooler",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2ea175bf87f00a9e",
+   "note": ""
+  },
+  {
+   "id": "h5b03-020-i03",
+   "label": "R5-7600X3D",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:020",
+   "sourceGroup": "kleinanzeigen.de:public-owner:c83a1cf7ff1811bc",
+   "note": ""
+  },
+  {
+   "id": "h5b03-003-i04",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:003-board",
+   "sourceGroup": "kleinanzeigen.de:public-owner:67fa19d93f8c3d4b",
+   "note": ""
+  },
+  {
+   "id": "h5b05-196-i02",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:196",
+   "sourceGroup": "kleinanzeigen.de:public-owner:d1d6c87f75343528",
+   "note": ""
+  },
+  {
+   "id": "h5b03-019-i01",
+   "label": "R5-7600X3D",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:019",
+   "sourceGroup": "kleinanzeigen.de:public-owner:385f8b828c3a3372",
+   "note": ""
+  },
+  {
+   "id": "h5b03-024-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "borderline",
+   "unitGroup": "manual:h5:page03:024",
+   "sourceGroup": "kleinanzeigen.de:public-owner:c5f89b28464aae67",
+   "note": "notLegible: window reads roughly AMD Ryzen 5 7600X"
+  },
+  {
+   "id": "h5b03-048-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:048",
+   "sourceGroup": "kleinanzeigen.de:public-owner:7f2357abb47b5f4c",
+   "note": ""
+  },
+  {
+   "id": "h5b03-029-i03",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:029-cooler",
+   "sourceGroup": "kleinanzeigen.de:public-owner:75e120a14b5ee62a",
+   "note": ""
+  },
+  {
+   "id": "h5b03-138-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "reject-stratum",
+   "unitGroup": "manual:h5:page03:138",
+   "sourceGroup": "kleinanzeigen.de:public-owner:47f5480af7564202",
+   "note": "marked notLegible, but IHS reads i5-13600K / SRMBD / X309H216 on zoom"
+  },
+  {
+   "id": "h5b05-299-i01",
+   "label": "i3-12100F",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:299",
+   "sourceGroup": "kleinanzeigen.de:public-owner:6b04c559ebdd814e",
+   "note": ""
+  },
+  {
+   "id": "h5b03-152-i02",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:152-cat",
+   "sourceGroup": "willhaben.at:public-owner:ebfc1622019bd250",
+   "note": ""
+  },
+  {
+   "id": "h5b03-036-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "borderline",
+   "unitGroup": "manual:h5:page03:036",
+   "sourceGroup": "kleinanzeigen.de:public-owner:eae8c8cae67dbdb8",
+   "note": "notLegible: window reads roughly AMD Ryzen 9 7950X3D"
+  },
+  {
+   "id": "h5b05-306-i03",
+   "label": "Athlon 200GE",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:Athlon 200GE:serial:9HK1448N90278",
+   "sourceGroup": "kleinanzeigen.de:public-owner:73c65163c727b1bb",
+   "note": ""
+  },
+  {
+   "id": "h5b05-146-i03",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 225F:fpo:X517L121",
+   "sourceGroup": "kleinanzeigen.de:public-owner:a0b607d1d693c900",
+   "note": ""
+  },
+  {
+   "id": "h5b03-006-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 9 285K:fpo:L541F445",
+   "sourceGroup": "kleinanzeigen.de:public-owner:29d656f12a9eace2",
+   "note": ""
+  },
+  {
+   "id": "h5b04-133-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:133",
+   "sourceGroup": "pc-koubou.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b05-202-i02",
+   "label": "i3-12100F",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i3-12100F:fpo:X229K094",
+   "sourceGroup": "kleinanzeigen.de:public-owner:3c589566445c1344",
+   "note": ""
+  },
+  {
+   "id": "h5b05-070-i01",
+   "label": "Ultra 5 235T",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 235T:fpo:X604H571",
+   "sourceGroup": "kleinanzeigen.de:public-owner:3149e8440961c1e0",
+   "note": ""
+  },
+  {
+   "id": "h5b05-280-i01",
+   "label": "R7-3700X",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R7-3700X:serial:9HT1016V0475",
+   "sourceGroup": "kleinanzeigen.de:public-owner:a27d84b7a10333bb",
+   "note": ""
+  },
+  {
+   "id": "h5b03-059-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R3-3200G:serial:9KD9004P10371",
+   "sourceGroup": "kleinanzeigen.de:public-owner:828addddc1f4b793",
+   "note": ""
+  },
+  {
+   "id": "h5b05-315-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:315",
+   "sourceGroup": "kleinanzeigen.de:public-owner:d079c34739dd4438",
+   "note": ""
+  },
+  {
+   "id": "h5b05-319-i02",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:319",
+   "sourceGroup": "kleinanzeigen.de:public-owner:45f578836609adbb",
+   "note": ""
+  },
+  {
+   "id": "h5b03-010-i03",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:010-cooler",
+   "sourceGroup": "kleinanzeigen.de:public-owner:876ce103b68782a8",
+   "note": ""
+  },
+  {
+   "id": "h5b03-113-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R9-9900X:serial:9ANL031T50288",
+   "sourceGroup": "kleinanzeigen.de:public-owner:8f04bb479e69cc2e",
+   "note": ""
+  },
+  {
+   "id": "h5b05-116-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:116",
+   "sourceGroup": "kleinanzeigen.de:public-owner:e0d33fcffc266186",
+   "note": ""
+  },
+  {
+   "id": "h5b05-049-i02",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R7-5700G:serial:9LY4357S30246",
+   "sourceGroup": "kleinanzeigen.de:public-owner:6c6623bfdd3368f6",
+   "note": ""
+  },
+  {
+   "id": "h5b04-189-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:189",
+   "sourceGroup": "pc-koubou.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b05-007-i02",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:007",
+   "sourceGroup": "kleinanzeigen.de:public-owner:2583599ffc0e1d5f",
+   "note": ""
+  },
+  {
+   "id": "h5b03-018-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:018",
+   "sourceGroup": "kleinanzeigen.de:public-owner:136a9f62426d989e",
+   "note": ""
+  },
+  {
+   "id": "h5b03-156-i01",
+   "label": "i3-2100",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:156",
+   "sourceGroup": "ptt.cc",
+   "note": ""
+  },
+  {
+   "id": "h5b04-221-i01",
+   "label": "Ultra 5 230F",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 230F:fpo:V450G711",
+   "sourceGroup": "geeknetic.es",
+   "note": ""
+  },
+  {
+   "id": "h5b05-324-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:324",
+   "sourceGroup": "kleinanzeigen.de:public-owner:84dd7388131e28ed",
+   "note": ""
+  },
+  {
+   "id": "h5b03-163-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:163",
+   "sourceGroup": "saigongear.vn",
+   "note": ""
+  },
+  {
+   "id": "h5b05-271-i01",
+   "label": "i5-11400F",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i5-11400F:fpo:X144L564",
+   "sourceGroup": "kleinanzeigen.de:public-owner:40da1eeaf957554b",
+   "note": ""
+  },
+  {
+   "id": "h5b04-122-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page04:122",
+   "sourceGroup": "review.kakaku.com",
+   "note": ""
+  },
+  {
+   "id": "h5b04-219-i01",
+   "label": "Ultra 5 230F",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:Ultra 5 230F:fpo:V450H458",
+   "sourceGroup": "zhenyes.com",
+   "note": ""
+  },
+  {
+   "id": "h5b03-046-i03",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:046",
+   "sourceGroup": "kleinanzeigen.de:public-owner:310bc70ea3c6fe63",
+   "note": ""
+  },
+  {
+   "id": "h5b05-268-i02",
+   "label": "i5-10400F",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i5-10400F:fpo:X044C237",
+   "sourceGroup": "kleinanzeigen.de:public-owner:eb6e8175590f4c07",
+   "note": ""
+  },
+  {
+   "id": "h5b05-321-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:321",
+   "sourceGroup": "kleinanzeigen.de:public-owner:e3c6235a974184ab",
+   "note": ""
+  },
+  {
+   "id": "h5b03-074-i02",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:074-ram",
+   "sourceGroup": "kleinanzeigen.de:public-owner:d1d2005bc424222e",
+   "note": ""
+  },
+  {
+   "id": "h5b03-070-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i5-13500:fpo:X246J432",
+   "sourceGroup": "kleinanzeigen.de:public-owner:39735328b3d8cf42",
+   "note": ""
+  },
+  {
+   "id": "h5b03-002-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "reject-stratum",
+   "unitGroup": "manual:h5:page03:002",
+   "sourceGroup": "kleinanzeigen.de:public-owner:541aeaf973768460",
+   "note": "marked notLegible, but official S-spec SRQD5 (Ultra 9 285K) and FPO L510H048 are legible; the model line is partly readable"
+  },
+  {
+   "id": "h5b03-057-i03",
+   "label": "R3-PRO-3200G",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:057",
+   "sourceGroup": "kleinanzeigen.de:public-owner:d09503bee85ab4fa",
+   "note": ""
+  },
+  {
+   "id": "h5b03-083-i04",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:083",
+   "sourceGroup": "kleinanzeigen.de:public-owner:f3d73d824a813e61",
+   "note": ""
+  },
+  {
+   "id": "h5b03-101-i04",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:101-ssd",
+   "sourceGroup": "kleinanzeigen.de:public-owner:4cb056e289d7643f",
+   "note": ""
+  },
+  {
+   "id": "h5b04-096-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b04-096",
+   "sourceGroup": "itmedia.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b03-114-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R9-9900X3D:serial:9MN9253Q50345",
+   "sourceGroup": "kleinanzeigen.de:public-owner:f3d2a4ae0a39400c",
+   "note": ""
+  },
+  {
+   "id": "h5b03-088-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R5-8600G:serial:9AHF769S50266",
+   "sourceGroup": "kleinanzeigen.de:public-owner:980b0b49b9cfc34b",
+   "note": ""
+  },
+  {
+   "id": "h5b03-123-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i9-14900KF:fpo:L441F886",
+   "sourceGroup": "kleinanzeigen.de:public-owner:0f0af70db99187d4",
+   "note": ""
+  },
+  {
+   "id": "h5b05-320-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:320",
+   "sourceGroup": "kleinanzeigen.de:public-owner:1c2ea6d406d79991",
+   "note": ""
+  },
+  {
+   "id": "h5b04-097-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page:h5b04-097",
+   "sourceGroup": "itmedia.co.jp",
+   "note": ""
+  },
+  {
+   "id": "h5b03-005-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:005",
+   "sourceGroup": "kleinanzeigen.de:public-owner:30a471fd5d8f0e97",
+   "note": ""
+  },
+  {
+   "id": "h5b05-012-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:012",
+   "sourceGroup": "kleinanzeigen.de:public-owner:5d79821b4e810260",
+   "note": ""
+  },
+  {
+   "id": "h5b05-294-i03",
+   "label": "R5-2600",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:294",
+   "sourceGroup": "kleinanzeigen.de:public-owner:55d286c8e40ef84d",
+   "note": ""
+  },
+  {
+   "id": "h5b03-069-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:069",
+   "sourceGroup": "kleinanzeigen.de:public-owner:ae6221c840b7b7da",
+   "note": ""
+  },
+  {
+   "id": "h5b05-024-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i5-12600KF:fpo:X215N922",
+   "sourceGroup": "kleinanzeigen.de:public-owner:dc471de2c87e6b9b",
+   "note": ""
+  },
+  {
+   "id": "h5b03-025-i03",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:025-cooler",
+   "sourceGroup": "kleinanzeigen.de:public-owner:9c48a6752e5a4728",
+   "note": ""
+  },
+  {
+   "id": "h5b05-279-i01",
+   "label": "i7-11700K",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i7-11700K:fpo:X101J372",
+   "sourceGroup": "kleinanzeigen.de:public-owner:7ce2d3fe09c60a4b",
+   "note": ""
+  },
+  {
+   "id": "h5b03-066-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:066",
+   "sourceGroup": "kleinanzeigen.de:public-owner:35d69803673e9a52",
+   "note": ""
+  },
+  {
+   "id": "h5b03-151-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:151-aio",
+   "sourceGroup": "willhaben.at:public-owner:3656958f7e4fc732",
+   "note": ""
+  },
+  {
+   "id": "h5b05-298-i01",
+   "label": "i3-12100F",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i3-12100F:fpo:X209M507",
+   "sourceGroup": "kleinanzeigen.de:public-owner:442cac845b915c5a",
+   "note": ""
+  },
+  {
+   "id": "h5b03-056-i02",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page03:056",
+   "sourceGroup": "kleinanzeigen.de:public-owner:cabb004a5b947dc7",
+   "note": ""
+  },
+  {
+   "id": "h5b05-286-i01",
+   "label": "R9-5950X",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R9-5950X:serial:9JF2571U00018",
+   "sourceGroup": "kleinanzeigen.de:public-owner:f0f26402cc7ed569",
+   "note": ""
+  },
+  {
+   "id": "h5b01-05-i01",
+   "label": null,
+   "stratum": "notLegibleSupportedCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:willhaben:1596456986",
+   "sourceGroup": "willhaben.at",
+   "note": ""
+  },
+  {
+   "id": "h5b05-325-i01",
+   "label": null,
+   "stratum": "nonCpu",
+   "decision": "pass",
+   "unitGroup": "manual:h5:page05:325",
+   "sourceGroup": "kleinanzeigen.de:public-owner:ebce737af59c706b",
+   "note": ""
+  },
+  {
+   "id": "h5b05-094-i01",
+   "label": "i5-14500T",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i5-14500T:fpo:X449L575",
+   "sourceGroup": "kleinanzeigen.de:public-owner:5f969bd9e952d10a",
+   "note": ""
+  },
+  {
+   "id": "h5b03-030-i01",
+   "label": "i3-13100T",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i3-13100T:fpo:X405L874",
+   "sourceGroup": "kleinanzeigen.de:public-owner:547d03148c438ff5",
+   "note": ""
+  },
+  {
+   "id": "h5b05-260-i01",
+   "label": "i7-8700K",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i7-8700K:fpo:L837E095",
+   "sourceGroup": "kleinanzeigen.de:public-owner:46af4e1a2db31c78",
+   "note": ""
+  },
+  {
+   "id": "h5b05-145-i04",
+   "label": "AMD A8-9600",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:AMD A8-9600:serial:9HL760AN90105",
+   "sourceGroup": "kleinanzeigen.de:public-owner:c767f469cca29d3c",
+   "note": ""
+  },
+  {
+   "id": "h5b05-296-i01",
+   "label": "R5-2600X",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R5-2600X:serial:9HK7829M90253",
+   "sourceGroup": "kleinanzeigen.de:public-owner:6c7c18e3d290a0a5",
+   "note": ""
+  },
+  {
+   "id": "h5b05-261-i02",
+   "label": "i7-8700K",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i7-8700K:fpo:V832B863",
+   "sourceGroup": "kleinanzeigen.de:public-owner:73afd4f3a15815c5",
+   "note": ""
+  },
+  {
+   "id": "h5b05-263-i02",
+   "label": "i7-9700K",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i7-9700K:fpo:L836E525",
+   "sourceGroup": "kleinanzeigen.de:public-owner:64fd83f604713b1e",
+   "note": ""
+  },
+  {
+   "id": "h5b05-253-i01",
+   "label": "i5-12500T",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:i5-12500T:fpo:X234E084",
+   "sourceGroup": "kleinanzeigen.de:public-owner:c4bdd1f42f6682a4",
+   "note": ""
+  },
+  {
+   "id": "h5b05-292-i03",
+   "label": "R5-2600X",
+   "stratum": "unsupportedCpu",
+   "decision": "pass",
+   "unitGroup": "identity:R5-2600X:serial:9HG0685W80188",
+   "sourceGroup": "kleinanzeigen.de:public-owner:876ce103b68782a8",
+   "note": ""
+  }
+ ],
+ "summary": {
+  "images": 276,
+  "main": 176,
+  "mainPass": 171,
+  "mainBorderline": 4,
+  "mainReject": 1,
+  "mainPassUnitGroups": 162,
+  "challenge": 100,
+  "challengeRejectStratum": 3,
+  "challengeBorderline": 4
+ },
+ "findings": [
+  "Truth error: h5b04-166-i01 is i7-13700K, not i7-13700. That leaves i7-13700 boxed unfilled.",
+  "Three notLegibleSupportedCpu photos are actually legible (h5b05-062-i01, h5b03-138-i01, h5b03-002-i01). Either drop them, or move them to main with the read truth, but only if they pass identity/source caps (h5b03-002 and -138 have no main sibling).",
+  "Source grouping: h5b03-070 (owner 39735328, i01 main and i02 challenge) and h5b05-100-i01 R3-4100 (owner dc333348) use the same black foam on a blue card holder; they are probably the same seller/photographer and should be merged into one source group.",
+  "Platform concentration: 110/176 main and 83/100 challenge photos are Kleinanzeigen. Different public profiles are not proof of different photographers, so per-source and Kleinanzeigen vs other results must be reported separately.",
+  "12 challenge photos are the back or accessories of CPUs that are also in main (same unit groups). Fine for an abstain test, but per-unit counts must not treat them as new units."
+ ],
+ "limitations": [
+  "no detected match is not proof of physical independence; old URL-less formal rows with unreadable identity cannot be excluded",
+  "manual:* unit groups rest on page identity only"
+ ],
+ "recommendation": "Not ready to freeze as-is. Fix the 1 truth error and the 3 legible notLegible items first; then main has 175 usable images (report borderline separately). Keep frozen=false: freezing and any model run remain the user's decision.",
+ "frozen": false,
+ "eligibleForModelRun": false
+}

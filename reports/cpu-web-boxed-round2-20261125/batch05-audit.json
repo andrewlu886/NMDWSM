@@ -1,0 +1,468 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "model": "R3-3200G",
+      "title": "AMD Ryzen 3 3200G - 3.6GHz Quad Core (YD3200C5FHBOX) Processor for sale online | eBay",
+      "sourceUrl": "https://www.ebay.com/p/5034585650",
+      "imageUrl": "https://i.ebayimg.com/images/g/WPIAAeSwbFlpm8ct/s-l1200.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:R3-3200G:b02466d182",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R3-3200G\\盒裝\\codex_r2_20261125_R3-3200G_b02466d182.jpg",
+      "sha256": "b02466d18282a596beeefd160a34c84d3932e7fc35c9392f7a64091673a03a3d",
+      "size": [
+        900,
+        1200
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 388200,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.ebayimg.com/images/g/WPIAAeSwbFlpm8ct/s-l1200.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R3-3200G",
+        "serialCandidate": "4G04400M20626"
+      },
+      "entityGroup": "codexr2:R3-3200G:source:b02466d182",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Some serials ambiguous; exact candidate strings not used as identity until reviewer confirms. Physical independence unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R3-3200G\\盒裝\\codex_r2_20261125_R3-3200G_b02466d182.jpg",
+        "sha256": "b02466d18282a596beeefd160a34c84d3932e7fc35c9392f7a64091673a03a3d",
+        "pixelHash": "934c8c8d6676bc93a15560238f072db3440a3dcfd9b972a125c5fb95538aab59",
+        "dhash": "5055918657258123788",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1980,
+        "matches": []
+      }
+    },
+    {
+      "model": "R5-4600G",
+      "title": " – Computify.in",
+      "sourceUrl": "https://computify.in/products/amd-ryzen-5-4600g-4-2-ghz-am4-socket-6-cores-12-threads-used-cpu",
+      "imageUrl": "https://computify.in/cdn/shop/files/WhatsApp_Image_2026-05-24_at_5.47.56_PM_1_326703f5-ca37-4edc-ab9d-70a6413d7801.jpg?v=1779757608&width=1445",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:R5-4600G:5cf35e9046",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\codex_r2_20261125_R5-4600G_5cf35e9046.jpg",
+      "sha256": "5cf35e90467688d6ed6ef11949b83c3dd3c0d71bee8057622cdb82326800c770",
+      "size": [
+        1280,
+        1280
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 199137,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://computify.in/cdn/shop/files/WhatsApp_Image_2026-05-24_at_5.47.56_PM_1_326703f5-ca37-4edc-ab9d-70a6413d7801.jpg?v=1779757608&width=1445",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R5-4600G",
+        "serial": "9LK2168R20197"
+      },
+      "entityGroup": "codexr2:R5-4600G:9LK2168R20197",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Some serials ambiguous; exact candidate strings not used as identity until reviewer confirms. Physical independence unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\codex_r2_20261125_R5-4600G_5cf35e9046.jpg",
+        "sha256": "5cf35e90467688d6ed6ef11949b83c3dd3c0d71bee8057622cdb82326800c770",
+        "pixelHash": "0353a4fd72b7dc8f010dc16ea4f7ec0fceddb40a8e43dfbf61a70a86f03835fd",
+        "dhash": "2603698880989563430",
+        "width": 1280,
+        "height": 1280
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1980,
+        "matches": []
+      }
+    },
+    {
+      "model": "R5-8400F",
+      "title": "amd ryzen 5 8400f processor (6 core / 12 threads 65w Sri Lanka | Ubuy",
+      "sourceUrl": "https://www.ubuy.com.lk/en/productde/JSIZWDLCW-amd-ryzen-5-8400f",
+      "imageUrl": "https://m.media-amazon.com/images/I/51KwC%2B-2b0L.jpg?aicid=community-reviews",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:R5-8400F:7e0dee221b",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-8400F\\盒裝\\codex_r2_20261125_R5-8400F_7e0dee221b.jpg",
+      "sha256": "7e0dee221bcc8ff42f2e9ee060f5e48f59c2c779ecf7a02458caac10463f891f",
+      "size": [
+        1196,
+        810
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 48446,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://m.media-amazon.com/images/I/51KwC%2B-2b0L.jpg?aicid=community-reviews",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R5-8400F",
+        "serialCandidate": "9MC1053O40010"
+      },
+      "entityGroup": "codexr2:R5-8400F:source:7e0dee221b",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Some serials ambiguous; exact candidate strings not used as identity until reviewer confirms. Physical independence unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-8400F\\盒裝\\codex_r2_20261125_R5-8400F_7e0dee221b.jpg",
+        "sha256": "7e0dee221bcc8ff42f2e9ee060f5e48f59c2c779ecf7a02458caac10463f891f",
+        "pixelHash": "a8fc935b6d800e4de76a805872959c8134e3b8d724ad1364194816fd52a7501c",
+        "dhash": "13550495779139225238",
+        "width": 1196,
+        "height": 810
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1980,
+        "matches": []
+      }
+    },
+    {
+      "model": "R7-7700",
+      "title": "AMD Ryzen 7 7700 Processor (5.3 GHz, 8 Cores, Socket AM5) Boxed - 100-100000592BOX for sale online | eBay",
+      "sourceUrl": "https://www.ebay.com/p/28059035410",
+      "imageUrl": "https://i.ebayimg.com/images/g/8gcAAeSw0sFojRHW/s-l1200.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:R7-7700:c474465161",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-7700\\盒裝\\codex_r2_20261125_R7-7700_c474465161.jpg",
+      "sha256": "c4744651617987881d11286d8188bf10a5109b6d6e21135149e870959ba37c9f",
+      "size": [
+        1200,
+        894
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 230144,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.ebayimg.com/images/g/8gcAAeSw0sFojRHW/s-l1200.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-7700",
+        "serial": "9MF1959Q40040"
+      },
+      "entityGroup": "codexr2:R7-7700:9MF1959Q40040",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Some serials ambiguous; exact candidate strings not used as identity until reviewer confirms. Physical independence unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-7700\\盒裝\\codex_r2_20261125_R7-7700_c474465161.jpg",
+        "sha256": "c4744651617987881d11286d8188bf10a5109b6d6e21135149e870959ba37c9f",
+        "pixelHash": "c74e8dfeb3c67186854dce9c00e28766eb5689837054f31b9fbb32287215f9b3",
+        "dhash": "16672114845369187",
+        "width": 1200,
+        "height": 894
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1980,
+        "matches": []
+      }
+    },
+    {
+      "model": "R5-5500X3D",
+      "title": "AMD Ryzen 5 5500X3D 99MB Cache AM4 Interface 6-Core 12 Thread CPU | eBay",
+      "sourceUrl": "https://www.ebay.com/itm/227258384052",
+      "imageUrl": "https://i.ebayimg.com/images/g/EyAAAeSwu8RpqUlL/s-l1600.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:R5-5500X3D:3455a8d72c",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\codex_r2_20261125_R5-5500X3D_3455a8d72c.jpg",
+      "sha256": "3455a8d72c97ae192d87dbbbcfe6c186730530603e559b021d975cbee9cf086c",
+      "size": [
+        790,
+        1054
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 182908,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.ebayimg.com/images/g/EyAAAeSwu8RpqUlL/s-l1600.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R5-5500X3D"
+      },
+      "entityGroup": "codexr2:R5-5500X3D:source:3455a8d72c",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Some serials ambiguous; exact candidate strings not used as identity until reviewer confirms. Physical independence unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\codex_r2_20261125_R5-5500X3D_3455a8d72c.jpg",
+        "sha256": "3455a8d72c97ae192d87dbbbcfe6c186730530603e559b021d975cbee9cf086c",
+        "pixelHash": "fa2f1d06c2588156c0efa8b3a491e348f2cb6bd91519034fa769d1a713d6f4e2",
+        "dhash": "17350331585397974633",
+        "width": 790,
+        "height": 1054
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1980,
+        "matches": []
+      }
+    },
+    {
+      "model": "R7-8700F",
+      "title": "Доска объявлений - 999.md",
+      "sourceUrl": "https://999.md/ru/101593597",
+      "imageUrl": "https://i.simpalsmedia.com/999.md/BoardImages/900x900/77534d7f4a5c513889c1631fd7caf66e.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:R7-8700F:a789d8846e",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\codex_r2_20261125_R7-8700F_a789d8846e.jpg",
+      "sha256": "a789d8846ecbf7aab375a5268dffe1cddd400d474ebd9451b42809ccadde2d4a",
+      "size": [
+        1272,
+        1280
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 273910,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://i.simpalsmedia.com/999.md/BoardImages/900x900/77534d7f4a5c513889c1631fd7caf66e.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "R7-8700F",
+        "serial": "9AKS262N50035",
+        "opn": "100-000001590",
+        "lot": "2437SUE"
+      },
+      "entityGroup": "codexr2:R7-8700F:9AKS262N50035",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Some serials ambiguous; exact candidate strings not used as identity until reviewer confirms. Physical independence unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\codex_r2_20261125_R7-8700F_a789d8846e.jpg",
+        "sha256": "a789d8846ecbf7aab375a5268dffe1cddd400d474ebd9451b42809ccadde2d4a",
+        "pixelHash": "fa74d56d6306b8fcc7f730dcb0e36acac59596db943084baacd1553ca0eb6d7d",
+        "dhash": "11538363034569342977",
+        "width": 1272,
+        "height": 1280
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1980,
+        "matches": []
+      }
+    },
+    {
+      "model": "Ultra 9 285",
+      "title": "(アキバ入荷情報) Non-Kモデル最上位「Core Ultra 9 285」発売開始。価格は約11万円 - エルミタージュ秋葉原",
+      "sourceUrl": "https://www.gdm.or.jp/crew/2025/0307/578230",
+      "imageUrl": "https://www.gdm.or.jp/wp-content/uploads/2025/03/07/akiba_20250307_01_001-620x466.jpg",
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageEvidence": {
+        "method": "web image search result only"
+      },
+      "id": "codexr2:Ultra 9 285:c1457992f6",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285\\盒裝\\codex_r2_20261125_Ultra_9_285_c1457992f6.jpg",
+      "sha256": "c1457992f640cd88c7b331f2c1334453f00083acd4334b4918b86acf88060cb1",
+      "size": [
+        620,
+        466
+      ],
+      "appearance": "boxed",
+      "providedBy": "codex-web-research",
+      "reencoded": false,
+      "fetchStatus": "saved-original",
+      "downloadedBytes": 70499,
+      "imageResponseStatus": 200,
+      "finalImageUrl": "https://www.gdm.or.jp/wp-content/uploads/2025/03/07/akiba_20250307_01_001-620x466.jpg",
+      "trainable": false,
+      "split": null,
+      "claudeReviewStatus": "pending",
+      "claudeVerdict": "pending",
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "reading": {
+        "model": "Ultra 9 285"
+      },
+      "entityGroup": "codexr2:Ultra 9 285:source:c1457992f6",
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true,
+        "watermarkDetected": false,
+        "mosaicOrDigitalRedactionDetected": false,
+        "retouchedByCodex": false
+      },
+      "identityLimitation": "Some serials ambiguous; exact candidate strings not used as identity until reviewer confirms. Physical independence unverified.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285\\盒裝\\codex_r2_20261125_Ultra_9_285_c1457992f6.jpg",
+        "sha256": "c1457992f640cd88c7b331f2c1334453f00083acd4334b4918b86acf88060cb1",
+        "pixelHash": "3a9b55a4cb3d67559f2a7c8c7007aa2d55227d73255976cd1c9ce5d228eca8e0",
+        "dhash": "11579434592896629618",
+        "width": 620,
+        "height": 466
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 1980,
+        "matches": [
+          {
+            "scope": "formal",
+            "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285\\盒裝\\web_20261116_gdm285_1.jpg",
+            "sha256": "c1457992f640cd88c7b331f2c1334453f00083acd4334b4918b86acf88060cb1",
+            "shaMatch": true,
+            "pixelMatch": true,
+            "dhashDistance": 0,
+            "mae24Rgb": 0.0
+          }
+        ]
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

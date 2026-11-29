@@ -1,0 +1,127 @@
+{
+  "previousFingerprintAudit": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\preselection-v002-audit.json",
+  "previousFingerprintAuditSha256": "f98ad891609b54bc364a1266da55116fbe4519646afa4ce9b61e67303f46b683",
+  "imageBytesUnchanged": true,
+  "reclassificationChecks": [
+    {
+      "id": "h5b05-062-i01",
+      "visualTruth": {
+        "label": "Ultra 5 225F",
+        "sSpec": "SRQD2",
+        "fpo": "L504F090"
+      },
+      "referenceDocumentIdentityHits": [],
+      "otherCandidateReadingIdentityHits": [],
+      "otherSelectedIdentityHits": [],
+      "unitCountBeforeAddition": 0,
+      "sameUnitMaximumPassed": true,
+      "sourceCapPassed": true,
+      "sourceCountIfPromoted": 1,
+      "prospectiveMainCount": 176,
+      "fingerprintReferenceAndSelectedPassed": true,
+      "fixedQuotaTarget": 2,
+      "fixedQuotaActualBefore": 1,
+      "fixedQuotaAvailable": true,
+      "identityLimit": "No recorded identity collision; incomplete old identities prevent proof of physical independence.",
+      "decision": "promote-to-main"
+    },
+    {
+      "id": "h5b03-138-i01",
+      "visualTruth": {
+        "label": "i5-13600K",
+        "sSpec": "SRMBD",
+        "fpo": "X309H216"
+      },
+      "referenceDocumentIdentityHits": [],
+      "otherCandidateReadingIdentityHits": [],
+      "otherSelectedIdentityHits": [],
+      "unitCountBeforeAddition": 0,
+      "sameUnitMaximumPassed": true,
+      "sourceCapPassed": true,
+      "sourceCountIfPromoted": 1,
+      "prospectiveMainCount": 177,
+      "fingerprintReferenceAndSelectedPassed": true,
+      "fixedQuotaTarget": 1,
+      "fixedQuotaActualBefore": 1,
+      "fixedQuotaAvailable": false,
+      "identityLimit": "No recorded identity collision; incomplete old identities prevent proof of physical independence.",
+      "decision": "remove-from-selection",
+      "reason": "Readable photo cannot remain an abstain truth; fixed exact label/category quota already filled."
+    },
+    {
+      "id": "h5b03-002-i01",
+      "visualTruth": {
+        "label": "Ultra 9 285K",
+        "sSpec": "SRQD5",
+        "fpo": "L510H048"
+      },
+      "referenceDocumentIdentityHits": [],
+      "otherCandidateReadingIdentityHits": [],
+      "otherSelectedIdentityHits": [],
+      "unitCountBeforeAddition": 0,
+      "sameUnitMaximumPassed": true,
+      "sourceCapPassed": true,
+      "sourceCountIfPromoted": 1,
+      "prospectiveMainCount": 177,
+      "fingerprintReferenceAndSelectedPassed": true,
+      "fixedQuotaTarget": 1,
+      "fixedQuotaActualBefore": 1,
+      "fixedQuotaAvailable": false,
+      "identityLimit": "No recorded identity collision; incomplete old identities prevent proof of physical independence.",
+      "decision": "remove-from-selection",
+      "reason": "Readable photo cannot remain an abstain truth; fixed exact label/category quota already filled."
+    }
+  ],
+  "sourceMerges": [
+    {
+      "oldGroups": [
+        "kleinanzeigen.de:public-owner:39735328b3d8cf42",
+        "kleinanzeigen.de:public-owner:dc3333481ad37b29"
+      ],
+      "newGroup": "kleinanzeigen.de:review-merged-owner:39735328+dc333348",
+      "affectedIds": [
+        "h5b03-070-i01",
+        "h5b05-100-i01",
+        "h5b03-070-i02"
+      ],
+      "basis": "Possible same photographer; identical fixture."
+    }
+  ],
+  "unitMerges": [
+    {
+      "oldGroups": [
+        "identity:R5-4500:serial:9MJ3635W40276",
+        "manual:h5:page05:218"
+      ],
+      "newGroup": "possible-same-unit:R5-4500:h5b05-218+220",
+      "affectedIds": [
+        "h5b05-218-i02",
+        "h5b05-220-i02"
+      ],
+      "basis": "Cannot prove218 and220 different physical R5-4500 CPUs; do not propagate serial to218."
+    }
+  ],
+  "uncertainFpoGroup": {
+    "before": "identity:i9-14900KF:fpo:L441F886",
+    "after": "uncertain-fpo:i9-14900KF:h5b03-123",
+    "uncertainFpo": "L4?1F886",
+    "uncertainCharacterPositions1Based": [
+      3
+    ]
+  },
+  "sharedUnitWithMainIds": [
+    "h5b03-109-i02",
+    "h5b05-146-i03",
+    "h5b03-006-i02",
+    "h5b05-049-i02",
+    "h5b03-018-i01",
+    "h5b03-046-i03",
+    "h5b03-070-i02",
+    "h5b03-114-i02",
+    "h5b03-088-i02",
+    "h5b03-123-i02",
+    "h5b05-024-i01",
+    "h5b03-056-i02"
+  ],
+  "recognitionExecuted": false
+}

@@ -1,0 +1,22 @@
+{
+  "split": "models\\cpu-vision\\runs\\20261121-newbatch67\\split-manifest-v4.json",
+  "splitSha256": "9bda47f72f048e5803b506e342e7c7ab97d65606e3b41e356fbad7646460cc07",
+  "imagesOnDisk": 1502,
+  "manifestImages": 1502,
+  "admittedImages": 1037,
+  "excludedImages": 465,
+  "modelClasses": 114,
+  "classesBelow20TrainingGroups": 114,
+  "minimumTrainingGroupEstimate": 1,
+  "maximumTrainingGroupEstimate": 11,
+  "classesBelow20AllGroups": 114,
+  "maximumAllSplitGroupEstimate": 17,
+  "method": "沿用 v4 jointGroup，合併同型號人工 entityGroup／相同完整序號；相同 FPO 只作保守合併，已記錄不同完整序號的群不因同批號而合併。無識別資料的群組未獲證明是不同實體。",
+  "exactPhysicalCpuCountsAvailable": false,
+  "limitations": [
+    "沒有重新逐張看圖核實序號；相似度群組或不同賣家不證明不同 CPU。",
+    "同批號可有多顆；相同 FPO 的合併可能低估顆數。",
+    "缺 FPO/完整序號時，群組數也可能高估顆數；不得稱為準確實體顆數。",
+    "本清單忠實反映現有 v4 凍結資料；官方碼新發現的衝突與第47封待複核參考圖另待人工決定，未改原始 split。"
+  ]
+}

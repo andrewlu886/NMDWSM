@@ -1,0 +1,30 @@
+from review_helpers6 import annotate
+C={
+ 'h6b02-069-i01':('i5-13400F','盒裝','main',{'model':'i5-13400F','fpo':'X240N344'},'Blue retail box on wood, warm indoor light'),
+ 'h6b02-069-i02':('i5-13400F','散片','main',{'model':'i5-13400F','sSpec':'SRMBN','fpo':'X240N344'},'Same CPU in clamshell on wood'),
+ 'h6b02-071-i01':('R5-7600','盒裝','notLegibleSupportedCpu',{'serial':'9ACV335040277'},'Front of same carton; CPU window appears blank due reflection and sticker faces away'),
+ 'h6b02-071-i04':('R5-7600','盒裝','main',{'model':'AMD Ryzen 5 7600','serial':'9ACV335040277'},'Actual top label on carton on wood desk'),
+ 'h6b02-073-i01':('R5-7600X','散片','main',{'model':'AMD Ryzen 5 7600X','opn':'100-000000593'},'CPU in foam on open hand, keyboard behind; suffix X visible'),
+ 'h6b02-076-i01':('R7-7800X3D','散片','main',{'model':'AMD Ryzen 7 7800X3D','opn':'100-000000910','batch':'2329PGE','serialUncertain':'9KW6334T30134'},'CPU on black textured foam, pale laser text'),
+ 'h6b02-076-i02':('R7-7800X3D','散片','notLegibleSupportedCpu',{},'Same CPU contact side on foam'),
+ 'h6b02-080-i01':('R7-5800X','散片','main',{'model':'AMD Ryzen 7 5800X','opn':'100-000000063','batch':'2148SUS','serial':'9JR7956W10774'},'Used CPU under yellow illumination; full model faint but can be read',True,'Faint model row and streaked heatspreader; separate borderline review and score'),
+ 'h6b02-084-i01':('R5-3400G','散片','main',{'model':'AMD Ryzen 5 3400G'},'Loose CPU on light wood; model row readable, serial too soft'),
+ 'h6b02-084-i02':('R5-3400G','散片','notLegibleSupportedCpu',{},'Same CPU pin side on same wood'),
+ 'h6b02-087-i02':('R7-9700X','盒裝','main',{'model':'AMD Ryzen 7 9700X','opn':'100-100001404WOF'},'Upside-down top label on actual carton on wood table'),
+ 'h6b02-089-i01':('R5-7600X','散片','notLegibleSupportedCpu',{},'Very low contrast model row; last model character cannot be certified from this view'),
+ 'h6b02-090-i01':('R5-7600X','盒裝','notLegibleSupportedCpu',{},'CPU carton distant on motherboard box; complete model not visible'),
+ 'h6b02-091-i01':('R7-9800X3D','盒裝','main',{'model':'AMD Ryzen 7 9800X3D','serial':'9MT1261V50138','opn':'100-100001084WOF'},'Retail top label on black textured desk'),
+}
+annotate('02c',C,{
+ 'h6b02-075-i01':'Digital red redaction over serial on box label, excluded',
+ 'h6b02-079-i03':'Digital black redaction on box serial, excluded',
+ 'h6b02-079-i04':'Same redacted serial/photo gallery; no unmodified readable identity, excluded',
+ 'h6b02-078-i04':'Advertising diagram with digital callouts, excluded',
+ 'h6b02-081-i01':'Catalog render and gallery arrows, excluded',
+ 'h6b02-081-i02':'Text screenshot/product advertisement, excluded',
+ 'h6b02-082-i02':'Monitor menu screenshot, excluded',
+ 'h6b02-082-i03':'Monitor screen image, excluded',
+ 'h6b02-086-i04':'BIOS screen photo, excluded',
+ 'h6b02-094-i02':'CPU-Z screenshot, excluded',
+ 'h6b02-095-i01':'Screen-focused photo, excluded',
+})

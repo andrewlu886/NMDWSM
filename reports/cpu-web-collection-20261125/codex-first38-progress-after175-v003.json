@@ -1,0 +1,2797 @@
+{
+  "date": "2026-11-25",
+  "utc": "2026-11-24T19:24:22.144385+00:00",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261124-web-topup\\split-plan.json",
+  "baselineSha256": "94844730d8c43d2da6058a1d93532aa71d423fb8a50465ca51230feea2bcb49a",
+  "formalRows": 1555,
+  "first1531RowsUnchanged": true,
+  "totals": {
+    "target": 38,
+    "admitted": 24,
+    "approvedPendingTowardTarget": 13,
+    "missing": 1,
+    "extraApprovedPendingGroups": 3,
+    "actualApprovedPendingGroups": 16,
+    "sameEntityExtraViews": 1,
+    "actualApprovedPendingFiles": 17
+  },
+  "coverage": [
+    {
+      "model": "i5-13600KF",
+      "appearance": "bare",
+      "target": 2,
+      "admittedGroups": 2,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i5-13600KF:a63b486e22-cpu-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\散片\\i5-13600KF_散片_004.png",
+          "sha256": "16a1087a41c63e7627f11b31c015e4571784a8aa8e28fb019bed406ea72628a3",
+          "entityGroup": "web20261124:i5-13600KF:L305D930"
+        },
+        {
+          "id": "web20261124:i5-13600KF:fe0db00ddf-cpu-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\散片\\i5-13600KF_散片_005.png",
+          "sha256": "e09a863453cfb86379d02b26d3e09c23f94e2b7b809c8d7260ba1aeb79b11743",
+          "entityGroup": "web20261124:i5-13600KF:X329N021"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i5-14400F",
+      "appearance": "bare",
+      "target": 2,
+      "admittedGroups": 2,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i5-14400F:77ea7ba76a",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\散片\\i5-14400F_散片_004.jpg",
+          "sha256": "77ea7ba76aefde3dff743588960d150cf78aa5daad5840e240ac4aa0c48d637a",
+          "entityGroup": "web20261124:i5-14400F:X341N976"
+        },
+        {
+          "id": "web20261124:i5-14400F:293febe405",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\散片\\i5-14400F_散片_005.webp",
+          "sha256": "293febe4051e246ec43d3860cb5bbd5b153228259df1c5268c084d8e639e9c50",
+          "entityGroup": "web20261124:i5-14400F:X334P634"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i7-14700",
+      "appearance": "bare",
+      "target": 2,
+      "admittedGroups": 2,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i7-14700:0cd15467f6",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\散片\\i7-14700_散片_005.jpg",
+          "sha256": "0cd15467f68690418bd4a5b31d3376e37f4c0782eaacd693d776856a7279ef8a",
+          "entityGroup": "web20261124:i7-14700:X450G735"
+        },
+        {
+          "id": "web20261124:i7-14700:2f51d11552-cpu-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\散片\\i7-14700_散片_006.png",
+          "sha256": "9c77a8ce5585fda4e6958b50c3c2fd998af3aae48ac6a6bff113cf323125e66f",
+          "entityGroup": "web20261124:i7-14700:L432G103"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "Ultra 5 225",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:Ultra 5 225:fb846261ea-cpu-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225\\散片\\Ultra 5 225_散片_001.png",
+          "sha256": "23fa415bafb0350908ba4f2fbdcd9a1d0fd3bda73b66941bb4e14dee3ecf3ef0",
+          "entityGroup": "web20261124:Ultra 5 225:V434H707"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "Ultra 5 245",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 1,
+      "admittedFiles": [],
+      "approvedPendingFiles": [],
+      "reason": "Ultra 5 245 candidate rejected: SRQCS is officially assigned to Ultra 7 265T; original and crop retained."
+    },
+    {
+      "model": "Ultra 7 270K Plus",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:Ultra 7 270K Plus:b934ae0443-cpu-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 270K Plus\\散片\\Ultra 7 270K Plus_散片_004.png",
+          "sha256": "e6147039a2467efaa0cca6845a53bd3ee3a61ca3cf90979b7a95c3a6af56f676",
+          "entityGroup": "web20261124:Ultra 7 270K Plus:L601L426"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i5-14500",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i5-14500:01b3494a75",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14500\\散片\\i5-14500_散片_003.webp",
+          "sha256": "01b3494a757c18da0470079e2f74d169652c60f5ed3ab6f5bad45c2e658c2b59",
+          "entityGroup": "web20261124:i5-14500:X328N709"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i5-14600K",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i5-14600K:29818eb5fc",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600K\\散片\\i5-14600K_散片_006.jpg",
+          "sha256": "29818eb5fc370d1b89cdcb2a165ef707fc4a65babc1db9efb26756aea08d516a",
+          "entityGroup": "web20261124:i5-14600K:X334P426"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i7-13700K",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i7-13700K:dbc3808287",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\散片\\i7-13700K_散片_006.jpg",
+          "sha256": "dbc38082875dc846f8991a328c68d94461eab24d9b7e119d1432c3fff17cc378",
+          "entityGroup": "web20261124:i7-13700K:X250M427"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i7-14700F",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i7-14700F:46418d7698-cpu-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\散片\\i7-14700F_散片_005.png",
+          "sha256": "3d29382d369e22a54a700dbe928e62a53fed0b4c8674615d3818a3852e3f492d",
+          "entityGroup": "web20261124:i7-14700F:X416L577"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i9-13900",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i9-13900:f0c8156ee9",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900\\散片\\i9-13900_散片_005.jpg",
+          "sha256": "f0c8156ee95c281561664b9d2918137a9653809a9f7db793782e8e5ec41ccb96",
+          "entityGroup": "web20261124:i9-13900:X211N039"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i9-14900",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i9-14900:0b70600cc2",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900\\散片\\i9-14900_散片_001.jpg",
+          "sha256": "0b70600cc27bedcba2c12cc4be2894951f2b38415e2a55637aebc6609f460091",
+          "entityGroup": "web20261124:i9-14900:L334D990"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i9-14900F",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i9-14900F:2a23d8e45f-cpu-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900F\\散片\\i9-14900F_散片_001.png",
+          "sha256": "0440cc86febe5ba32aa62515dc67730084dc745540438e38f64c2b2a740cdd77",
+          "entityGroup": "web20261124:i9-14900F:X431N182"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "R5-8600G",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:R5-8600G:f9f18628b8",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\散片\\R5-8600G_散片_008.jpg",
+          "sha256": "f9f18628b8f41fe1ad690377c7110ef131d96751d208caf1016ca6f3ec9ea220",
+          "entityGroup": "web20261124:R5-8600G:9KY0228V30015"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i3-14100",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i3-14100:b62a630ef8",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\散片\\i3-14100_散片_035.webp",
+          "sha256": "b62a630ef8d06270f4d4cb8b9d6b841af2d6ce59bb654c9f3132f455efb61373",
+          "entityGroup": "web20261124:i3-14100:X341N944"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i3-14100F",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 2,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 1,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "claude20261125:i3-14100F:4656bf5438",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_4656bf5438.jpg",
+          "sha256": "4656bf5438b29af405e1a09b8d644c4f39e6cd7de51782ae07f5104ea9c9cdb1",
+          "entityGroup": "claude20261125:i3-14100F:X339P010"
+        },
+        {
+          "id": "claude20261125:i3-14100F:c52f3f977f",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_c52f3f977f.jpg",
+          "sha256": "c52f3f977f00b12324e6160c2348eba3136b5e28320e32cb68d18e28b4ab1015",
+          "entityGroup": "claude20261125:i3-14100F:V415H044"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "i7-12700F",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i7-12700F:27deae478f",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700F\\散片\\i7-12700F_散片_007.jpg",
+          "sha256": "27deae478f5bd004dc2cbfcd3dd5b5419dc7cc4759432d7f2ea393a2aacdbfa7",
+          "entityGroup": "web20261124:i7-12700F:V206G921"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i7-14700KF",
+      "appearance": "bare",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i7-14700KF:2f989b0ff7-cpu-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\散片\\i7-14700KF_散片_006.png",
+          "sha256": "7151c5a18aabb7eeb70b31d3eb2f08a4888870994dc10d46971e000cedcdb99f",
+          "entityGroup": "web20261124:i7-14700KF:L335E813"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "R5-5600XT",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 2,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 1,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "claude20261125:R5-5600XT:269c5c2b7e",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_269c5c2b7e.jpg",
+          "sha256": "269c5c2b7e68ad850f9acffcf06ac2bb030c4e18c8aba4ff456ef47568af8046",
+          "entityGroup": "claude20261125:R5-5600XT:box:9AES312T40678"
+        },
+        {
+          "id": "claude20261125:R5-5600XT:7ac4eed430",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_7ac4eed430.jpg",
+          "sha256": "7ac4eed430ce7cc28b18f9602755fd5c6581e9d78816bfb8210159bbddb1b319",
+          "entityGroup": "claude20261125:R5-5600XT:box:9AER360T40523"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "R7-5700",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "claude20261125:R7-5700:1132dc91e5",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\claude_20261125_R7-5700_1132dc91e5.jpg",
+          "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+          "entityGroup": "claude20261125:R7-5700:box:9ABD868W30350"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "R7-8700F",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "claude20261125:R7-8700F:a313d4a299",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\claude_20261125_R7-8700F_a313d4a299.jpg",
+          "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+          "entityGroup": "claude20261125:R7-8700F:box:src-a313d4a299"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "Ultra 5 250K Plus",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:Ultra 5 250K Plus:20574a7eb8",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250K Plus\\盒裝\\Ultra 5 250K Plus_盒裝_002.jpg",
+          "sha256": "20574a7eb8235092edc35261475b1d9e5f7b8e9c96cee02cd4f6f1b5a3d77e50",
+          "entityGroup": "web20261124:Ultra 5 250K Plus:box:V621H877"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "Ultra 9 285K",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:Ultra 9 285K:52f761b058-label-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285K\\盒裝\\Ultra 9 285K_盒裝_006.png",
+          "sha256": "22286503b86d2526d9828ac3296bdfa03350d03ddef7cac3b41d26ec3e55c657",
+          "entityGroup": "web20261124:Ultra 9 285K:box:U56N8R6202440"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i9-12900K",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "codex20261125:i9-12900K:b4e3ad5ffe",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_b4e3ad5ffe.jpg",
+          "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+          "entityGroup": "codex20261125:i9-12900K:ATPO-U55T8R6303375"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "codex20261125:i9-12900KS:8998236c45",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+          "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+          "entityGroup": "codex20261125:i9-12900KS:box:U234E0X401084"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "i9-13900K",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i9-13900K:9a2a20f377-label-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900K\\盒裝\\i9-13900K_盒裝_008.png",
+          "sha256": "973cad5fa4c0019e49b222d704ec501d4af80c16ad378a7a100dd74ce2bc4d09",
+          "entityGroup": "web20261124:i9-13900K:box:U2X581V800409"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "codex20261125:i9-13900KS:9358f8b0ad",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+          "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+          "entityGroup": "codex20261125:i9-13900KS:box:src-z722417586"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "i9-14900KS",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:i9-14900KS:b8f08781fe-label-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KS\\盒裝\\i9-14900KS_盒裝_009.png",
+          "sha256": "c6e3a0ed0a250ba87dde93454b268faed2d4e0bfec178a8985898bf24327a7bb",
+          "entityGroup": "web20261124:i9-14900KS:box:M3KN425401020"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "R5-4600G",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "claude20261125:R5-4600G:cbafb20c5b-label-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+          "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+          "entityGroup": "claude20261125:R5-4600G:box:src-cbafb20c5b"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "R5-5500",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 2,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 1,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "claude20261125:R5-5500:6f37210268",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_6f37210268.jpg",
+          "sha256": "6f3721026874641bdf124293261b6d12deffe6708edd613adb4812610b75daab",
+          "entityGroup": "claude20261125:R5-5500:box:9LS1361W20465"
+        },
+        {
+          "id": "claude20261125:R5-5500:e3523d81c0",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_e3523d81c0.jpg",
+          "sha256": "e3523d81c061f72685d663765189eaa34c1d8a31cdd13d7a7debfd2ceada1fbe",
+          "entityGroup": "claude20261125:R5-5500:box:9LC5901020578"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "R5-5500X3D",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "claude20261125:R5-5500X3D:576f1c11e8",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\claude_20261125_R5-5500X3D_576f1c11e8.jpg",
+          "sha256": "576f1c11e8a7d6581cefe98a47cc6972c07b54009c6a8339a9254d64367b6638",
+          "entityGroup": "claude20261125:R5-5500X3D:box:src-576f1c11e8"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "R7-5800X3D",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 1,
+      "approvedPendingGroups": 0,
+      "pendingGroupsTowardTarget": 0,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [
+        {
+          "id": "web20261124:R7-5800X3D:d7c9b85c95-label-crop",
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X3D\\盒裝\\R7-5800X3D_盒裝_010.png",
+          "sha256": "db6dde1f002aeba546f62546c74452e9b117fe715af4d8688058ddf5f5f910cc",
+          "entityGroup": "web20261124:R7-5800X3D:box:9KP7114W20331"
+        }
+      ],
+      "approvedPendingFiles": [],
+      "reason": null
+    },
+    {
+      "model": "Ultra 5 235",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "codex20261125:Ultra 5 235:da4b85945b",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_20261125_Ultra_5_235_da4b85945b.jpg",
+          "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+          "entityGroup": "codex20261125:Ultra 5 235:box:src-da4b85945b"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "Ultra 5 250KF Plus",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "codex20261125:Ultra 5 250KF Plus:2263f995f4",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+          "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+          "entityGroup": "codex20261125:Ultra 5 250KF Plus:box:src-2263f995f4"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "model": "i9-12900",
+      "appearance": "boxed",
+      "target": 1,
+      "admittedGroups": 0,
+      "approvedPendingGroups": 1,
+      "pendingGroupsTowardTarget": 1,
+      "extraApprovedPendingGroups": 0,
+      "remaining": 0,
+      "admittedFiles": [],
+      "approvedPendingFiles": [
+        {
+          "id": "codex20261125:i9-12900:5fe3fba4c0",
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+          "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+          "entityGroup": "codex20261125:i9-12900:box:src-5fe3fba4c0"
+        }
+      ],
+      "reason": null
+    }
+  ],
+  "approvedPendingImages": [
+    {
+      "id": "claude20261125:i3-14100F:4656bf5438",
+      "model": "i3-14100F",
+      "appearance": "bare",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_4656bf5438.jpg",
+      "sha256": "4656bf5438b29af405e1a09b8d644c4f39e6cd7de51782ae07f5104ea9c9cdb1",
+      "size": [
+        1200,
+        900
+      ],
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/q1193587867",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/bf67adf8fc1fec88bb96a8061f115fb1dde5773c302100562f99e77e606acbb8/i-img1200x900-1753162822366399ndfmsy31.jpg",
+      "pageType": "used-auction real photo",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "reading": {
+        "sSpec": "SRMX2",
+        "fpo": "X339P010"
+      },
+      "entityGroup": "claude20261125:i3-14100F:X339P010",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          14,
+          34.2,
+          "cpu訓練\\i5-12600K\\散片\\i5-12600K_散片_030.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_4656bf5438.jpg",
+        "sha256": "4656bf5438b29af405e1a09b8d644c4f39e6cd7de51782ae07f5104ea9c9cdb1",
+        "pixelHash": "4835fba548346208fb15f01d3d3071d20e669c5263c42d68c71fb73cfd58bf49",
+        "dhash": "7261144581293788393",
+        "dhashHex": "64c4c48686c4cce9",
+        "width": 1200,
+        "height": 900
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "codexVerdict": "pass",
+      "visualVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:i3-14100F:4656bf5438",
+        "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/q1193587867",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/bf67adf8fc1fec88bb96a8061f115fb1dde5773c302100562f99e77e606acbb8/i-img1200x900-1753162822366399ndfmsy31.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "4c6cb4296e26809d74226ffa597046ced06f50f222ba01862c1a281341aa342d",
+            "error": null
+          },
+          "finalUrl": "https://auctions.yahoo.co.jp/jp/auction/q1193587867",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "b12aaf1a1a0094fab82c30f498f02f9fe0affcb19bcf2b2224df67d34b20e4cb",
+          "bytes": 121112,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/bf67adf8fc1fec88bb96a8061f115fb1dde5773c302100562f99e77e606acbb8/i-img1200x900-1753162822366399ndfmsy31.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "4656bf5438b29af405e1a09b8d644c4f39e6cd7de51782ae07f5104ea9c9cdb1",
+          "bytes": 137058,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "codexReason": "Current decision follows the independent review and subsequent user decision; historical source-access limitations remain recorded.",
+      "countsTowardQuota": true,
+      "imageToPageMatchVerified": true,
+      "historicalCodexReason": "Model i3-14100F, SRMX2, X339P010 read directly; used CPU photo, full chip and no watermark. Public source HTML includes exact image URL. Following direct user clarification, ordinary CDN GET succeeded200; remote SHA equals local; robots401/403 recorded.",
+      "verdict": "pass",
+      "countsAsNewGroup": true,
+      "approvalBasis": "Bridge166/170 and previous independent reviews",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "first-round"
+    },
+    {
+      "id": "claude20261125:i3-14100F:c52f3f977f",
+      "model": "i3-14100F",
+      "appearance": "bare",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_c52f3f977f.jpg",
+      "sha256": "c52f3f977f00b12324e6160c2348eba3136b5e28320e32cb68d18e28b4ab1015",
+      "size": [
+        1080,
+        1080
+      ],
+      "sourceUrl": "https://jp.mercari.com/item/m34079383337",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m34079383337_1.jpg?1731781621",
+      "pageType": "used-marketplace real photo in tray",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "reading": {
+        "sSpec": "SRMX2",
+        "fpo": "V415H044"
+      },
+      "entityGroup": "claude20261125:i3-14100F:V415H044",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          18,
+          35.3,
+          "cpu訓練\\R7-5800XT\\散片\\R7-5800XT_散片_003.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_c52f3f977f.jpg",
+        "sha256": "c52f3f977f00b12324e6160c2348eba3136b5e28320e32cb68d18e28b4ab1015",
+        "pixelHash": "a250568ce19761e05f94269d23ee8a0c5fba278ab4b61ebd2a9746b327d6a085",
+        "dhash": "18027077044351227703",
+        "dhashHex": "fa2d0b0f6f275737",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "codexVerdict": "pass",
+      "visualVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:i3-14100F:c52f3f977f",
+        "sourceUrl": "https://jp.mercari.com/item/m34079383337",
+        "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m34079383337_1.jpg?1731781621",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://jp.mercari.com",
+            "robotsStatus": 200,
+            "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+            "error": null
+          },
+          "finalUrl": "https://jp.mercari.com/item/m34079383337",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "62f691a3cefbb21bd4389bc7f3143cbc62474bfb144a676948a79363b7be2bd0",
+          "bytes": 536911,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://static.mercdn.net",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m34079383337_1.jpg?1731781621",
+          "contentType": "image/jpeg",
+          "sha256": "c52f3f977f00b12324e6160c2348eba3136b5e28320e32cb68d18e28b4ab1015",
+          "bytes": 111873,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "codexReason": "Current decision follows the independent review and subsequent user decision; historical source-access limitations remain recorded.",
+      "countsTowardQuota": false,
+      "imageToPageMatchVerified": true,
+      "historicalCodexReason": "Model i3-14100F, SRMX2, V415H044 read directly. Chip ~350px wide, clear markings accepted under readable-at-native exception. Public source HTML includes exact image URL. Following direct user clarification, ordinary CDN GET succeeded200; remote SHA equals local; robots401/403 recorded.",
+      "verdict": "pass",
+      "countsAsNewGroup": true,
+      "approvalBasis": "Bridge166/170 and previous independent reviews",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "extra-approved-group"
+    },
+    {
+      "id": "claude20261125:R5-5500:6f37210268",
+      "model": "R5-5500",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_6f37210268.jpg",
+      "sha256": "6f3721026874641bdf124293261b6d12deffe6708edd613adb4812610b75daab",
+      "size": [
+        1254,
+        1672
+      ],
+      "sourceUrl": "https://hardverapro.hu/apro/ryzen_5_5500_box/friss.html",
+      "imageUrl": "https://cdn.rios.hu/dl/uad/2026-01/7391902/img_4488.jpg",
+      "pageType": "used-marketplace real photo of box label",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "reading": {
+        "model": "AMD Ryzen 5 5500",
+        "serial": "9LS1361W20465"
+      },
+      "entityGroup": "claude20261125:R5-5500:box:9LS1361W20465",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          8,
+          76.1,
+          "cpu訓練\\R5-5500\\盒裝\\R5-5500_盒裝_001.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_6f37210268.jpg",
+        "sha256": "6f3721026874641bdf124293261b6d12deffe6708edd613adb4812610b75daab",
+        "pixelHash": "efcab06559d495e3767638d4484ad4a7703ba6d7857b74e9f64196bcd2fff221",
+        "dhash": "18229690164536315084",
+        "dhashHex": "fcfcde9e9e9e8ccc",
+        "width": 1254,
+        "height": 1672
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "codexVerdict": "pass",
+      "visualVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5500:6f37210268",
+        "sourceUrl": "https://hardverapro.hu/apro/ryzen_5_5500_box/friss.html",
+        "imageUrl": "https://cdn.rios.hu/dl/uad/2026-01/7391902/img_4488.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://hardverapro.hu",
+            "robotsStatus": 200,
+            "robotsSha256": "a205d7b0a7ed55f53b7b5088b3ccf91ce0b6b728c20faf819e6c144c14ef3bb6",
+            "error": null
+          },
+          "finalUrl": "https://hardverapro.hu/apro/ryzen_5_5500_box/friss.html?_tc=1",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "e72274d4701e20319ce0436e45530cc45c737381c9ae0bef52ccdcd75c9ae5df",
+          "bytes": 54417,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://cdn.rios.hu",
+            "robotsStatus": 200,
+            "robotsSha256": "a205d7b0a7ed55f53b7b5088b3ccf91ce0b6b728c20faf819e6c144c14ef3bb6",
+            "error": null
+          },
+          "finalUrl": "https://cdn.rios.hu/dl/uad/2026-01/7391902/img_4488.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "6f3721026874641bdf124293261b6d12deffe6708edd613adb4812610b75daab",
+          "bytes": 517260,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "codexReason": "Current decision follows the independent review and subsequent user decision; historical source-access limitations remain recorded.",
+      "countsTowardQuota": true,
+      "imageToPageMatchVerified": false,
+      "historicalCodexReason": "Real AMD Ryzen5 5500 box label, serial 9LS1361W20465 directly readable. Original rotated90 degrees; no need modify original. Public page and image policy checks passed; remote bytes equal local SHA.",
+      "verdict": "pass",
+      "countsAsNewGroup": true,
+      "approvalBasis": "Bridge166/170 and previous independent reviews",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "first-round"
+    },
+    {
+      "id": "claude20261125:R5-5500:e3523d81c0",
+      "model": "R5-5500",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_e3523d81c0.jpg",
+      "sha256": "e3523d81c061f72685d663765189eaa34c1d8a31cdd13d7a7debfd2ceada1fbe",
+      "size": [
+        1080,
+        1080
+      ],
+      "sourceUrl": "https://item.fril.jp/8df7006b4f4358d0d21aa48e74f5b758",
+      "imageUrl": "https://img.fril.jp/img/810048770/l/2772819087.JPG?1768207666",
+      "pageType": "used-marketplace real photo of box label",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "reading": {
+        "model": "AMD Ryzen 5 5500",
+        "serial": "9LC5901020578"
+      },
+      "entityGroup": "claude20261125:R5-5500:box:9LC5901020578",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          16,
+          62.0,
+          "cpu訓練\\R5-5500\\散片\\R5-5500_散片_001.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_e3523d81c0.jpg",
+        "sha256": "e3523d81c061f72685d663765189eaa34c1d8a31cdd13d7a7debfd2ceada1fbe",
+        "pixelHash": "1452a3f618ecbe0f00fe8eb701efedf36782e45ecf4ba9e655623b97712d9b0e",
+        "dhash": "3522026850337879698",
+        "dhashHex": "30e0c0c287c6f692",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "codexVerdict": "pass",
+      "visualVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5500:e3523d81c0",
+        "sourceUrl": "https://item.fril.jp/8df7006b4f4358d0d21aa48e74f5b758",
+        "imageUrl": "https://img.fril.jp/img/810048770/l/2772819087.JPG?1768207666",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://item.fril.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "9f715d0a66c0ef67fd155c097d2a236ff635e900b3edaf55122fe3f0bfa77f63",
+            "error": null
+          },
+          "finalUrl": "https://item.fril.jp/8df7006b4f4358d0d21aa48e74f5b758",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "897dcbe1df34b33eff6682ffce1b35ec920c12d4644be9798d12c86358f8583a",
+          "bytes": 129791,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://img.fril.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "02d30f2c732bf0e3f4ba3b0e07b444b22703b73cb42dc2b1b24b2b8683feba0d",
+            "error": null
+          },
+          "finalUrl": "https://img.fril.jp/img/810048770/l/2772819087.JPG?1768207666",
+          "contentType": "image/jpeg",
+          "sha256": "e3523d81c061f72685d663765189eaa34c1d8a31cdd13d7a7debfd2ceada1fbe",
+          "bytes": 188879,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "codexReason": "Current decision follows the independent review and subsequent user decision; historical source-access limitations remain recorded.",
+      "countsTowardQuota": false,
+      "imageToPageMatchVerified": true,
+      "historicalCodexReason": "Real AMD Ryzen5 5500 label, serial 9LC5901020578 directly readable. Preprinted distributor certificate at right, not a marketplace watermark; source and image publicly available; remote SHA equals local. Other historical box serials partly unreadable; physical independence not asserted.",
+      "verdict": "pass",
+      "countsAsNewGroup": true,
+      "approvalBasis": "Bridge166/170 and previous independent reviews",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "extra-approved-group"
+    },
+    {
+      "id": "claude20261125:R7-5700:1132dc91e5",
+      "model": "R7-5700",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\claude_20261125_R7-5700_1132dc91e5.jpg",
+      "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+      "size": [
+        1000,
+        1000
+      ],
+      "sourceUrl": "https://www.olx.ua/d/uk/obyavlenie/groviy-komplekt-ryzen-7-5700-box-b450-plata-kuler-IDXZ2SK.html",
+      "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/3bggzh0pxoxv3-UA/image;s=1000x1000",
+      "pageType": "used-marketplace real photo of box window",
+      "robots": {
+        "page": "robots-unavailable",
+        "image": true
+      },
+      "reading": {
+        "opn": "100-000000743",
+        "lot": "2346SUS",
+        "serial": "9ABD868W30350"
+      },
+      "entityGroup": "claude20261125:R7-5700:box:9ABD868W30350",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          15,
+          51.2,
+          "cpu訓練\\R5-7600\\散片\\R5-7600_散片_007.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\claude_20261125_R7-5700_1132dc91e5.jpg",
+        "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+        "pixelHash": "eb8a9d4cb50cabac9b955fc29dc636f5c1f2807be6ec1fe20334591c12ba8d53",
+        "dhash": "13974817590835405025",
+        "dhashHex": "c1f0868e9e9fe0e1",
+        "width": 1000,
+        "height": 1000
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "codexVerdict": "pass",
+      "visualVerdict": "uncertain-readable-identifiers",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R7-5700:1132dc91e5",
+        "sourceUrl": "https://www.olx.ua/d/uk/obyavlenie/groviy-komplekt-ryzen-7-5700-box-b450-plata-kuler-IDXZ2SK.html",
+        "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/3bggzh0pxoxv3-UA/image;s=1000x1000",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": false,
+            "origin": "https://www.olx.ua",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null
+          },
+          "status": "not-fetched-policy-unavailable-or-disallowed"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://ireland.apollo.olxcdn.com",
+            "robotsStatus": 200,
+            "robotsSha256": "20f5d55761cb6f10f41bd157b0bcdfa84481deef50fca3c4b78944da65216b80",
+            "error": null
+          },
+          "finalUrl": "https://ireland.apollo.olxcdn.com/v1/files/3bggzh0pxoxv3-UA/image;s=1000x1000",
+          "contentType": "image/jpeg",
+          "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+          "bytes": 110117,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "codexReason": "Current decision follows the independent review and subsequent user decision; historical source-access limitations remain recorded.",
+      "countsTowardQuota": true,
+      "imageToPageMatchVerified": false,
+      "userDecision": "三張都收",
+      "userDecisionEvidence": "AI Bridge main170, directly referenced by user in this turn",
+      "sourcePageVerified": false,
+      "historicalCodexReason": "OPN100-000000743, lot2346SUS and candidate serial9ABD868W30350 are faint; source item410Gone through web tool, page robots403 in local audit. CDN image alone does not establish publicly available source page. Not counted.",
+      "verdict": "pass",
+      "countsAsNewGroup": true,
+      "approvalBasis": "Bridge166/170 and previous independent reviews",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "first-round"
+    },
+    {
+      "id": "claude20261125:R7-8700F:a313d4a299",
+      "model": "R7-8700F",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\claude_20261125_R7-8700F_a313d4a299.jpg",
+      "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+      "sourceUrl": "https://jp.mercari.com/item/m20553748442",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-marketplace real photo of retail box window; model text readable",
+      "reading": {
+        "model": "AMD Ryzen 7 8700F",
+        "opn": "100-000001590",
+        "serial": "soft, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R7-8700F:box:src-a313d4a299",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          16,
+          64.2,
+          "cpu訓練\\R5-8500G\\盒裝\\R5-8500G_盒裝_002.jpg"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-8700F\\盒裝\\claude_20261125_R7-8700F_a313d4a299.jpg",
+        "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+        "pixelHash": "3926003f536726416b1c62fb97054141536ec0f970bfa283fd423af64590a263",
+        "dhash": "13968349133409529900",
+        "dhashHex": "c1d98b878382b02c",
+        "width": 1079,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "codexVisualVerdict": "pass",
+      "codexDedupVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R7-8700F:a313d4a299",
+        "sourceUrl": "https://jp.mercari.com/item/m20553748442",
+        "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://static.mercdn.net",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m20553748442_1.jpg?1776402948",
+          "contentType": "image/jpeg",
+          "sha256": "a313d4a299a9377cc37ca2641b6facef728bc54302165a2dee6fcc76a9ef063a",
+          "bytes": 122977,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "liveSourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainingExecuted": false,
+      "codexVerdict": "pass",
+      "approvalStatus": "await-source-evidence-from-claude",
+      "codexReading": {
+        "model": "AMD Ryzen 7 8700F",
+        "opn": "100-000001590",
+        "serial": null,
+        "serialReadStatus": "not reliable; not used"
+      },
+      "notes": [
+        "Full retail box with window, 8700F readable.",
+        "Compared6 same-model formal images.",
+        "Live product page404; CDN200 and SHA matches. No claim that source page currently works."
+      ],
+      "userDecision": "三張都收",
+      "userDecisionEvidence": "AI Bridge main170, directly referenced by user in this turn",
+      "sourcePageVerified": false,
+      "verdict": "pass",
+      "claudeVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "approvalBasis": "Bridge166/170 and previous independent reviews",
+      "codexReason": "Current decision follows the independent review and subsequent user decision; historical source-access limitations remain recorded.",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "first-round"
+    },
+    {
+      "id": "claude20261125:R5-4600G:cbafb20c5b-label-crop",
+      "model": "R5-4600G",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+      "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+      "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+      "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+      "robots": {
+        "page": "robots-unavailable",
+        "image": "robots-unavailable"
+      },
+      "pageType": "shop real photo of box label; crop removes shop stickers on the upper box",
+      "reading": {
+        "model": "AMD Ryzen 5 4600G",
+        "serial": "too small, not used for grouping"
+      },
+      "entityGroup": "claude20261125:R5-4600G:box:src-cbafb20c5b",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": "crop",
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+        "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+        "cropBoxXYXY": [
+          90,
+          460,
+          800,
+          800
+        ],
+        "size": [
+          710,
+          340
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1666,
+        "hits": [],
+        "nearest": [
+          13,
+          62.8,
+          "cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_001.jpg"
+        ]
+      },
+      "derivedFrom": "claude20261125:R5-4600G:cbafb20c5b",
+      "mustShareSplitWith": "claude20261125:R5-4600G:cbafb20c5b",
+      "countsAsIndependentCpu": false,
+      "cropVerification": {
+        "pixelEquality": true,
+        "size": [
+          710,
+          340
+        ],
+        "cropBoxXYXY": [
+          90,
+          460,
+          800,
+          800
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-4600G\\盒裝\\claude_20261125_R5-4600G_cbafb20c5b_label-crop.png",
+        "sha256": "d2f9d538c478fc6a38dfcfd51856bcaac792fb789ba241bddd26c1d28e5ea728",
+        "pixelHash": "9dc399d1e752baf6109b4a01285f6a0f6d2eb9cf4af581adaa55dbf8ba6fbcdd",
+        "dhash": "18365396598134078314",
+        "dhashHex": "fedefee6e6f2fb6a",
+        "width": 710,
+        "height": 340
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "codexVisualVerdict": "pass",
+      "codexDedupVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-4600G:cbafb20c5b",
+        "sourceUrl": "https://www.blibli.com/p/processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang/ps--LIU-70026-00293",
+        "imageUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.static-src.com",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/103/MTA-148709018/no-brand_processor-amd-ryzen-5-4600g-box-3-7ghz-garansi-3-tahun-semarang_full02.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "cbafb20c5bf73a9e878e600824b94bb154f9bf5734eb2b2b08b57c030a5a2b33",
+          "bytes": 54179,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "liveSourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainingExecuted": false,
+      "codexVerdict": "pass-derivative",
+      "approvalStatus": "await-source-evidence-from-claude",
+      "codexReading": {
+        "model": "AMD Ryzen 5 4600G",
+        "serial": null,
+        "serialReadStatus": "too small; not used"
+      },
+      "notes": [
+        "Compared9 same-model formal images.",
+        "Model4600G readable on retail label.",
+        "Live source page403; CDN200 and SHA matches.",
+        "Crop removes upper-box shop overlay, no clone/fill/repainting."
+      ],
+      "kind": "boxed-label-crop",
+      "parentIncludedInFutureAdmission": false,
+      "userDecision": "三張都收",
+      "userDecisionEvidence": "AI Bridge main170, directly referenced by user in this turn",
+      "sourcePageVerified": false,
+      "verdict": "pass-derivative",
+      "claudeVerdict": "pass-derivative",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "approvalBasis": "Bridge166/170 and previous independent reviews",
+      "codexReason": "Current decision follows the independent review and subsequent user decision; historical source-access limitations remain recorded.",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "first-round"
+    },
+    {
+      "model": "i9-12900K",
+      "appearance": "boxed",
+      "sourceUrl": "https://www.ebay.com/p/12051106709",
+      "imageUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+      "publicImageSearchEvidence": {
+        "query": "i9 12900K box bottom label batch serial number",
+        "observedImageUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+        "sourcePageFetch": "403; page access NOT verified",
+        "collectionStatus": "pending-source-review; do not count as approved"
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://www.ebay.com/p/12051106709",
+        "imageUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "reason": "User excludes Facebook; eBay robots preamble prohibits non-search-engine automated access.",
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public requests despite robots restrictions",
+            "accessMethod": "ordinary GET only; stop at actual403/login/challenge; no evasion, cookies, proxy, or auth bypass"
+          },
+          "finalUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+          "bytes": 278887,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900K:b4e3ad5ffe",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_b4e3ad5ffe.jpg",
+      "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+      "size": [
+        1200,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 278887,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "sourcePageAccessVerified": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass",
+      "claudeVerdict": "pass",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_b4e3ad5ffe.jpg",
+        "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+        "pixelHash": "1fc3c544ef590d7c0224376709e405897b63641b647c549f1ef26d6f2cb057c3",
+        "dhash": "3636930136296928007",
+        "dhashHex": "3278f8b08ee43307",
+        "width": 1200,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_b4e3ad5ffe.jpg",
+        "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+        "pixelHash": "1fc3c544ef590d7c0224376709e405897b63641b647c549f1ef26d6f2cb057c3",
+        "dhash": "3636930136296928007",
+        "dhashHex": "3278f8b08ee43307",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "selectionReason": "Readable retail label i9-12900K/SRL4H/SN U55T8R6303375. Right-side FPO is out of focus. Public image CDN GET200; live product page403, so source association remains unverified.",
+      "kind": "boxed-label",
+      "reading": {
+        "model": "i9-12900K",
+        "sSpec": "SRL4H",
+        "fpo": null,
+        "serial": "U55T8R6303375",
+        "fpoReadStatus": "unreadable-do-not-infer"
+      },
+      "entityGroup": "codex20261125:i9-12900K:ATPO-U55T8R6303375",
+      "sameModelFormalImagesVisuallyCompared": 19,
+      "identityNotes": "Old box fronts lack readable identifiers; no same-serial match observed, not proof of physical independence. Provisional entity based on readable ATPO, pending FPO review.",
+      "officialModelSpecSource": "https://www.intel.com/content/www/us/en/products/sku/134599/intel-core-i912900k-processor-30m-cache-up-to-5-20-ghz/ordering.html",
+      "verdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "approvalBasis": "Bridge166/170 and previous independent reviews",
+      "codexReason": "Current decision follows the independent review and subsequent user decision; historical source-access limitations remain recorded.",
+      "sourcePageVerified": false,
+      "userDecision": "收",
+      "userDecisionEvidence": "Bridge166, confirmed by main170 and prior user request",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "first-round"
+    },
+    {
+      "model": "Ultra 5 235",
+      "appearance": "boxed",
+      "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_1.jpg?1739867032",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://jp.mercari.com/item/m35758921428",
+        "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_1.jpg?1739867032",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://jp.mercari.com",
+            "robotsStatus": 200,
+            "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+            "error": null
+          },
+          "finalUrl": "https://jp.mercari.com/item/m35758921428",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "4b7026a5195f45af4a7160d23f301130359c5e05e1b91d0de89d93b885ce627b",
+          "bytes": 536928,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://static.mercdn.net",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m35758921428_1.jpg?1739867032",
+          "contentType": "image/jpeg",
+          "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+          "bytes": 73134,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:Ultra 5 235:da4b85945b",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_20261125_Ultra_5_235_da4b85945b.jpg",
+      "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+      "size": [
+        810,
+        1080
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 73134,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass",
+      "claudeVerdict": "pass",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_20261125_Ultra_5_235_da4b85945b.jpg",
+        "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+        "pixelHash": "83cb06a0b5f18853461095e5472a16a2daa7f9b00ea4214ac922899f730cc9c5",
+        "dhash": "12537169133260566303",
+        "dhashHex": "adfcf8e6e4fcef1f",
+        "width": 810,
+        "height": 1080
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_20261125_Ultra_5_235_da4b85945b.jpg",
+        "sha256": "da4b85945b134a9f53331a06d33a19bb7606bc859918c9b84c956b07ecc4fa1e",
+        "pixelHash": "83cb06a0b5f18853461095e5472a16a2daa7f9b00ea4214ac922899f730cc9c5",
+        "dhash": "12537169133260566303",
+        "dhashHex": "adfcf8e6e4fcef1f",
+        "width": 810,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "selectionReason": "Ultra5 235 box front only; no FPO/SN visible.",
+      "reading": {
+        "model": "Intel Core Ultra 5 235",
+        "serial": null
+      },
+      "entityGroup": "codex20261125:Ultra 5 235:box:src-da4b85945b",
+      "groupingNote": "Source-photo group; no readable serial; independentUnitVerified=false.",
+      "sourcePageAccessVerified": true,
+      "ruleBasis": "Bridge166 new model-on-box criterion",
+      "verdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "approvalBasis": "Bridge166/170 and previous independent reviews",
+      "codexReason": "Current decision follows the independent review and subsequent user decision; historical source-access limitations remain recorded.",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "first-round"
+    },
+    {
+      "id": "codex20261125:i9-12900KS:8998236c45",
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-17922421862658pksed.jpg",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+      "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 104622,
+      "reencoded": false,
+      "sourcePageAccessVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourcePageEvidence": {
+        "file": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-discovery08.json",
+        "pageSha256": "f0f525fba5a4ca17cbd3cf2e9c1d9ee3367c0ffc7298cf525869db3b1f34f267",
+        "status": "public-page-200-before-rate-limit",
+        "imageUrlSeenInHtml": true,
+        "laterSourcePageStatus": 429,
+        "note": "No page retry, login, proxy, or challenge workaround; ordinary public image GET"
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z706179972",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-17922421862658pksed.jpg",
+        "sourceUrlCheck": {
+          "status": "unavailable",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/users/c6f6e96bffd1d27a72e2eed3e315a7d1341b7467/i-img900x1200-17922421862658pksed.jpg",
+          "contentType": "image/jpg",
+          "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+          "bytes": 104622,
+          "status": "public-response"
+        }
+      },
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "claudeVerdict": "pass",
+      "codexVerdict": "pass",
+      "fetchStatus": "saved-original",
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+        "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+        "pixelHash": "02f4090c9ca470964845fc4bc16df71bb9f033b4034e3eab1064f02a1f5ff1b6",
+        "dhash": "18013517891697160368",
+        "dhashHex": "f9fcdf1531c0b0b0",
+        "width": 900,
+        "height": 1200
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_8998236c45.jpg",
+        "sha256": "8998236c455823c98c315cb89f0800c0d3b76607180f47edc7872fa180bdd0fb",
+        "pixelHash": "02f4090c9ca470964845fc4bc16df71bb9f033b4034e3eab1064f02a1f5ff1b6",
+        "dhash": "18013517891697160368",
+        "dhashHex": "f9fcdf1531c0b0b0",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "claudeReviewStatus": "reviewed",
+      "countsAsNewGroup": true,
+      "admissionExecuted": false,
+      "entityGroup": "codex20261125:i9-12900KS:box:U234E0X401084",
+      "groupingBasis": "box serial and FPO; distinct from the accepted X208M159 / oldgroup:533 extra view",
+      "readings": {
+        "model": "i9-12900KS",
+        "sSpec": "SRLDD",
+        "fpo": "X204P096",
+        "serialNumber": "U234E0X401084",
+        "productCode": "BX8071512900KS"
+      },
+      "qualityNotes": [
+        "Clean genuine outer-box label photo; exact model visible.",
+        "Same gallery includes bare CPU X204P096 and partial serial 01084, retained only as identity evidence.",
+        "Not the earlier accepted X208M159 box. No formal fingerprint or text-index hit; independentUnitVerified remains false pending cross-review."
+      ],
+      "proposedNewGroup": true,
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-review-codex-batch03.json",
+      "verdict": "pass",
+      "admissionStatus": "approved-pending-only",
+      "countsTowardQuota": true,
+      "quotaRole": "first-round"
+    },
+    {
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490913bdn.jpg",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490913bdn.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://paypayfleamarket.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "1831649d0b8ac3230cd9681b4a8470c4c6da06ac50b7489bcfd706b009f6bcb5",
+            "error": null
+          },
+          "finalUrl": "https://paypayfleamarket.yahoo.co.jp/item/z722417586",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "b06270f3dc422a5f6f610c06a37ba3fb99d2c15136db40fe64cb86e36d41cbe8",
+          "bytes": 394771,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/c5f154d62637ccf2a39bb6064f8cd6bb43ee3659/i-img900x1200-1794409494490913bdn.jpg",
+          "contentType": "image/jpg",
+          "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+          "bytes": 95155,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-13900KS:9358f8b0ad",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+      "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+      "size": [
+        900,
+        1200
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 95155,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass",
+      "claudeVerdict": "pass",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+        "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+        "pixelHash": "565067b41e3a04f2763ba1c09c3b2352527bfc60a04ad16c5246abf75e8fcf41",
+        "dhash": "9442750212273294512",
+        "dhashHex": "830b6349c94b4cb0",
+        "width": 900,
+        "height": 1200
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_9358f8b0ad.jpg",
+        "sha256": "9358f8b0ad19f176a7e2c5a88386df940812393f0acaea81099740d98243c477",
+        "pixelHash": "565067b41e3a04f2763ba1c09c3b2352527bfc60a04ad16c5246abf75e8fcf41",
+        "dhash": "9442750212273294512",
+        "dhashHex": "830b6349c94b4cb0",
+        "width": 900,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "claudeReviewStatus": "reviewed",
+      "countsAsNewGroup": true,
+      "admissionExecuted": false,
+      "entityGroup": "codex20261125:i9-13900KS:box:src-z722417586",
+      "groupingBasis": "source-photo group; serial/FPO not used until independently read",
+      "readings": {
+        "model": "i9-13900KS",
+        "sSpec": "SRMBX",
+        "productCode": "BX8071513900KS",
+        "fpo": null,
+        "serialNumber": null
+      },
+      "qualityNotes": [
+        "Clean genuine outer-box bottom label; exact model visible.",
+        "Another front image in this gallery has promotional overlay and is excluded; this selected label image has none.",
+        "Please independently read the small batch/serial; no unconfirmed serial is used as an entity key."
+      ],
+      "proposedNewGroup": true,
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-review-codex-batch03.json",
+      "verdict": "pass",
+      "admissionStatus": "approved-pending-only",
+      "countsTowardQuota": true,
+      "quotaRole": "first-round"
+    },
+    {
+      "model": "i9-12900",
+      "appearance": "boxed",
+      "sourceUrl": "https://dgc.com.vn/cpu-intel-core-i9-12900-2-4ghz-turbo-up-to-5-1ghz-16-nhan-24-luong-30mb-cache-65w-socket-intel-lga-1700-alder-lake/",
+      "imageUrl": "https://dgc.com.vn/wp-content/uploads/2024/07/65691-cpu-intel-core-i9-12900-at-2.jpg",
+      "publicImageSearchEvidence": {
+        "method": "Exact image/source pair observed in public image search",
+        "date": "2026-11-25",
+        "sourcePageMatchVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://dgc.com.vn/cpu-intel-core-i9-12900-2-4ghz-turbo-up-to-5-1ghz-16-nhan-24-luong-30mb-cache-65w-socket-intel-lga-1700-alder-lake/",
+        "imageUrl": "https://dgc.com.vn/wp-content/uploads/2024/07/65691-cpu-intel-core-i9-12900-at-2.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://dgc.com.vn",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://dgc.com.vn/cpu-intel-core-i9-12900-2-4ghz-turbo-up-to-5-1ghz-16-nhan-24-luong-30mb-cache-65w-socket-intel-lga-1700-alder-lake/",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "4c20706ef4a284b7871f4d4f756f7fcc84c955a6c2e30ff7ebfe808542770c00",
+          "bytes": 238634,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://dgc.com.vn",
+            "robotsStatus": 404,
+            "robotsSha256": null,
+            "error": null
+          },
+          "finalUrl": "https://dgc.com.vn/wp-content/uploads/2024/07/65691-cpu-intel-core-i9-12900-at-2.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+          "bytes": 348884,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900:5fe3fba4c0",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+      "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+      "size": [
+        2080,
+        2080
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 348884,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass",
+      "claudeVerdict": "pass",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+        "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+        "pixelHash": "182a7b41d87e9bb4ed31a3bf300b9a3bf62bfd8c6179df6594c5dc30bb464352",
+        "dhash": "7023769860403960583",
+        "dhashHex": "6179717979791b07",
+        "width": 2080,
+        "height": 2080
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900\\盒裝\\codex_20261125_i9-12900_5fe3fba4c0.jpg",
+        "sha256": "5fe3fba4c026c82c7428345ab83610d7ce19fa8ba56e1725768f1dbaa3426b8b",
+        "pixelHash": "182a7b41d87e9bb4ed31a3bf300b9a3bf62bfd8c6179df6594c5dc30bb464352",
+        "dhash": "7023769860403960583",
+        "dhashHex": "6179717979791b07",
+        "width": 2080,
+        "height": 2080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "claudeReviewStatus": "reviewed",
+      "countsAsNewGroup": true,
+      "admissionExecuted": false,
+      "entityGroup": "codex20261125:i9-12900:box:src-5fe3fba4c0",
+      "groupingBasis": "source-photo group; no readable serial",
+      "readings": {
+        "model": "i9-12900",
+        "socket": "LGA1700",
+        "fpo": null,
+        "serialNumber": null
+      },
+      "qualityNotes": [
+        "Genuine box photo with scuffs and physical shop price stickers.",
+        "Printed i9-12900 / LGA1700 is clear. No digital seller watermark or overlay."
+      ],
+      "proposedNewGroup": true,
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-review-codex-batch03.json",
+      "verdict": "pass",
+      "admissionStatus": "approved-pending-only",
+      "countsTowardQuota": true,
+      "quotaRole": "first-round"
+    },
+    {
+      "model": "Ultra 5 250KF Plus",
+      "appearance": "boxed",
+      "sourceUrl": "https://www.ple.com.au/products/682751/intel-core-ultra-5-250kf-plus-arrow-lake-refresh-18-core-18-thread-up-to-53ghz-lga1851-cpu-no-hsfno-igpu-retail-box",
+      "imageUrl": "https://plecom.imgix.net/iil-464471-682751.jpg?auto=format&fill=solid&fill-color=ffffff&fit=fillmax&h=1000&w=1000",
+      "publicImageSearchEvidence": {
+        "method": "Public image search matched source URL and exact image URL; no seller identity retained",
+        "date": "2026-11-25",
+        "sourcePageVerified": false
+      },
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://www.ple.com.au/products/682751/intel-core-ultra-5-250kf-plus-arrow-lake-refresh-18-core-18-thread-up-to-53ghz-lga1851-cpu-no-hsfno-igpu-retail-box",
+        "imageUrl": "https://plecom.imgix.net/iil-464471-682751.jpg?auto=format&fill=solid&fill-color=ffffff&fit=fillmax&h=1000&w=1000",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.ple.com.au",
+            "robotsStatus": 200,
+            "robotsSha256": "eaeaa8d3511d1622227d89707d995b8b1f0902f5b86fdbe58882d1cef260d4d7",
+            "error": null
+          },
+          "finalUrl": "https://www.ple.com.au/products/682751/intel-core-ultra-5-250kf-plus-arrow-lake-refresh-18-core-18-thread-up-to-53ghz-lga1851-cpu-no-hsfno-igpu-retail-box",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "c5a62598efda22ddab9d00bec6fa9ce7b7214397b973dd8f853917bdd18a5a1b",
+          "bytes": 296962,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://plecom.imgix.net",
+            "robotsStatus": 200,
+            "robotsSha256": "41dea18baf0c8bff07d96b8e8293ec5705882a9d5ee40cb96a3e44d63fddf9b9",
+            "error": null
+          },
+          "finalUrl": "https://plecom.imgix.net/iil-464471-682751.jpg?auto=format&fill=solid&fill-color=ffffff&fit=fillmax&h=1000&w=1000",
+          "contentType": "image/jpeg",
+          "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+          "bytes": 73552,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:Ultra 5 250KF Plus:2263f995f4",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+      "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+      "size": [
+        1000,
+        1000
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 73552,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": true,
+      "sourcePageAccessVerified": true,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass-user-decision",
+      "claudeVerdict": "pass",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+        "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+        "pixelHash": "09b9e31350e43954fd7cc7213e8fc94d3377dc248d0c3ce5e29f0fd8a4f08e40",
+        "dhash": "18222941285664088316",
+        "dhashHex": "fce4e48ccecee0fc",
+        "width": 1000,
+        "height": 1000
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+        "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+        "pixelHash": "09b9e31350e43954fd7cc7213e8fc94d3377dc248d0c3ce5e29f0fd8a4f08e40",
+        "dhash": "18222941285664088316",
+        "dhashHex": "fce4e48ccecee0fc",
+        "width": 1000,
+        "height": 1000
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "claudeReviewStatus": "reviewed",
+      "countsAsNewGroup": true,
+      "admissionExecuted": false,
+      "entityGroup": "codex20261125:Ultra 5 250KF Plus:box:src-2263f995f4",
+      "groupingBasis": "source artwork/photo group; not a verified physical CPU",
+      "readings": {
+        "model": "Ultra 5 250KF Plus",
+        "socket": "LGA1851",
+        "fpo": null,
+        "serialNumber": null
+      },
+      "qualityNotes": [
+        "Official catalog render; exact model visible; user explicitly accepts it.",
+        "Same artwork ead95bea19 is not a second group."
+      ],
+      "proposedNewGroup": true,
+      "claudeReviewRecord": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\claude-review-codex-batch03.json",
+      "verdict": "pass",
+      "userDecision": "收",
+      "userDecisionEvidence": "Direct user request this turn plus AI Bridge main175",
+      "catalogRender": true,
+      "imageNature": "official catalog render, accepted by user",
+      "manualDuplicateExcluded": "ead95bea19",
+      "admissionStatus": "approved-pending-only",
+      "countsTowardQuota": true,
+      "quotaRole": "first-round"
+    },
+    {
+      "id": "claude20261125:R5-5600XT:269c5c2b7e",
+      "model": "R5-5600XT",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_269c5c2b7e.jpg",
+      "sha256": "269c5c2b7e68ad850f9acffcf06ac2bb030c4e18c8aba4ff456ef47568af8046",
+      "sourceUrl": "https://item.fril.jp/6f7bd40785d4dd825dd609e259abacba",
+      "imageUrl": "https://img.fril.jp/img/780319055/l/2647464335.jpg?1754262003",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "used-marketplace real photo of box label",
+      "reading": {
+        "model": "AMD Ryzen 5 5600XT",
+        "serial": "9AES312T40678"
+      },
+      "entityGroup": "claude20261125:R5-5600XT:box:9AES312T40678",
+      "groupingNote": "AMD full serial; different from 9AER360T40523.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          17,
+          76.2,
+          "cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_004.jpg"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_269c5c2b7e.jpg",
+        "sha256": "269c5c2b7e68ad850f9acffcf06ac2bb030c4e18c8aba4ff456ef47568af8046",
+        "pixelHash": "e771b92bbfcac883a0fa58f756bea79ab5c7ce525c2cc018cda4cfc7009ccb43",
+        "dhash": "1980314447174407049",
+        "dhashHex": "1b7b7d7f5f679389",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5600XT:269c5c2b7e",
+        "sourceUrl": "https://item.fril.jp/6f7bd40785d4dd825dd609e259abacba",
+        "imageUrl": "https://img.fril.jp/img/780319055/l/2647464335.jpg?1754262003",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://item.fril.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "9f715d0a66c0ef67fd155c097d2a236ff635e900b3edaf55122fe3f0bfa77f63",
+            "error": null
+          },
+          "finalUrl": "https://item.fril.jp/6f7bd40785d4dd825dd609e259abacba",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "3d1fe84d5fe02ef7743364af767db66850cdc1bbe643dc80bc13de1cffbd793b",
+          "bytes": 136092,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://img.fril.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "02d30f2c732bf0e3f4ba3b0e07b444b22703b73cb42dc2b1b24b2b8683feba0d",
+            "error": null
+          },
+          "finalUrl": "https://img.fril.jp/img/780319055/l/2647464335.jpg?1754262003",
+          "contentType": "image/jpeg",
+          "sha256": "269c5c2b7e68ad850f9acffcf06ac2bb030c4e18c8aba4ff456ef47568af8046",
+          "bytes": 243429,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "pass-proposed-by-finder",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": true,
+      "countsAsNewGroup": true,
+      "codexVerdict": "pass",
+      "verdict": "pass",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "first-round"
+    },
+    {
+      "id": "claude20261125:R5-5600XT:7ac4eed430",
+      "model": "R5-5600XT",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_7ac4eed430.jpg",
+      "sha256": "7ac4eed430ce7cc28b18f9602755fd5c6581e9d78816bfb8210159bbddb1b319",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/f1220453206",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0202/user/337500e56cc9a183e059a88db5bea373e9ae8eb92d69f393d04f5240ca2f4dab/i-img1200x900-17716527305120hzddj0240419.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of box label",
+      "reading": {
+        "model": "AMD Ryzen 5 5600XT",
+        "serial": "9AER360T40523"
+      },
+      "entityGroup": "claude20261125:R5-5600XT:box:9AER360T40523",
+      "groupingNote": "AMD full serial; different from 9AES312T40678.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          16,
+          59.9,
+          "cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_003.jpg"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5600XT\\盒裝\\claude_20261125_R5-5600XT_7ac4eed430.jpg",
+        "sha256": "7ac4eed430ce7cc28b18f9602755fd5c6581e9d78816bfb8210159bbddb1b319",
+        "pixelHash": "a4347a7282968a38db5fc5e4198b5b8adf47c7ce3231d56d96eadc8946b890b0",
+        "dhash": "9222453664108942463",
+        "dhashHex": "7ffcbcbeaeb6947f",
+        "width": 1200,
+        "height": 900
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5600XT:7ac4eed430",
+        "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/f1220453206",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0202/user/337500e56cc9a183e059a88db5bea373e9ae8eb92d69f393d04f5240ca2f4dab/i-img1200x900-17716527305120hzddj0240419.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "4c6cb4296e26809d74226ffa597046ced06f50f222ba01862c1a281341aa342d",
+            "error": null
+          },
+          "finalUrl": "https://auctions.yahoo.co.jp/jp/auction/f1220453206",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "ecc7e0e549fe8446fe82c6f8d7e3c9c68395db266ae12ab2cff8648fe9341f78",
+          "bytes": 135320,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0202/user/337500e56cc9a183e059a88db5bea373e9ae8eb92d69f393d04f5240ca2f4dab/i-img1200x900-17716527305120hzddj0240419.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "7ac4eed430ce7cc28b18f9602755fd5c6581e9d78816bfb8210159bbddb1b319",
+          "bytes": 76514,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "pass-proposed-by-finder",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": false,
+      "countsAsNewGroup": true,
+      "codexVerdict": "pass",
+      "verdict": "pass",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "extra-approved-group"
+    },
+    {
+      "id": "claude20261125:R5-5500X3D:576f1c11e8",
+      "model": "R5-5500X3D",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\claude_20261125_R5-5500X3D_576f1c11e8.jpg",
+      "sha256": "576f1c11e8a7d6581cefe98a47cc6972c07b54009c6a8339a9254d64367b6638",
+      "sourceUrl": "https://www.cmoney.tw/forum/article/176924576",
+      "imageUrl": "https://images.plurk.com/6ssqPCGVs6hBqdv8JTrcem.jpg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "forum real photo of box label",
+      "reading": {
+        "model": "AMD Ryzen 5 5500X3D",
+        "serial": null
+      },
+      "entityGroup": "claude20261125:R5-5500X3D:box:src-576f1c11e8",
+      "groupingNote": "Source-photo grouping per user rule; serial outside frame, physical independence unverified.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          18,
+          68.4,
+          "cpu訓練\\R9-9950X\\盒裝\\R9-9950X_盒裝_008.jpg"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500X3D\\盒裝\\claude_20261125_R5-5500X3D_576f1c11e8.jpg",
+        "sha256": "576f1c11e8a7d6581cefe98a47cc6972c07b54009c6a8339a9254d64367b6638",
+        "pixelHash": "f3191eca3fc817030f71906931525730cc8076631d7acfb67fe391fb4be2d913",
+        "dhash": "6944623209333862672",
+        "dhashHex": "60604203c3473110",
+        "width": 1024,
+        "height": 767
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5500X3D:576f1c11e8",
+        "sourceUrl": "https://www.cmoney.tw/forum/article/176924576",
+        "imageUrl": "https://images.plurk.com/6ssqPCGVs6hBqdv8JTrcem.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.cmoney.tw",
+            "robotsStatus": 200,
+            "robotsSha256": "610f752bd92e82d992f47ae6dcf937b3a5a85847d9632791a18d471452e87559",
+            "error": null
+          },
+          "finalUrl": "https://www.cmoney.tw/forum/article/176924576",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "a5ca673e58994132b5176ad9599eb9bbb28d31bce05b3b772c816d32b5ed729b",
+          "bytes": 628187,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://images.plurk.com",
+            "robotsStatus": 200,
+            "robotsSha256": "3073d1e371afb3271c7666148766fedc5145f7d8440f7114062db79b7bd58add",
+            "error": null
+          },
+          "finalUrl": "https://images.plurk.com/6ssqPCGVs6hBqdv8JTrcem.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "576f1c11e8a7d6581cefe98a47cc6972c07b54009c6a8339a9254d64367b6638",
+          "bytes": 276239,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "pass-proposed-by-finder",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": true,
+      "countsAsNewGroup": true,
+      "codexVerdict": "pass",
+      "verdict": "pass",
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "first-round"
+    }
+  ],
+  "sameEntityExtraViews": [
+    {
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+      "galleryEvidence": "Public source gallery URLs observed through web page image links",
+      "urlCorrection": "Use canonical timestamp query from source metadata; remove spurious terminal equals in web extraction.",
+      "accessChecks": {
+        "id": null,
+        "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+        "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://jp.mercari.com",
+            "robotsStatus": 200,
+            "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+            "error": null
+          },
+          "finalUrl": "https://jp.mercari.com/item/m21352605642",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "03df754acede4cd21f7a67bd28225bf2409db7d5bc078e2f14751f5e357df46f",
+          "bytes": 536839,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": false
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://static.mercdn.net",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null,
+            "robotsUnavailable": true,
+            "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+            "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+          },
+          "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+          "contentType": "image/jpeg",
+          "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+          "bytes": 71961,
+          "status": "public-response"
+        }
+      },
+      "id": "codex20261125:i9-12900KS:e7a81a54be",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e7a81a54be.jpg",
+      "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+      "size": [
+        1080,
+        1080
+      ],
+      "originalFormat": "JPEG",
+      "downloadedBytes": 71961,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "imageToPageMatchVerified": false,
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "codexVerdict": "pass-same-entity-extra-view",
+      "claudeVerdict": "pass-same-entity-extra-view",
+      "reencoded": false,
+      "fingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e7a81a54be.jpg",
+        "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+        "pixelHash": "47d5a599eadb46590ba772040713056585079feda81137e2e52990837a2bbc05",
+        "dhash": "3402254001192841906",
+        "dhashHex": "2f373bfcf8c032b2",
+        "width": 1080,
+        "height": 1080
+      },
+      "fetchStatus": "saved-original",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e7a81a54be.jpg",
+        "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+        "pixelHash": "47d5a599eadb46590ba772040713056585079feda81137e2e52990837a2bbc05",
+        "dhash": "3402254001192841906",
+        "dhashHex": "2f373bfcf8c032b2",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "selectionReason": "Readable boxed label i9-12900KS/SRLDD/X208M159/SN U2HM859701621; source bare photo matches formal bare003, so not a new entity.",
+      "verdict": "pass-same-entity-extra-view",
+      "entityGroup": "oldgroup:533",
+      "mustShareSplitWith": "oldgroup:533",
+      "countsAsIndependentCpu": false,
+      "countsAsNewGroup": false,
+      "requiredSplitIfAdmitted": "train",
+      "userDecision": "收，能用",
+      "userDecisionEvidence": "Bridge main171, directly referenced by user",
+      "countsTowardQuota": false,
+      "admissionStatus": "approved-pending-only",
+      "quotaRole": "same-entity-extra-view"
+    }
+  ],
+  "uncertainImages": [],
+  "quotaMeaning": "Traceable appearance/source groups; not proven physically independent CPU counts.",
+  "admissionExecutedThisTurn": false,
+  "trainingExecuted": false,
+  "currentApprovedManifest": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-approved-current-after175.json",
+  "protectedVerification": {
+    "filesChecked": 5485,
+    "changed": [],
+    "baselineSha256": "94844730d8c43d2da6058a1d93532aa71d423fb8a50465ca51230feea2bcb49a",
+    "registeredRows": 1555,
+    "admissionExecuted": false,
+    "trainingExecuted": false
+  },
+  "supersedes": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-first38-progress-after175-v002.json",
+  "rejectedImages": [
+    {
+      "id": "claude20261125:Ultra 5 245:8bb4e790c1",
+      "model": "Ultra 5 245",
+      "appearance": "bare",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1.jpg",
+      "sha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+      "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+      "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "real tray photo; crop keeps one chip (two chips share the same FPO)",
+      "reading": {
+        "model": "INTEL CORE ULTRA 5 / 245",
+        "sSpec": "SRQCS",
+        "fpo": "V435I443"
+      },
+      "entityGroup": "claude20261125:Ultra 5 245:V435I443",
+      "groupingNote": "Intel claimed model plus FPO; parent, crop, and second photographed chip must not count as separate groups.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": null,
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+        "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+        "cropBoxXYXY": [
+          515,
+          690,
+          905,
+          1160
+        ],
+        "size": [
+          390,
+          470
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          10,
+          38.6,
+          "cpu訓練\\i3-14100\\散片\\i3-14100_盒裝_016.png"
+        ]
+      },
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1.jpg",
+        "sha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+        "pixelHash": "0034280510769da6f481294ccfc97096d62fd1693f8e12b86885d99ac33b19cd",
+        "dhash": "3706800262758098195",
+        "dhashHex": "3371333313056513",
+        "width": 1024,
+        "height": 1228
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:Ultra 5 245:8bb4e790c1",
+        "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+        "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.allround-pc.com",
+            "robotsStatus": 200,
+            "robotsSha256": "f0fa90ae01e059e2b3d0218374877416b761cea6e2e384cb544e73d2f72cee05",
+            "error": null
+          },
+          "finalUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "01077260ff8023e0f26f94f69fc461721991317a1a6ae5f1ad696f7f28e8a3f7",
+          "bytes": 221805,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.allround-pc.com",
+            "robotsStatus": 200,
+            "robotsSha256": "f0fa90ae01e059e2b3d0218374877416b761cea6e2e384cb544e73d2f72cee05",
+            "error": null
+          },
+          "finalUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+          "contentType": "image/jpeg",
+          "sha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+          "bytes": 246888,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "reject-spec-code-conflict",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": false,
+      "countsAsNewGroup": false,
+      "codexVerdict": "reject-spec-code-conflict",
+      "verdict": "reject-spec-code-conflict",
+      "specEvidence": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-ultra245-spec-evidence.json",
+      "reason": "Reject this candidate for inconsistent printed model and officially assigned S-spec. No supported explanation for a legitimate 245 variant. Actual authenticity remains unresolved; do not relabel as 265T.",
+      "pixelEqualityVerified": null,
+      "claudeCrossReviewBridge": 177,
+      "authenticityUnresolved": true,
+      "eligible": false
+    },
+    {
+      "id": "claude20261125:Ultra 5 245:8bb4e790c1-cpu-crop",
+      "model": "Ultra 5 245",
+      "appearance": "bare",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+      "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+      "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+      "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "real tray photo; crop keeps one chip (two chips share the same FPO)",
+      "reading": {
+        "model": "INTEL CORE ULTRA 5 / 245",
+        "sSpec": "SRQCS",
+        "fpo": "V435I443"
+      },
+      "entityGroup": "claude20261125:Ultra 5 245:V435I443",
+      "groupingNote": "Intel claimed model plus FPO; parent, crop, and second photographed chip must not count as separate groups.",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": null,
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+        "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+        "cropBoxXYXY": [
+          515,
+          690,
+          905,
+          1160
+        ],
+        "size": [
+          390,
+          470
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 1696,
+        "hits": [],
+        "nearest": [
+          10,
+          38.6,
+          "cpu訓練\\i3-14100\\散片\\i3-14100_盒裝_016.png"
+        ]
+      },
+      "cropBoxXYXY": [
+        515,
+        690,
+        905,
+        1160
+      ],
+      "size": [
+        390,
+        470
+      ],
+      "pixelEqualityVerified": true,
+      "countsAsIndependentCpu": false,
+      "derivedFrom": "claude20261125:Ultra 5 245:8bb4e790c1",
+      "mustShareSplitWith": "claude20261125:Ultra 5 245:8bb4e790c1",
+      "kind": "cpu-crop",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 245\\散片\\claude_20261125_Ultra 5 245_8bb4e790c1_cpu-crop.png",
+        "sha256": "897772510f59a9c48cbde994373deee307b942eb3a007e88aa01dfc1a57a830a",
+        "pixelHash": "132cc92337174131ae9fb26adc91dfde2e58a229bcb3f03dffb3933a7bf7a30d",
+        "dhash": "9187201924615451953",
+        "dhashHex": "7f7f7f797c7d3531",
+        "width": 390,
+        "height": 470
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 146,
+        "matches": []
+      },
+      "sourcePageVerified": true,
+      "imageToPageMatchVerified": true,
+      "sourceAccessAudit": {
+        "id": "claude20261125:Ultra 5 245:8bb4e790c1",
+        "sourceUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+        "imageUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.allround-pc.com",
+            "robotsStatus": 200,
+            "robotsSha256": "f0fa90ae01e059e2b3d0218374877416b761cea6e2e384cb544e73d2f72cee05",
+            "error": null
+          },
+          "finalUrl": "https://www.allround-pc.com/news/intel-core-ultra-5-245-arrow-lake-non-k-cpus-koennten-zur-ces-kommen",
+          "contentType": "text/html; charset=UTF-8",
+          "sha256": "01077260ff8023e0f26f94f69fc461721991317a1a6ae5f1ad696f7f28e8a3f7",
+          "bytes": 221805,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://www.allround-pc.com",
+            "robotsStatus": 200,
+            "robotsSha256": "f0fa90ae01e059e2b3d0218374877416b761cea6e2e384cb544e73d2f72cee05",
+            "error": null
+          },
+          "finalUrl": "https://www.allround-pc.com/wp-content/uploads/2025/01/intel-core-ultra-200s-non-k.jpeg",
+          "contentType": "image/jpeg",
+          "sha256": "8bb4e790c1cb24860e30fe0838988e5d2c2d150a3723b1b4821e934769899e42",
+          "bytes": 246888,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "visualReviewCompleted": true,
+      "viewedAtOriginalResolution": true,
+      "claudeVerdict": "reject-spec-code-conflict",
+      "claudeReviewStatus": "independently-reviewed",
+      "countsTowardQuota": false,
+      "countsAsNewGroup": false,
+      "codexVerdict": "reject-spec-code-conflict",
+      "verdict": "reject-spec-code-conflict",
+      "specEvidence": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-ultra245-spec-evidence.json",
+      "reason": "Reject this candidate for inconsistent printed model and officially assigned S-spec. No supported explanation for a legitimate 245 variant. Actual authenticity remains unresolved; do not relabel as 265T.",
+      "claudeCrossReviewBridge": 177,
+      "authenticityUnresolved": true,
+      "eligible": false
+    }
+  ],
+  "currentClaudeBatch03Review": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\reports\\cpu-web-collection-20261125\\codex-review-claude-batch03-v002.json",
+  "claudeAgreesWithSpecConflictInBridge": 177
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "attachmentNumber": 1,
+      "otherPath": "C:/Users/leo20/Desktop/cpu訓練/i7-13700K/散片/i7-13700K_散片_005.jpg",
+      "dhashDistance": 1,
+      "mae24": 0.33275462962962965,
+      "newImageReading": "i7-13700KF / SRMB9 / X233K566",
+      "oldImageVisibleReading": "i7-13700K / SRMB8 / X233K566",
+      "oldSplit": null,
+      "oldStatus": "quarantined",
+      "codexAssessment": "Nearly identical visual template/background and same FPO, with different model/S-spec text. Suspected shared stock-photo template or edited marking; inference requiring independent review, not proof of new real CPU.",
+      "changeToOldData": false
+    },
+    {
+      "attachmentNumber": 1,
+      "otherPath": "C:/Users/leo20/Desktop/cpu訓練/i5-12600K/散片/i5-12600K_散片_021.jpg",
+      "dhashDistance": 5,
+      "mae24": 12.661458333333334,
+      "oldImageVisibleReading": "i5-12600K / SRL4T / V134J088",
+      "oldSplit": null,
+      "oldStatus": "quarantined",
+      "codexAssessment": "Visual threshold hit across visibly different chips; possible false-positive similarity. Preserve numeric flag and request independent review.",
+      "changeToOldData": false
+    }
+  ],
+  "oldImagesAndSplitsUnchanged": true
+}

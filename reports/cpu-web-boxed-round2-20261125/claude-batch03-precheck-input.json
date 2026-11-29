@@ -1,0 +1,44 @@
+[
+  {
+    "id": "claude20261125:i9-13900K:e2669ad7fd",
+    "model": "i9-13900K",
+    "appearance": "boxed",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\claude_20261125_i9-13900K_e2669ad7fd.jpg",
+    "sha256": "e2669ad7fd4c98f16d759fcd020bbde41f73cfeb35cabc36671e91dca4477559",
+    "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/p1122447009",
+    "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0501/users/af0ef35113c632f33b3793b2a84afcf7f276b069/i-img1200x986-1706065259ueodgn139363.jpg",
+    "robots": {
+      "page": true,
+      "image": "robots-unavailable"
+    },
+    "pageType": "used real photo of retail box with side label",
+    "reading": {
+      "model": "i9-13900K side label",
+      "sSpec": "SRMBH"
+    },
+    "entityGroup": "claude20261125:i9-13900K:box:src-e2669ad7fd",
+    "groupingNote": "grouped by source photo; serial not readable",
+    "finder": "claude",
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "dedup": {
+      "references": 2188,
+      "hits": [],
+      "nearest": [
+        13,
+        77.2,
+        "新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_27ec027896.webp"
+      ]
+    },
+    "codexVerdict": "pass-pending-finder-review",
+    "countsTowardQuota": false,
+    "sourcePageVerified": false,
+    "imageToPageMatchVerified": false,
+    "codexVisualReview": {
+      "viewedOriginalResolution": true,
+      "modelVisibleOnBoxOrWindow": true,
+      "cleanPhysicalPhoto": true
+    }
+  }
+]

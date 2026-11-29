@@ -1,0 +1,109 @@
+[
+  {
+    "model": "i9-12900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://shopee.tw/list/Intel/Core/i9",
+    "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m4b9ez5v7w74e4",
+    "publicImageSearchEvidence": {
+      "method": "Public image search matched source URL and exact image URL; no seller identity retained",
+      "date": "2026-11-25",
+      "sourcePageVerified": false
+    },
+    "accessChecks": {
+      "id": null,
+      "sourceUrl": "https://shopee.tw/list/Intel/Core/i9",
+      "imageUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m4b9ez5v7w74e4",
+      "sourceUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://shopee.tw",
+          "robotsStatus": 200,
+          "robotsSha256": "563f781b8f42efe4897ae044b55d047f55492e9e035e217ae50790a71534ca48",
+          "error": null
+        },
+        "finalUrl": "https://shopee.tw/list/Intel/Core/i9",
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "b4a4773553c0864172155e24f85542e861c4054c019384c5fa791f13892ac6de",
+        "bytes": 225841,
+        "status": "public-response",
+        "challengeDetected": false,
+        "imageUrlSeenInHtml": false,
+        "imageBasenameSeenInHtml": false
+      },
+      "imageUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://down-tw.img.susercontent.com",
+          "robotsStatus": 404,
+          "robotsSha256": null,
+          "error": null
+        },
+        "finalUrl": "https://down-tw.img.susercontent.com/file/tw-11134207-7rasd-m4b9ez5v7w74e4",
+        "contentType": "image/jpeg",
+        "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+        "bytes": 134403,
+        "status": "public-response"
+      }
+    },
+    "id": "codex20261125:i9-12900KS:94fe86a0eb",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+    "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+    "size": [
+      543,
+      543
+    ],
+    "originalFormat": "JPEG",
+    "downloadedBytes": 134403,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "imageToPageMatchVerified": false,
+    "sourcePageAccessVerified": true,
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "codexVerdict": "pass-pending-claude-source-review",
+    "claudeVerdict": "pending",
+    "reencoded": false,
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+      "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+      "pixelHash": "a1d8d53e665497cf13926df88ccbc029c85c3b94ab880779eda63f82c107d626",
+      "dhash": "15905795356170432198",
+      "dhashHex": "dcbcbc9a9a98aec6",
+      "width": 543,
+      "height": 543
+    },
+    "fetchStatus": "saved-original",
+    "codexFingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_94fe86a0eb.jpg",
+      "sha256": "94fe86a0eb58eb1d21d4c0a675a65ff7ba357f828c4b43e54bc14ae000629972",
+      "pixelHash": "a1d8d53e665497cf13926df88ccbc029c85c3b94ab880779eda63f82c107d626",
+      "dhash": "15905795356170432198",
+      "dhashHex": "dcbcbc9a9a98aec6",
+      "width": 543,
+      "height": 543
+    },
+    "codexDedup": {
+      "formalReferences": 1555,
+      "pendingReferencesIncludingThisFile": 141,
+      "matches": []
+    },
+    "claudeReviewStatus": "pending",
+    "countsAsNewGroup": false,
+    "admissionExecuted": false,
+    "qualityNotes": [
+      "Clean exact-model front, but source is a general Shopee category, not the exact listing. Prefer the verified serial-bearing box."
+    ],
+    "countsTowardQuota": false,
+    "sourcePageVerified": false,
+    "sourceUrlSpecificity": "category-only",
+    "reusedExistingPending": true,
+    "codexVisualReview": {
+      "viewedOriginalResolution": true,
+      "modelVisibleOnBoxOrWindow": true,
+      "cleanPhysicalPhoto": true,
+      "watermarkDetected": false,
+      "mosaicOrDigitalRedactionDetected": false
+    },
+    "reconciliationNote": "Existing clean photo not counted in round1 because source is category, not exact listing. Main188 only requires complete visible model and clean real box; requesting new review with source matching explicitly false, existing file untouched."
+  }
+]

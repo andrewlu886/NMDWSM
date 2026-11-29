@@ -1,0 +1,272 @@
+{
+  "date": "2026-11-25",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261125-u245-topup\\split-plan.json",
+  "baselineSha256": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "authority": "Direct user instruction and Bridge main188; pending only",
+  "rows": [
+    {
+      "id": "claude20261125:R5-9600:f797f0e025",
+      "model": "R5-9600",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_f797f0e025.jpg",
+      "sha256": "f797f0e025ea76a4f6af03546917684661eb530ee3473965b46702ab1904ccff",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/q1216202349",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0201/user/985130e487ef8c4395d8c6a472d24aff826c580c5346e7100d169ad14c39a905/i-img1200x1200-17685573121203rjpfvy8833.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of retail box window",
+      "reading": {
+        "model": "AMD Ryzen 5 9600 (window)",
+        "opn": "100-000000718",
+        "serial": "about 9AMJ394R50163, small"
+      },
+      "entityGroup": "claude20261125:R5-9600:box:src-f797f0e025",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2003,
+        "hits": [],
+        "nearest": [
+          12,
+          63.3,
+          "cpu訓練\\i7-12700\\盒裝\\i7-12700_盒裝_001.jpg"
+        ]
+      },
+      "claudeVerdict": "pass-pending-codex",
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true
+      },
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_f797f0e025.jpg",
+        "sha256": "f797f0e025ea76a4f6af03546917684661eb530ee3473965b46702ab1904ccff",
+        "pixelHash": "eb6fb17b44d400968b784ab0c0232baba22e6fd330d65f7a3318a91d8e1e5cdd",
+        "dhash": "14760790274850455567",
+        "width": 1200,
+        "height": 1200
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2020,
+        "matches": []
+      }
+    },
+    {
+      "id": "claude20261125:Ultra 5 250KF Plus:534d26b10a:crop",
+      "model": "Ultra 5 250KF Plus",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\claude_20261125_Ultra 5 250KF Plus_534d26b10a_label-crop.png",
+      "sha256": "3d98288124484789f9868d84c2ef3897b137e0dbfb1daf26f8a184554d44e8af",
+      "sourceUrl": "https://www.noteforum.co.kr/newsall/view/58976",
+      "imageUrl": "https://www.noteforum.co.kr/__main/dta/202604/6al0oe22u14.jpg",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "pageType": "review site real photo; crop keeps only the first photo panel of a stitched composite (box, tray, CPU, manual)",
+      "reading": {
+        "model": "Ultra 5 250KF Plus / LGA1851 on box"
+      },
+      "entityGroup": "claude20261125:Ultra 5 250KF Plus:box:src-534d26b10a",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "admitOnly": "crop",
+      "crop": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\claude_20261125_Ultra 5 250KF Plus_534d26b10a_label-crop.png",
+        "sha256": "3d98288124484789f9868d84c2ef3897b137e0dbfb1daf26f8a184554d44e8af",
+        "cropBoxXYXY": [
+          0,
+          0,
+          860,
+          539
+        ],
+        "size": [
+          860,
+          539
+        ],
+        "pixelEqualityVerified": true,
+        "countsAsIndependentCpu": false
+      },
+      "dedup": {
+        "references": 2003,
+        "hits": [],
+        "nearest": [
+          14,
+          56.7,
+          "新增資料夾 (2)\\R5-5500X3D\\盒裝\\codex_r2_20261125_R5-5500X3D_252eb30fd7.jpg"
+        ]
+      },
+      "claudeVerdict": "pass-pending-codex",
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true
+      },
+      "derivedFrom": "claude20261125:Ultra 5 250KF Plus:534d26b10a",
+      "mustShareSplitWith": "claude20261125:Ultra 5 250KF Plus:534d26b10a",
+      "countsAsIndependentCpu": false,
+      "isDerived": true,
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 5 250KF Plus\\盒裝\\claude_20261125_Ultra 5 250KF Plus_534d26b10a_label-crop.png",
+        "sha256": "3d98288124484789f9868d84c2ef3897b137e0dbfb1daf26f8a184554d44e8af",
+        "pixelHash": "1db26061e4cc1f64cff383a04d2b0ae67b896402b72e4dab2e68e10b122db84c",
+        "dhash": "5079124142236294398",
+        "width": 860,
+        "height": 539
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2020,
+        "matches": []
+      }
+    },
+    {
+      "id": "claude20261125:R5-9600:e83e69cbdb",
+      "model": "R5-9600",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e83e69cbdb.jpg",
+      "sha256": "e83e69cbdb27d6bc0d80e3d9a69cc69b55471ea6e7d4f2eab4948389d5ae59df",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/w1222177772",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0203/user/bc2ecc85065aa71e29b1f43c451b2a31c53adbaab2c80143e667772bf7857565/i-img1200x800-17729459880045q8jou657875.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used-auction real photo of box label",
+      "reading": {
+        "model": "AMD Ryzen 5 9600 (box label)",
+        "serial": "not in view"
+      },
+      "entityGroup": "claude20261125:R5-9600:box:src-e83e69cbdb",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2019,
+        "hits": [],
+        "nearest": [
+          16,
+          142.4,
+          "新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_583e2cec5d.jpg"
+        ]
+      },
+      "claudeVerdict": "pass-pending-codex",
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true
+      },
+      "codexVerdict": "pass",
+      "countsAsNewGroup": true,
+      "countsTowardQuota": true,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e83e69cbdb.jpg",
+        "sha256": "e83e69cbdb27d6bc0d80e3d9a69cc69b55471ea6e7d4f2eab4948389d5ae59df",
+        "pixelHash": "5318b503228a52735f726ed98c42c4346bd4771b082019c0e527191c7638ec0b",
+        "dhash": "14186559293658352064",
+        "width": 1200,
+        "height": 800
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2020,
+        "matches": []
+      }
+    },
+    {
+      "id": "claude20261125:R5-9600:e1d89bc3c6",
+      "model": "R5-9600",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e1d89bc3c6.jpg",
+      "sha256": "e1d89bc3c6957b2156a8064872e98c7626541c632f87cb31b0c8387026f447d4",
+      "sourceUrl": "https://store.shopping.yahoo.co.jp/joshin/0730143316934-44-22814.html",
+      "imageUrl": "https://review-shopping.c.yimg.jp/images/joshin_0730143316934-44-22814/d764ea05-ee52-4ce2-adde-ed044ab824d9.JPG",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "shop customer-review real photo of box window",
+      "reading": {
+        "model": "AMD Ryzen 5 9600 (window)",
+        "serial": "small"
+      },
+      "entityGroup": "claude20261125:R5-9600:box:src-e1d89bc3c6",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2019,
+        "hits": [],
+        "nearest": [
+          11,
+          58.3,
+          "cpu訓練\\R3-3200G\\盒裝\\R3-3200G_盒裝_005.jpg"
+        ]
+      },
+      "claudeVerdict": "pass-pending-codex",
+      "codexVisualReview": {
+        "viewedOriginalResolution": true,
+        "modelVisibleOnBoxOrWindow": true,
+        "cleanPhysicalPhoto": true
+      },
+      "codexVerdict": "reserve-not-counted",
+      "countsAsNewGroup": false,
+      "countsTowardQuota": false,
+      "quotaRole": "round2-boxed",
+      "admissionExecuted": false,
+      "trainingExecuted": false,
+      "sourcePageVerified": false,
+      "imageToPageMatchVerified": false,
+      "reason": "Two other clean 9600 sources fill quota; this image includes a shipping address label and is not selected.",
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e1d89bc3c6.jpg",
+        "sha256": "e1d89bc3c6957b2156a8064872e98c7626541c632f87cb31b0c8387026f447d4",
+        "pixelHash": "bcd48406e91aa3148c7b602d59b20234c7420610c43570baee65e5ca824a67c0",
+        "dhash": "16281049527243322143",
+        "width": 1024,
+        "height": 767
+      },
+      "codexDedup": {
+        "formalReferences": 1573,
+        "totalReferences": 2020,
+        "matches": []
+      }
+    }
+  ],
+  "admissionExecuted": false,
+  "trainingExecuted": false
+}

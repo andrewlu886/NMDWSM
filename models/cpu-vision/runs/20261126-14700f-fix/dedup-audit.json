@@ -1,0 +1,78 @@
+{
+  "utc": "2026-11-26T15:31:29.632389+00:00",
+  "formalCount": 1635,
+  "pendingCount": 659,
+  "candidateCount": 1,
+  "comparisons": 2293,
+  "allImagesFreshlyDecoded": true,
+  "cacheUsed": false,
+  "candidate": {
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700F\\散片\\user_20261126_14700F_854f47e24f.webp",
+    "sha256": "854f47e24fe612e1865a7bb7fb57e642a0effd928e4a85662a326afd7805d814",
+    "pixelHash": "4828b139c1f5d19eb7196c5bf2eefcd25fdd4c82ea068768c8470403ff87cc17",
+    "dhash": "15679733286373365511",
+    "dhashHex": "d9999a5963271707",
+    "width": 1327,
+    "height": 686
+  },
+  "threshold": {
+    "sameShaOrExifNormalizedPixelHash": true,
+    "dhashMax": 8,
+    "mae24RgbStrictlyLessThan": 18
+  },
+  "implementation": "EXIF transpose RGB; pixel SHA256(RGB bytes+str(size)); Pillow default BICUBIC resize9x8 then L, horizontal dHash LSB-first; default RGB24x24 resize MAE.",
+  "matches": [],
+  "unexpectedMatches": [],
+  "nearestFormalByDhash": [
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_004.jpg",
+      "sha256": "92629f474f4a4bb3145a26979d4c258cacb8cfea78272aa4eb2fdb1419ae627a",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 18,
+      "mae24Rgb": 61.767361111111114,
+      "matchesThreshold": false
+    },
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\散片\\i9-13900KS_散片_007.jpg",
+      "sha256": "11e2fabf6d1820b39572dcabf59d17df97b72d0f43b02605633843bdde773806",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 19,
+      "mae24Rgb": 45.551504629629626,
+      "matchesThreshold": false
+    },
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\盒裝\\i3-13100_盒裝_021.jpg",
+      "sha256": "ec9f940771856ad28d95256e1d5ab67013a26020071f791e53453de18ae086da",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 19,
+      "mae24Rgb": 48.670138888888886,
+      "matchesThreshold": false
+    },
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100F\\散片\\i3-14100F_散片_002.jpg",
+      "sha256": "c52f3f977f00b12324e6160c2348eba3136b5e28320e32cb68d18e28b4ab1015",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 19,
+      "mae24Rgb": 51.244791666666664,
+      "matchesThreshold": false
+    },
+    {
+      "scope": "formal",
+      "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900K\\散片\\i9-14900K_散片_001.jpg",
+      "sha256": "82d577aec45460b035309153f18ff5b6e506d5fbf1227f0f38738613fba75d08",
+      "shaMatch": false,
+      "pixelMatch": false,
+      "dhashDistance": 19,
+      "mae24Rgb": 57.088541666666664,
+      "matchesThreshold": false
+    }
+  ]
+}

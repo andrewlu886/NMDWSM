@@ -1,0 +1,492 @@
+{
+  "date": "2026-11-25",
+  "checker": "codex",
+  "baselinePlan": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261124-web-topup\\split-plan.json",
+  "baselineSha256": "94844730d8c43d2da6058a1d93532aa71d423fb8a50465ca51230feea2bcb49a",
+  "rows": [
+    {
+      "id": "claude20261125:i3-14100F:4656bf5438",
+      "model": "i3-14100F",
+      "appearance": "bare",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_4656bf5438.jpg",
+      "sha256": "4656bf5438b29af405e1a09b8d644c4f39e6cd7de51782ae07f5104ea9c9cdb1",
+      "size": [
+        1200,
+        900
+      ],
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/q1193587867",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/bf67adf8fc1fec88bb96a8061f115fb1dde5773c302100562f99e77e606acbb8/i-img1200x900-1753162822366399ndfmsy31.jpg",
+      "pageType": "used-auction real photo",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "reading": {
+        "sSpec": "SRMX2",
+        "fpo": "X339P010"
+      },
+      "entityGroup": "claude20261125:i3-14100F:X339P010",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          14,
+          34.2,
+          "cpu訓練\\i5-12600K\\散片\\i5-12600K_散片_030.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass-pending-codex",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_4656bf5438.jpg",
+        "sha256": "4656bf5438b29af405e1a09b8d644c4f39e6cd7de51782ae07f5104ea9c9cdb1",
+        "pixelHash": "4835fba548346208fb15f01d3d3071d20e669c5263c42d68c71fb73cfd58bf49",
+        "dhash": "7261144581293788393",
+        "dhashHex": "64c4c48686c4cce9",
+        "width": 1200,
+        "height": 900
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 86,
+        "matches": []
+      },
+      "codexVerdict": "uncertain-source-access",
+      "visualVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:i3-14100F:4656bf5438",
+        "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/q1193587867",
+        "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0107/user/bf67adf8fc1fec88bb96a8061f115fb1dde5773c302100562f99e77e606acbb8/i-img1200x900-1753162822366399ndfmsy31.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://auctions.yahoo.co.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "4c6cb4296e26809d74226ffa597046ced06f50f222ba01862c1a281341aa342d",
+            "error": null
+          },
+          "finalUrl": "https://auctions.yahoo.co.jp/jp/auction/q1193587867",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "ca6e0ee56a2430562b226a6854ec89f999a935e5428d1b5c825cd267e788758b",
+          "bytes": 121104,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": false,
+            "origin": "https://auctions.c.yimg.jp",
+            "robotsStatus": 401,
+            "robotsSha256": null,
+            "error": null
+          },
+          "status": "not-fetched-policy-unavailable-or-disallowed"
+        }
+      },
+      "codexReason": "Model i3-14100F, SRMX2, X339P010 read directly; used CPU photo, full chip and no watermark. Public Yahoo page includes exact image URL, but CDN robots401 leaves direct image access unverified; no alternate fetch attempted.",
+      "countsTowardQuota": false,
+      "imageToPageMatchVerified": true
+    },
+    {
+      "id": "claude20261125:i3-14100F:c52f3f977f",
+      "model": "i3-14100F",
+      "appearance": "bare",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_c52f3f977f.jpg",
+      "sha256": "c52f3f977f00b12324e6160c2348eba3136b5e28320e32cb68d18e28b4ab1015",
+      "size": [
+        1080,
+        1080
+      ],
+      "sourceUrl": "https://jp.mercari.com/item/m34079383337",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m34079383337_1.jpg?1731781621",
+      "pageType": "used-marketplace real photo in tray",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "reading": {
+        "sSpec": "SRMX2",
+        "fpo": "V415H044"
+      },
+      "entityGroup": "claude20261125:i3-14100F:V415H044",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          18,
+          35.3,
+          "cpu訓練\\R7-5800XT\\散片\\R7-5800XT_散片_003.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass-pending-codex",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\claude_20261125_i3-14100F_c52f3f977f.jpg",
+        "sha256": "c52f3f977f00b12324e6160c2348eba3136b5e28320e32cb68d18e28b4ab1015",
+        "pixelHash": "a250568ce19761e05f94269d23ee8a0c5fba278ab4b61ebd2a9746b327d6a085",
+        "dhash": "18027077044351227703",
+        "dhashHex": "fa2d0b0f6f275737",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 86,
+        "matches": []
+      },
+      "codexVerdict": "uncertain-source-access",
+      "visualVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:i3-14100F:c52f3f977f",
+        "sourceUrl": "https://jp.mercari.com/item/m34079383337",
+        "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m34079383337_1.jpg?1731781621",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://jp.mercari.com",
+            "robotsStatus": 200,
+            "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+            "error": null
+          },
+          "finalUrl": "https://jp.mercari.com/item/m34079383337",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "8b44857c2a7c3546816b4530d27ca2cfddb1b4044da7e2728928569da935be65",
+          "bytes": 536904,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": false,
+            "origin": "https://static.mercdn.net",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null
+          },
+          "status": "not-fetched-policy-unavailable-or-disallowed"
+        }
+      },
+      "codexReason": "Model i3-14100F, SRMX2, V415H044 read directly. Chip ~350px wide, clear markings accepted under readable-at-native exception. Public Mercari page includes exact image URL; CDN robots403 leaves image access unverified. No alternate fetch attempted.",
+      "countsTowardQuota": false,
+      "imageToPageMatchVerified": true
+    },
+    {
+      "id": "claude20261125:R5-5500:6f37210268",
+      "model": "R5-5500",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_6f37210268.jpg",
+      "sha256": "6f3721026874641bdf124293261b6d12deffe6708edd613adb4812610b75daab",
+      "size": [
+        1254,
+        1672
+      ],
+      "sourceUrl": "https://hardverapro.hu/apro/ryzen_5_5500_box/friss.html",
+      "imageUrl": "https://cdn.rios.hu/dl/uad/2026-01/7391902/img_4488.jpg",
+      "pageType": "used-marketplace real photo of box label",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "reading": {
+        "model": "AMD Ryzen 5 5500",
+        "serial": "9LS1361W20465"
+      },
+      "entityGroup": "claude20261125:R5-5500:box:9LS1361W20465",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          8,
+          76.1,
+          "cpu訓練\\R5-5500\\盒裝\\R5-5500_盒裝_001.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass-pending-codex",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_6f37210268.jpg",
+        "sha256": "6f3721026874641bdf124293261b6d12deffe6708edd613adb4812610b75daab",
+        "pixelHash": "efcab06559d495e3767638d4484ad4a7703ba6d7857b74e9f64196bcd2fff221",
+        "dhash": "18229690164536315084",
+        "dhashHex": "fcfcde9e9e9e8ccc",
+        "width": 1254,
+        "height": 1672
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 86,
+        "matches": []
+      },
+      "codexVerdict": "pass",
+      "visualVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5500:6f37210268",
+        "sourceUrl": "https://hardverapro.hu/apro/ryzen_5_5500_box/friss.html",
+        "imageUrl": "https://cdn.rios.hu/dl/uad/2026-01/7391902/img_4488.jpg",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://hardverapro.hu",
+            "robotsStatus": 200,
+            "robotsSha256": "a205d7b0a7ed55f53b7b5088b3ccf91ce0b6b728c20faf819e6c144c14ef3bb6",
+            "error": null
+          },
+          "finalUrl": "https://hardverapro.hu/apro/ryzen_5_5500_box/friss.html?_tc=1",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "aa392b36f76886e43d0341cf303dab7986cd0d0e5eb609ea05f9b2ee403ac003",
+          "bytes": 54628,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": false,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://cdn.rios.hu",
+            "robotsStatus": 200,
+            "robotsSha256": "a205d7b0a7ed55f53b7b5088b3ccf91ce0b6b728c20faf819e6c144c14ef3bb6",
+            "error": null
+          },
+          "finalUrl": "https://cdn.rios.hu/dl/uad/2026-01/7391902/img_4488.jpg",
+          "contentType": "image/jpeg",
+          "sha256": "6f3721026874641bdf124293261b6d12deffe6708edd613adb4812610b75daab",
+          "bytes": 517260,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "codexReason": "Real AMD Ryzen5 5500 box label, serial 9LS1361W20465 directly readable. Original rotated90 degrees; no need modify original. Public page and image policy checks passed; remote bytes equal local SHA.",
+      "countsTowardQuota": true,
+      "imageToPageMatchVerified": false
+    },
+    {
+      "id": "claude20261125:R5-5500:e3523d81c0",
+      "model": "R5-5500",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_e3523d81c0.jpg",
+      "sha256": "e3523d81c061f72685d663765189eaa34c1d8a31cdd13d7a7debfd2ceada1fbe",
+      "size": [
+        1080,
+        1080
+      ],
+      "sourceUrl": "https://item.fril.jp/8df7006b4f4358d0d21aa48e74f5b758",
+      "imageUrl": "https://img.fril.jp/img/810048770/l/2772819087.JPG?1768207666",
+      "pageType": "used-marketplace real photo of box label",
+      "robots": {
+        "page": true,
+        "image": true
+      },
+      "reading": {
+        "model": "AMD Ryzen 5 5500",
+        "serial": "9LC5901020578"
+      },
+      "entityGroup": "claude20261125:R5-5500:box:9LC5901020578",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          16,
+          62.0,
+          "cpu訓練\\R5-5500\\散片\\R5-5500_散片_001.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass-pending-codex",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-5500\\盒裝\\claude_20261125_R5-5500_e3523d81c0.jpg",
+        "sha256": "e3523d81c061f72685d663765189eaa34c1d8a31cdd13d7a7debfd2ceada1fbe",
+        "pixelHash": "1452a3f618ecbe0f00fe8eb701efedf36782e45ecf4ba9e655623b97712d9b0e",
+        "dhash": "3522026850337879698",
+        "dhashHex": "30e0c0c287c6f692",
+        "width": 1080,
+        "height": 1080
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 86,
+        "matches": []
+      },
+      "codexVerdict": "pass",
+      "visualVerdict": "pass",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R5-5500:e3523d81c0",
+        "sourceUrl": "https://item.fril.jp/8df7006b4f4358d0d21aa48e74f5b758",
+        "imageUrl": "https://img.fril.jp/img/810048770/l/2772819087.JPG?1768207666",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://item.fril.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "9f715d0a66c0ef67fd155c097d2a236ff635e900b3edaf55122fe3f0bfa77f63",
+            "error": null
+          },
+          "finalUrl": "https://item.fril.jp/8df7006b4f4358d0d21aa48e74f5b758",
+          "contentType": "text/html; charset=utf-8",
+          "sha256": "40329042420afeec0717f8972adac619c7bfe706cfcf13a2a748b97b916f75f1",
+          "bytes": 129791,
+          "status": "public-response",
+          "challengeDetected": false,
+          "imageUrlSeenInHtml": true,
+          "imageBasenameSeenInHtml": true
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://img.fril.jp",
+            "robotsStatus": 200,
+            "robotsSha256": "02d30f2c732bf0e3f4ba3b0e07b444b22703b73cb42dc2b1b24b2b8683feba0d",
+            "error": null
+          },
+          "finalUrl": "https://img.fril.jp/img/810048770/l/2772819087.JPG?1768207666",
+          "contentType": "image/jpeg",
+          "sha256": "e3523d81c061f72685d663765189eaa34c1d8a31cdd13d7a7debfd2ceada1fbe",
+          "bytes": 188879,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "codexReason": "Real AMD Ryzen5 5500 label, serial 9LC5901020578 directly readable. Preprinted distributor certificate at right, not a marketplace watermark; source and image publicly available; remote SHA equals local. Other historical box serials partly unreadable; physical independence not asserted.",
+      "countsTowardQuota": true,
+      "imageToPageMatchVerified": true
+    },
+    {
+      "id": "claude20261125:R7-5700:1132dc91e5",
+      "model": "R7-5700",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\claude_20261125_R7-5700_1132dc91e5.jpg",
+      "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+      "size": [
+        1000,
+        1000
+      ],
+      "sourceUrl": "https://www.olx.ua/d/uk/obyavlenie/groviy-komplekt-ryzen-7-5700-box-b450-plata-kuler-IDXZ2SK.html",
+      "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/3bggzh0pxoxv3-UA/image;s=1000x1000",
+      "pageType": "used-marketplace real photo of box window",
+      "robots": {
+        "page": "robots-unavailable",
+        "image": true
+      },
+      "reading": {
+        "opn": "100-000000743",
+        "lot": "2346SUS",
+        "serial": "9ABD868W30350"
+      },
+      "entityGroup": "claude20261125:R7-5700:box:9ABD868W30350",
+      "dedup": {
+        "references": 1636,
+        "hits": [],
+        "nearest": [
+          15,
+          51.2,
+          "cpu訓練\\R5-7600\\散片\\R5-7600_散片_007.jpg"
+        ]
+      },
+      "finder": "claude",
+      "claudeVerdict": "pass-pending-codex",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "sourceDownloadedOriginalConfirmedByUser": false,
+      "codexFingerprint": {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R7-5700\\盒裝\\claude_20261125_R7-5700_1132dc91e5.jpg",
+        "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+        "pixelHash": "eb8a9d4cb50cabac9b955fc29dc636f5c1f2807be6ec1fe20334591c12ba8d53",
+        "dhash": "13974817590835405025",
+        "dhashHex": "c1f0868e9e9fe0e1",
+        "width": 1000,
+        "height": 1000
+      },
+      "codexDedup": {
+        "formalReferences": 1555,
+        "pendingReferencesIncludingThisFile": 86,
+        "matches": []
+      },
+      "codexVerdict": "reject-source-unavailable",
+      "visualVerdict": "uncertain-readable-identifiers",
+      "sourceAccessAudit": {
+        "id": "claude20261125:R7-5700:1132dc91e5",
+        "sourceUrl": "https://www.olx.ua/d/uk/obyavlenie/groviy-komplekt-ryzen-7-5700-box-b450-plata-kuler-IDXZ2SK.html",
+        "imageUrl": "https://ireland.apollo.olxcdn.com/v1/files/3bggzh0pxoxv3-UA/image;s=1000x1000",
+        "sourceUrlCheck": {
+          "policy": {
+            "allowed": false,
+            "origin": "https://www.olx.ua",
+            "robotsStatus": 403,
+            "robotsSha256": null,
+            "error": null
+          },
+          "status": "not-fetched-policy-unavailable-or-disallowed"
+        },
+        "imageUrlCheck": {
+          "policy": {
+            "allowed": true,
+            "origin": "https://ireland.apollo.olxcdn.com",
+            "robotsStatus": 200,
+            "robotsSha256": "20f5d55761cb6f10f41bd157b0bcdfa84481deef50fca3c4b78944da65216b80",
+            "error": null
+          },
+          "finalUrl": "https://ireland.apollo.olxcdn.com/v1/files/3bggzh0pxoxv3-UA/image;s=1000x1000",
+          "contentType": "image/jpeg",
+          "sha256": "1132dc91e520111d23e909ae762c196e14be16239698d1dce36ec224ff686747",
+          "bytes": 110117,
+          "status": "public-response",
+          "downloadedShaMatchesLocal": true
+        }
+      },
+      "codexReason": "OPN100-000000743, lot2346SUS and candidate serial9ABD868W30350 are faint; source item410Gone through web tool, page robots403 in local audit. CDN image alone does not establish publicly available source page. Not counted.",
+      "countsTowardQuota": false,
+      "imageToPageMatchVerified": false
+    }
+  ],
+  "fingerprintImplementation": "Pillow default RGB resize; gray after 9x8 resize; strict MAE<18 at 24x24 RGB",
+  "reviewer": "codex",
+  "reviewDate": "2026-11-25",
+  "visualReviewCompleted": true,
+  "sameModelLibraryImagesViewed": 29,
+  "legacyKnownIdentifiers": {
+    "i3-14100F": [
+      "X340L821",
+      "X347P786",
+      "X345Q271"
+    ],
+    "R5-5500": [
+      "9ACS778040190",
+      "9LK8117R20048",
+      "9LC5690020096",
+      "9LB1282020278"
+    ],
+    "R7-5700": [
+      "9LC4988020039",
+      "9LC0847020343"
+    ]
+  },
+  "legacyLimit": "Some old box and small photo serials are unreadable; not proof of physical independence. Existing files unchanged.",
+  "sourcePolicyRejection": "Automatic approval review rejected treating CDN robots401/403 as fetchable; strict policy restored, no rejected command executed.",
+  "summary": {
+    "pass": 2,
+    "uncertainSourceAccess": 2,
+    "rejectSourceUnavailable": 1
+  },
+  "pendingOnly": true
+}

@@ -1,0 +1,726 @@
+{
+  "selectionSha256": "9a5ef7c3fd806e349278875712c8b56806a0e8e4f94c63e9c773f76d84512183",
+  "chosen": {
+    "live": "live|rescue_only|0.6",
+    "v4": "v4|rescue_only|0.6"
+  },
+  "results": {
+    "live|easy|0.6": {
+      "validation": {
+        "samples": 193,
+        "accepted": 102,
+        "correct": 102,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:text_not_clear_enough": 27,
+        "reason:accepted": 102,
+        "reason:no_readable_sku": 57,
+        "reason:visual_disagrees": 2,
+        "reason:conflict": 4,
+        "reason:sku_not_supported": 1
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 66,
+        "correct": 66,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:visual_disagrees": 4,
+        "reason:accepted": 66,
+        "reason:text_not_clear_enough": 25,
+        "reason:no_readable_sku": 42,
+        "reason:conflict": 1
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:sku_not_supported": 6,
+        "reason:text_not_clear_enough": 2,
+        "reason:no_readable_sku": 1
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:accepted": 11
+      }
+    },
+    "live|easy|0.85": {
+      "validation": {
+        "samples": 193,
+        "accepted": 67,
+        "correct": 67,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:text_not_clear_enough": 62,
+        "reason:accepted": 67,
+        "reason:no_readable_sku": 57,
+        "reason:visual_disagrees": 2,
+        "reason:conflict": 4,
+        "reason:sku_not_supported": 1
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 35,
+        "correct": 35,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:visual_disagrees": 4,
+        "reason:accepted": 35,
+        "reason:text_not_clear_enough": 56,
+        "reason:no_readable_sku": 42,
+        "reason:conflict": 1
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:sku_not_supported": 4,
+        "reason:text_not_clear_enough": 4,
+        "reason:no_readable_sku": 1
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 10,
+        "correct": 10,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:accepted": 10,
+        "reason:text_not_clear_enough": 1
+      }
+    },
+    "live|veto_rescue|0.6": {
+      "validation": {
+        "samples": 193,
+        "accepted": 113,
+        "correct": 113,
+        "wrong": 0,
+        "gemmaCalls": 193,
+        "reason:text_not_clear_enough": 32,
+        "reason:accepted": 113,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 2,
+        "reason:conflict": 5,
+        "reason:sku_not_supported": 2
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 73,
+        "correct": 73,
+        "wrong": 0,
+        "gemmaCalls": 138,
+        "reason:visual_disagrees": 6,
+        "reason:accepted": 73,
+        "reason:text_not_clear_enough": 27,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:sku_not_supported": 6,
+        "reason:text_not_clear_enough": 3
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 11,
+        "reason:accepted": 11
+      }
+    },
+    "live|veto_rescue|0.85": {
+      "validation": {
+        "samples": 193,
+        "accepted": 93,
+        "correct": 93,
+        "wrong": 0,
+        "gemmaCalls": 193,
+        "reason:text_not_clear_enough": 52,
+        "reason:accepted": 93,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 2,
+        "reason:conflict": 5,
+        "reason:sku_not_supported": 2
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 58,
+        "correct": 58,
+        "wrong": 0,
+        "gemmaCalls": 138,
+        "reason:visual_disagrees": 6,
+        "reason:accepted": 58,
+        "reason:text_not_clear_enough": 42,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:sku_not_supported": 5,
+        "reason:text_not_clear_enough": 4
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 11,
+        "reason:accepted": 11
+      }
+    },
+    "live|rescue_only|0.6": {
+      "validation": {
+        "samples": 193,
+        "accepted": 114,
+        "correct": 114,
+        "wrong": 0,
+        "gemmaCalls": 87,
+        "reason:text_not_clear_enough": 32,
+        "reason:accepted": 114,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 2,
+        "reason:conflict": 4,
+        "reason:sku_not_supported": 2
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 73,
+        "correct": 73,
+        "wrong": 0,
+        "gemmaCalls": 71,
+        "reason:visual_disagrees": 6,
+        "reason:accepted": 73,
+        "reason:text_not_clear_enough": 27,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:sku_not_supported": 6,
+        "reason:text_not_clear_enough": 3
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:accepted": 11
+      }
+    },
+    "live|rescue_only|0.85": {
+      "validation": {
+        "samples": 193,
+        "accepted": 93,
+        "correct": 93,
+        "wrong": 0,
+        "gemmaCalls": 122,
+        "reason:text_not_clear_enough": 52,
+        "reason:accepted": 93,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 2,
+        "reason:conflict": 5,
+        "reason:sku_not_supported": 2
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 58,
+        "correct": 58,
+        "wrong": 0,
+        "gemmaCalls": 102,
+        "reason:visual_disagrees": 6,
+        "reason:accepted": 58,
+        "reason:text_not_clear_enough": 42,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:sku_not_supported": 5,
+        "reason:text_not_clear_enough": 4
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 1,
+        "reason:accepted": 11
+      }
+    },
+    "live|strict|0.6": {
+      "validation": {
+        "samples": 193,
+        "accepted": 47,
+        "correct": 47,
+        "wrong": 0,
+        "gemmaCalls": 193,
+        "reason:text_not_clear_enough": 101,
+        "reason:accepted": 47,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 1,
+        "reason:conflict": 5
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 33,
+        "correct": 33,
+        "wrong": 0,
+        "gemmaCalls": 138,
+        "reason:visual_disagrees": 2,
+        "reason:accepted": 33,
+        "reason:text_not_clear_enough": 71,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:sku_not_supported": 3,
+        "reason:text_not_clear_enough": 6
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 7,
+        "correct": 7,
+        "wrong": 0,
+        "gemmaCalls": 11,
+        "reason:accepted": 7,
+        "reason:text_not_clear_enough": 4
+      }
+    },
+    "live|strict|0.85": {
+      "validation": {
+        "samples": 193,
+        "accepted": 33,
+        "correct": 33,
+        "wrong": 0,
+        "gemmaCalls": 193,
+        "reason:text_not_clear_enough": 115,
+        "reason:accepted": 33,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 1,
+        "reason:conflict": 5
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 17,
+        "correct": 17,
+        "wrong": 0,
+        "gemmaCalls": 138,
+        "reason:visual_disagrees": 2,
+        "reason:accepted": 17,
+        "reason:text_not_clear_enough": 87,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:sku_not_supported": 2,
+        "reason:text_not_clear_enough": 7
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 6,
+        "correct": 6,
+        "wrong": 0,
+        "gemmaCalls": 11,
+        "reason:accepted": 6,
+        "reason:text_not_clear_enough": 5
+      }
+    },
+    "v4|easy|0.6": {
+      "validation": {
+        "samples": 193,
+        "accepted": 102,
+        "correct": 102,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:text_not_clear_enough": 27,
+        "reason:accepted": 102,
+        "reason:no_readable_sku": 57,
+        "reason:visual_disagrees": 3,
+        "reason:conflict": 4
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 67,
+        "correct": 67,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:visual_disagrees": 3,
+        "reason:accepted": 67,
+        "reason:text_not_clear_enough": 25,
+        "reason:no_readable_sku": 42,
+        "reason:conflict": 1
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 5,
+        "correct": 5,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:accepted": 5,
+        "reason:visual_disagrees": 1,
+        "reason:text_not_clear_enough": 2,
+        "reason:no_readable_sku": 1
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:accepted": 11
+      }
+    },
+    "v4|easy|0.85": {
+      "validation": {
+        "samples": 193,
+        "accepted": 68,
+        "correct": 68,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:text_not_clear_enough": 62,
+        "reason:accepted": 68,
+        "reason:no_readable_sku": 57,
+        "reason:visual_disagrees": 2,
+        "reason:conflict": 4
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 36,
+        "correct": 36,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:visual_disagrees": 3,
+        "reason:accepted": 36,
+        "reason:text_not_clear_enough": 56,
+        "reason:no_readable_sku": 42,
+        "reason:conflict": 1
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 3,
+        "correct": 3,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:accepted": 3,
+        "reason:visual_disagrees": 1,
+        "reason:text_not_clear_enough": 4,
+        "reason:no_readable_sku": 1
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 10,
+        "correct": 10,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:accepted": 10,
+        "reason:text_not_clear_enough": 1
+      }
+    },
+    "v4|veto_rescue|0.6": {
+      "validation": {
+        "samples": 193,
+        "accepted": 114,
+        "correct": 114,
+        "wrong": 0,
+        "gemmaCalls": 193,
+        "reason:text_not_clear_enough": 32,
+        "reason:accepted": 114,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 3,
+        "reason:conflict": 5
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 75,
+        "correct": 75,
+        "wrong": 0,
+        "gemmaCalls": 138,
+        "reason:visual_disagrees": 4,
+        "reason:accepted": 75,
+        "reason:text_not_clear_enough": 27,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 5,
+        "correct": 5,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:accepted": 5,
+        "reason:visual_disagrees": 1,
+        "reason:text_not_clear_enough": 3
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 11,
+        "reason:accepted": 11
+      }
+    },
+    "v4|veto_rescue|0.85": {
+      "validation": {
+        "samples": 193,
+        "accepted": 95,
+        "correct": 95,
+        "wrong": 0,
+        "gemmaCalls": 193,
+        "reason:text_not_clear_enough": 52,
+        "reason:accepted": 95,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 2,
+        "reason:conflict": 5
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 60,
+        "correct": 60,
+        "wrong": 0,
+        "gemmaCalls": 138,
+        "reason:visual_disagrees": 4,
+        "reason:accepted": 60,
+        "reason:text_not_clear_enough": 42,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 4,
+        "correct": 4,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:accepted": 4,
+        "reason:visual_disagrees": 1,
+        "reason:text_not_clear_enough": 4
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 11,
+        "reason:accepted": 11
+      }
+    },
+    "v4|rescue_only|0.6": {
+      "validation": {
+        "samples": 193,
+        "accepted": 115,
+        "correct": 115,
+        "wrong": 0,
+        "gemmaCalls": 87,
+        "reason:text_not_clear_enough": 32,
+        "reason:accepted": 115,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 3,
+        "reason:conflict": 4
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 75,
+        "correct": 75,
+        "wrong": 0,
+        "gemmaCalls": 70,
+        "reason:visual_disagrees": 4,
+        "reason:accepted": 75,
+        "reason:text_not_clear_enough": 27,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 5,
+        "correct": 5,
+        "wrong": 0,
+        "gemmaCalls": 4,
+        "reason:accepted": 5,
+        "reason:visual_disagrees": 1,
+        "reason:text_not_clear_enough": 3
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 0,
+        "reason:accepted": 11
+      }
+    },
+    "v4|rescue_only|0.85": {
+      "validation": {
+        "samples": 193,
+        "accepted": 95,
+        "correct": 95,
+        "wrong": 0,
+        "gemmaCalls": 121,
+        "reason:text_not_clear_enough": 52,
+        "reason:accepted": 95,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 2,
+        "reason:conflict": 5
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 60,
+        "correct": 60,
+        "wrong": 0,
+        "gemmaCalls": 101,
+        "reason:visual_disagrees": 4,
+        "reason:accepted": 60,
+        "reason:text_not_clear_enough": 42,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 4,
+        "correct": 4,
+        "wrong": 0,
+        "gemmaCalls": 6,
+        "reason:accepted": 4,
+        "reason:visual_disagrees": 1,
+        "reason:text_not_clear_enough": 4
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 11,
+        "correct": 11,
+        "wrong": 0,
+        "gemmaCalls": 1,
+        "reason:accepted": 11
+      }
+    },
+    "v4|strict|0.6": {
+      "validation": {
+        "samples": 193,
+        "accepted": 47,
+        "correct": 47,
+        "wrong": 0,
+        "gemmaCalls": 193,
+        "reason:text_not_clear_enough": 101,
+        "reason:accepted": 47,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 1,
+        "reason:conflict": 5
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 34,
+        "correct": 34,
+        "wrong": 0,
+        "gemmaCalls": 138,
+        "reason:visual_disagrees": 1,
+        "reason:accepted": 34,
+        "reason:text_not_clear_enough": 71,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 3,
+        "correct": 3,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:accepted": 3,
+        "reason:text_not_clear_enough": 6
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 7,
+        "correct": 7,
+        "wrong": 0,
+        "gemmaCalls": 11,
+        "reason:accepted": 7,
+        "reason:text_not_clear_enough": 4
+      }
+    },
+    "v4|strict|0.85": {
+      "validation": {
+        "samples": 193,
+        "accepted": 33,
+        "correct": 33,
+        "wrong": 0,
+        "gemmaCalls": 193,
+        "reason:text_not_clear_enough": 115,
+        "reason:accepted": 33,
+        "reason:no_readable_sku": 39,
+        "reason:visual_disagrees": 1,
+        "reason:conflict": 5
+      },
+      "fixedComparisonTest": {
+        "samples": 138,
+        "accepted": 18,
+        "correct": 18,
+        "wrong": 0,
+        "gemmaCalls": 138,
+        "reason:visual_disagrees": 1,
+        "reason:accepted": 18,
+        "reason:text_not_clear_enough": 87,
+        "reason:no_readable_sku": 30,
+        "reason:conflict": 2
+      },
+      "newClassTest": {
+        "samples": 9,
+        "accepted": 2,
+        "correct": 2,
+        "wrong": 0,
+        "gemmaCalls": 9,
+        "reason:accepted": 2,
+        "reason:text_not_clear_enough": 7
+      },
+      "holdout2": {
+        "samples": 11,
+        "accepted": 6,
+        "correct": 6,
+        "wrong": 0,
+        "gemmaCalls": 11,
+        "reason:accepted": 6,
+        "reason:text_not_clear_enough": 5
+      }
+    }
+  },
+  "gemmaLatencyMs": {
+    "n": 350,
+    "cold": 3922,
+    "p50": 1672,
+    "p95": 4734
+  },
+  "gemmaFailures": 1
+}

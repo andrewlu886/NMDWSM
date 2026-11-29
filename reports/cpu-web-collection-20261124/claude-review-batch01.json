@@ -1,0 +1,24 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "batch": "web collection batch01",
+  "method": "Re-hashed all 3 files (match). Viewed each image; zoomed the Phoronix marking area. Visually read FPOs on all same-model formal bare photos (i5-14400F 001-003, i7-14700 001-004) for cross-check.",
+  "oldSameModelFpos": {"i5-14400F": ["X336F168", "X431N887", "X335J503"], "i7-14700": ["L345E932", "X338Q965", "L347E937", "(one angled photo, FPO not visible)"]},
+  "rows": [
+    {"file": "codex_20261124_i7-14700_b6351d903b.jpg", "sha256": "b6351d903b26c686538beb58ef99028ab780f8b0e9a5a02533cffbc14cc253b8",
+     "reading": {"model": "i7-14700", "sSpec": "SRN40", "fpo": "X450G735"}, "verdict": "pass",
+     "reason": "Used-retailer photo of the actual unit on a clear stand. Chip about 340x400 px, slightly under the 400 px short-side target, but every line is sharp and text height is about 15 px. Frontal, no watermark, no edits. FPO differs from all old i7-14700 groups.",
+     "entityGroup": "web20261124:i7-14700:X450G735", "cropNeeded": false},
+    {"file": "i5-14400F Geeknetic 77ea7ba76a", "sha256prefix": "77ea7ba76a",
+     "reading": {"model": "i5-14400F", "sSpec": "SRN3R", "fpo": "X341N976"}, "verdict": "pass",
+     "reason": "Review hand-held real photo, 1200x800, chip large and all lines sharp. Moderate perspective but characters clear. Thumb covers the lower heat-spreader corner, not the markings. No watermark. FPO differs from old groups.",
+     "entityGroup": "web20261124:i5-14400F:X341N976", "cropNeeded": false},
+    {"file": "i5-14400F Phoronix 6a3da9d067", "sha256prefix": "6a3da9d067",
+     "reading": {"model": "i5-14400F", "sSpec": "SRN47", "fpo": "X334P634"}, "verdict": "uncertain",
+     "reason": "Reading is consistent at zoom but soft: chip about 245 px wide and text height about 8-9 px, below the agreed bar (short side >=400 px, text >=12 px). Not a duplicate; FPO differs from old groups. Please look for a larger original of the same photo on that page; if none, find a replacement i5-14400F bare group.",
+     "entityGroup": "web20261124:i5-14400F:X334P634", "action": "replace-or-full-size"}
+  ],
+  "summary": {"pass": 2, "uncertain": 1, "reject": 0},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted. No files modified."]
+}

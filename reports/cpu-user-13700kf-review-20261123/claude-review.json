@@ -1,0 +1,81 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-23",
+  "batch": "user i7-13700KF bare chips",
+  "method": "Viewed every original (webp converted to PNG in scratchpad for viewing only), zoomed marking areas on #2 and #4, compared #1 side by side with old i7-13700K_散片_005 and i5-12600K_散片_021.",
+  "sourceConfirmation": "pending (user has not yet confirmed mapping or self-downloaded originals)",
+  "rows": [
+    {
+      "attachmentNumber": 1, "id": "user13700kf-01",
+      "reading": {"model": "i7-13700KF", "sspec": "SRMB9", "fpo": "X233K566"},
+      "realPhoto": false,
+      "verdict": "reject",
+      "reason": "Review-site spec image, not a seller photo of a real unit. Same base photo as old i7-13700K_散片_005 (identical heat-spreader texture, PCB numbering, background, scratch pattern, same FPO X233K566), with only line 2/3 changed (13700K/SRMB8 vs 13700KF/SRMB9). One real chip cannot carry two SKUs, so at least one is digitally altered. It also has a faint site logo in the centre and site text bottom-right.",
+      "watermark": "website branding (review site), not an account name",
+      "entityGroup": null
+    },
+    {
+      "attachmentNumber": 2, "id": "user13700kf-02",
+      "reading": {"model": "i7-13700KF", "sspec": "SRMB9", "fpo": "X235K465"},
+      "realPhoto": true,
+      "verdict": "pass",
+      "reason": "350x350 but every marking line is fully legible when zoomed. Clean product-style photo on white; natural texture, no sign of editing. Small size limits training value.",
+      "watermark": "none seen",
+      "entityGroup": "user13700kf:X235K465"
+    },
+    {
+      "attachmentNumber": 3, "id": "user13700kf-03",
+      "reading": {"model": "i7-13700KF", "sspec": "SRMB9", "fpo": "X322M042"},
+      "realPhoto": true,
+      "verdict": "pass",
+      "reason": "Sharp real photo on carpet; all lines clear (the 'i7' after CORE is faint but model line is clear).",
+      "watermark": "none seen",
+      "entityGroup": "user13700kf:X322M042"
+    },
+    {
+      "attachmentNumber": 4, "id": "user13700kf-04",
+      "reading": {"model": "i7-13700KF", "sspec": "SRMB9", "fpo": "X320M088"},
+      "realPhoto": true,
+      "verdict": "pass",
+      "reason": "Installed in LGA1700 socket with glare on the left edge, but zoomed markings read cleanly; glare only touches the first letter of INTEL. Thermal paste residue on edges, consistent with a used unit.",
+      "watermark": "none seen",
+      "entityGroup": "user13700kf:X320M088"
+    },
+    {
+      "attachmentNumber": 5, "id": "user13700kf-05",
+      "reading": {"model": "i7-13700KF", "sspec": "SRMB9", "fpo": "X250L121"},
+      "realPhoto": true,
+      "verdict": "uncertain",
+      "reason": "Hand-held real photo, markings fully legible. Large coloured text overlay in the top-left corner, well away from the chip. It reads as a seller/shop tag; I cannot tell whether it is a shop brand or an account name, so it needs a user decision (accept as with R5 #4, or exclude). A crop excluding the mark would be clean but no crop was authorised this round.",
+      "watermark": "seller/shop-style overlay, not transcribed; brand vs account undetermined",
+      "entityGroup": "user13700kf:X250L121"
+    },
+    {
+      "attachmentNumber": 6, "id": "user13700kf-06",
+      "reading": {"model": "i7-13700KF", "sspec": "SRMB9", "fpo": "X235H281"},
+      "realPhoto": true,
+      "verdict": "pass",
+      "reason": "Real photo on a printed mat; all lines clear.",
+      "watermark": "none seen",
+      "entityGroup": "user13700kf:X235H281"
+    },
+    {
+      "attachmentNumber": 7, "id": "user13700kf-07",
+      "reading": {"model": "i7-13700KF", "sspec": "SRMB9", "fpo": "X235H281"},
+      "realPhoto": true,
+      "verdict": "reject",
+      "reason": "Exact duplicate of #6 (same SHA256).",
+      "entityGroup": "user13700kf:X235H281"
+    }
+  ],
+  "comparisons": {
+    "oldA_i7-13700K_散片_005": "Same base image as #1 with different SKU text; also lacks the centre logo and corner text that #1 has, so it looks like a further-processed copy. Already quarantined/split=null; agree it must stay out. Not claiming the user edited anything.",
+    "oldB_i5-12600K_散片_021": "Different CPU (i5-12600K / SRL4T / V134J088). Same review-site studio setup (background, lighting, centre logo), which explains the dHash 5 / MAE 12.7 hit. Not a duplicate of #1. Already quarantined/split=null."
+  },
+  "summary": {"pass": [2, 3, 4, 6], "uncertain": [5], "reject": [1, 7], "distinctFpoGroupsPassing": 4},
+  "independentUnitVerified": false,
+  "notes": [
+    "No marks transcribed, no crops or masking made.",
+    "Old same-label images were not re-read this round; historical readings are incomplete."
+  ]
+}

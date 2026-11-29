@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-22",
+  "modelClasses": 114,
+  "coveredClasses": 114,
+  "observedCodes": 118,
+  "observedAudit": {
+    "conflict": 3,
+    "verified": 113,
+    "unverified": 2
+  },
+  "officialLookupCodes": 202,
+  "intelProductionCodes": 74,
+  "amdProductIds": 128,
+  "addedCodesAbsentFromObserved": 86,
+  "outside114Classes": [
+    "Threadripper-3960X",
+    "i3-12100F",
+    "i5-12490F"
+  ],
+  "scope": "查核日官方訂購/規格頁列出的全部生產 S-spec/stepping 與 AMD Tray/Boxed/MPK Product IDs；未宣稱涵蓋官方未公開或已移除的歷史碼。",
+  "amdSourceNote": "部分舊型號的官方規格位於 AMD 該產品 Drivers and Downloads 頁之 Specifications/Product IDs，未使用驅動程式版本或下載任何套件。",
+  "qdfPolicy": "四字元 Q 開頭碼屬 QDF 工程樣品，不混入生產 S-spec；另存 intel-qdf-codes.json。",
+  "qdfDefinitionUrl": "https://www.intel.com/content/dam/www/public/us/en/documents/specification-updates/atom-c2000-family-spec-update.pdf"
+}

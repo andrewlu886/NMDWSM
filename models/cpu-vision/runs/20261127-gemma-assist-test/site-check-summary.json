@@ -1,0 +1,72 @@
+{
+ "summary": {
+  "fixedComparisonTest": {
+   "n": 138,
+   "answered": 68,
+   "correct": 68,
+   "wrong": 0,
+   "conflict": 1,
+   "candidate": 57,
+   "unreadable": 11,
+   "notCpu": 1
+  },
+  "blind-legible": {
+   "n": 56,
+   "answered": 31,
+   "correct": 31,
+   "wrong": 0,
+   "conflict": 4,
+   "candidate": 18,
+   "unreadable": 3,
+   "notCpu": 0
+  },
+  "blind-notLegible": {
+   "n": 138,
+   "answered": 6,
+   "correct": 6,
+   "wrong": 0,
+   "conflict": 2,
+   "candidate": 91,
+   "unreadable": 35,
+   "notCpu": 4
+  }
+ },
+ "diffs": [
+  {
+   "group": "fixedComparisonTest",
+   "file": "Ultra 5 225_盒裝_004.jpg",
+   "truth": "Ultra 5 225",
+   "python": "Ultra 5 225",
+   "site": null,
+   "status": "conflict",
+   "candidates": [
+    "i5-12600K",
+    "Ultra 5 225"
+   ]
+  },
+  {
+   "group": "blind-legible",
+   "file": "codex_r2_20261125_i9-12900KS_129a9d91e1.jpg",
+   "truth": "i9-12900KS",
+   "python": "i9-12900KS",
+   "site": null,
+   "status": "conflict",
+   "candidates": [
+    "i9-12900K",
+    "i9-12900KS"
+   ]
+  },
+  {
+   "group": "blind-legible",
+   "file": "codex_20261125_i9-12900K_7e301e3e66.jpg",
+   "truth": "i9-12900K",
+   "python": "i9-12900K",
+   "site": null,
+   "status": "conflict",
+   "candidates": [
+    "i9-12900K",
+    "i9-12990K"
+   ]
+  }
+ ]
+}

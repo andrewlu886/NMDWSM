@@ -1,0 +1,32 @@
+{
+  "id": "user5500gt-02-cpu-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\R5-5500GT\\user_20261123_5500gt_02_a403f7a1a0_cpu-crop.png",
+  "sha256": "07a3b8c02170492d5543c780f66cfbe95cdfd58a33727f4bc732920856f079ba",
+  "pixelHashRgbOnly": "ef1096b059e3e3f13cbbfcc68ba24524e804c9d938182eb8f21d369723045576",
+  "width": 450,
+  "height": 445,
+  "kind": "盒裝開窗裁切",
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    655,
+    450,
+    1105,
+    895
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\cpu訓練\\_待審_FB\\R5-5500GT\\user_20261123_5500gt_02_a403f7a1a0.webp",
+  "parentSha256": "a403f7a1a0d028b016556ec7f06201a77cbef90ceb674033594e76676e5888b0",
+  "reading": {
+    "opn": "100-000001489",
+    "serial": "9AMM271R50312"
+  },
+  "userInstruction": "還有含盒子的（接續「有商家圖標你可以選擇裁切出裸片」）",
+  "entityGroup": "user5500gt:9AMM271R50312",
+  "countsAsIndependentCpu": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "claudeVerdict": "pass-derivative",
+  "trainable": false,
+  "split": null,
+  "note": "邊緣仍留有少量盒窗邊框。頂部型號行的開頭被盒窗遮住，原圖也是如此。"
+}

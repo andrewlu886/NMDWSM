@@ -1,0 +1,54 @@
+{
+  "id": "h6b04-062-i01",
+  "label": "R5-7600",
+  "stratumHint": "main",
+  "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/amd-5-ryzen-7600/3581067170-225-2008",
+  "sourceDomain": "kleinanzeigen.de",
+  "sourceGroup": "kleinanzeigen.de:public-owner:aa97501d71a3f856",
+  "sourceGroupEvidence": "Public profile plus human photographic-environment review required",
+  "publicProfileLinkSha256": "aa97501d71a3f8569e13dcdc5717d91a085b09992837d3b810d27c1970f1655b",
+  "previousSourceGroupSeen": false,
+  "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/82f7c737-a0b4-4795-8e7d-8a9f133aea21?rule=$_59.JPG",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable asset URL/path present in saved public HTML",
+  "pageSha256": "91774c439f434d09ad14b12cb6934e4a009e7e23fce08b2ff70a0c29f565ae4b",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\pages\\page-ef9cc385d3268dd0.html",
+  "titleHint": "AMD 5 Ryzen 7600 Nordrhein-Westfalen - Herne Vorschau",
+  "sha256": "9f67eaf79d70f38579bbdba55b8bd2954bcfbf0be662be5b464e725e94ae3a78",
+  "pixelHash": "91ab38b52e105fc87cba9ce27f0e64505331c87f91ce6e1e1a48149ce842b708",
+  "dHash": "23e0cce4e4e0e061",
+  "size": [
+    953,
+    960
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\download-cache\\h6b04-062-i01_9f67eaf79d.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/82/82f7c737-a0b4-4795-8e7d-8a9f133aea21?rule=$_59.JPG",
+  "dedup": {
+    "referencesCompared": 22013,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-amd-curation\\extracted\\R9-7900X\\盒裝\\R9-7900X_盒裝_018.webp",
+        "label": null,
+        "sha256": "e7464245d71bde621df6827ca428f75aa9fc01bc3d3aadfe1f54eec5abb02f23",
+        "dHashDistance": 8,
+        "rgb24Mae": 16.74074074074074,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-amd-curation"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation\\extracted\\R5-7500F\\散片\\R5-7500F_散片_047.png",
+        "label": null,
+        "sha256": "e1b60138a54c1057a37fffbdf592bb87b59512d778e4399d46f093a3ab82bb00",
+        "dHashDistance": 6,
+        "rgb24Mae": 9.432291666666666,
+        "scopes": [
+          "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\.cache\\cpu-curation"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

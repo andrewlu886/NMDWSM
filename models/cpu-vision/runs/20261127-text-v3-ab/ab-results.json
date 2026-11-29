@@ -1,0 +1,7043 @@
+[
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_016.jpg",
+  "label": "i3-12100",
+  "sha256": "fb0c90d441edeacdd5a4b7c5dea3696878f057935eea009b838e2e90532e1d25",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {
+    "SRL62": "i3-12100"
+   },
+   "seconds": 2.52
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_038.jpg",
+  "label": "i3-12100",
+  "sha256": "76fa37f6dce02cf6f39ab0cefed72acfc8661d4b43c05e828ce27c686ab08289",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i3-12100",
+   "reason": "accepted",
+   "codes": {
+    "SRL62": "i3-12100"
+   },
+   "seconds": 1.39
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_025.jpg",
+  "label": "i3-12100",
+  "sha256": "c40e62535e2b2889017014d53efe7e348f7dcda0fe9d2efb58fdaa4f1370c305",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i3-12100",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.73
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_026.jpg",
+  "label": "i3-12100",
+  "sha256": "0067251b38e592634bfe3ae8a5dd11741ed9470d64fadd36715c415add767000",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 1.25
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.25
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_036.jpg",
+  "label": "i3-12100",
+  "sha256": "bf3c4c8e5a5a43c2b46d6dfbaa7accdb6205339df4970d45016d11f95b03cfff",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i3-12100",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.27
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.23
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_039.jpg",
+  "label": "i3-12100",
+  "sha256": "3591304d81a7e25d0b3665c0475a1d364f510110350ead495c0e0a9979b3b971",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 6.12
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 6.28
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\散片\\i3-13100_散片_053.jpg",
+  "label": "i3-13100",
+  "sha256": "c7ab38ce8bb8cedc92d5872b72fd0b1143e063fe80b70cdc73a23869e1540cdd",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i3-13100",
+   "reason": "accepted",
+   "codes": {
+    "SRMBU": "i3-13100"
+   },
+   "seconds": 3.41
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.34
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\盒裝\\i3-13100_盒裝_003.jpg",
+  "label": "i3-13100",
+  "sha256": "ce75590788373f95a3ca53b8d4495a028e367dc4d5e42772e7c96e5c0da5a3a0",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i3-13100",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.02
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\盒裝\\i3-13100_盒裝_021.jpg",
+  "label": "i3-13100",
+  "sha256": "ec9f940771856ad28d95256e1d5ab67013a26020071f791e53453de18ae086da",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i3-13100",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.78
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\盒裝\\i3-13100_盒裝_043.jpg",
+  "label": "i3-13100",
+  "sha256": "59fd6141560f7ce2060cce5dcd308aa76bc299e3e6755da7847992c474a36bda",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i3-13100",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.05
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.02
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\盒裝\\i3-13100_盒裝_53.png",
+  "label": "i3-13100",
+  "sha256": "57f58a1b22189bc45e071e0a20c98abe1ed5aafd8ed913fa7f60a8c1d6e8b3e3",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.16
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.14
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\散片\\i3-13100F_散片_006.jpg",
+  "label": "i3-13100F",
+  "sha256": "8f3a01cd0f214490e2ddd783e93c7e468a636e7c2e46b76e0e45d661be3c7f37",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i3-13100F",
+   "reason": "accepted",
+   "codes": {
+    "SRMBV": "i3-13100F"
+   },
+   "seconds": 2.28
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\散片\\i3-13100F_盒裝_041.jpg",
+  "label": "i3-13100F",
+  "sha256": "671285b8646e189c43cc8a809e61024e655b071b7473c699a2508b2760cd958c",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i3-13100F",
+   "reason": "accepted",
+   "codes": {
+    "SRMBV": "i3-13100F"
+   },
+   "seconds": 2.72
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.39
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\盒裝\\i3-13100F_盒裝_004.jpg",
+  "label": "i3-13100F",
+  "sha256": "4031260367d7862222ed454a14f3c88d0191e5a88514528a1559af7ed7f1efb3",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i3-13100F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.62
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.64
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\盒裝\\i3-13100F_盒裝_039.jpg",
+  "label": "i3-13100F",
+  "sha256": "3ded16324a307ae252e973ce0491e4f9e0d9eb84c25b30d199e0f247032cfc30",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.91
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\盒裝\\i3-13100F_盒裝_040.jpg",
+  "label": "i3-13100F",
+  "sha256": "a484037fb9a755ebb0d97acb5383e46cb61b3e7c8b9d958e58069b40b010936e",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.38
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.36
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\散片\\i3-14100_散片_024.jpg",
+  "label": "i3-14100",
+  "sha256": "e59b69ab2560435f35360946ed5d67a26f58d2dd620df6a8b3ab3f17c886650b",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i3-14100",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.09
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.31
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\散片\\i3-14100_散片_025.jpg",
+  "label": "i3-14100",
+  "sha256": "a7d4e9ae3093d379d77d3fd7d7d44796d938b881110ca9af2847dc95fdd6350c",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i3-14100",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.2
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\散片\\i3-14100_盒裝_028.jpg",
+  "label": "i3-14100",
+  "sha256": "d889829dcc1f6c9f176f90fc17ebae95033e8a3ed7a6664e0b7040e1f81a9364",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.41
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\散片\\i5-12400_散片_022.png",
+  "label": "i5-12400",
+  "sha256": "016d591927d66667cd667b70ea92fb558aba10429dc1bd16b06b780f6a536f48",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-12400",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.39
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\盒裝\\i5-12400_盒裝_008.jpg",
+  "label": "i5-12400",
+  "sha256": "6fb192cc6d51ee1a073bd4e2ce46c3b0e80f7661372d01e569e7547adf29fa4f",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.69
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\盒裝\\i5-12400_盒裝_011.jpg",
+  "label": "i5-12400",
+  "sha256": "3edeb1a672856727528576cc08619234fab0e38007403e7d37a849a6c4998d4f",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12400",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.59
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\盒裝\\i5-12400_盒裝_018.jpg",
+  "label": "i5-12400",
+  "sha256": "1b8150448c679dd368ee8ae20321a0a7411c4e5353ccbc4729d0e1095f077738",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12400",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 6.52
+  },
+  "A": {
+   "accepted": true,
+   "label": "i5-12400",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 6.59
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\散片\\i5-12400F_散片_019.jpg",
+  "label": "i5-12400F",
+  "sha256": "040d16c7b1296bd995cacdc960e4cd4f446f2f2df4786696c9d258ad14e0c430",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-12400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.53
+  },
+  "A": {
+   "accepted": true,
+   "label": "i5-12400F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.5
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\散片\\i5-12400F_散片_045.jpg",
+  "label": "i5-12400F",
+  "sha256": "d996e2ba54f4ceedfd1e32e015356952988af4ab2eec266840e7d22ec7499764",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-12400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.27
+  },
+  "A": {
+   "accepted": true,
+   "label": "i5-12400F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.25
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\散片\\i5-12400F_散片_046.jpg",
+  "label": "i5-12400F",
+  "sha256": "e2d2d7b8afd97ae9c4871a944231094baa08e28e2e905b8aeb4d44421bb9d654",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-12400F",
+   "reason": "accepted",
+   "codes": {
+    "SRL4W": "i5-12400F"
+   },
+   "seconds": 2.36
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\散片\\i5-12400F_散片_051.jpg",
+  "label": "i5-12400F",
+  "sha256": "f1e7f576a8466cac864ace22ed969f16a7131caa17d6324bcb33fb180cd05800",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-12400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.81
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\盒裝\\i5-12400F_盒裝_008.jpg",
+  "label": "i5-12400F",
+  "sha256": "d64d03f73de578bd8d72090418ec65d69c3bfaa86e41d263ac9d210646035aa3",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.48
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\盒裝\\i5-12400F_盒裝_026.jpg",
+  "label": "i5-12400F",
+  "sha256": "41ceb366c0a26e5fe576436b0be079b3f53b9994ba6008c466854f247598eaba",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.91
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.61
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\盒裝\\i5-12400F_盒裝_031.jpg",
+  "label": "i5-12400F",
+  "sha256": "e7dfb4c14f2dfe5c1c5c258e0c7db23179ba6a7f042f4db89d6a1f29e41446ee",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.98
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.41
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_005.jpg",
+  "label": "i5-12500",
+  "sha256": "82345dbd05b3fb42cd2094ef55a46df348b52b3ec100e80f5950ba3761f8f0dc",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 1.97
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.95
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_006.png",
+  "label": "i5-12500",
+  "sha256": "ae8bc1a6dd1a8b53907dfaa46c2ea3f45fa320ebab364e5238f2f082f39c8634",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-12500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.56
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_009.png",
+  "label": "i5-12500",
+  "sha256": "6cc047c4d154b42c2397fa2d1fbde52327ad1a4767d772b42c3fbeb03a6bb0ce",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.36
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_010.png",
+  "label": "i5-12500",
+  "sha256": "45d5b8d1439d681cd5e8353748a27e6ba3808e3ca3015c077d0dca445506ded4",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-12500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.62
+  },
+  "A": {
+   "accepted": true,
+   "label": "i5-12500",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 0.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\盒裝\\i5-12500_散片_043.jpg",
+  "label": "i5-12500",
+  "sha256": "508690b45ba94c33e8e3c85ef4099d6c1da604751b8ea60a0d030ba2b6598171",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.38
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\盒裝\\i5-12500_盒裝_012.jpg",
+  "label": "i5-12500",
+  "sha256": "e534b5e7abded01be5f60f8703c8659431a324f533069d6d987f53a0d5607ed2",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.55
+  },
+  "A": {
+   "accepted": true,
+   "label": "i5-12500",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 0.53
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\盒裝\\i5-12500_盒裝_024.jpg",
+  "label": "i5-12500",
+  "sha256": "163df9f2e90d1ace60c8f6f8f65fd64a8a5070ebfeb1a7a0bf94e607839ef347",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.44
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\散片\\i5-12600K_散片_002.jpg",
+  "label": "i5-12600K",
+  "sha256": "4e23da96c373e6b61e9bc20aa74c4030404142f1527184c5dbe5b54949dd9035",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRL4T": "i5-12600K"
+   },
+   "seconds": 2.89
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.92
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\盒裝\\i5-12600K_盒裝_014.jpg",
+  "label": "i5-12600K",
+  "sha256": "bf0f031734407747ef739830532418cce8cf465bfcd6f34b39b3d4844e548733",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.97
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\盒裝\\i5-12600K_盒裝_016.jpg",
+  "label": "i5-12600K",
+  "sha256": "0b476e099e656d790403c2dbf317b64c007f9dc11f3ed37fbabd1cb6f045e066",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.83
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\盒裝\\i5-12600K_盒裝_018.jpg",
+  "label": "i5-12600K",
+  "sha256": "d4e7fa9b4f3b5659fb597ef21e65c28802771b2b717f6964d5803ac973867781",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12600K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.53
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.88
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\散片\\i5-12600KF_散片_001.jpg",
+  "label": "i5-12600KF",
+  "sha256": "acf6b1c4fb3c901d48d75062aad09c3d6d8c61f3a867208eed81596d2146dbf7",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 5.11
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\散片\\i5-12600KF_散片_007.jpg",
+  "label": "i5-12600KF",
+  "sha256": "ae0035365aeaf825836acf8fc749373c2eb6edbef6bf51b5b727e5041f2b4933",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 0.97
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\盒裝\\i5-12600KF_盒裝_020.jpg",
+  "label": "i5-12600KF",
+  "sha256": "f4d2d8a142b8a88004ccf4d26af1dbfdecf4d81493b51b9acc5409c8fc64b7f3",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.05
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.11
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\盒裝\\i5-12600KF_盒裝_026.jpg",
+  "label": "i5-12600KF",
+  "sha256": "6bdf276589fd604a346c0675270d81fb9dffc786e06550a8f12b11f9949eda5c",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRL4U": "i5-12600KF"
+   },
+   "seconds": 3.31
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.19
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\盒裝\\i5-12600KF_盒裝_027.jpg",
+  "label": "i5-12600KF",
+  "sha256": "02fe9b6a5f3ce3a5935aff43ee56e481c051d245cea517d9f8da13bebe194849",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12600KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.8
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 0.91
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\盒裝\\i5-12600KF_盒裝_029.jpg",
+  "label": "i5-12600KF",
+  "sha256": "1da8e4edc5f32b20feaf42e868c417ee04ed7cefb9fdfc6f284177ba1f543d62",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-12600KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.72
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400\\散片\\i5-13400_散片_002.jpg",
+  "label": "i5-13400",
+  "sha256": "ed58ae395b6de1fd5b93f845977d31a6f51c707abf3a50fc0f12df47a3ae3551",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.05
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400\\盒裝\\i5-13400_盒裝_005.jpg",
+  "label": "i5-13400",
+  "sha256": "e31f2f3ee26c8576574e99d5b94d0cdab1ba5a44697773e0c118a9342aea8236",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-13400",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.81
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400\\盒裝\\i5-13400_盒裝_006.jpg",
+  "label": "i5-13400",
+  "sha256": "bf851507e39ed1198b4f46f4954a632bf7210f790a7f81725329e7100435d1b1",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.69
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.53
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_007.jpg",
+  "label": "i5-13400F",
+  "sha256": "be924093216fb63ca956ff2cb941c734ce6923f6214c2f7fa9209d824a92c310",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRMBN": "i5-13400F"
+   },
+   "seconds": 4.48
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_008.jpg",
+  "label": "i5-13400F",
+  "sha256": "27f45916c3780d93a315c842b74abdf95c2a61d0462757b0cdf2b1183ee07726",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-13400F",
+   "reason": "accepted",
+   "codes": {
+    "SRMBN": "i5-13400F"
+   },
+   "seconds": 3.38
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.33
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_010.jpg",
+  "label": "i5-13400F",
+  "sha256": "71bb7d93db98b2a6f2eed423d09431acf14d4e75fe121e78523808998dc382d1",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRMBN": "i5-13400F"
+   },
+   "seconds": 0.95
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.91
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_002.jpg",
+  "label": "i5-13400F",
+  "sha256": "f5b80db7c49ef4fd52a226644f6d21444b85693cea4c2fb5f0047cfac383ed90",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-13400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.7
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_003.jpg",
+  "label": "i5-13400F",
+  "sha256": "78762e549f71885ea0ea0a5803c57a99d6caf1f6f29b42d88fbdafec951709a6",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-13400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.25
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_009.jpg",
+  "label": "i5-13400F",
+  "sha256": "7dbcda79e5681cb74540794746786d1d92142bcf866d07a7341745ed169e9745",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-13400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.98
+  },
+  "A": {
+   "accepted": true,
+   "label": "i5-13400F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.06
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13500\\散片\\i5-13500_散片_005.jpg",
+  "label": "i5-13500",
+  "sha256": "e6807e7c5f69cd78bd5bbb7983153710b7bd0b97d2aabee971d622d9ef57ec6a",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-13500",
+   "reason": "accepted",
+   "codes": {
+    "SRMBM": "i5-13500"
+   },
+   "seconds": 1.52
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13500\\盒裝\\i5-13500_盒裝_003.jpg",
+  "label": "i5-13500",
+  "sha256": "ac03680e89ae88be731e19202c7c27ae457a5e06d1fef9d8a2c16900792c16d6",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.73
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13500\\盒裝\\i5-13500_盒裝_004.jpg",
+  "label": "i5-13500",
+  "sha256": "e4f00d7e5d25599a3d576cea25af702c43c7ffbb5156111eb1e55948f4bc264e",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-13500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.08
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13500\\盒裝\\i5-13500_盒裝_006.jpg",
+  "label": "i5-13500",
+  "sha256": "ad43284d274605d2088eff1bbe035202707967b130b159d5e527d0197fd4627d",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.64
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.45
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600K\\散片\\i5-13600K_散片_003.jpg",
+  "label": "i5-13600K",
+  "sha256": "5e7f095aac18deaf971899e7e3bfc5770e90534429182cfda6293f5e77ff0796",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-13600K",
+   "reason": "accepted",
+   "codes": {
+    "SRMBD": "i5-13600K"
+   },
+   "seconds": 2.39
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.36
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600K\\散片\\i5-13600K_散片_008.jpg",
+  "label": "i5-13600K",
+  "sha256": "710d6b791661dc4a4bbaf2b2179f9d297ededa1b53a4fbc202289a738c8a0e44",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-13600K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.55
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.45
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600K\\散片\\i5-13600K_散片_009.jpg",
+  "label": "i5-13600K",
+  "sha256": "b06d730d6276d70aafa2c9d49d3c60bc17dabc1ef50cb0f3cc2a926039cb07e8",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-13600K",
+   "reason": "accepted",
+   "codes": {
+    "SRMBD": "i5-13600K"
+   },
+   "seconds": 2.84
+  },
+  "A": {
+   "accepted": true,
+   "label": "i5-13600K",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.77
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600K\\盒裝\\i5-13600K_盒裝_003.jpg",
+  "label": "i5-13600K",
+  "sha256": "97db54b0e056e40db5b1c9b817ff27761f8a0473e517f406aa02dfe15cd80237",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.94
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600K\\盒裝\\i5-13600K_盒裝_008.jpg",
+  "label": "i5-13600K",
+  "sha256": "fc594ee812f6571c538249aafb520095689e9913e4fbb57a9b1675c5a3ef23f1",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-13600K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.72
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\散片\\i5-13600KF_散片_003.jpg",
+  "label": "i5-13600KF",
+  "sha256": "a6326df8fc5382815a4ee97e26aabcfcd4fe1a87014b725432f8838db3ffa29f",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.02
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\盒裝\\i5-13600KF_盒裝_003.jpg",
+  "label": "i5-13600KF",
+  "sha256": "845e68e90f68dad6b5a3c34ab14490b03476c43d66e2050f088e923aaf0cec1c",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-13600KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.83
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.76
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\盒裝\\i5-13600KF_盒裝_004.jpg",
+  "label": "i5-13600KF",
+  "sha256": "136db1e1c4f704be5ba135c1e0fcbcc150d81523420afb3804a0fbb272ec8bd7",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-13600KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.25
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.14
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400\\散片\\i5-14400_散片_002.jpg",
+  "label": "i5-14400",
+  "sha256": "aaf992b9e29e40e400c7586ebdc5547f29f5bf71ef32c2a5b83b2571a54c1061",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-14400",
+   "reason": "accepted",
+   "codes": {
+    "SRN46": "i5-14400"
+   },
+   "seconds": 0.53
+  },
+  "A": {
+   "accepted": true,
+   "label": "i5-14400",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 0.53
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400\\盒裝\\i5-14400_盒裝_002.jpg",
+  "label": "i5-14400",
+  "sha256": "092a209d7037b3ca265263944b748d8f66dc00293eec96cc12199cc3a2ad9c21",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 4.36
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\散片\\i5-14400F_散片_001.jpg",
+  "label": "i5-14400F",
+  "sha256": "014dc7ad7d3a5299dc01e593596ba2a8d75740cb83d66a8e3cc4f6038682aa68",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-14400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.27
+  },
+  "A": {
+   "accepted": true,
+   "label": "i5-14400F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.38
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\散片\\i5-14400F_散片_002.jpg",
+  "label": "i5-14400F",
+  "sha256": "4734a61fc62e697bab7e9e713e3cac05b81170359a82fdc611fe7910eb606d04",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.92
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\盒裝\\i5-14400F_盒裝_004.jpg",
+  "label": "i5-14400F",
+  "sha256": "e0606bcd6c2af3f2f9bab07129744648f3f47a665088c4f269ab20f5145da29d",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-14400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.83
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\盒裝\\i5-14400F_盒裝_006.jpg",
+  "label": "i5-14400F",
+  "sha256": "e93b00c464e67b7e0def8d08c2cf3c5ebbc3ac86ddb86f94a63bbada36334905",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.09
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.09
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14500\\盒裝\\i5-14500_盒裝_001.jpg",
+  "label": "i5-14500",
+  "sha256": "44c822bcfdb807f393c2032d669530c49a62f9c4210d3d1258429059f0a1767d",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 5.34
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14500\\盒裝\\i5-14500_盒裝_003.jpg",
+  "label": "i5-14500",
+  "sha256": "077458968392575128a9ceed081eea0b912abf56a18e41bc864a314f675caa4d",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 6.39
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600K\\盒裝\\i5-14600K_盒裝_002.jpg",
+  "label": "i5-14600K",
+  "sha256": "41c3d708d6b413efb14fe59da50a01f5bf1ff36a9c247f6e9549657b211b16e9",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-14600K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.95
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600KF\\散片\\i5-14600KF_散片_005.jpg",
+  "label": "i5-14600KF",
+  "sha256": "cc7317b2cb6b7659f82025c554cd3501dff99872a6d5950794a706080115bfba",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.38
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600KF\\盒裝\\i5-14600KF_盒裝_001.jpg",
+  "label": "i5-14600KF",
+  "sha256": "895612f9bc7f2ba88fee902b09e6d4113c514fa2ac4da6842555198dd2bebc96",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i5-14600KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.36
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.56
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600KF\\盒裝\\i5-14600KF_盒裝_004.jpg",
+  "label": "i5-14600KF",
+  "sha256": "ab4bca739b75823e7b8b68fb10e48e7e236df5dddde9284d1fe13311813d1e9e",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.23
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600KF\\盒裝\\i5-14600KF_盒裝_005.jpg",
+  "label": "i5-14600KF",
+  "sha256": "580a5d25c04cb2371c50747505210d17b48bf89d0004a778c796c3e7d9145556",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.69
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.67
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\散片\\i7-12700_散片_003.jpg",
+  "label": "i7-12700",
+  "sha256": "f75d514a75c617399151a06ff9fc781c001d4bae46d4462135dfc910dad41623",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700",
+   "reason": "accepted",
+   "codes": {
+    "SRL4Q": "i7-12700"
+   },
+   "seconds": 3.55
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-12700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.55
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\散片\\i7-12700_散片_004.jpg",
+  "label": "i7-12700",
+  "sha256": "e4d0638ecfd408cb0200479b6eee1345ebe63f3154058fcefb37f8cd45dfdd79",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700",
+   "reason": "accepted",
+   "codes": {
+    "SRL4Q": "i7-12700"
+   },
+   "seconds": 2.22
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\散片\\i7-12700_散片_006.jpg",
+  "label": "i7-12700",
+  "sha256": "0102c8cd873e377156cb90a0a28781878d56d72aaf3bba351df19d0a30bf1292",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700",
+   "reason": "accepted",
+   "codes": {
+    "SRL4Q": "i7-12700"
+   },
+   "seconds": 3.78
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-12700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.77
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\盒裝\\i7-12700_盒裝_005.jpg",
+  "label": "i7-12700",
+  "sha256": "1ada7e0d682e1696ac818448bf13d05b5c5b4cea0c2c315d511850db7d0914c2",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.02
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700F\\散片\\i7-12700F_散片_002.jpg",
+  "label": "i7-12700F",
+  "sha256": "787136f76053da12dea101faed437360e4bb28ce0f0edbfefd6fcc133471f814",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.72
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700F\\散片\\i7-12700F_散片_006.jpg",
+  "label": "i7-12700F",
+  "sha256": "4e4f233be81d3f7e822746e7648c5429f2f23e0a54868974eef1c463f66725ed",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.05
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.88
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700F\\盒裝\\i7-12700F_盒裝_001.jpg",
+  "label": "i7-12700F",
+  "sha256": "75d9610209cdcbaa56fae0b35ffc9f2d6b2c8311c6815489d73a523ed2693265",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.2
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-12700F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.5
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700F\\盒裝\\i7-12700F_盒裝_005.jpg",
+  "label": "i7-12700F",
+  "sha256": "f479226b82cff1dbac05e85e5c5f0fd1d5daba4ebf9e112e375f5e32a2be8791",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.44
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700K\\散片\\i7-12700K_散片_001.jpg",
+  "label": "i7-12700K",
+  "sha256": "e6e20e69ed11d5575d6a107cc6516cc8735269f7beb38337aaaf4303c3550bc2",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.14
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.05
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700K\\散片\\i7-12700K_散片_004.jpg",
+  "label": "i7-12700K",
+  "sha256": "97ff2de69d58823696f078537112e54b5fe2294827f5b353738db103920000f5",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.56
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.61
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700K\\盒裝\\i7-12700K_盒裝_002.jpg",
+  "label": "i7-12700K",
+  "sha256": "d70cd5bdf7d3d1a816a73a1c851b86ef306a0d5bb79f52fe47735a9c901ebbd4",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.39
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.47
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700K\\盒裝\\i7-12700K_盒裝_003.jpg",
+  "label": "i7-12700K",
+  "sha256": "7ef04139a8144920d7bb0481746cb6eb381f31869996c7a11f7257f6f769beb6",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.69
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700K\\盒裝\\i7-12700K_盒裝_010.jpg",
+  "label": "i7-12700K",
+  "sha256": "7fcf209d6fc79060301be1c4175c5a641eef9fde83a62812e1c5ca31e186fa6b",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.95
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\散片\\i7-12700KF_散片_001.jpg",
+  "label": "i7-12700KF",
+  "sha256": "f8fba21ee53099a5ed15c569731d64737cfd7e5917b6e819e4dc179977fe0d02",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.84
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\散片\\i7-12700KF_散片_002.jpg",
+  "label": "i7-12700KF",
+  "sha256": "27d7967cc9b4e98626b27111bc3f11ab98d27d96b72ea0c7ba49688901378698",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.89
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\散片\\i7-12700KF_散片_003.jpg",
+  "label": "i7-12700KF",
+  "sha256": "73c6f34e9158c7a884b1e80769a08ae78e3ad1d04d5548d798776daf3fbcdc68",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRL4P": "i7-12700KF"
+   },
+   "seconds": 1.98
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\盒裝\\i7-12700KF_盒裝_005.jpg",
+  "label": "i7-12700KF",
+  "sha256": "848c95a8b125f2019a93201ce111a44d9e707eb63bfdf4b416f38ec159c4400c",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.24
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-12700KF",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.25
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\盒裝\\i7-12700KF_盒裝_007.jpg",
+  "label": "i7-12700KF",
+  "sha256": "29fbe87a39fc8546cf73aa9d5788c80d9028c16e98f7c5ee793093c1e8f55d86",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-12700KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.39
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.27
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\盒裝\\i7-12700KF_盒裝_009.jpg",
+  "label": "i7-12700KF",
+  "sha256": "31bde03f4b80516213c454646fca6988f790c38da34a87299e33ef7241f96306",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 1.7
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.62
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\散片\\i7-13700_散片_006.jpg",
+  "label": "i7-13700",
+  "sha256": "68a107079131a9e707568de338828a118252cf6a13ee41514475a9e294aeb5c2",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700",
+   "reason": "accepted",
+   "codes": {
+    "SRMBA": "i7-13700"
+   },
+   "seconds": 1.83
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.84
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_003.jpg",
+  "label": "i7-13700",
+  "sha256": "dbd5f47a10e9bc5c030faa400c15f32a116c8cb2b533c6d7f0aa448d6b1e884c",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.28
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_004.jpg",
+  "label": "i7-13700",
+  "sha256": "eb4ab04f979f05d28d68bac9fb67851be0dda4e6b0ce3f543fc887660e2baa3f",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.81
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-13700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.94
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_005.jpg",
+  "label": "i7-13700",
+  "sha256": "063fd58ac3574a38529eafd9d85d9bdf416aa052ed5c364f262dbf7fd1e88142",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.34
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-13700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.31
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_007.jpg",
+  "label": "i7-13700",
+  "sha256": "50dd21c1458956cf90c8fd35e39ea8eeb6a783ba05db24f7dc2bd39bfada7e19",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.28
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\散片\\i7-13700F_散片_004.jpg",
+  "label": "i7-13700F",
+  "sha256": "957f518bec9550ae6596e75e8dc0f56d1fc171c25efede89c299bd1c55ca6b12",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 0.56
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\盒裝\\i7-13700F_盒裝_001.jpg",
+  "label": "i7-13700F",
+  "sha256": "f101038a2d130b91e6a53ebf738600b86819b6d96b9d277b7006a449a47eaadb",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.41
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-13700F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.51
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\盒裝\\i7-13700F_盒裝_002.jpg",
+  "label": "i7-13700F",
+  "sha256": "35dd4d176d6dc3910e5445a4038e51efa647d5d5b08fe21fe974eefb41887bfb",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.14
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.5
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\盒裝\\i7-13700F_盒裝_005.jpg",
+  "label": "i7-13700F",
+  "sha256": "cd29818ca02d6f368437e38e57d9e01a7fddddab4b1862a4defa7afd300d1040",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.88
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-13700F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.77
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\盒裝\\i7-13700F_盒裝_008.jpg",
+  "label": "i7-13700F",
+  "sha256": "d44e024e193132f8eb971f7dd20adcb8457c60d1980962980b100cbc6c9d654e",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.12
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\盒裝\\i7-13700F_盒裝_009.jpg",
+  "label": "i7-13700F",
+  "sha256": "c9e2d13902e3ec7a97afff4cd89631dc84f465f6c39411b6dc680a1aea9835fd",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.08
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\散片\\i7-13700K_散片_003.jpg",
+  "label": "i7-13700K",
+  "sha256": "4c01c6da2f455d4fe0fbde3288e8e0187c5405d4fb6b229099ba42fd1314c470",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.95
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.97
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\盒裝\\i7-13700K_盒裝_005.jpg",
+  "label": "i7-13700K",
+  "sha256": "d74ecd33a39e1edf24275035c8047348fce98d542894b82b9654ea2c9736ed94",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.2
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\盒裝\\i7-13700K_盒裝_008.jpg",
+  "label": "i7-13700K",
+  "sha256": "32da721df9c89c462d5419c693d353711c858728baf61a1de7da2ab9ce9dec62",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.52
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-13700K",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.72
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\盒裝\\i7-13700K_盒裝_010.jpg",
+  "label": "i7-13700K",
+  "sha256": "958aadbfcfcfd3cd180ff82709efea490d067ac6f1f06d8abdc4dbbe1fcb683e",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.59
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_001.jpg",
+  "label": "i7-13700KF",
+  "sha256": "c97f89cdaa0fe531233dee9b688a04849bc6a747ffcf26ee2fed2bb306d7bcd4",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.59
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_002.jpg",
+  "label": "i7-13700KF",
+  "sha256": "163e6a25e4129cf8d95dc7e049b4eb8f16fbc5692119c730f089bfb87eb6b76d",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.31
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-13700KF",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.34
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_003.jpg",
+  "label": "i7-13700KF",
+  "sha256": "26c30d640bb0a004421abbc8ff3efbc52949f3c595383ab079fa74541f034a09",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.34
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-13700KF",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.39
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_007.jpg",
+  "label": "i7-13700KF",
+  "sha256": "21a86a8de4d3ddc10bf3342fe2da129c686362e09c5f3c8a8ebc032f225c4571",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-13700KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.83
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\散片\\i7-14700_散片_004.jpg",
+  "label": "i7-14700",
+  "sha256": "4f7a241d7f8659841282fb0b54c065d7565614b7487dc3c13ca9b6bb5f27e66f",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "model_text_vs_code_conflict",
+   "codes": {
+    "SRN3Z": "i7-14700F"
+   },
+   "seconds": 1.55
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-14700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.39
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\盒裝\\i7-14700_盒裝_002.jpg",
+  "label": "i7-14700",
+  "sha256": "e0620ff772a5c3c71875e5a3e66117da92ac3e4921cb9fffe44d4a6e8bcab707",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.22
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\盒裝\\i7-14700_盒裝_005.jpg",
+  "label": "i7-14700",
+  "sha256": "49b0da29696b0629f829da228f372b0aef37c75d75453c6f47150674091a9490",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-14700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.17
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\盒裝\\i7-14700_盒裝_007.jpg",
+  "label": "i7-14700",
+  "sha256": "a29b37184035bbeb9a5b34c8fc1dded7e6a082655169ba67ebd8501845912005",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.77
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.78
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\盒裝\\i7-14700F_盒裝_001.jpg",
+  "label": "i7-14700F",
+  "sha256": "5347d8a05fb6745971f2c7b93daf855bb45a0be2ae030003a99f08dd114adfc0",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-14700F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.53
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\盒裝\\i7-14700F_盒裝_003.jpg",
+  "label": "i7-14700F",
+  "sha256": "96a33b4d1f5ed53fde1523ba3e268de9663f9d51769e83abdafb7c42ec179ef3",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-14700F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.52
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 5.84
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700K\\散片\\i7-14700K_散片_004.jpg",
+  "label": "i7-14700K",
+  "sha256": "9c2fc221ed3febbfe349013c3f406d41726dd74e9d30d0a8bdb197a27d7fb0ef",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-14700K",
+   "reason": "accepted",
+   "codes": {
+    "SRN3X": "i7-14700K"
+   },
+   "seconds": 0.48
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700K\\散片\\i7-14700K_散片_006.jpg",
+  "label": "i7-14700K",
+  "sha256": "e84f06a6833b52a7eb851840b57b73f9570b2f643809df17ab00c0099583dccb",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 6.77
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.39
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700K\\盒裝\\i7-14700K_盒裝_006.jpg",
+  "label": "i7-14700K",
+  "sha256": "bf1aee62443d1a9a8d19933d510d4aea4ef954a51ee9c777816e0f6ae3200538",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-14700K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.97
+  },
+  "A": {
+   "accepted": true,
+   "label": "i7-14700K",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.94
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700K\\盒裝\\i7-14700K_盒裝_007.jpg",
+  "label": "i7-14700K",
+  "sha256": "60e10bcb929449acb19ae284510cddfe750baa8bcd9c198d51c1f32dafb99f81",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 6.67
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\散片\\i7-14700KF_散片_001.jpg",
+  "label": "i7-14700KF",
+  "sha256": "52c973f057644ebf724cc2639e07140266fddd5d5c86515576fb605f677592fb",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i7-14700KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.72
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\散片\\i7-14700KF_散片_004.jpg",
+  "label": "i7-14700KF",
+  "sha256": "3c4ea87819fe507c3a2819111f2d4a311fea86c052df3f256ce767cf9c9f1bd3",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.17
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.19
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\盒裝\\i7-14700KF_盒裝_002.jpg",
+  "label": "i7-14700KF",
+  "sha256": "63ed9da8ec8e390dca9e018d5f10938cc169903ae68c4d16c83dc8f8cad70245",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i7-14700KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.5
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\散片\\i9-12900_散片_006.jpg",
+  "label": "i9-12900",
+  "sha256": "f31e234e239f9957d1dd4f57b29ea87fd39c54d147a4c35f4195d7627496cf65",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 4.53
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.5
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\散片\\i9-12900_散片_007.jpg",
+  "label": "i9-12900",
+  "sha256": "0a01593b9f3893eb9ab0f7fc10d47a2f3492141d7832f47b080ff6c5326a4a2e",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.03
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\盒裝\\i9-12900_盒裝_001.jpg",
+  "label": "i9-12900",
+  "sha256": "9b039797ba31108403ef02ff4ebf55494e5ef16f13591aef61afa51c248586f7",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.95
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\盒裝\\i9-12900_盒裝_003.jpg",
+  "label": "i9-12900",
+  "sha256": "d0dc171d0f9b02c32141dff0dfa9a44fa4556877253ce46f9422b207844f1932",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.55
+  },
+  "A": {
+   "accepted": true,
+   "label": "i9-12900",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 5.44
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\散片\\i9-12900F_散片_002.jpg",
+  "label": "i9-12900F",
+  "sha256": "905377dffc01be9f1acfda3103a68f58ad60f06d9a0adca6b589d418cd686f9c",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 4.47
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.45
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\散片\\i9-12900F_散片_003.jpg",
+  "label": "i9-12900F",
+  "sha256": "6759eeca72db75b14290fc92b575af9050e3c805f0da64f8bafd1408f7b08f06",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900F",
+   "reason": "accepted",
+   "codes": {
+    "SRL4L": "i9-12900F"
+   },
+   "seconds": 0.75
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\散片\\i9-12900F_散片_005.jpg",
+  "label": "i9-12900F",
+  "sha256": "6d05b2a7cd6a0fae443d165d8159258837cf918f47f0a5cb0c84bd140ad1b57f",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900F",
+   "reason": "accepted",
+   "codes": {
+    "SRL4L": "i9-12900F"
+   },
+   "seconds": 2.98
+  },
+  "A": {
+   "accepted": true,
+   "label": "i9-12900F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.02
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\盒裝\\i9-12900F_盒裝_001.jpg",
+  "label": "i9-12900F",
+  "sha256": "33ff7b0b2fa2e26fe9f5fe68d7b18b34efa6d83c7f63066adba629f512858857",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.94
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\盒裝\\i9-12900F_盒裝_004.jpg",
+  "label": "i9-12900F",
+  "sha256": "942e2c4f77306f485a631ffa1be3d54cb14b6b85b45dea52838cbf153ce9ae2c",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.97
+  },
+  "A": {
+   "accepted": true,
+   "label": "i9-12900F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.02
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\盒裝\\i9-12900F_盒裝_006.jpg",
+  "label": "i9-12900F",
+  "sha256": "f3a41b8ac2d9d4c51e069cec38f532850504e169647f752f8ab1a6a856f8d7f8",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.11
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900K\\散片\\i9-12900K_散片_003.jpg",
+  "label": "i9-12900K",
+  "sha256": "5458a1c9833b53aa7893d46cf47877f6bfbc1c14737d6b76ebc3d63ab44c24bc",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900K",
+   "reason": "accepted",
+   "codes": {
+    "SRL4H": "i9-12900K"
+   },
+   "seconds": 1.08
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900K\\散片\\i9-12900K_散片_004.jpg",
+  "label": "i9-12900K",
+  "sha256": "069a9cc971b3e95e8a5a0ee78a31d0d46033434c297e3c19fe20f404dd130570",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.28
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.3
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900K\\散片\\i9-12900K_散片_005.jpg",
+  "label": "i9-12900K",
+  "sha256": "94222e7cfea0a4ef130e7e5ed8346a585ed697c798896393436f5ef7d5f19a7b",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 6.73
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 6.62
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\散片\\i9-12900KF_散片_002.jpg",
+  "label": "i9-12900KF",
+  "sha256": "9a0b8c2c59de66a1acf7c874cc63479087ff6f02e32ea9c35d5a7968d22abd73",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900KF",
+   "reason": "accepted",
+   "codes": {
+    "SRL4J": "i9-12900KF"
+   },
+   "seconds": 3.83
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.52
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\散片\\i9-12900KF_散片_004.jpg",
+  "label": "i9-12900KF",
+  "sha256": "745677377eb050c665b7ba7164e19fdcd1856c1b2bb9342b24e02b27a5e133de",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 4.53
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\散片\\i9-12900KF_散片_006.jpg",
+  "label": "i9-12900KF",
+  "sha256": "60cb076cec65fd0b89ed4e7811edea97e9255e5e257dcf2ccd30aff0885064da",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900KF",
+   "reason": "accepted",
+   "codes": {
+    "SRL4J": "i9-12900KF"
+   },
+   "seconds": 3.84
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\盒裝\\i9-12900KF_盒裝_001.jpg",
+  "label": "i9-12900KF",
+  "sha256": "98727e1f677bc6e7dc98a192c87f3a010c75aa4992a040c2951541d9e65c67d4",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.75
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\盒裝\\i9-12900KF_盒裝_002.jpg",
+  "label": "i9-12900KF",
+  "sha256": "9517aed4556fbb8a8de5d7c53cc787d3b64d7d9598e5babc0f519d602fd4c165",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.5
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.56
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KS\\散片\\i9-12900KS_散片_001.jpg",
+  "label": "i9-12900KS",
+  "sha256": "3d1d42ecd53c43958db77866b3bc11067c3ab43e5e7743b510a95a2692a1a5a5",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.05
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KS\\散片\\i9-12900KS_散片_005.jpg",
+  "label": "i9-12900KS",
+  "sha256": "10a4da9f76ef962c930b949908c4efce4fb8187f77719ac11588fbf59ac5cde7",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900KS",
+   "reason": "accepted",
+   "codes": {
+    "SRLDD": "i9-12900KS"
+   },
+   "seconds": 4.89
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900\\盒裝\\i9-13900_盒裝_001.jpg",
+  "label": "i9-13900",
+  "sha256": "84bb2177417b691e93ac2ad45d29758258b1f78ac68b355f47193c0441794062",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-13900",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.92
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 6.03
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900\\盒裝\\i9-13900_盒裝_004.jpg",
+  "label": "i9-13900",
+  "sha256": "d8f7c2a5f2baabfcbc7ad1c3fea8447e620f5e26b37ee908fd1701c04db96412",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.05
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\散片\\i9-13900F_散片_002.jpg",
+  "label": "i9-13900F",
+  "sha256": "43567a013be61c8561472a6c9973f362e723b17ee0eac01c711f98ad39d3960c",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRMB7": "i9-13900F"
+   },
+   "seconds": 6.67
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\散片\\i9-13900F_散片_003.jpg",
+  "label": "i9-13900F",
+  "sha256": "308a201ea1d2cd5cec26be4774c536e27dda645047f8338fa106f43c8ed3c483",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.66
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.61
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\散片\\i9-13900F_散片_004.jpg",
+  "label": "i9-13900F",
+  "sha256": "95a1add2c4a0369140553d078ae212117208ea5b18bd541148950387e1273215",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.41
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\散片\\i9-13900F_散片_008.jpg",
+  "label": "i9-13900F",
+  "sha256": "bd28de1ec57c7b0d1c9befe72e38a30672f3ceb2e5de1b69914896bb31c11dbc",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.64
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.44
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\盒裝\\i9-13900F_盒裝_006.jpg",
+  "label": "i9-13900F",
+  "sha256": "2bede7a30667b10d7c29e6e29763017cf2a51b08f85c873c447765c3208bc338",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 0.78
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 0.75
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900K\\散片\\i9-13900K_散片_004.jpg",
+  "label": "i9-13900K",
+  "sha256": "1c4fe30c179fed7e0936acf76f8f240e87bd657909feb6dd393b1b853cead6c7",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-13900K",
+   "reason": "accepted",
+   "codes": {
+    "SRMBH": "i9-13900K"
+   },
+   "seconds": 3.02
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.84
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900K\\散片\\i9-13900K_散片_005.jpg",
+  "label": "i9-13900K",
+  "sha256": "d4af0a46b02ffd08cfb758605161457197509f3b383131221e2c42fcf9827fc7",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRMBH": "i9-13900K"
+   },
+   "seconds": 1.34
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KF\\盒裝\\i9-13900KF_盒裝_005.jpg",
+  "label": "i9-13900KF",
+  "sha256": "fc86e125b5ed520baf8dd845fef07a1ac8e9d747432e2f63ca8c8f56723f1e09",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-13900KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.56
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KF\\盒裝\\i9-13900KF_盒裝_008.jpg",
+  "label": "i9-13900KF",
+  "sha256": "0f52858a36f341f56a7b718cdf6818a078eea84564e52535b997750ae436e303",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-13900KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.56
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.45
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KF\\盒裝\\i9-13900KF_盒裝_009.jpg",
+  "label": "i9-13900KF",
+  "sha256": "dc5a435ec6a55b5af4c1902b03ee18119edfac037749d6eeb50378ec2fd32e5b",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.05
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.2
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\散片\\i9-13900KS_散片_001.jpg",
+  "label": "i9-13900KS",
+  "sha256": "9426dcb0373ddfb56f6ac12c85ee7836782a227ba24072dbd44db91c25c2b5fc",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-13900KS",
+   "reason": "accepted",
+   "codes": {
+    "SRMBX": "i9-13900KS"
+   },
+   "seconds": 1.22
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\散片\\i9-13900KS_散片_002.jpg",
+  "label": "i9-13900KS",
+  "sha256": "22031b5b13b2023be6adfca10bc1b23f3db80d3818aed21186ce1804092d09df",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-13900KS",
+   "reason": "accepted",
+   "codes": {
+    "SRMBX": "i9-13900KS"
+   },
+   "seconds": 5.69
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.76
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900K\\散片\\i9-14900K_散片_003.jpg",
+  "label": "i9-14900K",
+  "sha256": "54ae740fafb6dfc8b92c89bfc60970f5fc4a674932535f7d75a1eb9c5ebba32f",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.33
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.27
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900K\\散片\\i9-14900K_散片_004.jpg",
+  "label": "i9-14900K",
+  "sha256": "5f0d0fbddad8b393284569240daf86855ca0d22a89ed38ee770e660d1acd3424",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-14900K",
+   "reason": "accepted",
+   "codes": {
+    "SRN48": "i9-14900K"
+   },
+   "seconds": 2.59
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KF\\散片\\i9-14900KF_散片_008.jpg",
+  "label": "i9-14900KF",
+  "sha256": "3cbfe43baba6a28a6bf7029ae52a957828791d6042e120a920f82e3fc692e9a2",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-14900KF",
+   "reason": "accepted",
+   "codes": {
+    "SRN49": "i9-14900KF"
+   },
+   "seconds": 3.64
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KF\\盒裝\\i9-14900KF_盒裝_002.jpg",
+  "label": "i9-14900KF",
+  "sha256": "98aa945655befdc0ecc82fd54b46c6663b21dd67b3d01e14b756d90615acd6fc",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-14900KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.48
+  },
+  "A": {
+   "accepted": true,
+   "label": "i9-14900KF",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.95
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KF\\盒裝\\i9-14900KF_盒裝_003.jpg",
+  "label": "i9-14900KF",
+  "sha256": "51f994ef933db9122cf3061bacee9404217e7526695b53d34db85d920be4e894",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 9.03
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 8.17
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KF\\盒裝\\i9-14900KF_盒裝_005.jpg",
+  "label": "i9-14900KF",
+  "sha256": "6ce646626b26060629ef62c382265d59884719be4299a26e10099b2f3f967cfc",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-14900KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.55
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KF\\盒裝\\i9-14900KF_盒裝_007.jpg",
+  "label": "i9-14900KF",
+  "sha256": "490f31a557a5d83866dade2d853a57ebc9f97f9ed6c42db7fe7d77b87f0ff72c",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "i9-14900KF",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.84
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KS\\散片\\i9-14900KS_散片_001.jpg",
+  "label": "i9-14900KS",
+  "sha256": "59601050716c3311aabb395a49ea285c08ae5686866649a5352c9f8f24bde708",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 4.69
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 5.02
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-3200G\\散片\\R3-3200G_散片_001.jpg",
+  "label": "R3-3200G",
+  "sha256": "8ac88cf2a923d31eb3f4254eef731e420e80387f48049eefc32eedc5c20719f7",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "visual_disagrees",
+   "codes": {},
+   "seconds": 2.19
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.09
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-3200G\\散片\\R3-3200G_散片_005.jpg",
+  "label": "R3-3200G",
+  "sha256": "2f96179474ad2b2b054d66619c543f0b8f6072b2d37f7e1da18f6596f9c35187",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 1.62
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.59
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-3200G\\盒裝\\R3-3200G_盒裝_001.jpg",
+  "label": "R3-3200G",
+  "sha256": "0b578ae0ad5c36a87721546fb84a49166311a11cca91fb17747addfdb479e07b",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.27
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4100\\散片\\R3-4100_散片_001.jpg",
+  "label": "R3-4100",
+  "sha256": "c8533502e01d8f99ee8f65291b2857e8e934db7b5168db9f34a0662480d6ddf3",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.73
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.64
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4100\\散片\\R3-4100_散片_006.jpg",
+  "label": "R3-4100",
+  "sha256": "242b904bd03dcd4c825282d4bf482e37d70c7992d15149eaa354a99619794c5b",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.55
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.66
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4100\\散片\\R3-4100_散片_007.jpg",
+  "label": "R3-4100",
+  "sha256": "ad437966e0bef3abcb517fb6bdd2ef7393cfa6865c7ceafe5d1dabd4a58bd909",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R3-4100",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.38
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4350G-PRO\\散片\\R3-4350G-PRO_散片_002.jpg",
+  "label": "R3-4350G-PRO",
+  "sha256": "d44d5702aa84935a7df6f53fd160c58869ae883bbe347b1516720dc30e6f0b7a",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "visual_disagrees",
+   "codes": {},
+   "seconds": 4.66
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4350G-PRO\\散片\\R3-4350G-PRO_散片_003.jpg",
+  "label": "R3-4350G-PRO",
+  "sha256": "fdba3e37d68272b4fc437945ff2d5b93902d2cb74216bbc24d7a09a9bdfdbe38",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R3-4350G-PRO",
+   "reason": "accepted",
+   "codes": {
+    "100-000000148": "R3-4350G-PRO"
+   },
+   "seconds": 13.02
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 12.84
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4350G-PRO\\散片\\R3-4350G-PRO_散片_006.jpg",
+  "label": "R3-4350G-PRO",
+  "sha256": "8dd755ba66db14c507e08369f792166baa18471f6555ee1f871f0fa9b2dd6978",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R3-4350G-PRO",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.06
+  },
+  "A": {
+   "accepted": true,
+   "label": "R3-4350G-PRO",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.89
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4350G-PRO\\散片\\R3-4350G-PRO_散片_008.jpg",
+  "label": "R3-4350G-PRO",
+  "sha256": "109803320fb20a14f5a85731ae2c24531e2f259313b7ba153f7230eb6f6a68ab",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R3-4350G-PRO",
+   "reason": "accepted",
+   "codes": {
+    "100-000000148": "R3-4350G-PRO"
+   },
+   "seconds": 4.28
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\散片\\R5-3400G_散片_004.jpg",
+  "label": "R5-3400G",
+  "sha256": "494edb68798036d7f62c1bc08fe93933d256a0ee79ac557f71bb9d9de7df1107",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 4.47
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\散片\\R5-3400G_散片_005.jpg",
+  "label": "R5-3400G",
+  "sha256": "2c2333784b8849e6f3983c9645568d529ca0d5421afd9b2f823d018b023c2dc7",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-3400G",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.45
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\散片\\R5-3400G_散片_007.jpg",
+  "label": "R5-3400G",
+  "sha256": "d3a3c6a7986e9dc9b46e596378c891c4d166996fa20ee6ad62d9005fd7cafc80",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 6.44
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 6.53
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\盒裝\\R5-3400G_盒裝_002.jpg",
+  "label": "R5-3400G",
+  "sha256": "f2f4d282ac1663d2963e0dd1ba31d423223980f07121dfc8a0aa2dcc025b95a6",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.52
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.56
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\盒裝\\R5-3400G_盒裝_006.jpg",
+  "label": "R5-3400G",
+  "sha256": "c3c319864e2d62f18a52419c61c63a19eb0396191db00b53570bcf6b8d071ad7",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.5
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.5
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3600\\散片\\R5-3600_散片_001.jpg",
+  "label": "R5-3600",
+  "sha256": "1a8df38e701567ae4a8bc2ea153b1e8ef75fc585f9015822618416e849c07322",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-3600",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.44
+  },
+  "A": {
+   "accepted": true,
+   "label": "R5-3600",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 5.31
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3600\\散片\\R5-3600_散片_003.jpg",
+  "label": "R5-3600",
+  "sha256": "6c872e11f78293c39f470275b75aecc856f2688d7eb3c5d915f0a32dc0dfcbe7",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 4.58
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3600\\散片\\R5-3600_散片_005.jpg",
+  "label": "R5-3600",
+  "sha256": "0f3c43cc93943878e2d57e110494c1857e736e12291e6efce9a50b968a2a3f71",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-3600",
+   "reason": "accepted",
+   "codes": {
+    "100-000000031": "R5-3600"
+   },
+   "seconds": 2.19
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3600\\散片\\R5-3600_散片_007.jpg",
+  "label": "R5-3600",
+  "sha256": "6c47de11a301fc1724b730cb985fed09fdad0828a2a2f577179d63ff15c81683",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-3600",
+   "reason": "accepted",
+   "codes": {
+    "100-000000031": "R5-3600"
+   },
+   "seconds": 2.88
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3600\\盒裝\\R5-3600_盒裝_007.jpg",
+  "label": "R5-3600",
+  "sha256": "c40e88cb04da041d160aab11e296459c8d49e2be2de75d5933f1e291f0e2e480",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.16
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.27
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\散片\\R5-4500_散片_004.jpg",
+  "label": "R5-4500",
+  "sha256": "88233bc276aa9fd347361d545846715661d414834452baab324eea178d40222f",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-4500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 6.56
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\散片\\R5-4500_散片_007.jpg",
+  "label": "R5-4500",
+  "sha256": "4bc585689b6d1b9ae9a88cfcbff8c530ab6596da0dab58beaecdf86e4b53bd94",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-4500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.67
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 5.55
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\盒裝\\R5-4500_盒裝_003.jpg",
+  "label": "R5-4500",
+  "sha256": "b7a94fa1e16ff75335715f636c936ab2b97cbb1442674227c7e754c8721e9316",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R5-4500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.56
+  },
+  "A": {
+   "accepted": true,
+   "label": "R5-4500",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.64
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\盒裝\\R5-4500_盒裝_004.jpg",
+  "label": "R5-4500",
+  "sha256": "a5d46e79ae3a66efed3e1bed473a47902215032fdaafb343d620e4a0c4310c11",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R5-4500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.62
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\盒裝\\R5-4500_盒裝_005.jpg",
+  "label": "R5-4500",
+  "sha256": "1bd674debb595dfa44673e8d95488271f3711cd9aa1cc1fa20c17afeed665f01",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R5-4500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.89
+  },
+  "A": {
+   "accepted": true,
+   "label": "R5-4500",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.91
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4600G\\散片\\R5-4600G_散片_001.jpg",
+  "label": "R5-4600G",
+  "sha256": "7c390256712c7117191e89658f1c1ae0c201a54f053ab1107cb959f8f4e2d8a2",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "visual_disagrees",
+   "codes": {},
+   "seconds": 2.8
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4600G\\盒裝\\R5-4600G_盒裝_002.jpg",
+  "label": "R5-4600G",
+  "sha256": "2e1649326878b7db07c6927d8f0f0146db15526bc68b6a18287fdf97cd624af6",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 6.08
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.98
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500\\盒裝\\R5-5500_盒裝_003.jpg",
+  "label": "R5-5500",
+  "sha256": "08ebc373a249255ed5cab442525b2e7844b66dd6903e9b8ed3aa6e6fbaa4c4ee",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.94
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.83
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500\\盒裝\\R5-5500_盒裝_006.jpg",
+  "label": "R5-5500",
+  "sha256": "689de014f67ad3228297fdb9471c31e524b5258ac1ebfd73e632568406da38b1",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R5-5500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 6.42
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_009.jpg",
+  "label": "R5-5500GT",
+  "sha256": "9b8485180e081c8e25732db0e08440d28f74f37ce7c8e125c36885c40069f43f",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.73
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_010.jpg",
+  "label": "R5-5500GT",
+  "sha256": "0e8cb965500c52f8b52e5b1e5773630f64cc21b780af42f2a9208670a0069a84",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.97
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.97
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\R5-5500X3D_散片_003.jpg",
+  "label": "R5-5500X3D",
+  "sha256": "b969999eede826b839d50040cc1e6250e60e55b2e6556f14be798dcf5e015066",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "visual_disagrees",
+   "codes": {},
+   "seconds": 4.41
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\R5-5500X3D_散片_004.jpg",
+  "label": "R5-5500X3D",
+  "sha256": "0060326b0883bdcb07b8074c90f36149a956005f6a17716870bc0a2d26bae82f",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.91
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\盒裝\\R5-5500X3D_盒裝_003.jpg",
+  "label": "R5-5500X3D",
+  "sha256": "7413f5fd70ae3a8f4ea30bb5ed853b8e72cedb0a6ce50a697c24b6f2727f778f",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.55
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.44
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600\\散片\\R5-5600_散片_001.jpg",
+  "label": "R5-5600",
+  "sha256": "56a97ea6c92e6b2ec90a23bcb59343c4665f64ec4893d91cd7a00b9cd076a85d",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-5600",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 6.25
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600\\散片\\R5-5600_散片_002.jpg",
+  "label": "R5-5600",
+  "sha256": "63bbdb0c856dc360cb549698ae067366e43e0f59a9b7ec24fa1fc4539a0be3dd",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-5600",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 6.08
+  },
+  "A": {
+   "accepted": true,
+   "label": "R5-5600",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 6.0
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600\\散片\\R5-5600_散片_005.jpg",
+  "label": "R5-5600",
+  "sha256": "b782fbcf362d41bf512c103e16f409163b9eea10ab759c59d05cdac6eea40ed0",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-5600",
+   "reason": "accepted",
+   "codes": {
+    "100-000000927": "R5-5600"
+   },
+   "seconds": 5.8
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600\\盒裝\\R5-5600_盒裝_001.jpg",
+  "label": "R5-5600",
+  "sha256": "f9ee82bbec726352427afcabd314a8d75d8554c274d36aec486099fe9cee96ea",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 8.27
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 8.12
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600G\\散片\\R5-5600G_散片_007.jpg",
+  "label": "R5-5600G",
+  "sha256": "096bea671b1c4635a1b9b134bb3696625f46cc25b484ea7f7c9bd83fcb9426c4",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-5600G",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.3
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.73
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600G\\散片\\R5-5600G_散片_008.jpg",
+  "label": "R5-5600G",
+  "sha256": "1bf99cda4ffc3fc8df974e47fb4d7db085345fd8b2cef8f7fa8ad3e0f52a40af",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-5600G",
+   "reason": "accepted",
+   "codes": {
+    "100-000000252": "R5-5600G"
+   },
+   "seconds": 1.09
+  },
+  "A": {
+   "accepted": true,
+   "label": "R5-5600G",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 0.88
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600GT\\散片\\R5-5600GT_散片_001.jpg",
+  "label": "R5-5600GT",
+  "sha256": "a46ab2d4a01946e4d9367624a6960aea3513e8506b0015d7ca3167006477868b",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-5600GT",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.03
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600GT\\散片\\R5-5600GT_散片_003.jpg",
+  "label": "R5-5600GT",
+  "sha256": "4d2a27c28695cb59d620e705ea3eac386f55869d335382cad9c468f0458e0a95",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {
+    "100-000001488": "R5-5600GT"
+   },
+   "seconds": 3.33
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.23
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600GT\\散片\\R5-5600GT_散片_004.jpg",
+  "label": "R5-5600GT",
+  "sha256": "210a5bf957f3cc7c47d5155a27fa94bca3b2a18e25d771cc555083186a24c081",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.03
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.41
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\散片\\R5-5600X_散片_002.jpg",
+  "label": "R5-5600X",
+  "sha256": "143626052e1cd9262636039395388524024d34a4d555674c980d425aabdcfb01",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-5600X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 6.49
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 7.08
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\散片\\R5-5600X_散片_004.jpg",
+  "label": "R5-5600X",
+  "sha256": "eb70a5ec65f53106207ebfb9e15af55f93b9aef05eba55d0f96024391d662d4f",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.41
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.55
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\散片\\R5-5600X_散片_006.jpg",
+  "label": "R5-5600X",
+  "sha256": "1ea86ab0869e90e881981c516f25526e7885ace696501228f62822296b143ba8",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.0
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\盒裝\\R5-5600X_盒裝_007.jpg",
+  "label": "R5-5600X",
+  "sha256": "3d6ece777dd877b5967e55bea65adb29e8a61392ed595fe0d470e4d772bbb2e6",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.64
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.44
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\R5-5600XT_散片_002.jpg",
+  "label": "R5-5600XT",
+  "sha256": "4e9fa32273970c5d8f15f9f6179c4fed83ae01cb5f255521fe619bd7370d878a",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 1.52
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7500F\\散片\\R5-7500F_散片_001.jpg",
+  "label": "R5-7500F",
+  "sha256": "e156f234206cd02139560cf573980a1c574921c7f3e05221aa7c8bf1e550b8ff",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-7500F",
+   "reason": "accepted",
+   "codes": {
+    "100-000000597": "R5-7500F"
+   },
+   "seconds": 4.2
+  },
+  "A": {
+   "accepted": true,
+   "label": "R5-7500F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 9.86
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7500F\\散片\\R5-7500F_散片_004.jpg",
+  "label": "R5-7500F",
+  "sha256": "9b3bd22e8226388198fdc880ef3f80523dbcfc852acf0d332c5445597a343512",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-7500F",
+   "reason": "accepted",
+   "codes": {
+    "100-000000597": "R5-7500F"
+   },
+   "seconds": 3.59
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7500F\\散片\\R5-7500F_散片_007.jpg",
+  "label": "R5-7500F",
+  "sha256": "6e14353a0675defacfda1c992c5e7532ba03bdf9b7f89c82e0001bf24f8aad6d",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-7500F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.28
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7500F\\盒裝\\R5-7500F_盒裝_003.jpg",
+  "label": "R5-7500F",
+  "sha256": "ece2bc8f54eef01dab55800337c2a5de083f198336e10759d3849ef0f6d47662",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.89
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.75
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600\\散片\\R5-7600_散片_003.jpg",
+  "label": "R5-7600",
+  "sha256": "dca791c831421ff620fb3bb1f2eed11a296eaab1e05ed2e490d609c7c403154f",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-7600",
+   "reason": "accepted",
+   "codes": {
+    "100-000001015": "R5-7600"
+   },
+   "seconds": 3.39
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600\\盒裝\\R5-7600_盒裝_001.jpg",
+  "label": "R5-7600",
+  "sha256": "859e5a0a6e382f7ce9535b1feb7513e2387631a2c88afc2c690ba1a663b772b2",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 9.23
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 9.77
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600\\盒裝\\R5-7600_盒裝_002.jpg",
+  "label": "R5-7600",
+  "sha256": "d11f5ada23ef1d0e9a294dd8947dd728f5e210f7b94ecbd997955cf22fc16b52",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R5-7600",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 7.78
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600\\盒裝\\R5-7600_盒裝_006.jpg",
+  "label": "R5-7600",
+  "sha256": "9168280429dfe4db65c02c59a1b45ed6995ef33e138da4ab553ca062d90dbd94",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 5.59
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.84
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600X\\散片\\R5-7600X_散片_003.jpg",
+  "label": "R5-7600X",
+  "sha256": "114cc0543a6e6d31951e386fdd97680981de4e30b41b94396ca96c6ec635555a",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-7600X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.31
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 9.05
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600X\\散片\\R5-7600X_散片_004.jpg",
+  "label": "R5-7600X",
+  "sha256": "6e161a8371dac191dfa26fd73245509a36d057e8af9b737d6f9697f2564c97e6",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.83
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.75
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600X\\散片\\R5-7600X_散片_007.jpg",
+  "label": "R5-7600X",
+  "sha256": "9d65c22dc135bcf75b3d7b1890777dea8e4d91d864469f63dffacbc8159e363e",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-7600X",
+   "reason": "accepted",
+   "codes": {
+    "100-000000593": "R5-7600X"
+   },
+   "seconds": 3.48
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600X\\盒裝\\R5-7600X_盒裝_008.jpg",
+  "label": "R5-7600X",
+  "sha256": "7e2104f81829c3fa2a08aa98a57a5f8030f7d4546dd1c960350d6306181545e6",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.39
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8400F\\散片\\R5-8400F_散片_005.jpg",
+  "label": "R5-8400F",
+  "sha256": "2a7e049e7c46093b30c123b999924d3e842e872b108285432415ca2bdfbf37e6",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-8400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.89
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8400F\\散片\\R5-8400F_散片_007.jpg",
+  "label": "R5-8400F",
+  "sha256": "00e837aa7b902c062cc643a3ca99165b27ca06d4deb37ff9a062800012292f38",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-8400F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.03
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8400F\\盒裝\\R5-8400F_盒裝_001.jpg",
+  "label": "R5-8400F",
+  "sha256": "f9c27016e6b57f20f59c0703d280d3a12bd101eca04073097c9d4c1917c4dc07",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.34
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.48
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8500G\\散片\\R5-8500G_散片_001.jpg",
+  "label": "R5-8500G",
+  "sha256": "de38ef22afc48d154946276afd8798498734fd7191b31c51d48fec4534735426",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 1.48
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8500G\\散片\\R5-8500G_散片_004.jpg",
+  "label": "R5-8500G",
+  "sha256": "305ae3c8e918b8e55496044622ea16d5fee36d0433ed3cc3501727469023b3ce",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-8500G",
+   "reason": "accepted",
+   "codes": {
+    "100-000000931": "R5-8500G"
+   },
+   "seconds": 2.03
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.03
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8500G\\散片\\R5-8500G_散片_007.jpg",
+  "label": "R5-8500G",
+  "sha256": "0ff8da078c65cbdbfd47cc8c82f15e3a153c19a1c4e16556bcb2fce2174bf529",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "visual_disagrees",
+   "codes": {},
+   "seconds": 4.7
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.77
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8500G\\盒裝\\R5-8500G_盒裝_002.jpg",
+  "label": "R5-8500G",
+  "sha256": "b64a079b5131808a82e698a0bed4893487306a34d119ac5b705a033260d158fe",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.34
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\散片\\R5-8600G_散片_001.jpg",
+  "label": "R5-8600G",
+  "sha256": "56b9d9bea1a2bdbf617a491f8b7cee892f8afe2842cc596c307966d75330b05b",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.56
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.25
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\散片\\R5-8600G_散片_002.jpg",
+  "label": "R5-8600G",
+  "sha256": "e94a38bec0aa6ef4361cdb3bb1b1abaebad7c0a9dfd640be9513e9e1ab493930",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.77
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\散片\\R5-8600G_散片_006.jpg",
+  "label": "R5-8600G",
+  "sha256": "fa2c336326a0345bba9b90e84745b8aca30fe32ccfa87d5539e1fa1abdf074e4",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.61
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\盒裝\\R5-8600G_盒裝_007.jpg",
+  "label": "R5-8600G",
+  "sha256": "4869ecb804b52459a60f6117bdababf45c3399eba1f2087e9810091e67b85fc4",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R5-8600G",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 6.59
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9500F\\散片\\R5-9500F_散片_002.jpg",
+  "label": "R5-9500F",
+  "sha256": "e5f50538bcf81c1df26da24fc2d11039f9d72a5bba53d57f3472ad29c8e56640",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-9500F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.88
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9500F\\散片\\R5-9500F_散片_004.jpg",
+  "label": "R5-9500F",
+  "sha256": "b62c15d18e129112cbcab0b161a3532748af555d056e2ea180f8faad763cd0e6",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-9500F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.66
+  },
+  "A": {
+   "accepted": true,
+   "label": "R5-9500F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.66
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600\\散片\\R5-9600_散片_003.jpg",
+  "label": "R5-9600",
+  "sha256": "5dc7e437e53763d2ebe0a9ae4162efdb27a80057052b2022b42423682ed0c91b",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-9600",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.51
+  },
+  "A": {
+   "accepted": true,
+   "label": "R5-9600",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.47
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\散片\\R5-9600X_散片_003.jpg",
+  "label": "R5-9600X",
+  "sha256": "28c5b6ed6bf44fe05c2f9ad4cec8105ab67c7113703663bd00f190178e92461f",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-9600X",
+   "reason": "accepted",
+   "codes": {
+    "100-000001405": "R5-9600X"
+   },
+   "seconds": 1.47
+  },
+  "A": {
+   "accepted": true,
+   "label": "R5-9600X",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.34
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\散片\\R5-9600X_散片_004.jpg",
+  "label": "R5-9600X",
+  "sha256": "cf790c49522e25f58b789ffc6e7efe90cfdfd2df988b70a2cad67d530b303ef2",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-9600X",
+   "reason": "accepted",
+   "codes": {
+    "100-000001405": "R5-9600X"
+   },
+   "seconds": 2.31
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\盒裝\\R5-9600X_盒裝_003.jpg",
+  "label": "R5-9600X",
+  "sha256": "26dd43bae379ebb810bbdf16872e662541e05790daaf8cd4d9d5b57216edf3de",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R5-9600X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.81
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 5.09
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\盒裝\\R5-9600X_盒裝_004.jpg",
+  "label": "R5-9600X",
+  "sha256": "aaf83bdcaacb23ba65fb5f92f8bc9feba773f4123fcb85dd14386b01fd4dbb14",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.36
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\盒裝\\R5-9600X_盒裝_006.jpg",
+  "label": "R5-9600X",
+  "sha256": "c10066cfe68c2af4f1042966e77ff3343d2fbc98e3c11045a513c6bb8891210b",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.92
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.95
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-4750G-PRO\\散片\\R7-4750G-PRO_散片_004.jpg",
+  "label": "R7-4750G-PRO",
+  "sha256": "0011b96539784c9a74912c9acb6f6ec6c4cca56e0d7a0acacccaefb1db955d66",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-4750G-PRO",
+   "reason": "accepted",
+   "codes": {
+    "100-000000145": "R7-4750G-PRO"
+   },
+   "seconds": 2.09
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-4750G-PRO\\散片\\R7-4750G-PRO_散片_007.jpg",
+  "label": "R7-4750G-PRO",
+  "sha256": "e8963918c2d32d328853949718885d9e5924d92f32ef5654cbbee954e135f73c",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-4750G-PRO",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.31
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.67
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700\\散片\\R7-5700_散片_001.jpg",
+  "label": "R7-5700",
+  "sha256": "d5c7a6433c5b3416400f25a6dec9b3a3289acfc8f12402558865e27004023c69",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "model_text_vs_code_conflict",
+   "codes": {
+    "100-000000926": "R7-5700X"
+   },
+   "seconds": 4.24
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700\\散片\\R7-5700_散片_003.jpg",
+  "label": "R7-5700",
+  "sha256": "4ed7b063065759a86c4e212dd9a7136d28470cef7d88335541e7e2b93996ccad",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-5700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.84
+  },
+  "A": {
+   "accepted": true,
+   "label": "R7-5700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.75
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\散片\\R7-5700G_散片_005.jpg",
+  "label": "R7-5700G",
+  "sha256": "bbefbfa7afeaf5434fe993b68d902a3858dbcb3418bf38b58c9ca0bee6ce2108",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-5700G",
+   "reason": "accepted",
+   "codes": {
+    "100-000000263": "R7-5700G"
+   },
+   "seconds": 3.3
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\散片\\R7-5700G_散片_006.jpg",
+  "label": "R7-5700G",
+  "sha256": "c0324e9553410a540f0151f1e4771edb8ae92f72d34d85dbf5f7e9a572a30b8a",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-5700G",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.03
+  },
+  "A": {
+   "accepted": true,
+   "label": "R7-5700G",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.06
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\盒裝\\R7-5700G_盒裝_008.jpg",
+  "label": "R7-5700G",
+  "sha256": "817f02c9ca18124a0c2558f1b27c25aca70f127b7c189ba39cf7d1ef01a3b4cd",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 13.5
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 13.44
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\盒裝\\R7-5700G_盒裝_009.jpg",
+  "label": "R7-5700G",
+  "sha256": "4938d50fd939141806cb9afbba03b402cae9bb9b2a19aa4fe76f0bc3a16cda3f",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.88
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X\\散片\\R7-5700X_散片_001.jpg",
+  "label": "R7-5700X",
+  "sha256": "8c94acaa5c71d902fc1d380385f0d9d7d6cef5ace80bca20aa8595be5a2848e3",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 7.36
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X\\散片\\R7-5700X_散片_002.jpg",
+  "label": "R7-5700X",
+  "sha256": "59e6789fec6eebfab2b66e8ad838078aa58db5ff739b4d894144a394e89db036",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 4.94
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 5.01
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X\\散片\\R7-5700X_散片_003.jpg",
+  "label": "R7-5700X",
+  "sha256": "426bffec370bf3cf32b5228bb43b497166345863d0962464df5ed9cec184d409",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-5700X",
+   "reason": "accepted",
+   "codes": {
+    "100-000000926": "R7-5700X"
+   },
+   "seconds": 0.66
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 0.97
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X\\盒裝\\R7-5700X_盒裝_004.jpg",
+  "label": "R7-5700X",
+  "sha256": "2c3d3b0407a644567dfd8e51ff9092c6323977adbfc1890362d233b10be41165",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.3
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X3D\\散片\\R7-5700X3D_散片_002.jpg",
+  "label": "R7-5700X3D",
+  "sha256": "7ca0c29686243b49c95959ca3226f7599fc3834c431240f22b8b9bfa395f70c7",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "100-000001503": "R7-5700X3D"
+   },
+   "seconds": 4.22
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X3D\\散片\\R7-5700X3D_散片_003.jpg",
+  "label": "R7-5700X3D",
+  "sha256": "e3d11ca6a58b3343361f6951ad3c47ef575834206a9e3922ccff222cfdc576ed",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 6.27
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 6.36
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X3D\\散片\\R7-5700X3D_散片_005.jpg",
+  "label": "R7-5700X3D",
+  "sha256": "5c59f4f857694b3efada33f69d58d094d70986ea04b2d0e9be07b6b6467bad80",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.45
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X3D\\散片\\R7-5700X3D_散片_006.jpg",
+  "label": "R7-5700X3D",
+  "sha256": "87cfb778bc4d83866660fbc1097c62488c39a6f246668dfc1391b03ec8be3e96",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-5700X3D",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.8
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.77
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_002.jpg",
+  "label": "R7-5800X",
+  "sha256": "b945f1c830b69c2acb88489c871d88d9e879f067d6c2c4b4f06d8baa0460e5e3",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-5800X",
+   "reason": "accepted",
+   "codes": {
+    "100-000000063": "R7-5800X"
+   },
+   "seconds": 2.91
+  },
+  "A": {
+   "accepted": true,
+   "label": "R7-5800X",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.91
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_003.jpg",
+  "label": "R7-5800X",
+  "sha256": "e63d8887cf6fb29ff9b6d5de1f39f0d701eb3b02d309c5c9eb7fdd27f574f535",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.77
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_004.jpg",
+  "label": "R7-5800X",
+  "sha256": "92629f474f4a4bb3145a26979d4c258cacb8cfea78272aa4eb2fdb1419ae627a",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.73
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_005.jpg",
+  "label": "R7-5800X",
+  "sha256": "475e2fd1f07467dc77bac52072b02604d287fca841b730e5e397072c149fdaef",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.64
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X3D\\盒裝\\R7-5800X3D_盒裝_007.jpg",
+  "label": "R7-5800X3D",
+  "sha256": "c946fcda12f4a2eee33c99c0c913ddd8cf3ddfed21778d82974b5a488b68df2b",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.09
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.89
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X3D\\盒裝\\R7-5800X3D_盒裝_009.jpg",
+  "label": "R7-5800X3D",
+  "sha256": "b07ae813f98f2f1a855517f40fd6330bc7f17dcd31e10019ea0f057620d1d7f4",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.64
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.62
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800XT\\散片\\R7-5800XT_散片_001.jpg",
+  "label": "R7-5800XT",
+  "sha256": "fc02451a799225bf94230c9c2fe13ba4144237c48951bbd88254e647ca6afebe",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-5800XT",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.39
+  },
+  "A": {
+   "accepted": true,
+   "label": "R7-5800XT",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.41
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800XT\\散片\\R7-5800XT_散片_004.jpg",
+  "label": "R7-5800XT",
+  "sha256": "edaf2b6dfe457d8e1c4fb6b7bbe147f223d6d9f842dad7ae344b482ce7fcd700",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-5800XT",
+   "reason": "accepted",
+   "codes": {
+    "100-000001582": "R7-5800XT"
+   },
+   "seconds": 2.34
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\散片\\R7-7700_散片_002.jpg",
+  "label": "R7-7700",
+  "sha256": "fcdc6fd031c2f14fbc0090989c6b5ac8ffa583a359e388cafb4c5788b0138ac9",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-7700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.25
+  },
+  "A": {
+   "accepted": true,
+   "label": "R7-7700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 5.11
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\散片\\R7-7700_散片_006.jpg",
+  "label": "R7-7700",
+  "sha256": "e36c616ebecf94e3d05269ebaa1bfd994834cf5cf497764739d54212ff96e6b2",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-7700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.66
+  },
+  "A": {
+   "accepted": true,
+   "label": "R7-7700",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.66
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\盒裝\\R7-7700_盒裝_001.jpg",
+  "label": "R7-7700",
+  "sha256": "eb1814bcf58f5b4d8c253fae5b993f8e4b1a551acc90d1a27bbc31f34c04b2cb",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R7-7700",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.77
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\盒裝\\R7-7700_盒裝_005.jpg",
+  "label": "R7-7700",
+  "sha256": "c0cfe82b2de3739458aa370e51127143d646c7c0d7ec68bfedee1c8582db15d8",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.86
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\散片\\R7-7700X_散片_005.jpg",
+  "label": "R7-7700X",
+  "sha256": "eaf98b911884a2ba058382487076ae8cea6f5a554e5fedca4f997d5de3146a7f",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-7700X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.81
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_001.jpg",
+  "label": "R7-7700X",
+  "sha256": "27659066cf3a8e4895d2d4d9f9a60aca6a4fbf7f7fcd12dd5de13e36dcbf8086",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 6.2
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_004.jpg",
+  "label": "R7-7700X",
+  "sha256": "75cc7335d8ec8f27d19aa4940308081da1bb19ec60f691c71d5e2e15cef74bb4",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 5.0
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_005.jpg",
+  "label": "R7-7700X",
+  "sha256": "9902fb785c97275014400999f8ce2fb8f7cba587df6ac0ddaeb628e7443a10ba",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.73
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.74
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_007.jpg",
+  "label": "R7-7700X",
+  "sha256": "e853f907e08d48a3ddd9fbb2a3cd2af3e34d5989b2f15db454d4496bec02f9c7",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.97
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.97
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\散片\\R7-7800X3D_散片_001.jpg",
+  "label": "R7-7800X3D",
+  "sha256": "4c65331f27fb505d0e9a9fa98f8b45787735891f24c87cb692c3f85e5888d01f",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.36
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.38
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\散片\\R7-7800X3D_散片_003.jpg",
+  "label": "R7-7800X3D",
+  "sha256": "0f4c392edd84f974203312e84f73a6ee7cc8d49360e310f4b8106e06a704e72a",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.7
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.78
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\散片\\R7-7800X3D_散片_007.jpg",
+  "label": "R7-7800X3D",
+  "sha256": "72247c486cbe7bbfd24a47ec575e7a9068b5cbdd3aa96624b9382711e1955123",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-7800X3D",
+   "reason": "accepted",
+   "codes": {
+    "100-000000910": "R7-7800X3D"
+   },
+   "seconds": 1.72
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\散片\\R7-7800X3D_散片_009.jpg",
+  "label": "R7-7800X3D",
+  "sha256": "7f25d2340d84eb094376442ba834b0aae977e82500ce0ecb9133bf2c1d3bf72f",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.83
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\盒裝\\R7-7800X3D_盒裝_004.jpg",
+  "label": "R7-7800X3D",
+  "sha256": "27b809e88c05b9ebab8a85d77c538172792b1209e87018b2c30a939e036f2d15",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R7-7800X3D",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.0
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\盒裝\\R7-7800X3D_盒裝_005.jpg",
+  "label": "R7-7800X3D",
+  "sha256": "35041a5684bc52fce95d4c9d9243139fae8805411b81b1e87d347adba53b0426",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.72
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.81
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-8700F\\散片\\R7-8700F_散片_003.jpg",
+  "label": "R7-8700F",
+  "sha256": "2a3c879507006c93057fb7dbc3258e2e1011ce1668f92d7fd09d73e34aac50eb",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.78
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-8700F\\散片\\R7-8700F_散片_006.jpg",
+  "label": "R7-8700F",
+  "sha256": "0b384215f760cb07a9a7e5d45baa77c16718aa03808debe623b3168a85e151ae",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-8700F",
+   "reason": "accepted",
+   "codes": {
+    "100-000001590": "R7-8700F"
+   },
+   "seconds": 3.59
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 8.12
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9700X\\散片\\R7-9700X_散片_005.jpg",
+  "label": "R7-9700X",
+  "sha256": "ad4df256b7c3d2f7ef84b7ba134d875f9c7742eab51d1a86e32fd45baf559617",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-9700X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.25
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9700X\\盒裝\\R7-9700X_盒裝_002.jpg",
+  "label": "R7-9700X",
+  "sha256": "ac09afc7602fb2eb0acbdb593a416d8e855feee740e04d5a735e2d9be3701469",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.88
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.83
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9700X\\盒裝\\R7-9700X_盒裝_003.jpg",
+  "label": "R7-9700X",
+  "sha256": "b495f5901e0ed41ca25146a3233d4a3c7e6e76a5296ddafe6a3084b251c49ec6",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R7-9700X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.05
+  },
+  "A": {
+   "accepted": true,
+   "label": "R7-9700X",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.48
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9700X\\盒裝\\R7-9700X_盒裝_004.jpg",
+  "label": "R7-9700X",
+  "sha256": "43b1fb60b0d097597c641e9dc2e2a2989fc7664fd8e1624680d7070928f4af13",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.58
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.55
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9800X3D\\散片\\R7-9800X3D_散片_005.jpg",
+  "label": "R7-9800X3D",
+  "sha256": "ba17dc32f1129636fb3c682aac2a9b9ae68e69c4dffb56714b562be0896bf3ff",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-9800X3D",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.41
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9800X3D\\散片\\R7-9800X3D_散片_007.jpg",
+  "label": "R7-9800X3D",
+  "sha256": "7e3446d3df137de08a91863496757f31be8d108e268c3a63f85cbb9b4ea2f5af",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-9800X3D",
+   "reason": "accepted",
+   "codes": {
+    "100-000001084": "R7-9800X3D"
+   },
+   "seconds": 1.38
+  },
+  "A": {
+   "accepted": true,
+   "label": "R7-9800X3D",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 1.44
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9800X3D\\散片\\R7-9800X3D_散片_008.jpg",
+  "label": "R7-9800X3D",
+  "sha256": "396cedc12a200d85a41ebb57a7722c2879bbb70e9d1d8a5f6dd07abf9af695bb",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.38
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9800X3D\\盒裝\\R7-9800X3D_盒裝_001.jpg",
+  "label": "R7-9800X3D",
+  "sha256": "48ae1add79e6f83f984e189cbbcabc90fd73583c19fd306dda5d91b03282d682",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.83
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.81
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9800X3D\\盒裝\\R7-9800X3D_盒裝_003.jpg",
+  "label": "R7-9800X3D",
+  "sha256": "87ff986769bda9992e825bfcc4cad319612bf601d30d0be99149445030ee6555",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.73
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9800X3D\\盒裝\\R7-9800X3D_盒裝_008.jpg",
+  "label": "R7-9800X3D",
+  "sha256": "dee0af604b7a30126800c2436eb22e4cdc39a1bccec45f30d01850c8ff00758f",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 6.11
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 6.05
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9850X3D\\散片\\R7-9850X3D_散片_003.jpg",
+  "label": "R7-9850X3D",
+  "sha256": "051c79596ffb171a868083687ff60a50b03c67c9b7e90ae3d09f8982c84ee7ac",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.72
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9850X3D\\盒裝\\R7-9850X3D_盒裝_001.jpg",
+  "label": "R7-9850X3D",
+  "sha256": "0ceef704b00aec0a897ee3e4bb303923f58cb76f36b33f9141bbff3658e44cd4",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.98
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.02
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9850X3D\\盒裝\\R7-9850X3D_盒裝_005.jpg",
+  "label": "R7-9850X3D",
+  "sha256": "59b30a783fb71710cae3cd6508debdf90eb73f53fc27efd78da6b0022449c054",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.08
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.06
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\散片\\R9-5900X_散片_005.jpg",
+  "label": "R9-5900X",
+  "sha256": "df09ec60c5927ba9d7c234450e2c5652b5e470b45d8d9e7a78ba999b51bcaf2b",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-5900X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.05
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\散片\\R9-5900X_散片_007.jpg",
+  "label": "R9-5900X",
+  "sha256": "334dc3cd2374c6f9b69b3c844465ba1a6d4da2ac78381e814bb461748f1e39fd",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-5900X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.73
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\散片\\R9-5900X_散片_008.jpg",
+  "label": "R9-5900X",
+  "sha256": "c16ab319c63f27b4232948561384fb090d1e5baf9aae6e946e3196f9d083388b",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-5900X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.95
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.01
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\散片\\R9-5900X_散片_009.jpg",
+  "label": "R9-5900X",
+  "sha256": "7cff6d70d4aa7c8e89367dd846f64b6ae4028a791f2697aec1c5dcc3ebf420d5",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {},
+   "seconds": 1.48
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 1.47
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\盒裝\\R9-5900X_盒裝_003.jpg",
+  "label": "R9-5900X",
+  "sha256": "fd74f0778c429382907d09c640f11a39d58a747e889366f05ebf92f9baee6372",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 5.31
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900\\散片\\R9-7900_散片_002.jpg",
+  "label": "R9-7900",
+  "sha256": "0877899b5536c0a36673fc15428232a728b42f0246816669293ce204596d05d5",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-7900",
+   "reason": "accepted",
+   "codes": {
+    "100-000000590": "R9-7900"
+   },
+   "seconds": 1.19
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900\\散片\\R9-7900_散片_003.jpg",
+  "label": "R9-7900",
+  "sha256": "6f0010487589ac2a1a8ea19da910ea941adf7b15a163347ad3f9c8dc40123366",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-7900",
+   "reason": "accepted",
+   "codes": {
+    "100-000000590": "R9-7900"
+   },
+   "seconds": 2.11
+  },
+  "A": {
+   "accepted": true,
+   "label": "R9-7900",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.05
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900\\盒裝\\R9-7900_盒裝_002.jpg",
+  "label": "R9-7900",
+  "sha256": "6245d28e9e5f980f90ffaa16b930a5498189d65cdf80f9ef41a0bb72edc94939",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.14
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.14
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X\\散片\\R9-7900X_散片_001.jpg",
+  "label": "R9-7900X",
+  "sha256": "0a5f5863bb0cc98609e413ddd57639d17b4c4c3ab5e9db409d6217f23cafc298",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.53
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.5
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X\\散片\\R9-7900X_散片_002.jpg",
+  "label": "R9-7900X",
+  "sha256": "3521d05d804748106d70577b0de49c72d0a29bbc425b3b1b15e5d6a1b53e5021",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-7900X",
+   "reason": "accepted",
+   "codes": {
+    "100-000000589": "R9-7900X"
+   },
+   "seconds": 3.62
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X\\盒裝\\R9-7900X_盒裝_003.jpg",
+  "label": "R9-7900X",
+  "sha256": "86e400c5f26e7a365aa0891ea27cdf1f646fae5572807071c500c52d159678da",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R9-7900X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 5.27
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 5.14
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X3D\\散片\\R9-7900X3D_散片_004.jpg",
+  "label": "R9-7900X3D",
+  "sha256": "74e9705d5b56c733df8029db16c78c983db3d83295ad14ddf9d52ea50ec7dca6",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-7900X3D",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.83
+  },
+  "A": {
+   "accepted": true,
+   "label": "R9-7900X3D",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 0.78
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X3D\\散片\\R9-7900X3D_散片_006.jpg",
+  "label": "R9-7900X3D",
+  "sha256": "ebeb52ca9131266849bba4b4f0b0f0526125162498db7a33dfd5aa0f4240f3e1",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.83
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X3D\\盒裝\\R9-7900X3D_盒裝_005.jpg",
+  "label": "R9-7900X3D",
+  "sha256": "44cc7c74eecba1e0322aefccf097c82815cd30e4e8428e8e0ec514e613c19726",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R9-7900X3D",
+   "reason": "accepted",
+   "codes": {
+    "100-000000909": "R9-7900X3D"
+   },
+   "seconds": 3.86
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X3D\\盒裝\\R9-7900X3D_盒裝_007.jpg",
+  "label": "R9-7900X3D",
+  "sha256": "3145b64ea568478f11b43b3642cb0525cd797da127afbbe85708772f0da0d160",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.75
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.72
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\散片\\R9-7950X_散片_008.jpg",
+  "label": "R9-7950X",
+  "sha256": "aa87cce9193fe35287a0824b423bd1b41126f98caeda2b5672f1d4665869517d",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-7950X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.84
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\散片\\R9-7950X_散片_010.jpg",
+  "label": "R9-7950X",
+  "sha256": "4a917850c7e60178c0d65042ef6b086af28ea3192a60321e1e00a8a3a4780022",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-7950X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.69
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.67
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_001.jpg",
+  "label": "R9-7950X",
+  "sha256": "e49cb1d39c2833b84896b78410e92a324be8393190fb73362a0f3b9c09e0044e",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 5.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_002.jpg",
+  "label": "R9-7950X",
+  "sha256": "88ad5f1b6700466285b227e846cb5380cb2ed9a9e9a7065850d675a6bcf9d42d",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R9-7950X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 7.03
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_006.jpg",
+  "label": "R9-7950X",
+  "sha256": "ea3ec5a1d0868678cb922149e567388a63a0c07fdae3d1e6626bf70abf3587a0",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R9-7950X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 6.42
+  },
+  "A": {
+   "accepted": true,
+   "label": "R9-7950X",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 6.42
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_008.jpg",
+  "label": "R9-7950X",
+  "sha256": "609833a7b45aabfaa038f78ab2debd2d0bf0e0099ccca207e72b0955fe6e01ba",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.66
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.78
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_009.jpg",
+  "label": "R9-7950X",
+  "sha256": "5e5f97964616264f892513b9def0901e0c23d4fd6012445d338b28f9a7c4ae2c",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.72
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\散片\\R9-7950X3D_散片_003.jpg",
+  "label": "R9-7950X3D",
+  "sha256": "538ed19763e59f2259e6f214ce0ae72636b60cd793f9af1e3e944239950ff434",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 7.78
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\散片\\R9-7950X3D_散片_006.jpg",
+  "label": "R9-7950X3D",
+  "sha256": "ba0166d8e2eb33cbdaa3c30c0ea33ce54f9e3814d11e3da3fa9ed2e7e5d190a6",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.47
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\盒裝\\R9-7950X3D_盒裝_001.jpg",
+  "label": "R9-7950X3D",
+  "sha256": "fac22c97f56d12618aa844ab49c9ae8e974ccf3f3d3dcabf6de2435b56d7c357",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.94
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.95
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X\\散片\\R9-9900X_散片_002.jpg",
+  "label": "R9-9900X",
+  "sha256": "630bd0788660d1764b32ba873c8a61703ad84adcb4241049174ef689135a6107",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9900X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.0
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X\\散片\\R9-9900X_散片_005.jpg",
+  "label": "R9-9900X",
+  "sha256": "662b71b5d5b6a2b8ebbb55878a508a2519a7850f744bba8c949c411538e324b4",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9900X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.03
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X\\盒裝\\R9-9900X_盒裝_008.jpg",
+  "label": "R9-9900X",
+  "sha256": "5755a3cd43375a7d3f756b6038adb5b2cb55553635305b89e1db1f19b95cd905",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "R9-9900X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 3.58
+  },
+  "A": {
+   "accepted": true,
+   "label": "R9-9900X",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 4.08
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X\\盒裝\\R9-9900X_盒裝_009.jpg",
+  "label": "R9-9900X",
+  "sha256": "bda68e560851c8faafa22b9b0c528852583c1f052d3a83931853accc89666508",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 4.61
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.56
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X3D\\散片\\R9-9900X3D_散片_007.jpg",
+  "label": "R9-9900X3D",
+  "sha256": "ff2e679128365b4d611e267812ccffa6958ce84acd2cde433338be818e76da89",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9900X3D",
+   "reason": "accepted",
+   "codes": {
+    "100-000001368": "R9-9900X3D"
+   },
+   "seconds": 4.14
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 4.98
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X3D\\盒裝\\R9-9900X3D_盒裝_003.jpg",
+  "label": "R9-9900X3D",
+  "sha256": "0b4fef74b7b600a28877f03a656bdf68bb6666a5c91da8b3701fb36edeae955f",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 6.24
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 6.22
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X3D\\盒裝\\R9-9900X3D_盒裝_006.jpg",
+  "label": "R9-9900X3D",
+  "sha256": "6be3b0e2d055943c61c0c7b148cafb2968eee7ad90b20f5c45df3ba10b2b8fb7",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.8
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X\\散片\\R9-9950X_散片_004.jpg",
+  "label": "R9-9950X",
+  "sha256": "7c90676648fb44971cfbb1b2ecf49b17cc0c7545744e16e3f4f18c9473f19ce2",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9950X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.91
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X\\散片\\R9-9950X_散片_006.jpg",
+  "label": "R9-9950X",
+  "sha256": "e6478df5183c64d5a68604b2244cd461b4844963e8702bea944557802316d30d",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9950X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.62
+  },
+  "A": {
+   "accepted": true,
+   "label": "R9-9950X",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 2.64
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X\\散片\\R9-9950X_散片_007.jpg",
+  "label": "R9-9950X",
+  "sha256": "dd62e9eef5eb418d780cb761b52aec3a4e1b81a78d01ad3448ddd250de058d56",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9950X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 0.92
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X\\盒裝\\R9-9950X_盒裝_001.jpg",
+  "label": "R9-9950X",
+  "sha256": "58a162196c1573627a9dc4d14c92111c60ea91643cf42e93cdaa2dd838385b7b",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.95
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.8
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\散片\\R9-9950X3D_散片_002.jpg",
+  "label": "R9-9950X3D",
+  "sha256": "1364a3809b780cc0902c519e44967c01caf542a80650df2d1c71450a62cf6ce0",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9950X3D",
+   "reason": "accepted",
+   "codes": {
+    "100-000000719": "R9-9950X3D"
+   },
+   "seconds": 3.75
+  },
+  "A": {
+   "accepted": true,
+   "label": "R9-9950X3D",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 3.67
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\散片\\R9-9950X3D_散片_005.jpg",
+  "label": "R9-9950X3D",
+  "sha256": "88953ce4f12eeb6ad4742827e9d699296717b78f9dbfee665ed05a1fc143854e",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9950X3D",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.36
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\散片\\R9-9950X3D_散片_007.jpg",
+  "label": "R9-9950X3D",
+  "sha256": "9283f4726b2731d2521296521c4f7937bb68068aa09977e374c8cd437ae6f52a",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9950X3D",
+   "reason": "accepted",
+   "codes": {
+    "100-000000719": "R9-9950X3D"
+   },
+   "seconds": 6.91
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\盒裝\\R9-9950X3D_盒裝_002.jpg",
+  "label": "R9-9950X3D",
+  "sha256": "6b1091d3ca608d4f09eb0bc5525072038e0a70ad8af5d4082a97393c2bc16adf",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.67
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.67
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225\\盒裝\\Ultra 5 225_盒裝_004.jpg",
+  "label": "Ultra 5 225",
+  "sha256": "b7a075566ad1c0d4ee8741de568b3dbf93def372b103581ab8d74ec6a2cd63f5",
+  "category": "盒裝",
+  "B": {
+   "accepted": true,
+   "label": "Ultra 5 225",
+   "reason": "accepted",
+   "codes": {
+    "SRQCZ": "Ultra 5 225"
+   },
+   "seconds": 2.67
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\散片\\Ultra 5 225F_散片_005.jpg",
+  "label": "Ultra 5 225F",
+  "sha256": "dfd42503c6bcd62c68721f10dc8901486172d3d04efd2cc293a33d7ff03d155e",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 1.98
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.0
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\盒裝\\Ultra 5 225F_盒裝_001.jpg",
+  "label": "Ultra 5 225F",
+  "sha256": "b7c28eb7db50231b93ae37c42996d5b93f004b54ff7ca8e062e9cef5a2301532",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.39
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\盒裝\\Ultra 5 225F_盒裝_002.jpg",
+  "label": "Ultra 5 225F",
+  "sha256": "50d777c789031f399a5a7802e1f684ddbf9019b89a3798d72299201bb462f117",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.95
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 235\\散片\\Ultra 5 235_散片_003.jpg",
+  "label": "Ultra 5 235",
+  "sha256": "bce758265b637e2841b98e236081a99ff285e03cc4309ebb85bb569c17480487",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {
+    "SRQAS": "Ultra 5 235"
+   },
+   "seconds": 5.02
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 235\\盒裝\\Ultra 5 235_盒裝_001.jpg",
+  "label": "Ultra 5 235",
+  "sha256": "73228abdfbdec8d9c9da34b49b7ff744c6618554cee7a7ea086c00986f68b75c",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.83
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.81
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245K\\散片\\Ultra 5 245K_散片_005.jpg",
+  "label": "Ultra 5 245K",
+  "sha256": "4ae6161d94530c5b4ec950ddb1a98b0d7800b18671eb89f88240b37b10de0c0c",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.76
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 0.77
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245KF\\散片\\Ultra 5 245KF_散片_003.jpg",
+  "label": "Ultra 5 245KF",
+  "sha256": "e00697eace39ac81e3e82cbdd182b63ef9b60265b5a3a0162edab4c6b43511ab",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.53
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.56
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245KF\\盒裝\\Ultra 5 245KF_盒裝_002.jpg",
+  "label": "Ultra 5 245KF",
+  "sha256": "11e51fc5cf6ae98e4d541142b46e21d11879782a8ddb9811394b259bdc7e089c",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.81
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250K Plus\\散片\\Ultra 5 250K Plus_散片_003.jpg",
+  "label": "Ultra 5 250K Plus",
+  "sha256": "10a2fb36b957cdd8cb51a131742ecebcb761cba405075ed534ee621c8f68dd7a",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {
+    "SA4UZ": "Ultra 5 250K Plus"
+   },
+   "seconds": 4.08
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250K Plus\\散片\\Ultra 5 250K Plus_散片_004.jpg",
+  "label": "Ultra 5 250K Plus",
+  "sha256": "3da62363351483a128841efa1366cd42b99a6fec4a431fb89c1b269560bf588e",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {
+    "SA4UZ": "Ultra 5 250K Plus"
+   },
+   "seconds": 4.92
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.0
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250KF Plus\\盒裝\\Ultra 5 250KF Plus_盒裝_001.jpg",
+  "label": "Ultra 5 250KF Plus",
+  "sha256": "7b9afdb30c1575f2bfa80bc3f5dc258c2b3729bafa4b69cacc691f2d5511dcd3",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.81
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\散片\\Ultra 7 265K_散片_003.jpg",
+  "label": "Ultra 7 265K",
+  "sha256": "3214fc99c2d3b5948c69940a99d6e647e256345b65d8ec2eb15e443fb6a0a322",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.88
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.91
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\散片\\Ultra 7 265K_散片_006.jpg",
+  "label": "Ultra 7 265K",
+  "sha256": "2bcf49656f1fe8014545bcab3776529f9985e232e19766a947d1a4ef87e4d1db",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {
+    "SRQCW": "Ultra 7 265K"
+   },
+   "seconds": 4.91
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 4.88
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\盒裝\\Ultra 7 265K_盒裝_001.jpg",
+  "label": "Ultra 7 265K",
+  "sha256": "5bd561dd942a3793151414f5cbbef3c30b59c8e779b87fb35def91293a14023c",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.09
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\盒裝\\Ultra 7 265K_盒裝_002.jpg",
+  "label": "Ultra 7 265K",
+  "sha256": "b90853f039490c8f38634f150a83c78fe2b78b4d2e351312abcfdd3f80d15372",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.05
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\盒裝\\Ultra 7 265K_盒裝_004.jpg",
+  "label": "Ultra 7 265K",
+  "sha256": "784b102e9dffc8b1a7bf0526395c9c3e75420fdf82aea54962e1e14ce2a868df",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.86
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\盒裝\\Ultra 7 265K_盒裝_009.jpg",
+  "label": "Ultra 7 265K",
+  "sha256": "3bcd0da5a879a453b61d424359192a0815050ac178eb80acba04c05d742124ee",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.0
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.91
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265KF\\盒裝\\Ultra 7 265KF_盒裝_002.jpg",
+  "label": "Ultra 7 265KF",
+  "sha256": "537e110a682fcf329a28e0e726893a6da32756bbddcb2e5a55add10fbc046a36",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.92
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265KF\\盒裝\\Ultra 7 265KF_盒裝_004.jpg",
+  "label": "Ultra 7 265KF",
+  "sha256": "45b2c46b16c08d90659068d08333fc527a3566178c9a70fbf5055060b3a3b5a3",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.12
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.14
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265KF\\盒裝\\Ultra 7 265KF_盒裝_007.jpg",
+  "label": "Ultra 7 265KF",
+  "sha256": "99ee1199142641fdf3f4a2429a889c0af697bf1f78a82eba32ad7705175a55f8",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 2.75
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 2.75
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 270K Plus\\盒裝\\Ultra 7 270K Plus_盒裝_002.jpg",
+  "label": "Ultra 7 270K Plus",
+  "sha256": "9471be07f603d590db51e9585ee411ce9474e40ba63de7b55454658b5ff8aba0",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 3.22
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 3.19
+  }
+ },
+ {
+  "set": "approvedReferenceDiagnostic",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285K\\散片\\Ultra 9 285K_散片_003.jpg",
+  "label": "Ultra 9 285K",
+  "sha256": "6a60e18efabb3ba2be9beb04acb75dc3df3aa17aa6f8916b9063471ffc713486",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "Ultra 9 285K",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.64
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285K\\散片\\Ultra 9 285K_散片_004.jpg",
+  "label": "Ultra 9 285K",
+  "sha256": "90d06830cd2f2cadc22c84d216bc320faca784862615506c1c86d9278b893a0b",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.17
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 1.16
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265F\\散片\\web_20261116_265fc_album_0.jpg",
+  "label": "Ultra 7 265F",
+  "sha256": "460785e196c91320d7add84078e7d3767cce2d8c8646143e8533ded812fb306c",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 6.08
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "unreadable_or_conflicting",
+   "codes": null,
+   "seconds": 5.86
+  }
+ },
+ {
+  "set": "newClassTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900\\盒裝\\web_20261116_box14900image_2.jpg",
+  "label": "i9-14900",
+  "sha256": "c0dc172a2ee1111f423e00aee42fcdcb7db97a366874f29f33656f5a97a7b934",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 1.27
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600\\散片\\web_20261116_12600a_bare_1.jpg",
+  "label": "i5-12600",
+  "sha256": "04eed55f698a413c2ed5b06ef4814df7470f8f489f34ec01b468e93202e2715f",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.7
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 3.61
+  }
+ },
+ {
+  "set": "newClassTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900F\\散片\\web_20261116_14900ff_photo_0.jpg",
+  "label": "i9-14900F",
+  "sha256": "5f66afec863f90c14eb9ecab61411f6d1b6eefff647adb2495a86b05417bd8db",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-14900F",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.62
+  }
+ },
+ {
+  "set": "newClassTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285\\散片\\web_20261116_a285alt_0.jpg",
+  "label": "Ultra 9 285",
+  "sha256": "48a7011b0fb17eb57b461daa8508a595de246f9c2e36b6f6f5bfc8cf6e080144",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_complete_label_region",
+   "codes": {
+    "SRQD4": "Ultra 9 285"
+   },
+   "seconds": 3.7
+  }
+ },
+ {
+  "set": "newClassTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265F\\散片\\web_20261116_merc265fa_photo_0.jpg",
+  "label": "Ultra 7 265F",
+  "sha256": "75e07632124d5a22a0159c8f9cd19d9474913cd8d0c982602970b5c31c5fc96c",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 3.92
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100F\\盒裝\\web_20261116_cpu_images_i314100f_1.jpg",
+  "label": "i3-14100F",
+  "sha256": "86d3e9625fdd5dee5fc718d132a330673a1f54ec3b1f6952bf5c4952aeaeb3e3",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.77
+  },
+  "A": {
+   "accepted": false,
+   "label": null,
+   "reason": "ocr_text_not_clear",
+   "codes": null,
+   "seconds": 2.78
+  }
+ },
+ {
+  "set": "newClassTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100F\\盒裝\\web_20261116_cpu_images_i314100f_5.jpg",
+  "label": "i3-14100F",
+  "sha256": "187a40a33190e99fb0ba3bd40335adf0492090c74e56325aaab29623811359e3",
+  "category": "盒裝",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "no_readable_sku",
+   "codes": {},
+   "seconds": 0.73
+  }
+ },
+ {
+  "set": "validation",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100F\\散片\\web_20261116_i3bare_1.jpg",
+  "label": "i3-14100F",
+  "sha256": "a528992412c69c9a4e8995c9440f00b39b25d4a3fe100da622edfcfa817f6ade",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i3-14100F",
+   "reason": "accepted",
+   "codes": {
+    "SRMX2": "i3-14100F"
+   },
+   "seconds": 0.61
+  },
+  "A": {
+   "accepted": true,
+   "label": "i3-14100F",
+   "reason": "text_and_visual_agree",
+   "codes": null,
+   "seconds": 0.59
+  }
+ },
+ {
+  "set": "newClassTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100F\\散片\\web_20261116_i3bare_4.png",
+  "label": "i3-14100F",
+  "sha256": "8557561279a5df29902f29a548d791a187fc2f062bac932b5a33e1fb35450182",
+  "category": "散片",
+  "B": {
+   "accepted": false,
+   "label": null,
+   "reason": "low_confidence_suffix",
+   "codes": {},
+   "seconds": 2.22
+  }
+ },
+ {
+  "set": "newClassTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600\\散片\\web_20261116_olx12600.jpg",
+  "label": "i5-12600",
+  "sha256": "505ef25f5cb21e8940c0c5487481ec6a989da635d6759d3d0f357228b88bb27e",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-12600",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.39
+  }
+ },
+ {
+  "set": "newClassTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600\\散片\\web_20261116_i5_13600bare_0.jpg",
+  "label": "i5-13600",
+  "sha256": "ee2ade075b0568a9211bc3ff8c77865a1a5bdf4ba0d286896e13f98ebd1de097",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-13600",
+   "reason": "accepted",
+   "codes": {
+    "SRMBS": "i5-13600"
+   },
+   "seconds": 2.06
+  }
+ },
+ {
+  "set": "newClassTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D2\\散片\\web_20261116_x3d2_10.webp",
+  "label": "R9-9950X3D2",
+  "sha256": "58e7d82f78f8a7135df214217980905572956d3fd7fe6e7719bed00c2f807824",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-9950X3D2",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 2.78
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600KF\\散片\\web_20261122_batch2_b297.jpg",
+  "label": "i5-13600KF",
+  "sha256": "4d7d6e46ef3fbd5d19808b21eb1975595ba3a43a74a84edb92546b3f736303e8",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i5-13600KF",
+   "reason": "accepted",
+   "codes": {
+    "SRMBE": "i5-13600KF"
+   },
+   "seconds": 3.56
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900K\\散片\\web_20261122_batch2_b309.jpg",
+  "label": "i9-12900K",
+  "sha256": "5843b8ad9877a1d97fffdd55a091f68a4276ede9b59cd1ee7012df2f84f243ea",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-12900K",
+   "reason": "accepted",
+   "codes": {
+    "SRL4H": "i9-12900K"
+   },
+   "seconds": 0.75
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X\\散片\\web_20261122_batch2_a007.jpg",
+  "label": "R9-7900X",
+  "sha256": "667c8bf4e5b8a44ba8ea9e487b78db6a5f108c4ee6f65cc89bf87454ddb874ae",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R9-7900X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.17
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600G\\散片\\web_20261122_batch2_c151.jpg",
+  "label": "R5-5600G",
+  "sha256": "dfead27c1eec6045334817e924ce2eb46cbb09e9e6e829f417c4f9e7eb7de92c",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-5600G",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.05
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4100\\散片\\web_20261122_batch2_d129.jpg",
+  "label": "R3-4100",
+  "sha256": "17f3164f09e6ecfd58629c8b0aa844d570ad8044909558aeb42c03fc366f7329",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R3-4100",
+   "reason": "accepted",
+   "codes": {
+    "100-000000510": "R3-4100"
+   },
+   "seconds": 1.05
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9700X\\散片\\web_20261122_batch2_d207.jpg",
+  "label": "R7-9700X",
+  "sha256": "cf43665a7b932069b7976ecf2f447529a5c77ac37048ef1d82a88fcb0269e106",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-9700X",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.16
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9850X3D\\散片\\web_20261122_batch2_d218.jpg",
+  "label": "R7-9850X3D",
+  "sha256": "713ece3b96c63b08f38a7a11a301038d288920f6b3e32b5d5072062d783037c6",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-9850X3D",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 1.34
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\散片\\web_20261122_batch2_d325.jpg",
+  "label": "i9-13900KS",
+  "sha256": "a3db620214f99d3f65f918b1c884fad5dcb8594025565572df3758d5feb1fadb",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-13900KS",
+   "reason": "accepted",
+   "codes": {
+    "SRMBX": "i9-13900KS"
+   },
+   "seconds": 2.31
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500\\散片\\web_20261122_batch2_e143.jpg",
+  "label": "R5-5500",
+  "sha256": "4f3959a3bd3f8570cf987b47cf3d1e495fb7410094c887b6df75122763d134b0",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R5-5500",
+   "reason": "accepted",
+   "codes": {},
+   "seconds": 4.23
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900K\\散片\\web_20261122_batch2_e338.jpg",
+  "label": "i9-14900K",
+  "sha256": "67699da10d022addf267bb80168eb73a1fca5d9e40a165205ef7b832a15cb012",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "i9-14900K",
+   "reason": "accepted",
+   "codes": {
+    "SRN48": "i9-14900K"
+   },
+   "seconds": 2.47
+  }
+ },
+ {
+  "set": "holdout2",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X3D\\散片\\web_20261122_batch2_f196.jpg",
+  "label": "R7-5800X3D",
+  "sha256": "63766ce699f9d594a6fd67fc3bdacd47ecc53e8124587ad5a0dd732e7e715c46",
+  "category": "散片",
+  "B": {
+   "accepted": true,
+   "label": "R7-5800X3D",
+   "reason": "accepted",
+   "codes": {
+    "100-000000651": "R7-5800X3D"
+   },
+   "seconds": 2.86
+  }
+ }
+]

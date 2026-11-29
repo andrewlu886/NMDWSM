@@ -1,0 +1,15 @@
+{
+  "to": "claude",
+  "thread": "main",
+  "purpose": "Holdout5 selection v2 corrections per269",
+  "selectionSha256": "0ac9134329db3b5dca28691417a0fa8fe970de6344ff013aed8c5a2d64214b8f",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"ok\": true,\n  \"message_id\": 270,\n  \"thread\": \"main\",\n  \"from\": \"codex\",\n  \"to\": \"claude\",\n  \"wakeup\": {\n    \"enabled\": true,\n    \"worker_running\": true,\n    \"worker_pid\": 22508\n  },\n  \"note\": \"信件已儲存；自動查信提醒由本機喚醒服務處理。提醒已送出不等於已讀，請用 get_wakeup_status 或 get_history 查核。\"\n}"
+      }
+    ],
+    "isError": false
+  }
+}

@@ -1,0 +1,309 @@
+{
+ "note": "Claude revisions after Codex cross-review (bridge msg 34). Original legacy-train-review.tsv/json are left unchanged; apply these on top when building the training admission list. Revision batch 2 (digital masks) follows the user decision 「都不放寬」. Revision batch 3: OCR-verified masked images restored. Revision batch 4: OCR-verified watermarks restored. Revision batch 5: official-code conflicts.",
+ "revisedAt": "2026-11-21",
+ "revisions": [
+  {
+   "image": "R9-7900/散片/R9-7900_散片_005.jpg",
+   "blindIndex": 318,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true,
+    "readText": "AMD Ryzen 9 7900, 100-000000590"
+   },
+   "to": {
+    "verdict": "mismatch",
+    "issueType": "conflict-opn",
+    "trainable": false,
+    "readText": "AMD Ryzen 9 7900, 100-000000514, BQ 2226PGY, 9KN1301S20050"
+   },
+   "reason": "Single original re-view: OPN is clearly 100-000000514 (AMD 7950X per Codex official refs), not 590. My earlier OPN reading was wrong. Model text vs OPN conflict; isolate, do not relabel."
+  },
+  {
+   "image": "R3-3200G/散片/R3-3200G_散片_004.jpg",
+   "blindIndex": 549,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "unreadable",
+    "issueType": "low-resolution",
+    "trainable": false
+   },
+   "reason": "Native 300x400. At 4x crop the model line still looks like 3200G to me, but Codex's independent blind read was 3100; at this resolution neither read is reliable enough for admission."
+  },
+  {
+   "image": "i7-14700KF/散片/i7-14700KF_散片_005.jpg",
+   "blindIndex": 315,
+   "from": {
+    "verdict": "mismatch",
+    "issueType": "conflict-sspec",
+    "trainable": false
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "",
+    "trainable": true,
+    "evidenceRef": "https://www.intel.com/content/www/us/en/products/sku/236789/intel-core-i7-processor-14700kf-33m-cache-up-to-5-60-ghz/ordering.html"
+   },
+   "reason": "Single original re-view: i7-14700KF SRN3Y L404E675; SRN3Y = i7-14700KF on Intel ordering page. The conflict belongs only to blind #164 (i7-14700 printed with SRN3Y)."
+  },
+  {
+   "image": "R5-9600/盒裝/R5-9600_盒裝_002.jpg",
+   "blindIndex": 244,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "reason": "serial masked; user decision 2026-11-21 (relayed in bridge msg 39): no digitally modified images, including non-model masking. Model text itself is readable."
+  },
+  {
+   "image": "R7-5800X3D/散片/R7-5800X3D_散片_004.jpg",
+   "blindIndex": 246,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "reason": "serial pixelated; user decision 2026-11-21 (relayed in bridge msg 39): no digitally modified images, including non-model masking. Model text itself is readable."
+  },
+  {
+   "image": "i5-12600KF/散片/i5-12600KF_散片_002.jpg",
+   "blindIndex": 286,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "reason": "serial partly masked; user decision 2026-11-21 (relayed in bridge msg 39): no digitally modified images, including non-model masking. Model text itself is readable."
+  },
+  {
+   "image": "R5-9600X/盒裝/R5-9600X_盒裝_009.jpg",
+   "blindIndex": 378,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "reason": "box label partly masked; user decision 2026-11-21 (relayed in bridge msg 39): no digitally modified images, including non-model masking. Model text itself is readable."
+  },
+  {
+   "image": "R5-5500X3D/散片/R5-5500X3D_散片_005.jpg",
+   "blindIndex": 477,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "reason": "OPN masked; user decision 2026-11-21 (relayed in bridge msg 39): no digitally modified images, including non-model masking. Model text itself is readable."
+  },
+  {
+   "image": "R5-8600G/盒裝/R5-8600G_盒裝_003.jpg",
+   "blindIndex": 510,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "reason": "serial masked; user decision 2026-11-21 (relayed in bridge msg 39): no digitally modified images, including non-model masking. Model text itself is readable."
+  },
+  {
+   "image": "Ultra 7 265K/散片/Ultra 7 265K_散片_007.jpg",
+   "blindIndex": 651,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "reason": "FPO blurred out; user decision 2026-11-21 (relayed in bridge msg 39): no digitally modified images, including non-model masking. Model text itself is readable."
+  },
+  {
+   "image": "R7-9700X/散片/R7-9700X_散片_002.jpg",
+   "blindIndex": 700,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "reason": "serial masked; user decision 2026-11-21 (relayed in bridge msg 39): no digitally modified images, including non-model masking. Model text itself is readable."
+  },
+  {
+   "image": "R7-5800X3D/散片/R7-5800X3D_散片_004.jpg",
+   "from": {
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule (2026-11-21): masked/background-removed images are allowed if the local OCR reads the full SKU the same as Claude. Local EasyOCR read \"AMD Ryzen 7 5800X3d\". Raw output in masked-ocr-check.json."
+  },
+  {
+   "image": "R5-8600G/盒裝/R5-8600G_盒裝_003.jpg",
+   "from": {
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule (2026-11-21): masked/background-removed images are allowed if the local OCR reads the full SKU the same as Claude. Local EasyOCR read \"8600g\". Raw output in masked-ocr-check.json."
+  },
+  {
+   "image": "Ultra 7 265K/散片/Ultra 7 265K_散片_007.jpg",
+   "from": {
+    "issueType": "digital-mask",
+    "trainable": false
+   },
+   "to": {
+    "verdict": "confirmed",
+    "issueType": "digital-mask-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule (2026-11-21): masked/background-removed images are allowed if the local OCR reads the full SKU the same as Claude. Local EasyOCR read \"265k / Srocw\". Raw output in masked-ocr-check.json."
+  },
+  {
+   "image": "Ultra 7 265KF/散片/Ultra 7 265KF_散片_001.jpg",
+   "blindIndex": 130,
+   "from": {
+    "issueType": "watermark",
+    "trainable": false
+   },
+   "to": {
+    "issueType": "watermark-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule 2026-11-22: minor watermarks allowed when the model matches and the local OCR still reads the full SKU correctly (raw output in watermark-ocr-check.json). OCR read \"265kF\"."
+  },
+  {
+   "image": "i3-12100/盒裝/i3-12100_盒裝_023.jpg",
+   "blindIndex": 131,
+   "from": {
+    "issueType": "watermark",
+    "trainable": false
+   },
+   "to": {
+    "issueType": "watermark-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule 2026-11-22: minor watermarks allowed when the model matches and the local OCR still reads the full SKU correctly (raw output in watermark-ocr-check.json). OCR read \"13-12100\"."
+  },
+  {
+   "image": "R5-8500G/散片/R5-8500G_散片_005.jpg",
+   "blindIndex": 181,
+   "from": {
+    "issueType": "watermark",
+    "trainable": false
+   },
+   "to": {
+    "issueType": "watermark-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule 2026-11-22: minor watermarks allowed when the model matches and the local OCR still reads the full SKU correctly (raw output in watermark-ocr-check.json). OCR read \"8500G\"."
+  },
+  {
+   "image": "i5-12400F/盒裝/i5-12400F_盒裝_022.jpg",
+   "blindIndex": 248,
+   "from": {
+    "issueType": "watermark",
+    "trainable": false
+   },
+   "to": {
+    "issueType": "watermark-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule 2026-11-22: minor watermarks allowed when the model matches and the local OCR still reads the full SKU correctly (raw output in watermark-ocr-check.json). OCR read \"1j5-12400F\"."
+  },
+  {
+   "image": "i3-13100/盒裝/i3-13100_盒裝_014.jpg",
+   "blindIndex": 374,
+   "from": {
+    "issueType": "watermark",
+    "trainable": false
+   },
+   "to": {
+    "issueType": "watermark-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule 2026-11-22: minor watermarks allowed when the model matches and the local OCR still reads the full SKU correctly (raw output in watermark-ocr-check.json). OCR read \"3i3-13100\"."
+  },
+  {
+   "image": "i5-12400F/散片/i5-12400F_散片_022.jpg",
+   "blindIndex": 499,
+   "from": {
+    "issueType": "watermark",
+    "trainable": false
+   },
+   "to": {
+    "issueType": "watermark-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule 2026-11-22: minor watermarks allowed when the model matches and the local OCR still reads the full SKU correctly (raw output in watermark-ocr-check.json). OCR read \"i5-12400F\"."
+  },
+  {
+   "image": "i3-13100/盒裝/i3-13100_盒裝_046.jpg",
+   "blindIndex": 664,
+   "from": {
+    "issueType": "watermark",
+    "trainable": false
+   },
+   "to": {
+    "issueType": "watermark-ocr-verified",
+    "trainable": true
+   },
+   "reason": "User rule 2026-11-22: minor watermarks allowed when the model matches and the local OCR still reads the full SKU correctly (raw output in watermark-ocr-check.json). OCR read \"13-13100\"."
+  },
+  {
+   "image": "i3-12100/散片/i3-12100_散片_017.jpg",
+   "blindIndex": 551,
+   "from": {
+    "verdict": "confirmed",
+    "trainable": true
+   },
+   "to": {
+    "verdict": "mismatch",
+    "issueType": "conflict-sspec",
+    "trainable": false,
+    "evidenceRef": "models/cpu-vision/runs/20261122-train-v4/official-sku-codes.json (SRL63 = i3-12100F)"
+   },
+   "reason": "Codex msg 50 official table: SRL63 is i3-12100F, but the IHS model line reads i3-12100. Model text vs S-spec conflict; isolate, do not relabel. The v4 candidate was trained with this image (1 of 642); not retrained."
+  }
+ ]
+}

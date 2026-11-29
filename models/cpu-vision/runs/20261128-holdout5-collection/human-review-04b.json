@@ -1,0 +1,449 @@
+{
+  "reviewedRange": "snapshot-all-next09, h5b04-106 through221",
+  "eligible": [
+    {
+      "id": "h5b04-107-i01",
+      "label": "i7-12700F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:107",
+      "reading": {
+        "model": "Intel Core i7-12700F"
+      },
+      "environmentNote": "Physical blue box resting on gray cloth by wood floor"
+    },
+    {
+      "id": "h5b04-113-i01",
+      "label": "i9-14900KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:113",
+      "reading": {
+        "model": "Intel Core i9-14900KF"
+      },
+      "environmentNote": "Blue box on dark furniture under subdued light"
+    },
+    {
+      "id": "h5b04-116-i01",
+      "label": "i9-14900KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:116",
+      "reading": {
+        "model": "Intel Core i9-14900KF"
+      },
+      "environmentNote": "Chinese-market physical blue box on pale wood"
+    },
+    {
+      "id": "h5b04-122-i01",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page04:122",
+      "reading": {},
+      "environmentNote": "Unfolded Special Edition package, exact SKU sticker/CPU text too small to read robustly"
+    },
+    {
+      "id": "h5b04-123-i01",
+      "label": "i5-13600KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:123",
+      "reading": {
+        "model": "Intel Core i5-13600KF"
+      },
+      "environmentNote": "Worn blue box on mottled brown tile"
+    },
+    {
+      "id": "h5b04-124-i01",
+      "label": "i5-13600KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:124",
+      "reading": {
+        "model": "Intel Core i5-13600KF"
+      },
+      "environmentNote": "Physical box beside red-haired figurine on white desk, camera behind"
+    },
+    {
+      "id": "h5b04-132-i01",
+      "label": "i7-14700F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:132",
+      "reading": {
+        "model": "Intel Core i7-14700F"
+      },
+      "environmentNote": "Physical blue box flat on coarse gray ground"
+    },
+    {
+      "id": "h5b04-133-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page04:133",
+      "reading": {},
+      "environmentNote": "Wide kit on white table, processor and box text too small/soft"
+    },
+    {
+      "id": "h5b04-135-i02",
+      "label": "i5-13600K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X235K433",
+      "reading": {
+        "model": "Intel Core i5-13600K",
+        "sSpec": "SRMBD",
+        "fpo": "X235K433",
+        "serial": "U23H1A5202243",
+        "partNumber": "BX8071513600K"
+      },
+      "environmentNote": "Box SKU sticker over plain white table"
+    },
+    {
+      "id": "h5b04-137-i01",
+      "label": "i5-13600K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:137",
+      "reading": {
+        "model": "Intel Core i5-13600K"
+      },
+      "environmentNote": "Distant but legible blue box on gray wood"
+    },
+    {
+      "id": "h5b04-139-i01",
+      "label": "i7-13700F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:139",
+      "reading": {
+        "model": "Intel Core i7-13700F"
+      },
+      "environmentNote": "Physical box on reflective counter in retail environment"
+    },
+    {
+      "id": "h5b04-140-i01",
+      "label": "i7-13700F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:140",
+      "reading": {
+        "model": "Intel Core i7-13700F"
+      },
+      "environmentNote": "Physical box and side SKU label on white background"
+    },
+    {
+      "id": "h5b04-149-i01",
+      "label": "i9-14900KS",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X352N345",
+      "reading": {
+        "model": "Intel Core i9-14900KS",
+        "sSpec": "SRN7R",
+        "fpo": "X352N345"
+      },
+      "environmentNote": "CPU outside Special Edition box against purple studio ground; truth on CPU"
+    },
+    {
+      "id": "h5b04-154-i01",
+      "label": "Ultra 5 245KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:154",
+      "reading": {
+        "model": "Intel Core Ultra 5 245KF",
+        "multiplePackagesSameSku": true
+      },
+      "environmentNote": "Primary physical box in focus on stack of same-SKU boxes inside store; one photographic lot group, physical owner grouped by shop"
+    },
+    {
+      "id": "h5b04-162-i01",
+      "label": "i7-13700",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:162",
+      "reading": {
+        "model": "Intel Core i7-13700"
+      },
+      "environmentNote": "Physical blue box in retail display with shop backdrop"
+    },
+    {
+      "id": "h5b04-166-i01",
+      "label": "i7-13700",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:166",
+      "reading": {
+        "model": "Intel Core i7-13700"
+      },
+      "environmentNote": "Blue box in open brown shipping carton on gray fabric"
+    },
+    {
+      "id": "h5b04-167-i01",
+      "label": "i7-13700",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X233K583",
+      "reading": {
+        "model": "Intel Core i7-13700",
+        "sSpec": "SRMBA",
+        "fpo": "X233K583"
+      },
+      "environmentNote": "Clamshell in black stand on dark desk"
+    },
+    {
+      "id": "h5b04-169-i01",
+      "label": "R9-7900X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:169",
+      "reading": {
+        "model": "AMD Ryzen 9 7900X3D",
+        "opn": "100-000000909",
+        "serialTentative": "9KR2846N30096"
+      },
+      "environmentNote": "Clamshell resting on Ryzen box front"
+    },
+    {
+      "id": "h5b04-174-i01",
+      "label": "i3-13100F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X249H818",
+      "reading": {
+        "model": "Intel Core i3-13100F",
+        "sSpec": "SRMBV",
+        "fpo": "X249H818"
+      },
+      "environmentNote": "Box and exposed CPU on pale studio table, blurred shelves behind"
+    },
+    {
+      "id": "h5b04-177-i01",
+      "label": "i3-13100F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:L233E769",
+      "reading": {
+        "model": "Intel Core i3-13100F",
+        "sSpec": "SRMBV",
+        "fpo": "L233E769"
+      },
+      "environmentNote": "Blue box and CPU standing on reflective pale ground"
+    },
+    {
+      "id": "h5b04-178-i01",
+      "label": "R5-5500X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:178",
+      "reading": {
+        "model": "AMD Ryzen 5 5500X3D",
+        "serial": null
+      },
+      "environmentNote": "CPU clamshell and generic Ryzen box held in hand, red/blue PC components behind"
+    },
+    {
+      "id": "h5b04-186-i01",
+      "label": "i5-12600KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:186",
+      "reading": {
+        "model": "Intel Core i5-12600KF"
+      },
+      "environmentNote": "Physical blue box at angle on pale gray studio ground"
+    },
+    {
+      "id": "h5b04-187-i01",
+      "label": "i7-13700K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:187",
+      "reading": {
+        "model": "Intel Core i7-13700K"
+      },
+      "environmentNote": "Blue box on brown marble counter, exact K suffix"
+    },
+    {
+      "id": "h5b04-189-i01",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page04:189",
+      "reading": {},
+      "environmentNote": "Gray kit photo, CPU etching too faint and box sticker too tiny for robust full suffix"
+    },
+    {
+      "id": "h5b04-201-i01",
+      "label": "R7-5700G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:201",
+      "reading": {
+        "model": "AMD Ryzen 7 5700G",
+        "opn": "100-000000263",
+        "batch": "2203SUS",
+        "serial": null
+      },
+      "environmentNote": "Clamshell held in hand, physical barcode sticker covers serial only"
+    },
+    {
+      "id": "h5b04-202-i01",
+      "label": "R7-5700G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9JL7094P10302",
+      "reading": {
+        "model": "AMD Ryzen 7 5700G",
+        "opn": "100-000000263",
+        "batch": "2115SUS",
+        "serial": "9JL7094P10302"
+      },
+      "environmentNote": "Angled close CPU clamshell on box"
+    },
+    {
+      "id": "h5b04-206-i01",
+      "label": "R7-5800X",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:206",
+      "reading": {
+        "model": "AMD Ryzen 7 5800X",
+        "serialTentative": "9LK0160U20398"
+      },
+      "environmentNote": "Black Ryzen box side sticker on white cloth"
+    },
+    {
+      "id": "h5b04-208-i01",
+      "label": "Ultra 7 265KF",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page04:208",
+      "reading": {
+        "model": "Intel Core Ultra 7 265KF"
+      },
+      "environmentNote": "Black box on whitewashed table, CPU outside covered in paste; full SKU on box"
+    },
+    {
+      "id": "h5b04-219-i01",
+      "label": "Ultra 5 230F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:intel:V450H458",
+      "reading": {
+        "model": "Intel Core Ultra 5 230F",
+        "sSpec": "SRVF6",
+        "fpo": "V450H458"
+      },
+      "environmentNote": "Box and exposed CPU on pale table with plant/books, actual unsupported230F, not query235"
+    },
+    {
+      "id": "h5b04-221-i01",
+      "label": "Ultra 5 230F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:intel:V450G711",
+      "reading": {
+        "model": "Intel Core Ultra 5 230F",
+        "sSpec": "SRVF6",
+        "fpo": "V450G711"
+      },
+      "environmentNote": "CPU outside generic box against orange backdrop; actual230F read on CPU"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b04-125-",
+      "reason": "KCPC digital watermark"
+    },
+    {
+      "idPrefix": "h5b04-128-",
+      "reason": "Two-photo montage"
+    },
+    {
+      "idPrefix": "h5b04-130-",
+      "reason": "Reference hit"
+    },
+    {
+      "idPrefix": "h5b04-142-",
+      "reason": "Reference hit; whole unit excluded"
+    },
+    {
+      "idPrefix": "h5b04-145-",
+      "reason": "Catalog render with text overlay"
+    },
+    {
+      "idPrefix": "h5b04-151-",
+      "reason": "Reference hit"
+    },
+    {
+      "idPrefix": "h5b04-157-",
+      "reason": "GEEKNETIC watermark"
+    },
+    {
+      "idPrefix": "h5b04-164-",
+      "reason": "Stock-agency search page; exact unmodified original photo provenance unresolved"
+    },
+    {
+      "idPrefix": "h5b04-165-",
+      "reason": "Repacked apparent engineering sample, exact SKU absent; not a reliable supported/unsupported truth"
+    },
+    {
+      "idPrefix": "h5b04-171-",
+      "reason": "Digital publisher watermark bottom right"
+    },
+    {
+      "idPrefix": "h5b04-182-",
+      "reason": "GamersNexus watermark"
+    },
+    {
+      "idPrefix": "h5b04-188-",
+      "reason": "Reference hits plus publisher watermark"
+    },
+    {
+      "idPrefix": "h5b04-198-",
+      "reason": "Official render"
+    },
+    {
+      "idPrefix": "h5b04-212-",
+      "reason": "GEEKNETIC watermark"
+    },
+    {
+      "idPrefix": "h5b04-215-",
+      "reason": "Stock render and advertising overlay"
+    }
+  ],
+  "notRetainedReason": "Remaining files inspected as same-unit extra angles, screenshot/catalog imagery, multiple different unidentified CPU packages or too soft/hidden labels. No unlisted items are eligible."
+}

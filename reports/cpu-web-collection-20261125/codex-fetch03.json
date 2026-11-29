@@ -1,0 +1,520 @@
+[
+  {
+    "model": "i9-12900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+    "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_1.jpg?1767858216",
+    "galleryEvidence": "Public source gallery URLs observed through web page image links",
+    "urlCorrection": "Use canonical timestamp query from source metadata; remove spurious terminal equals in web extraction.",
+    "accessChecks": {
+      "id": null,
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_1.jpg?1767858216",
+      "sourceUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://jp.mercari.com",
+          "robotsStatus": 200,
+          "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+          "error": null
+        },
+        "finalUrl": "https://jp.mercari.com/item/m21352605642",
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "76d82dd415edc9f7b42309384464c3b4eb192dfb1b04cb97bc97ba2c9a1b9bd6",
+        "bytes": 536832,
+        "status": "public-response",
+        "challengeDetected": false,
+        "imageUrlSeenInHtml": true,
+        "imageBasenameSeenInHtml": true
+      },
+      "imageUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://static.mercdn.net",
+          "robotsStatus": 403,
+          "robotsSha256": null,
+          "error": null,
+          "robotsUnavailable": true,
+          "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+          "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+        },
+        "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_1.jpg?1767858216",
+        "contentType": "image/jpeg",
+        "sha256": "4d6cba047b8a52a95d9ce663cf4187dbd7469b00539f469b9ceabf32201a4005",
+        "bytes": 42667,
+        "status": "public-response"
+      }
+    },
+    "id": "codex20261125:i9-12900KS:4d6cba047b",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_4d6cba047b.jpg",
+    "sha256": "4d6cba047b8a52a95d9ce663cf4187dbd7469b00539f469b9ceabf32201a4005",
+    "size": [
+      864,
+      1080
+    ],
+    "originalFormat": "JPEG",
+    "downloadedBytes": 42667,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "imageToPageMatchVerified": true,
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "codexVerdict": "pending-visual-review",
+    "claudeVerdict": "pending",
+    "reencoded": false,
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_4d6cba047b.jpg",
+      "sha256": "4d6cba047b8a52a95d9ce663cf4187dbd7469b00539f469b9ceabf32201a4005",
+      "pixelHash": "83cb9dfd2c4c1d6c90c3e766d609af10fc4898237cfbce23e4603b4afd367f54",
+      "dhash": "16284100329199277638",
+      "dhashHex": "e1fcbef8f8be9646",
+      "width": 864,
+      "height": 1080
+    },
+    "fetchStatus": "saved-original"
+  },
+  {
+    "model": "i9-12900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+    "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_2.jpg?1767858216",
+    "galleryEvidence": "Public source gallery URLs observed through web page image links",
+    "urlCorrection": "Use canonical timestamp query from source metadata; remove spurious terminal equals in web extraction.",
+    "accessChecks": {
+      "id": null,
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_2.jpg?1767858216",
+      "sourceUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://jp.mercari.com",
+          "robotsStatus": 200,
+          "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+          "error": null
+        },
+        "finalUrl": "https://jp.mercari.com/item/m21352605642",
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "cba5f8826c39f0f1b0e7a84c4599c0a0f362021bedf87e2a357efe0e086e6227",
+        "bytes": 536839,
+        "status": "public-response",
+        "challengeDetected": false,
+        "imageUrlSeenInHtml": false,
+        "imageBasenameSeenInHtml": false
+      },
+      "imageUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://static.mercdn.net",
+          "robotsStatus": 403,
+          "robotsSha256": null,
+          "error": null,
+          "robotsUnavailable": true,
+          "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+          "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+        },
+        "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_2.jpg?1767858216",
+        "contentType": "image/jpeg",
+        "sha256": "6ce8ad00f7371943868bc0ed6e13d6d7047257f125cadea6fb7ae84828c04904",
+        "bytes": 119586,
+        "status": "public-response"
+      }
+    },
+    "id": "codex20261125:i9-12900KS:6ce8ad00f7",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_6ce8ad00f7.jpg",
+    "sha256": "6ce8ad00f7371943868bc0ed6e13d6d7047257f125cadea6fb7ae84828c04904",
+    "size": [
+      864,
+      1080
+    ],
+    "originalFormat": "JPEG",
+    "downloadedBytes": 119586,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "imageToPageMatchVerified": false,
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "codexVerdict": "pending-visual-review",
+    "claudeVerdict": "pending",
+    "reencoded": false,
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_6ce8ad00f7.jpg",
+      "sha256": "6ce8ad00f7371943868bc0ed6e13d6d7047257f125cadea6fb7ae84828c04904",
+      "pixelHash": "80b9f1d3a6a80c1df759ff7ea7f9d7a36476aaeed3c15d28a9b5f47372d70849",
+      "dhash": "15203856508697751238",
+      "dhashHex": "d2fef2f0f0f0aec6",
+      "width": 864,
+      "height": 1080
+    },
+    "fetchStatus": "saved-original"
+  },
+  {
+    "model": "i9-12900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+    "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_3.jpg?1767858216",
+    "galleryEvidence": "Public source gallery URLs observed through web page image links",
+    "urlCorrection": "Use canonical timestamp query from source metadata; remove spurious terminal equals in web extraction.",
+    "accessChecks": {
+      "id": null,
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_3.jpg?1767858216",
+      "sourceUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://jp.mercari.com",
+          "robotsStatus": 200,
+          "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+          "error": null
+        },
+        "finalUrl": "https://jp.mercari.com/item/m21352605642",
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "0305a874b39ebb1aaecc34425e8ba9aa9d31b2f3f0b9b756f44fc8caf427436b",
+        "bytes": 536832,
+        "status": "public-response",
+        "challengeDetected": false,
+        "imageUrlSeenInHtml": false,
+        "imageBasenameSeenInHtml": false
+      },
+      "imageUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://static.mercdn.net",
+          "robotsStatus": 403,
+          "robotsSha256": null,
+          "error": null,
+          "robotsUnavailable": true,
+          "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+          "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+        },
+        "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_3.jpg?1767858216",
+        "contentType": "image/jpeg",
+        "sha256": "1b6bf0c4925e2e8c3b60fa2bc83a2860a447005bb0fbb3d9b38453c7ad038cec",
+        "bytes": 39793,
+        "status": "public-response"
+      }
+    },
+    "id": "codex20261125:i9-12900KS:1b6bf0c492",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_1b6bf0c492.jpg",
+    "sha256": "1b6bf0c4925e2e8c3b60fa2bc83a2860a447005bb0fbb3d9b38453c7ad038cec",
+    "size": [
+      864,
+      1080
+    ],
+    "originalFormat": "JPEG",
+    "downloadedBytes": 39793,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "imageToPageMatchVerified": false,
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "codexVerdict": "pending-visual-review",
+    "claudeVerdict": "pending",
+    "reencoded": false,
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_1b6bf0c492.jpg",
+      "sha256": "1b6bf0c4925e2e8c3b60fa2bc83a2860a447005bb0fbb3d9b38453c7ad038cec",
+      "pixelHash": "e1b7abc50daec5e13c43dd670bcd3158fe3fa685ab183e8366d33480faf2371d",
+      "dhash": "18048945425638154976",
+      "dhashHex": "fa7abc3cb992e2e0",
+      "width": 864,
+      "height": 1080
+    },
+    "fetchStatus": "saved-original"
+  },
+  {
+    "model": "i9-12900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+    "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_4.jpg?1767858216",
+    "galleryEvidence": "Public source gallery URLs observed through web page image links",
+    "urlCorrection": "Use canonical timestamp query from source metadata; remove spurious terminal equals in web extraction.",
+    "accessChecks": {
+      "id": null,
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_4.jpg?1767858216",
+      "sourceUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://jp.mercari.com",
+          "robotsStatus": 200,
+          "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+          "error": null
+        },
+        "finalUrl": "https://jp.mercari.com/item/m21352605642",
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "73bc3fda2babf068342c72341969fadebcb57bab095b10122ba25a6140bf4802",
+        "bytes": 536839,
+        "status": "public-response",
+        "challengeDetected": false,
+        "imageUrlSeenInHtml": false,
+        "imageBasenameSeenInHtml": false
+      },
+      "imageUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://static.mercdn.net",
+          "robotsStatus": 403,
+          "robotsSha256": null,
+          "error": null,
+          "robotsUnavailable": true,
+          "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+          "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+        },
+        "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_4.jpg?1767858216",
+        "contentType": "image/jpeg",
+        "sha256": "cec6412785291560a903eae1326822b44522fd542ffe5bf7473f949dc4a388a4",
+        "bytes": 40474,
+        "status": "public-response"
+      }
+    },
+    "id": "codex20261125:i9-12900KS:cec6412785",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_cec6412785.jpg",
+    "sha256": "cec6412785291560a903eae1326822b44522fd542ffe5bf7473f949dc4a388a4",
+    "size": [
+      864,
+      1080
+    ],
+    "originalFormat": "JPEG",
+    "downloadedBytes": 40474,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "imageToPageMatchVerified": false,
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "codexVerdict": "pending-visual-review",
+    "claudeVerdict": "pending",
+    "reencoded": false,
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_cec6412785.jpg",
+      "sha256": "cec6412785291560a903eae1326822b44522fd542ffe5bf7473f949dc4a388a4",
+      "pixelHash": "34b77581f60ea782957ba05deecbec3f6b66da16c08dad9dffa6598486d0fe17",
+      "dhash": "4321976638521770112",
+      "dhashHex": "3bfabeda9aa08080",
+      "width": 864,
+      "height": 1080
+    },
+    "fetchStatus": "saved-original"
+  },
+  {
+    "model": "i9-12900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+    "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+    "galleryEvidence": "Public source gallery URLs observed through web page image links",
+    "urlCorrection": "Use canonical timestamp query from source metadata; remove spurious terminal equals in web extraction.",
+    "accessChecks": {
+      "id": null,
+      "sourceUrl": "https://jp.mercari.com/item/m21352605642",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+      "sourceUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://jp.mercari.com",
+          "robotsStatus": 200,
+          "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+          "error": null
+        },
+        "finalUrl": "https://jp.mercari.com/item/m21352605642",
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "03df754acede4cd21f7a67bd28225bf2409db7d5bc078e2f14751f5e357df46f",
+        "bytes": 536839,
+        "status": "public-response",
+        "challengeDetected": false,
+        "imageUrlSeenInHtml": false,
+        "imageBasenameSeenInHtml": false
+      },
+      "imageUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://static.mercdn.net",
+          "robotsStatus": 403,
+          "robotsSha256": null,
+          "error": null,
+          "robotsUnavailable": true,
+          "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+          "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+        },
+        "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m21352605642_5.jpg?1767858216",
+        "contentType": "image/jpeg",
+        "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+        "bytes": 71961,
+        "status": "public-response"
+      }
+    },
+    "id": "codex20261125:i9-12900KS:e7a81a54be",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e7a81a54be.jpg",
+    "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+    "size": [
+      1080,
+      1080
+    ],
+    "originalFormat": "JPEG",
+    "downloadedBytes": 71961,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "imageToPageMatchVerified": false,
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "codexVerdict": "pending-visual-review",
+    "claudeVerdict": "pending",
+    "reencoded": false,
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e7a81a54be.jpg",
+      "sha256": "e7a81a54be515f84f5a7cd7c876153bae293f4d819848100756119e03d1798bd",
+      "pixelHash": "47d5a599eadb46590ba772040713056585079feda81137e2e52990837a2bbc05",
+      "dhash": "3402254001192841906",
+      "dhashHex": "2f373bfcf8c032b2",
+      "width": 1080,
+      "height": 1080
+    },
+    "fetchStatus": "saved-original"
+  },
+  {
+    "model": "i9-13900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+    "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_1.jpg?1700808115",
+    "galleryEvidence": "Public source gallery URLs observed through web page image links",
+    "urlCorrection": "Use canonical timestamp query from source metadata; remove spurious terminal equals in web extraction.",
+    "accessChecks": {
+      "id": null,
+      "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_1.jpg?1700808115",
+      "sourceUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://jp.mercari.com",
+          "robotsStatus": 200,
+          "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+          "error": null
+        },
+        "finalUrl": "https://jp.mercari.com/item/m37142309071",
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "c21866cec4054811bd0cb589804676e9e7173c02a2b83314f1b97fd95c691155",
+        "bytes": 536957,
+        "status": "public-response",
+        "challengeDetected": false,
+        "imageUrlSeenInHtml": true,
+        "imageBasenameSeenInHtml": true
+      },
+      "imageUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://static.mercdn.net",
+          "robotsStatus": 403,
+          "robotsSha256": null,
+          "error": null,
+          "robotsUnavailable": true,
+          "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+          "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+        },
+        "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_1.jpg?1700808115",
+        "contentType": "image/jpeg",
+        "sha256": "675f52703da2ca9f8b4fcd6572df23ebc02e78d82ad5e1edcde2a8c08849f780",
+        "bytes": 54693,
+        "status": "public-response"
+      }
+    },
+    "id": "codex20261125:i9-13900KS:675f52703d",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_675f52703d.jpg",
+    "sha256": "675f52703da2ca9f8b4fcd6572df23ebc02e78d82ad5e1edcde2a8c08849f780",
+    "size": [
+      797,
+      1080
+    ],
+    "originalFormat": "JPEG",
+    "downloadedBytes": 54693,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "imageToPageMatchVerified": true,
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "codexVerdict": "pending-visual-review",
+    "claudeVerdict": "pending",
+    "reencoded": false,
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_675f52703d.jpg",
+      "sha256": "675f52703da2ca9f8b4fcd6572df23ebc02e78d82ad5e1edcde2a8c08849f780",
+      "pixelHash": "eb6fae20b2ecca01938050c16dbb592318e750cad01ce0faabed1daa6eca07d0",
+      "dhash": "13884840500663201927",
+      "dhashHex": "c0b0dcdeccfcb087",
+      "width": 797,
+      "height": 1080
+    },
+    "fetchStatus": "saved-original"
+  },
+  {
+    "model": "i9-13900KS",
+    "appearance": "boxed",
+    "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+    "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_2.jpg?1700808115",
+    "galleryEvidence": "Public source gallery URLs observed through web page image links",
+    "urlCorrection": "Use canonical timestamp query from source metadata; remove spurious terminal equals in web extraction.",
+    "accessChecks": {
+      "id": null,
+      "sourceUrl": "https://jp.mercari.com/item/m37142309071",
+      "imageUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_2.jpg?1700808115",
+      "sourceUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://jp.mercari.com",
+          "robotsStatus": 200,
+          "robotsSha256": "8c745d3cf87d5fe6ff6fa39a73844dac2b3569e2f7689595a5f600e996b29670",
+          "error": null
+        },
+        "finalUrl": "https://jp.mercari.com/item/m37142309071",
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "1a0bb6204c1f000cfdebe5dda1c591a4c24c502c056b6ed125fbe5d81c47c3c0",
+        "bytes": 536957,
+        "status": "public-response",
+        "challengeDetected": false,
+        "imageUrlSeenInHtml": false,
+        "imageBasenameSeenInHtml": false
+      },
+      "imageUrlCheck": {
+        "policy": {
+          "allowed": true,
+          "origin": "https://static.mercdn.net",
+          "robotsStatus": 403,
+          "robotsSha256": null,
+          "error": null,
+          "robotsUnavailable": true,
+          "authority": "Direct user clarification 2026-11-25 permits ordinary public CDN GET despite robots401/403",
+          "policyBasis": "RFC9309 section2.3.1.3; stop if actual image requires login/auth/challenge"
+        },
+        "finalUrl": "https://static.mercdn.net/item/detail/orig/photos/m37142309071_2.jpg?1700808115",
+        "contentType": "image/jpeg",
+        "sha256": "55d6810b9e81d13927a5cec5d11cabff041036d3fb2333b9ee07a7c50591c2c2",
+        "bytes": 181954,
+        "status": "public-response"
+      }
+    },
+    "id": "codex20261125:i9-13900KS:55d6810b9e",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_55d6810b9e.jpg",
+    "sha256": "55d6810b9e81d13927a5cec5d11cabff041036d3fb2333b9ee07a7c50591c2c2",
+    "size": [
+      1080,
+      969
+    ],
+    "originalFormat": "JPEG",
+    "downloadedBytes": 181954,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "imageToPageMatchVerified": false,
+    "trainable": false,
+    "split": null,
+    "independentUnitVerified": false,
+    "codexVerdict": "pending-visual-review",
+    "claudeVerdict": "pending",
+    "reencoded": false,
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_55d6810b9e.jpg",
+      "sha256": "55d6810b9e81d13927a5cec5d11cabff041036d3fb2333b9ee07a7c50591c2c2",
+      "pixelHash": "a7606c5da61f3105939c4c2a143bc68f467144e8cb0f3c134b96a192f8bfee14",
+      "dhash": "13303525676466228702",
+      "dhashHex": "b89f9e1e1e0ecdde",
+      "width": 1080,
+      "height": 969
+    },
+    "fetchStatus": "saved-original"
+  }
+]

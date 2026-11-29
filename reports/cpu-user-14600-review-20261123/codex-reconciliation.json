@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-23T15:35:35.614385+00:00",
+  "claudeReplyMessageId": 100,
+  "qualityPass": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "uncertain": [],
+  "reject": [],
+  "readingDisagreements": [],
+  "framingNoteCorrection": {
+    "attachment": 4,
+    "was": "preliminary concern about lower PCB edge",
+    "reviewed": "CPU in frame; tray extends out; markings clear"
+  },
+  "allSourcesConfirmedByUser": true,
+  "allImageToPageMatchVerifiedFalse": true,
+  "allIndependentUnitVerifiedFalse": true,
+  "distinctFpoGroups": 5,
+  "formalAdmissions": 0,
+  "trainingStarted": false,
+  "formalAdmissionAuthorized": false,
+  "claudeRawRecordSha256": "73d7e4102544e52e953ec9e487e070e4fa15f6fc89a4ae5fc95137fb83f39748"
+}

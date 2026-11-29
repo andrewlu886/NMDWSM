@@ -1,0 +1,52 @@
+{
+  "id": "h5b04-384-i01",
+  "label": "Ultra 7 270K Plus",
+  "stratumHint": null,
+  "sourceUrl": "https://www.comx.co.za/BX80768270K-Intel-Core-Ultra-7-Series-2-270K-Plus-LGA1851-Buy-p-337812.php",
+  "sourceDomain": "comx.co.za",
+  "sourceGroup": "comx.co.za",
+  "sourceGroupEvidence": "Conservative whole domain, no public photographic owner established",
+  "publicProfileLinkSha256": null,
+  "imageUrl": "https://www.comx.co.za/i/intel/271765_IMG1.jpg",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable image asset URL/path present in saved public HTML",
+  "pageSha256": "f854efef9d3b72078b05049fb5f80399a4ca7095e800aee1b719940c54372331",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pages\\page-5a1d029b932ef8f2.html",
+  "sha256": "a372986dd81ada5b11aaf1af8083478ca8b9384c5bcfa058053a51356ce9c5b4",
+  "pixelHash": "c26f79685dd7d59feca0e0cd866cb69e0357fa3ad3991641f2f34550baa01718",
+  "dHash": "fce4e48cccccf0fc",
+  "size": [
+    1200,
+    1200
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b04-384-i01_a372986dd8.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://www.comx.co.za/i/intel/271765_IMG1.jpg",
+  "dedup": {
+    "referencesCompared": 2599,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250KF Plus\\盒裝\\Ultra 5 250KF Plus_盒裝_003.jpg",
+        "label": "Ultra 5 250KF Plus",
+        "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+        "dHashDistance": 3,
+        "rgb24Mae": 3.4837962962962963,
+        "scopes": [
+          "formal"
+        ]
+      },
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_2263f995f4.jpg",
+        "label": "Ultra 5 250KF Plus",
+        "sha256": "2263f995f4738a8d7ba832d4e2d1dde1532003be2346b7d42bebda46e66b983f",
+        "dHashDistance": 3,
+        "rgb24Mae": 3.4837962962962963,
+        "scopes": [
+          "cpu-all"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}

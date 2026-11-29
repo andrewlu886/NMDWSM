@@ -1,0 +1,602 @@
+[
+  {
+    "model": "i5-14400F",
+    "appearance": "bare",
+    "sourceUrl": "https://www.phoronix.com/review/amd-ryzen-5-8400f",
+    "imageUrl": "https://www.phoronix.net/image.php?id=amd-ryzen-5-8400f&image=amd_8400f_6",
+    "pageType": "review-original-resolution-replacement",
+    "reading": {
+      "model": "i5-14400F",
+      "sSpec": "SRN47",
+      "fpo": "X334P634"
+    },
+    "replaces": "web20261124:i5-14400F:6a3da9d067",
+    "cropNeeded": true,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.phoronix.com",
+        "robotsStatus": 200,
+        "robotsSha256": "518526df308bc103fc61a5b2f896da41b4f600ffe61242a82d1c90e4537cecc2",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://www.phoronix.net",
+        "robotsStatus": 200,
+        "robotsSha256": "9daf0aa0880b67812459b3a166af36302b190a1df1d9bfc548f10b2b477dcd7a",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i5-14400F:293febe405",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400F\\散片\\codex_20261124_i5-14400F_293febe405.webp",
+    "sha256": "293febe4051e246ec43d3860cb5bbd5b153228259df1c5268c084d8e639e9c50",
+    "originalFormat": "WEBP",
+    "downloadedSize": [
+      1920,
+      1412
+    ],
+    "bytes": 71288,
+    "finalSourceUrl": "https://www.phoronix.com/review/amd-ryzen-5-8400f",
+    "finalImageUrl": "https://www.phoronix.net/image.php?id=amd-ryzen-5-8400f&image=amd_8400f_6",
+    "downloadedUtc": "2026-11-23T19:11:07.188754+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400F\\pending_293febe405.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400F\\散片\\codex_20261124_i5-14400F_293febe405.webp",
+      "sha256": "293febe4051e246ec43d3860cb5bbd5b153228259df1c5268c084d8e639e9c50",
+      "pixelHash": "bdd5ea11b05467f6f287f29bbb71ecbfc2218c7c6a35ff5908cc5c3be5dbe053",
+      "dhash": "5099995717717592514",
+      "dhashHex": "46c6d315969209c2",
+      "width": 1920,
+      "height": 1412
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 14,
+      "comparisons": 1545,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400F\\散片\\codex_20261124_i5-14400F_6a3da9d067.webp",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 0,
+          "mae24": 0.23900462962962962
+        }
+      ],
+      "nearestDhash": [
+        [
+          0,
+          "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400F\\散片\\codex_20261124_i5-14400F_6a3da9d067.webp",
+          0.23900462962962962
+        ],
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-3200G\\盒裝\\R3-3200G_盒裝_002.jpg",
+          null
+        ],
+        [
+          20,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265F\\散片\\web_20261116_265fc_album_0.jpg",
+          null
+        ],
+        [
+          21,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\散片\\R5-4500_散片_008.jpg",
+          null
+        ],
+        [
+          21,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\盒裝\\R5-5600XT_盒裝_001.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "X334P634",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:i5-14400F:X334P634",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "candidate-for-claude",
+    "cropBoxXYXY": [
+      715,
+      280,
+      1485,
+      1160
+    ],
+    "expectedSamePhotoMatches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i5-14400F\\散片\\codex_20261124_i5-14400F_6a3da9d067.webp",
+        "shaMatch": false,
+        "pixelMatch": false,
+        "dhashDistance": 0,
+        "mae24": 0.23900462962962962
+      }
+    ],
+    "formalDuplicateMatches": []
+  },
+  {
+    "model": "i3-14100",
+    "appearance": "bare",
+    "sourceUrl": "https://www.phoronix.com/news/Intel-Hybrid-Topology-Mitigate",
+    "imageUrl": "https://www.phoronix.net/image.php?id=intel-14100-14500-amd-ryzen&image=intel_rplr_3",
+    "pageType": "review-original-resolution-replacement",
+    "reading": {
+      "model": "i3-14100",
+      "sSpec": "SRMX1",
+      "fpo": "X341N944"
+    },
+    "replaces": "web20261124:i3-14100:7db926032f",
+    "cropNeeded": true,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.phoronix.com",
+        "robotsStatus": 200,
+        "robotsSha256": "518526df308bc103fc61a5b2f896da41b4f600ffe61242a82d1c90e4537cecc2",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://www.phoronix.net",
+        "robotsStatus": 200,
+        "robotsSha256": "9daf0aa0880b67812459b3a166af36302b190a1df1d9bfc548f10b2b477dcd7a",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i3-14100:b62a630ef8",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100\\散片\\codex_20261124_i3-14100_b62a630ef8.webp",
+    "sha256": "b62a630ef8d06270f4d4cb8b9d6b841af2d6ce59bb654c9f3132f455efb61373",
+    "originalFormat": "WEBP",
+    "downloadedSize": [
+      1920,
+      1298
+    ],
+    "bytes": 84234,
+    "finalSourceUrl": "https://www.phoronix.com/news/Intel-Hybrid-Topology-Mitigate",
+    "finalImageUrl": "https://www.phoronix.net/image.php?id=intel-14100-14500-amd-ryzen&image=intel_rplr_3",
+    "downloadedUtc": "2026-11-23T19:11:08.833861+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100\\pending_b62a630ef8.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100\\散片\\codex_20261124_i3-14100_b62a630ef8.webp",
+      "sha256": "b62a630ef8d06270f4d4cb8b9d6b841af2d6ce59bb654c9f3132f455efb61373",
+      "pixelHash": "28099b0e57daa82ffe6a2e8e3efb9ddf1b4898a2c5554983f4057e3b0773b894",
+      "dhash": "9719287573625038944",
+      "dhashHex": "86e1d88d9fc9e860",
+      "width": 1920,
+      "height": 1298
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 14,
+      "comparisons": 1545,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100\\散片\\codex_20261124_i3-14100_7db926032f.webp",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 0,
+          "mae24": 0.25983796296296297
+        }
+      ],
+      "nearestDhash": [
+        [
+          0,
+          "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100\\散片\\codex_20261124_i3-14100_7db926032f.webp",
+          0.25983796296296297
+        ],
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\盒裝\\R7-7700_盒裝_003.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8400F\\散片\\R5-8400F_散片_004.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\散片\\R9-7950X3D_散片_008.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\散片\\R9-7950X_散片_001.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "X341N944",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:i3-14100:X341N944",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "candidate-for-claude",
+    "cropBoxXYXY": [
+      610,
+      170,
+      1460,
+      1110
+    ],
+    "expectedSamePhotoMatches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100\\散片\\codex_20261124_i3-14100_7db926032f.webp",
+        "shaMatch": false,
+        "pixelMatch": false,
+        "dhashDistance": 0,
+        "mae24": 0.25983796296296297
+      }
+    ],
+    "formalDuplicateMatches": []
+  },
+  {
+    "model": "i7-14700",
+    "appearance": "bare",
+    "sourceUrl": "https://paymore.com/shop/product/8996730306796/",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0670/0217/1628/files/1756417384128vjgbwdy.jpg?v=1756417483",
+    "pageType": "used-retailer-original-resolution-upgrade",
+    "reading": {
+      "model": "i7-14700",
+      "sSpec": "SRN40",
+      "fpo": "X450G735"
+    },
+    "replaces": "web20261124:i7-14700:b6351d903b",
+    "cropNeeded": true,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://paymore.com",
+        "robotsStatus": 200,
+        "robotsSha256": "69803964aad892267c00cf8457df7d361280ed5ce316c8ef93a60730edc765ce",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://cdn.shopify.com",
+        "robotsStatus": 200,
+        "robotsSha256": "32f8963c261642b3b55a13f5c1524867a3fd4d6ac987122a302b66e7fd7e9d05",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i7-14700:0cd15467f6",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700\\散片\\codex_20261124_i7-14700_0cd15467f6.jpg",
+    "sha256": "0cd15467f68690418bd4a5b31d3376e37f4c0782eaacd693d776856a7279ef8a",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      1500,
+      1500
+    ],
+    "bytes": 153581,
+    "finalSourceUrl": "https://paymore.com/shop/product/8996730306796/",
+    "finalImageUrl": "https://cdn.shopify.com/s/files/1/0670/0217/1628/files/1756417384128vjgbwdy.jpg?v=1756417483",
+    "downloadedUtc": "2026-11-23T19:11:11.475116+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700\\pending_0cd15467f6.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700\\散片\\codex_20261124_i7-14700_0cd15467f6.jpg",
+      "sha256": "0cd15467f68690418bd4a5b31d3376e37f4c0782eaacd693d776856a7279ef8a",
+      "pixelHash": "6a82f52c6e272622c0e60b51223cb251af5699826381c79ff3d265762488ff54",
+      "dhash": "17353641245016376516",
+      "dhashHex": "f0d484c4d0c4c4c4",
+      "width": 1500,
+      "height": 1500
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 14,
+      "comparisons": 1545,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700\\散片\\codex_20261124_i7-14700_b6351d903b.jpg",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 0,
+          "mae24": 0.16956018518518517
+        }
+      ],
+      "nearestDhash": [
+        [
+          0,
+          "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700\\散片\\codex_20261124_i7-14700_b6351d903b.jpg",
+          0.16956018518518517
+        ],
+        [
+          4,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700F\\散片\\i7-12700F_散片_002.jpg",
+          48.87152777777778
+        ],
+        [
+          4,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\散片\\i7-12700KF_散片_004.jpg",
+          42.47222222222222
+        ],
+        [
+          6,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\散片\\i5-12400_散片_040.jpg",
+          50.576388888888886
+        ],
+        [
+          7,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\散片\\i5-12600K_散片_021.jpg",
+          52.49074074074074
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "X450G735",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:i7-14700:X450G735",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "candidate-for-claude",
+    "cropBoxXYXY": [
+      295,
+      95,
+      1310,
+      1280
+    ],
+    "expectedSamePhotoMatches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700\\散片\\codex_20261124_i7-14700_b6351d903b.jpg",
+        "shaMatch": false,
+        "pixelMatch": false,
+        "dhashDistance": 0,
+        "mae24": 0.16956018518518517
+      }
+    ],
+    "formalDuplicateMatches": []
+  },
+  {
+    "model": "Ultra 9 285K",
+    "appearance": "boxed",
+    "sourceUrl": "https://forum.donanimhaber.com/intel-core-ultra-9-285k-box-2-seri-sifir--162645015",
+    "imageUrl": "https://img.donanimhaber.com/upfiles/554756/46377822-0fde-4712-ae31-113ee957727c.jpeg",
+    "pageType": "public-box-photo-needs-readable-marking-review",
+    "reading": {
+      "model": "Core Ultra 9 285K",
+      "sSpec": "SRQD5",
+      "fpo": "X517J390",
+      "serial": "U56N8R6202440",
+      "readingNeedsClaudeConfirmation": true
+    },
+    "cropNeeded": true,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://forum.donanimhaber.com",
+        "robotsStatus": 200,
+        "robotsSha256": "89f1437d649897bc9ce7f27cd108b4c73ca753ee4ad3df123b8ed78f9215093b",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://img.donanimhaber.com",
+        "robotsStatus": 404,
+        "robotsSha256": null,
+        "error": null
+      }
+    ],
+    "id": "web20261124:Ultra 9 285K:52f761b058",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_20261124_Ultra_9_285K_52f761b058.jpg",
+    "sha256": "52f761b0582a3a613f7dab787c5223476658c3b8f2f6cb4d1cd716594b280dc1",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      1440,
+      2160
+    ],
+    "bytes": 328129,
+    "finalSourceUrl": "https://forum.donanimhaber.com/intel-core-ultra-9-285k-box-2-seri-sifir--162645015",
+    "finalImageUrl": "https://img.donanimhaber.com/upfiles/554756/46377822-0fde-4712-ae31-113ee957727c.jpeg",
+    "downloadedUtc": "2026-11-23T19:11:42.464001+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\pending_52f761b058.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_20261124_Ultra_9_285K_52f761b058.jpg",
+      "sha256": "52f761b0582a3a613f7dab787c5223476658c3b8f2f6cb4d1cd716594b280dc1",
+      "pixelHash": "c1030cfb7889048216209d1ba84527369f06c0ccd5dc4ba78192e6cf8d47f09a",
+      "dhash": "16630941207507321631",
+      "dhashHex": "e6ccf8e9e9e1431f",
+      "width": 1440,
+      "height": 2160
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 14,
+      "comparisons": 1545,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\散片\\i7-13700KF_散片_009.png",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265KF\\盒裝\\Ultra 7 265KF_盒裝_006.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 9 285K\\盒裝\\Ultra 9 285K_盒裝_003.jpg",
+          null
+        ],
+        [
+          18,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\盒裝\\i7-14700KF_盒裝_001.jpg",
+          null
+        ],
+        [
+          18,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\盒裝\\i7-14700_盒裝_008.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:Ultra 9 285K:X517J390",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "candidate-for-claude",
+    "cropBoxXYXY": [
+      240,
+      1515,
+      1220,
+      1940
+    ],
+    "cropReason": "Focus on box and readable label; full marking must remain in frame. Verify coordinates against original1440x2160.",
+    "expectedSamePhotoMatches": [],
+    "formalDuplicateMatches": []
+  },
+  {
+    "model": "i9-13900K",
+    "appearance": "boxed",
+    "sourceUrl": "https://www.carousell.sg/p/intel-i9-13900k-sealed-new-arrival-1191976458/",
+    "imageUrl": "https://media.karousell.com/media/photos/products/2022/10/21/intel_i913900k_sealednew_arriv_1666355677_165dcb28_progressive.jpg",
+    "pageType": "public-box-photo-needs-readable-marking-review",
+    "reading": {
+      "model": "i9-13900K",
+      "sSpec": "SRMBH",
+      "fpo": "X233K597",
+      "serial": "U2X581V800409"
+    },
+    "cropNeeded": true,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.carousell.sg",
+        "robotsStatus": 200,
+        "robotsSha256": "0ebb98ceab2fed2f93f104203024d3289a29277213e3b93df1430609c0993750",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://media.karousell.com",
+        "robotsStatus": 200,
+        "robotsSha256": "5221f1d3833330d6798cad21e2313fff0581d0aa2c123ec73d42ee9871bbfdfe",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i9-13900K:9a2a20f377",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\codex_20261124_i9-13900K_9a2a20f377.jpg",
+    "sha256": "9a2a20f377da2fbf548d181c46a40cc950408c4d5e5506b1ce0a9917590c940d",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      1080,
+      1080
+    ],
+    "bytes": 94463,
+    "finalSourceUrl": "https://www.carousell.sg/p/intel-i9-13900k-sealed-new-arrival-1191976458/",
+    "finalImageUrl": "https://media.karousell.com/media/photos/products/2022/10/21/intel_i913900k_sealednew_arriv_1666355677_165dcb28_progressive.jpg",
+    "downloadedUtc": "2026-11-23T19:11:43.762067+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\pending_9a2a20f377.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\codex_20261124_i9-13900K_9a2a20f377.jpg",
+      "sha256": "9a2a20f377da2fbf548d181c46a40cc950408c4d5e5506b1ce0a9917590c940d",
+      "pixelHash": "6e57f9fddf7f3ecd40c3f1d734905d4860f8feb8f8a19dc2a13e255c13494ec6",
+      "dhash": "15704099313246568706",
+      "dhashHex": "d9f02b1f1b848102",
+      "width": 1080,
+      "height": 1080
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 14,
+      "comparisons": 1545,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\散片\\R5-9600X_散片_002.jpg",
+          null
+        ],
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600GT\\盒裝\\R5-5600GT_盒裝_003.jpg",
+          null
+        ],
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\盒裝\\R5-9600X_盒裝_002.jpg",
+          null
+        ],
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KS\\散片\\i9-13900KS_散片_003.jpg",
+          null
+        ],
+        [
+          20,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\盒裝\\R5-8600G_盒裝_006.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:i9-13900K:X233K597",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "candidate-for-claude",
+    "cropBoxXYXY": [
+      15,
+      320,
+      1065,
+      820
+    ],
+    "expectedSamePhotoMatches": [],
+    "formalDuplicateMatches": []
+  }
+]

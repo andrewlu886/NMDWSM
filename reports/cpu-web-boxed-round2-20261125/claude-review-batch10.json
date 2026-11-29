@@ -1,0 +1,19 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch10 (3 files) + final decisions on claude-r2-batch03",
+  "method": "Re-hashed all 3 (match). Viewed each original.",
+  "rows": [
+    {"model": "i9-12900K", "sha256prefix": "0b4d77bc29", "reading": {"model": "i9-12900K / LGA1700 on two box fronts"}, "verdict": "pass", "reason": "Clean real photo; model sticker clear on both boxes; counts as 1 source group. Chosen as the 12900K quota group.", "entityGroup": "box:src-0b4d77bc29"},
+    {"model": "i9-12900K", "sha256prefix": "de0a856c77", "reading": {"model": "i9-12900K / LGA1700 on box front"}, "verdict": "reserve-not-counted", "reason": "Real photo, but the physical Micro Center survey sticker prints a store associate's full name; avoid personal names. Keep as reserve only."},
+    {"model": "i9-12900KS", "sha256prefix": "94fe86a0eb", "reading": {"model": "i9-12900KS / LGA1700 sticker on Special Edition box"}, "verdict": "pass", "reason": "Clean real photo; full SKU on the box sticker. Source is a category page only (sourcePageVerified=false, imageToPageMatchVerified=false), same handling the user accepted for other unverifiable sources. Chosen as the 12900KS quota group.", "entityGroup": "box:src-94fe86a0eb"}
+  ],
+  "claudeR2Batch03Final": {
+    "i9-13900K e2669ad7fd": "pass (side label i9-13900K / SRMBH)",
+    "i9-12900KS 21737c648d": "pass by user decision ('算，收'), extra; quota uses 94fe86a0eb instead because it shows the full SKU",
+    "i9-13900KS 6ed835b068": "pass by user decision ('算，收'); counts as the 13900KS quota group",
+    "note": "These Special Edition boxes normally carry a white SKU sticker at the lower right; in 21737c648d and 6ed835b068 that sticker is not visible. The user was asked with the image and chose to accept them as KS boxes. Recorded as userDecision; Codex's model-not-visible objection is noted."
+  },
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted."]
+}

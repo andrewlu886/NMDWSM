@@ -1,0 +1,331 @@
+{
+  "reviewedRange": "snapshot-all-next15 all ten contact pages and native follow-up of retained CPU readings",
+  "eligible": [
+    {
+      "id": "h5b05-073-i04",
+      "label": "i5-14600K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:073",
+      "reading": {
+        "model": "i5-14600K"
+      },
+      "environmentNote": "Physical blue box, complete K suffix"
+    },
+    {
+      "id": "h5b05-076-i01",
+      "label": "i7-14700KF",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:076",
+      "reading": {
+        "model": "i7-14700KF",
+        "sSpec": "SRN3Y",
+        "fpo": "X443L813"
+      },
+      "environmentNote": "Sideways loose CPU on white textured surface"
+    },
+    {
+      "id": "h5b05-080-i02",
+      "label": "R5-9600X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:080",
+      "reading": {
+        "model": "R5-9600X",
+        "opn": "100-000001405",
+        "batch": "2537PGY",
+        "serial": "9KT9810V50364"
+      },
+      "environmentNote": "Clamshell CPU between shipping foam pieces"
+    },
+    {
+      "id": "h5b05-084-i03",
+      "label": "R5-9600X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:084",
+      "reading": {
+        "model": "R5-9600X",
+        "opn": "100-000001405",
+        "batch": "2544SUY",
+        "serial": "9APE778W50195"
+      },
+      "environmentNote": "Loose CPU on warm pale surface"
+    },
+    {
+      "id": "h5b05-089-i01",
+      "label": "i5-13400F",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:089",
+      "reading": {
+        "model": "i5-13400F",
+        "sSpec": "SRMBN",
+        "fpo": "V333H578"
+      },
+      "environmentNote": "Physical CPU and retail package with booklet on speckled counter"
+    },
+    {
+      "id": "h5b05-089-i02",
+      "label": "i5-13400F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:089",
+      "reading": {
+        "model": "i5-13400F",
+        "sSpec": "SRMBN",
+        "fpo": "V333H578"
+      },
+      "environmentNote": "Same unit clamshell CPU on speckled counter"
+    },
+    {
+      "id": "h5b05-094-i01",
+      "label": "i5-14500T",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page05:094",
+      "reading": {
+        "model": "i5-14500T",
+        "sSpec": "SRN3P",
+        "fpo": "X449L575"
+      },
+      "environmentNote": "Loose CPU on pale paper; actual T SKU, query14500"
+    },
+    {
+      "id": "h5b05-095-i03",
+      "label": "R7-5700",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:095",
+      "reading": {
+        "model": "R7-5700"
+      },
+      "environmentNote": "Physical clamshell CPU on white paper beside motherboard; full non-G model visible"
+    },
+    {
+      "id": "h5b05-097-i02",
+      "label": "R3-4100",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:097",
+      "reading": {
+        "model": "R3-4100"
+      },
+      "environmentNote": "Physical factory package label over parquet floor"
+    },
+    {
+      "id": "h5b05-100-i01",
+      "label": "R3-4100",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:100",
+      "reading": {
+        "model": "R3-4100"
+      },
+      "environmentNote": "CPU on black foam in blue shipping carton; model visible, serial soft"
+    },
+    {
+      "id": "h5b05-101-i02",
+      "label": "R5-3400G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:101",
+      "reading": {
+        "model": "R5-3400G",
+        "opn": "YD3400C5M4MFH",
+        "batch": "2032PGS",
+        "serial": "9JE4220U00439"
+      },
+      "environmentNote": "Loose CPU on yellow surface"
+    },
+    {
+      "id": "h5b05-106-i02",
+      "label": "R5-3400G",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:106",
+      "reading": {
+        "model": "R5-3400G"
+      },
+      "environmentNote": "Physical package on woven chair; full G model visible sideways"
+    },
+    {
+      "id": "h5b05-107-i02",
+      "label": "R9-7950X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:107",
+      "reading": {
+        "model": "R9-7950X",
+        "opn": "100-000000514",
+        "batch": "2244SUE",
+        "serial": "9LS2346W20249"
+      },
+      "environmentNote": "Loose CPU on white fabric"
+    },
+    {
+      "id": "h5b05-107-i04",
+      "label": "R9-7950X",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:107",
+      "reading": {
+        "model": "R9-7950X",
+        "serial": "9LS2346W20249"
+      },
+      "environmentNote": "Same unit top factory package sticker over gray fabric"
+    },
+    {
+      "id": "h5b05-110-i03",
+      "label": "R9-7950X3D",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:110",
+      "reading": {
+        "model": "R9-7950X3D",
+        "serial": "9KR9984N30074"
+      },
+      "environmentNote": "Physical package factory label held in front of wood; actual X3D model, query7950X"
+    },
+    {
+      "id": "h5b05-110-i04",
+      "label": "R9-7950X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:110",
+      "reading": {
+        "model": "R9-7950X3D",
+        "opn": "100-000000908",
+        "batch": "2307PGY",
+        "serial": "9KR9984N30074"
+      },
+      "environmentNote": "Same unit physical clamshell CPU; actual X3D suffix"
+    },
+    {
+      "id": "h5b05-113-i01",
+      "label": "i5-12400F",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page05:113",
+      "reading": {
+        "model": "i5-12400F",
+        "sSpec": "SRL4W",
+        "fpo": "X228L650"
+      },
+      "environmentNote": "CPU on dark plastic grid; actual F suffix, query12400"
+    },
+    {
+      "id": "h5b05-079-i02",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:079",
+      "reading": {},
+      "environmentNote": "Physical bequiet fan removed from PC and resting on radiator"
+    },
+    {
+      "id": "h5b05-090-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:090",
+      "reading": {},
+      "environmentNote": "Physical Intel stock cooler on wooden table"
+    },
+    {
+      "id": "h5b05-098-i04",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:098",
+      "reading": {},
+      "environmentNote": "Physical Zerotherm heatsink fan on cardboard"
+    },
+    {
+      "id": "h5b05-116-i01",
+      "label": null,
+      "category": "非CPU",
+      "legibility": "legible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page05:116",
+      "reading": {},
+      "environmentNote": "Physical MSI motherboard retail box on warm fabric"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b05-074-",
+      "reason": "Screenshot of online advertisement"
+    },
+    {
+      "idPrefix": "h5b05-075-",
+      "reason": "Cooler hides CPU and wide kit is not robustly legible"
+    },
+    {
+      "idPrefix": "h5b05-078-",
+      "reason": "Website screenshots"
+    },
+    {
+      "idPrefix": "h5b05-081-",
+      "reason": "Black digital identity redaction"
+    },
+    {
+      "idPrefix": "h5b05-083-",
+      "reason": "Generic render mixed with wide unreadable hardware"
+    },
+    {
+      "idPrefix": "h5b05-085-",
+      "reason": "Generic render"
+    },
+    {
+      "idPrefix": "h5b05-087-",
+      "reason": "Logo only"
+    },
+    {
+      "idPrefix": "h5b05-088-",
+      "reason": "Expected Data Matrix area apparently removed; cannot establish unmodified image"
+    },
+    {
+      "idPrefix": "h5b05-093-",
+      "reason": "TechPowerUp watermark"
+    },
+    {
+      "idPrefix": "h5b05-096-",
+      "reason": "Cooler-hidden CPU and firmware screen"
+    },
+    {
+      "idPrefix": "h5b05-099-",
+      "reason": "Render"
+    },
+    {
+      "idPrefix": "h5b05-105-",
+      "reason": "Black digital identity redaction"
+    },
+    {
+      "idPrefix": "h5b05-095-i02",
+      "reason": "Floating CPU/review composition; unmodified physical-photo provenance unclear"
+    }
+  ],
+  "otherUnselectedReason": "Soft views, auxiliary images, same-unit extras, mixed model lots or quota-pool surplus"
+}

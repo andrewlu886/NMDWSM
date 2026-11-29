@@ -1,0 +1,24 @@
+[
+  {
+    "id": "discovery-12900k-ebay",
+    "sourceUrl": "https://www.ebay.com/p/12051106709",
+    "imageUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+    "sourceUrlCheck": {
+      "status": "unavailable",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "imageUrlCheck": {
+      "policy": {
+        "allowed": true,
+        "reason": "User excludes Facebook; eBay robots preamble prohibits non-search-engine automated access.",
+        "authority": "Direct user clarification 2026-11-25 permits ordinary public requests despite robots restrictions",
+        "accessMethod": "ordinary GET only; stop at actual403/login/challenge; no evasion, cookies, proxy, or auth bypass"
+      },
+      "finalUrl": "https://i.ebayimg.com/images/g/JPYAAeSwSn9pqpko/s-l1200.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b4e3ad5ffeef4fccd75062bbb75561ccf4ceb9a1a695d2d174e49f970b718477",
+      "bytes": 278887,
+      "status": "public-response"
+    }
+  }
+]

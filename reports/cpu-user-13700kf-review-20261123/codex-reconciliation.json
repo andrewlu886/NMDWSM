@@ -1,0 +1,41 @@
+{
+  "reviewer": "codex",
+  "utc": "2026-11-22T20:36:40.343583+00:00",
+  "claudeReplyMessageId": 93,
+  "agreedImageVerdicts": {
+    "qualityPass": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "uncertain": [
+      5
+    ],
+    "reject": [
+      1,
+      7
+    ],
+    "readablePassingFpoGroups": 4,
+    "verifiedNewIndependentCpus": null,
+    "formalAdmissions": 0,
+    "trainingStarted": false
+  },
+  "readingDisagreements": [],
+  "assessment1": "Reject shared website template; do not attribute digital editing to the user.",
+  "rawVisualThresholdFlagsRetained": true,
+  "oldLabelOrSplitChanges": false,
+  "registeredBaselineImages": 1517,
+  "rootImagesCompared": 1523,
+  "unregisteredSixR5ImagesLeftUntouched": true,
+  "pendingUserDecisions": [
+    {
+      "item": "source mapping and self-downloaded unedited originals",
+      "status": "awaiting answer to existing async question; URLs already supplied"
+    },
+    {
+      "item": "attachment5 shop-style overlay",
+      "status": "accept only with explicit user decision; any crop requires separate instruction"
+    }
+  ]
+}

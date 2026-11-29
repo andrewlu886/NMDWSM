@@ -1,0 +1,16 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch01 (5 files)",
+  "method": "Re-hashed all 5 (match). Viewed each original; compared readable serials/FPOs with same-model formal photos (R3-4100 12, R5-5600GT 11; R7-5700 and i9-14900KS old serials taken from earlier reviews).",
+  "rows": [
+    {"model": "R3-4100", "sha256prefix": "a0ce68774c", "reading": {"model": "AMD Ryzen 3 4100", "sn": "9LT2813X20264"}, "verdict": "pass", "reason": "Real photo of box label, sharp, no watermark. Old readable bare serials (9LC1612020105, 9LG1268020058, 9LR9274V20283, 9LJ6050020358) differ.", "entityGroup": "box:9LT2813X20264"},
+    {"model": "R3-4100", "sha256prefix": "4b63d15082", "reading": {"model": "AMD Ryzen 3 4100", "sn": "9LR9273V20158"}, "verdict": "pass", "reason": "Real photo, slightly dark but model and SN clear. Close to old 9LR9274V20283 only in prefix; full serial differs.", "entityGroup": "box:9LR9273V20158"},
+    {"model": "R5-5600GT", "sha256prefix": "fe9e246969", "reading": {"model": "AMD Ryzen 5 5600GT", "sn": "9MN6789P50197"}, "verdict": "pass", "reason": "Real photo of box top label, sharp. Old readable bare serials (9AMT502850293, 9ACB407X30776, 9ABP364X30331, 9ACB407X30770) differ.", "entityGroup": "box:9MN6789P50197"},
+    {"model": "R7-5700", "sha256prefix": "6268d7b943", "reading": {"model": "AMD Ryzen 7 5700", "sn": "9ABF067W30329"}, "verdict": "pass", "reason": "Real photo of box label, sharp. Differs from admitted box 9ABD868W30350 and old readable bare serials 9LC4988020039, 9LC0847020343; three topup8 PayMore bare photos are not readable at this check, so independence stays unverified.", "entityGroup": "box:9ABF067W30329"},
+    {"model": "i9-14900KS", "sha256prefix": "df75ec9f66", "reading": {"model": "i9-14900KS", "sSpec": "SRN7R", "fpo": "L335E982"}, "verdict": "pass", "reason": "Real photo of the box back window; CPU markings clear, outer box (not the opened inner case). FPO differs from old L346F489, X351P550, X352N876 and admitted box M3KN425401020 (batch L350E654).", "entityGroup": "box:L335E982"}
+  ],
+  "summary": {"pass": 5},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted."]
+}

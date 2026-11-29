@@ -1,0 +1,165 @@
+{
+  "r5700a": {
+    "model": "R7-5700",
+    "readText": "AMD Ryzen 7 5700;100-000000743 (small/dark)",
+    "seller": "PayMore Gahanna",
+    "serial": "9AMN119R50401",
+    "serialEvidence": "listing-text; image serial too dark for full independent read",
+    "identityBasis": "different-seller-and-listing-serial",
+    "note": "完整型號5700可讀；未以5700X/G替代。序號由刊登文字提供，未宣稱圖上全碼可讀。"
+  },
+  "r5700b": {
+    "model": "R7-5700",
+    "readText": "AMD Ryzen 7 5700;100-000000743;EF2404PGS;9MA6394N40131",
+    "seller": "PayMore Taylors",
+    "serial": "9MA6394N40131",
+    "serialEvidence": "image-and-listing",
+    "identityBasis": "different-visible-serial",
+    "note": "CPU原圖、序號與其他兩張不同。"
+  },
+  "r5700c": {
+    "model": "R7-5700",
+    "readText": "AMD Ryzen 7 5700;100-000000743;EF2210SUS;9LB1303020234",
+    "seller": "PayMore Summerlin",
+    "serial": "9LB1303020234",
+    "serialEvidence": "image",
+    "identityBasis": "different-visible-serial",
+    "note": "CPU在透明殼中實拍，完整型號及序號可讀。"
+  },
+  "r5600a": {
+    "model": "R5-5600XT",
+    "readText": "AMD Ryzen 5 5600XT;100-000001585;BG2506SUS;9MM3562050193",
+    "seller": "leadteksz",
+    "serial": "9MM3562050193",
+    "serialEvidence": "image",
+    "identityBasis": "different-seller-and-visible-serial",
+    "note": "XT完整可讀，OPN與原廠一致；舊已核實圖為BG2418PGS/9MG1498S40268，非同顆。"
+  },
+  "r5600b": {
+    "model": "R5-5600XT",
+    "readText": "AMD Ryzen 5 5600XT;100-000001585 (small)",
+    "seller": "PayMore Malvern",
+    "serial": null,
+    "serialEvidence": "not-independently-transcribed",
+    "identityBasis": "different-seller; distinct photograph and markings",
+    "note": "完整5600XT直接可讀；識別碼較小，未用模糊序號作身分確證。另保存原生裁切供Claude看。"
+  },
+  "r9850b": {
+    "model": "R7-9850X3D",
+    "readText": "AMD Ryzen 7 9850X3D;100-000001973;CF2608PGE;9MX9117N60100",
+    "seller": "PayMore Taylor",
+    "serial": "9MX9117N60100",
+    "serialEvidence": "image-and-listing",
+    "identityBasis": "different-visible-serial",
+    "note": "完整9850X3D與OPN可讀；非9950X3D。"
+  },
+  "r9850d": {
+    "model": "R7-9850X3D",
+    "readText": "AMD Ryzen 7 9850X3D;100-000001973;CF2541PGS;KE185691W50093",
+    "seller": "Windows Central / Ben Wilson (review publisher)",
+    "serial": "KE185691W50093",
+    "serialEvidence": "image",
+    "identityBasis": "different-visible-serial",
+    "note": "手持CPU實拍，單一CPU、完整型號與OPN，未見浮水印。與PayMore圖序號不同。"
+  },
+  "u285a": {
+    "model": "Ultra 9 285K",
+    "readText": "INTEL CORE ULTRA 9;285K;SRQD5;L528F223",
+    "seller": "TekZillaShop",
+    "serial": null,
+    "batch": "L528F223",
+    "serialEvidence": "full-ATPO-not-decoded",
+    "identityBasis": "different-seller; batch differs, not used as unique serial",
+    "note": "285K及SRQD5可讀且相符。FPO是批號，未當成序號。"
+  },
+  "u285b": {
+    "model": "Ultra 9 285K",
+    "readText": "INTEL CORE ULTRA 9;285K;SRQD5;L530E648",
+    "seller": "PayMore University Square",
+    "serial": null,
+    "batch": "L530E648",
+    "serialEvidence": "full-ATPO-not-decoded",
+    "identityBasis": "different-seller; batch differs, not used as unique serial",
+    "note": "單一CPU實拍，完整285K可讀。"
+  },
+  "i129a": {
+    "model": "i9-12900K",
+    "readText": "INTEL CORE i9;i9-12900K;SRL4H;V134K011",
+    "seller": "Teksavers Store",
+    "serial": null,
+    "batch": "V134K011",
+    "serialEvidence": "full-ATPO-not-decoded",
+    "identityBasis": "different-seller; batch differs, not used as unique serial",
+    "note": "完整12900K可讀。與舊核實圖X152M356及另一新圖X145L384不同。"
+  },
+  "i129b": {
+    "model": "i9-12900K",
+    "readText": "INTEL CORE i9;i9-12900K;SRL4H;X145L384",
+    "seller": "PayMore Fort Thomas",
+    "serial": null,
+    "batch": "X145L384",
+    "serialEvidence": "full-ATPO-not-decoded",
+    "identityBasis": "different-seller; batch differs, not used as unique serial",
+    "note": "單一CPU實拍，完整型號與官方碼相符。"
+  },
+  "u225d": {
+    "model": "Ultra 5 225",
+    "readText": "INTEL CORE ULTRA 5;225;SRQCZ;FPO L447F0?2 (not fully read)",
+    "seller": "PayMore Lancaster",
+    "serial": null,
+    "batch": "L447F0?2 (uncertain)",
+    "serialEvidence": "partial-ATPO-edge-02345; full ATPO not decoded",
+    "identityBasis": "different-seller; distinct photograph and markings",
+    "note": "225與SRQCZ清楚，FPO末位不確定不作標籤依據；非225F。"
+  },
+  "u225e": {
+    "model": "Ultra 5 225",
+    "readText": "INTEL CORE ULTRA 5;225;SRVF7;V512I604",
+    "seller": "HS Tech PC",
+    "serial": null,
+    "batch": "V512I604",
+    "serialEvidence": "partial-ATPO-edge-02414; full ATPO not decoded",
+    "identityBasis": "different-seller; distinct markings; official A0 stepping",
+    "note": "225與SRVF7可讀。原廠同時列SRQCZ與SRVF7，非錯標或225F。"
+  },
+  "u235a": {
+    "model": "Ultra 5 235",
+    "readText": "INTEL CORE ULTRA 5;235;SRQAS;V502G541",
+    "seller": "Nerdly Needs",
+    "serial": null,
+    "batch": "V502G541",
+    "serialEvidence": "full-ATPO-not-decoded",
+    "identityBasis": "different-seller; batch differs, not used as unique serial",
+    "note": "完整235直接可讀；原廠SRQAS相符。"
+  },
+  "u235b": {
+    "model": "Ultra 5 235",
+    "readText": "INTEL CORE ULTRA 5;235;SRQAS;X532G300",
+    "seller": "danaven-57",
+    "serial": null,
+    "batch": "X532G300",
+    "serialEvidence": "full-ATPO-not-decoded",
+    "identityBasis": "different-seller; batch differs, not used as unique serial",
+    "note": "原始圖片567×567但完整型號與SRQAS仍可讀；未將放大當成新增細節。"
+  },
+  "u250b": {
+    "model": "Ultra 5 250K Plus",
+    "readText": "INTEL CORE ULTRA 5;250K PLUS;SA4UZ;V627G521",
+    "seller": "eBay listing 128093518290",
+    "serial": null,
+    "batch": "V627G521",
+    "serialEvidence": "full-ATPO-not-decoded",
+    "identityBasis": "different-seller/publisher; batch differs, not unique serial",
+    "note": "取原刊登中CPU實拍，不用其通用商品主圖。完整K PLUS可讀。"
+  },
+  "u250c": {
+    "model": "Ultra 5 250K Plus",
+    "readText": "INTEL CORE ULTRA 5;250K PLUS;SA4UZ;V602G036",
+    "seller": "PC Gamer / Nick Evanson (review publisher)",
+    "serial": null,
+    "batch": "V602G036",
+    "serialEvidence": "full-ATPO-not-decoded",
+    "identityBasis": "different-seller/publisher; batch differs, not unique serial",
+    "note": "單一CPU特寫，無浮水印；與舊圖V552G556、新圖V627G521不同批次。"
+  }
+}

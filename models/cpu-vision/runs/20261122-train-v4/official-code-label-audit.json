@@ -1,0 +1,18 @@
+[
+ {
+  "source": "legacy-train-review.json",
+  "image": "i3-12100/散片/i3-12100_散片_017.jpg",
+  "label": "i3-12100",
+  "code": "SRL63",
+  "officialSku": "i3-12100F",
+  "readText": "i3-12100 SRL63 V136J789"
+ },
+ {
+  "source": "legacy-valtest-review.json",
+  "image": "i5-12400F/散片/i5-12400F_散片_036.jpg",
+  "label": "i5-12400F",
+  "code": "SRL4X",
+  "officialSku": "i5-12490F",
+  "readText": "i5-12400F SRL4X V224H395 + Chinese caption text added under image"
+ }
+]

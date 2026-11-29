@@ -1,0 +1,35 @@
+{
+  "id": "web20261124:i7-14700KF:2f989b0ff7-cpu-crop",
+  "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700KF\\散片\\codex_20261124_i7-14700KF_2f989b0ff7_cpu-crop.png",
+  "sha256": "7151c5a18aabb7eeb70b31d3eb2f08a4888870994dc10d46971e000cedcdb99f",
+  "pixelHashRgbOnly": "00ccb53e4e1d2c31dc8ac421a4a265b2605e9ef37bc597bf682096e63e6fcacf",
+  "width": 895,
+  "height": 1060,
+  "operation": "lossless rectangular crop only",
+  "cropBoxXYXY": [
+    735,
+    420,
+    1630,
+    1480
+  ],
+  "coordinateSpace": "EXIF-normalized original RGB pixels; right/bottom exclusive",
+  "parentPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700KF\\散片\\codex_20261124_i7-14700KF_2f989b0ff7.jpg",
+  "parentSha256": "2f989b0ff7dd257f4f0b6472e5335009a74a181691d386a313794955f317165e",
+  "purpose": "Remove the Tech4Gamers site mark at bottom right; keep the full CPU with small margin.",
+  "reading": {
+    "model": "i7-14700KF",
+    "sSpec": "SRN3Y",
+    "fpo": "L335E813"
+  },
+  "verdict": "pass-derivative",
+  "derivedFrom": "web20261124:i7-14700KF:2f989b0ff7",
+  "mustShareSplitWith": "web20261124:i7-14700KF:2f989b0ff7",
+  "entityGroup": "web20261124:i7-14700KF:L335E813",
+  "countsAsIndependentCpu": false,
+  "independentUnitVerified": false,
+  "madeBy": "claude",
+  "pixelEqualityVerified": true,
+  "note": "Original keeps the site mark, so only this crop is usable for training; the original should not be admitted.",
+  "trainable": false,
+  "split": null
+}

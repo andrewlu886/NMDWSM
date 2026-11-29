@@ -1,0 +1,445 @@
+{
+  "reviewedRange": "snapshot-03-early03, h5b03-044 through 071",
+  "method": "Human contact-sheet review and native inspection. Tentative serials explicitly uncertain; quota draw and full identity audit still pending.",
+  "eligible": [
+    {
+      "id": "h5b03-045-i02",
+      "label": "R5-7600X",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:045",
+      "reading": {
+        "model": "AMD Ryzen 5 7600X",
+        "partNumber": "100-100000593WOF",
+        "serialTentative": "9AMP307T60172"
+      },
+      "environmentNote": "Gray retail box sideways on pale wood, full model side sticker"
+    },
+    {
+      "id": "h5b03-046-i01",
+      "label": "R5-7600X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:046",
+      "reading": {
+        "model": "AMD Ryzen 5 7600X",
+        "opn": "100-000000593",
+        "batch": "2316SUY",
+        "serialTentative": "44BB935U20413"
+      },
+      "environmentNote": "CPU upright against black foam in blue plain holder"
+    },
+    {
+      "id": "h5b03-046-i03",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:046",
+      "reading": {},
+      "environmentNote": "Back of same CPU in hand"
+    },
+    {
+      "id": "h5b03-047-i02",
+      "label": null,
+      "category": "盒裝",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:047",
+      "reading": {},
+      "environmentNote": "Side label under deep blue light; suffix not robustly readable"
+    },
+    {
+      "id": "h5b03-048-i01",
+      "label": "R5-7600X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:048",
+      "reading": {
+        "model": "AMD Ryzen 5 7600X",
+        "opn": "100-000000593",
+        "serial": null
+      },
+      "environmentNote": "CPU on white paper bag, partial shadow"
+    },
+    {
+      "id": "h5b03-048-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:048",
+      "reading": {},
+      "environmentNote": "Pin side on same white paper bag"
+    },
+    {
+      "id": "h5b03-049-i01",
+      "label": "R5-7600X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9KC3682U20190",
+      "reading": {
+        "model": "AMD Ryzen 5 7600X",
+        "opn": "100-000000593",
+        "batch": "2235PGY",
+        "serial": "9KC3682U20190"
+      },
+      "environmentNote": "Clamshell on mustard knitted cloth"
+    },
+    {
+      "id": "h5b03-049-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9KC3682U20190",
+      "reading": {},
+      "environmentNote": "Back of same CPU on mustard cloth"
+    },
+    {
+      "id": "h5b03-050-i01",
+      "label": "i7-14700K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:050",
+      "reading": {
+        "model": "Intel Core i7-14700K"
+      },
+      "environmentNote": "Box front on wood, colorful mat in corner"
+    },
+    {
+      "id": "h5b03-051-i01",
+      "label": "i7-14700K",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:L337D848",
+      "reading": {
+        "model": "Intel Core i7-14700K",
+        "sSpec": "SRN3X",
+        "fpo": "L337D848"
+      },
+      "environmentNote": "Box front on dark red fabric, tied to visible CPU in gallery"
+    },
+    {
+      "id": "h5b03-051-i03",
+      "label": "i7-14700K",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:L337D848",
+      "reading": {
+        "model": "Intel Core i7-14700K",
+        "sSpec": "SRN3X",
+        "fpo": "L337D848"
+      },
+      "environmentNote": "CPU in standalone black LGA1700 storage holder"
+    },
+    {
+      "id": "h5b03-053-i02",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:053-boardbox",
+      "reading": {
+        "object": "Gigabyte Z790 motherboard box"
+      },
+      "environmentNote": "Real motherboard package on wood, no CPU package"
+    },
+    {
+      "id": "h5b03-055-i04",
+      "label": "R3-3200G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:055",
+      "reading": {
+        "model": "AMD Ryzen 3 3200G",
+        "opn": "YD3200C5M4MFI",
+        "serial": null
+      },
+      "environmentNote": "CPU on gray shag rug"
+    },
+    {
+      "id": "h5b03-056-i01",
+      "label": "R3-3200G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:056",
+      "reading": {
+        "model": "AMD Ryzen 3 3200G",
+        "opn": "YD3200C5M4MFI",
+        "batch": "1932PGS",
+        "serial": null
+      },
+      "environmentNote": "Sideways CPU in clear bag on white textured surface"
+    },
+    {
+      "id": "h5b03-056-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:056",
+      "reading": {},
+      "environmentNote": "Pin side of same CPU in clear bag"
+    },
+    {
+      "id": "h5b03-057-i03",
+      "label": "R3-PRO-3200G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "unsupportedCpu",
+      "unitGroup": "h5:page03:057",
+      "reading": {
+        "model": "AMD Ryzen 3 PRO 3200G",
+        "serial": null
+      },
+      "environmentNote": "Dark physical CPU on pale surface; PRO is visible and unsupported current metadata"
+    },
+    {
+      "id": "h5b03-058-i01",
+      "label": "R3-3200G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:058",
+      "reading": {
+        "model": "AMD Ryzen 3 3200G",
+        "serial": null
+      },
+      "environmentNote": "Clamshell on warm light wood; model complete despite subdued light"
+    },
+    {
+      "id": "h5b03-059-i01",
+      "label": "R3-3200G",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9KD9004P10371",
+      "reading": {
+        "model": "AMD Ryzen 3 3200G",
+        "opn": "YD3200C5M4MFI",
+        "batch": "2115PGS",
+        "serial": "9KD9004P10371"
+      },
+      "environmentNote": "CPU flat on white paper"
+    },
+    {
+      "id": "h5b03-059-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9KD9004P10371",
+      "reading": {},
+      "environmentNote": "Pin side of same CPU on white paper"
+    },
+    {
+      "id": "h5b03-060-i01",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:060",
+      "reading": {},
+      "environmentNote": "Back of CPU held in plain branded cardboard holder; full model unavailable"
+    },
+    {
+      "id": "h5b03-061-i01",
+      "label": "R7-4750G-PRO",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9HZ1299M10168",
+      "reading": {
+        "model": "AMD Ryzen 7 PRO 4750G",
+        "opn": "100-000000145",
+        "batch": "2107PGS",
+        "serial": "9HZ1299M10168"
+      },
+      "environmentNote": "CPU sideways on embossed white tissue"
+    },
+    {
+      "id": "h5b03-061-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9HZ1299M10168",
+      "reading": {},
+      "environmentNote": "Back of same CPU on dark fabric"
+    },
+    {
+      "id": "h5b03-064-i01",
+      "label": "R7-5700X3D",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9MA7138N40099",
+      "reading": {
+        "model": "AMD Ryzen 7 5700X3D",
+        "opn": "100-000001503",
+        "batch": "2350PGS",
+        "serial": "9MA7138N40099"
+      },
+      "environmentNote": "Clamshell on multicolor woven fabric"
+    },
+    {
+      "id": "h5b03-064-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:amd:9MA7138N40099",
+      "reading": {},
+      "environmentNote": "Pin side of same CPU, woven fabric"
+    },
+    {
+      "id": "h5b03-066-i01",
+      "label": "R7-7700X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:066",
+      "reading": {
+        "model": "AMD Ryzen 7 7700X",
+        "opn": "100-000000591",
+        "serialTentative": "9LF728T20439"
+      },
+      "environmentNote": "Clamshell held in hand, vertical crop native source"
+    },
+    {
+      "id": "h5b03-066-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:066",
+      "reading": {},
+      "environmentNote": "Back of same hand-held CPU"
+    },
+    {
+      "id": "h5b03-067-i01",
+      "label": "R7-7700X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:amd:9KH6891T20311",
+      "reading": {
+        "model": "AMD Ryzen 7 7700X",
+        "opn": "100-000000591",
+        "batch": "2233PGY",
+        "serial": "9KH6891T20311"
+      },
+      "environmentNote": "Clamshell on gray blanket"
+    },
+    {
+      "id": "h5b03-068-i01",
+      "label": "R7-7700X",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:068",
+      "reading": {
+        "model": "AMD Ryzen 7 7700X",
+        "serial": null
+      },
+      "environmentNote": "Clamshell in black foam on pale diagonal wood"
+    },
+    {
+      "id": "h5b03-068-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:068",
+      "reading": {},
+      "environmentNote": "Back of same CPU resting on black clothing"
+    },
+    {
+      "id": "h5b03-069-i01",
+      "label": "i5-13500",
+      "category": "盒裝",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:page03:069",
+      "reading": {
+        "model": "Intel Core i5-13500"
+      },
+      "environmentNote": "Rotated blue box on light surface under warm yellow cast"
+    },
+    {
+      "id": "h5b03-069-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:page03:069",
+      "reading": {},
+      "environmentNote": "Installed CPU in ASRock motherboard, label too blurred for complete truth"
+    },
+    {
+      "id": "h5b03-069-i03",
+      "label": null,
+      "category": null,
+      "legibility": "notLegible",
+      "stratum": "nonCpu",
+      "unitGroup": "h5:page03:069-cooler",
+      "reading": {
+        "object": "Intel stock CPU cooler"
+      },
+      "environmentNote": "Fan and cardboard insert beside blue box, no exposed processor"
+    },
+    {
+      "id": "h5b03-070-i01",
+      "label": "i5-13500",
+      "category": "散片",
+      "legibility": "legible",
+      "stratum": "main",
+      "unitGroup": "h5:intel:X246J432",
+      "reading": {
+        "model": "Intel Core i5-13500",
+        "sSpec": "SRMBM",
+        "fpo": "X246J432"
+      },
+      "environmentNote": "CPU propped in black foam on wood in front of keyboard"
+    },
+    {
+      "id": "h5b03-070-i02",
+      "label": null,
+      "category": "散片",
+      "legibility": "notLegible",
+      "stratum": "notLegibleSupportedCpu",
+      "unitGroup": "h5:intel:X246J432",
+      "reading": {},
+      "environmentNote": "Back of same CPU in foam"
+    }
+  ],
+  "rejectedGroups": [
+    {
+      "idPrefix": "h5b03-044-",
+      "reason": "Generic Ryzen stock/render box"
+    },
+    {
+      "idPrefix": "h5b03-054-",
+      "reason": "Manufacturer renders, specification charts and promotional composites"
+    },
+    {
+      "idPrefix": "h5b03-062-",
+      "reason": "Assembled PC with CPU concealed by cooler; not selected as CPU or unambiguous nonCPU"
+    },
+    {
+      "idPrefix": "h5b03-071-",
+      "reason": "Same CPU FPO X246J432 as page070 despite different product page; keep only page070 photographs"
+    }
+  ],
+  "notRetainedReason": "Other inspected images are extra same-unit angles, screenshots of software/BIOS, or distant kit photos. Unlisted files are not eligible."
+}

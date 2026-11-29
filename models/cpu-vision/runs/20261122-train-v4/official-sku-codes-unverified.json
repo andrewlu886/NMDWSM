@@ -1,0 +1,40 @@
+{
+  "unverified": [
+    {
+      "code": "SRL4E",
+      "observedClaims": {
+        "i9-12900": 1
+      },
+      "status": "unverified",
+      "reason": "未找到 Intel ARK ordering / AMD 官方產品規格的明確對照；不得以圖片、二手資料或記憶補入。",
+      "officialCodesForObservedSku": {
+        "i9-12900": [
+          "SRL4K"
+        ]
+      },
+      "queries": [
+        "site:intel.com \"SRL4E\" ordering",
+        "Intel SRL4E S spec"
+      ],
+      "evidenceFile": "reports/cpu-vision-official-codes-20261122/suspect-code-searches.json"
+    },
+    {
+      "code": "SRN26",
+      "observedClaims": {
+        "i3-14100": 2
+      },
+      "status": "unverified",
+      "reason": "未找到 Intel ARK ordering / AMD 官方產品規格的明確對照；不得以圖片、二手資料或記憶補入。",
+      "officialCodesForObservedSku": {
+        "i3-14100": [
+          "SRMX1"
+        ]
+      },
+      "queries": [
+        "site:intel.com \"SRN26\" ordering",
+        "Intel SRN26 S spec"
+      ],
+      "evidenceFile": "reports/cpu-vision-official-codes-20261122/suspect-code-searches.json"
+    }
+  ]
+}

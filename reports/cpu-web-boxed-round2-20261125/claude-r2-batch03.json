@@ -1,0 +1,105 @@
+{
+  "finder": "claude",
+  "date": "2026-11-25",
+  "batch": "claude-r2-batch03",
+  "rule": "user: box only needs the box to show the model name",
+  "rows": [
+    {
+      "id": "claude20261125:i9-13900K:e2669ad7fd",
+      "model": "i9-13900K",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900K\\盒裝\\claude_20261125_i9-13900K_e2669ad7fd.jpg",
+      "sha256": "e2669ad7fd4c98f16d759fcd020bbde41f73cfeb35cabc36671e91dca4477559",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/p1122447009",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0501/users/af0ef35113c632f33b3793b2a84afcf7f276b069/i-img1200x986-1706065259ueodgn139363.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used real photo of retail box with side label",
+      "reading": {
+        "model": "i9-13900K side label",
+        "sSpec": "SRMBH"
+      },
+      "entityGroup": "claude20261125:i9-13900K:box:src-e2669ad7fd",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2188,
+        "hits": [],
+        "nearest": [
+          13,
+          77.2,
+          "新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_27ec027896.webp"
+        ]
+      }
+    },
+    {
+      "id": "claude20261125:i9-12900KS:21737c648d",
+      "model": "i9-12900KS",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-12900KS\\盒裝\\claude_20261125_i9-12900KS_21737c648d.jpg",
+      "sha256": "21737c648d68be0466e3b8fac0646e660fb272a18d58359e675d1154c3bd409c",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/m1218910633",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0202/user/9bc9914b70896c3a1aa583dbfa3d563a34e5c024bdeeb2254d0adf4e2d24b012/i-img1110x1200-17705404007355ttyugh70756.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used real photo of outer box",
+      "reading": {
+        "model": "12th Gen i9 SPECIAL EDITION box front (no model number printed)"
+      },
+      "entityGroup": "claude20261125:i9-12900KS:box:src-21737c648d",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2188,
+        "hits": [],
+        "nearest": [
+          13,
+          67.1,
+          "cpu訓練\\i7-14700\\散片\\i7-14700_散片_004.jpg"
+        ]
+      }
+    },
+    {
+      "id": "claude20261125:i9-13900KS:6ed835b068",
+      "model": "i9-13900KS",
+      "appearance": "boxed",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i9-13900KS\\盒裝\\claude_20261125_i9-13900KS_6ed835b068.jpg",
+      "sha256": "6ed835b068716cac5f1fd3c79c21fb1c4b497d393b842418ef3311b03baf0335",
+      "sourceUrl": "https://auctions.yahoo.co.jp/jp/auction/d1112551201",
+      "imageUrl": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0411/users/0dfb2dc390d4732c025fc5c5d132ddd68a7ce97f/i-img1106x1200-1699065134my4c1e387948.jpg",
+      "robots": {
+        "page": true,
+        "image": "robots-unavailable"
+      },
+      "pageType": "used real photo of outer box",
+      "reading": {
+        "model": "13th Gen i9 SPECIAL EDITION box front (no model number printed)"
+      },
+      "entityGroup": "claude20261125:i9-13900KS:box:src-6ed835b068",
+      "groupingNote": "grouped by source photo; serial not readable",
+      "finder": "claude",
+      "trainable": false,
+      "split": null,
+      "independentUnitVerified": false,
+      "dedup": {
+        "references": 2188,
+        "hits": [],
+        "nearest": [
+          16,
+          49.0,
+          "cpu訓練\\R7-5700X3D\\盒裝\\R7-5700X3D_盒裝_004.jpg"
+        ]
+      }
+    }
+  ]
+}

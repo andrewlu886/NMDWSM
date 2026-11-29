@@ -1,0 +1,333 @@
+[
+  {
+    "set": "validation",
+    "image": "R9-7950X/盒裝/R9-7950X_盒裝_008.jpg",
+    "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_008.jpg",
+    "sha256": "609833a7b45aabfaa038f78ab2debd2d0bf0e0099ccca207e72b0955fe6e01ba",
+    "truth": "R9-7950X",
+    "easyLines": [
+      [
+        "4",
+        0.5692482615672567
+      ],
+      [
+        "700o",
+        0.20024757087230682
+      ],
+      [
+        "9",
+        0.9997923481985396
+      ],
+      [
+        "AMDE",
+        0.5930101275444031
+      ],
+      [
+        "RYZEN",
+        0.8926929471826247
+      ],
+      [
+        "Ahd R{ICA $ 7950X",
+        0.018734442775384063
+      ],
+      [
+        "AMDA",
+        0.8461745381355286
+      ],
+      [
+        "RYZEN",
+        0.856919939246818
+      ],
+      [
+        ") SERIES ",
+        0.5609716784841379
+      ],
+      [
+        "' processor",
+        0.2496640707331667
+      ],
+      [
+        "9",
+        0.9996553956370668
+      ],
+      [
+        "AMDE",
+        0.44171035289764404
+      ],
+      [
+        "RYZEN",
+        0.4604509035748517
+      ],
+      [
+        "AhD",
+        0.440995083213035
+      ],
+      [
+        "RAzen =",
+        0.035218692069606046
+      ],
+      [
+        "7950X",
+        0.7884144612605182
+      ],
+      [
+        "0",
+        0.03805285079048204
+      ],
+      [
+        "AMDA",
+        0.8016055822372437
+      ],
+      [
+        "RYZEN",
+        0.713506606851049
+      ],
+      [
+        "7000 =",
+        0.4666292481123024
+      ],
+      [
+        "SERIES",
+        0.6933020847429651
+      ],
+      [
+        "Processor",
+        0.6244672413999162
+      ]
+    ],
+    "gemma": {
+      "status": "ok",
+      "lines": [
+        {
+          "text": "AMD",
+          "legibility": "clear"
+        },
+        {
+          "text": "RYZEN",
+          "legibility": "clear"
+        },
+        {
+          "text": "AMD Ryzen 5 7600X",
+          "legibility": "clear"
+        },
+        {
+          "text": "7000 SERIES PROCESSOR",
+          "legibility": "clear"
+        },
+        {
+          "text": "9",
+          "legibility": "clear"
+        }
+      ],
+      "elapsedMs": 2719,
+      "model": "gemma3:4b",
+      "promptHash": "4ce193d3bbcbab76",
+      "filenamesSentToModel": false
+    },
+    "decisions": {
+      "v3": {
+        "label": "R9-7950X",
+        "reason": "accepted",
+        "base": {
+          "accepted": true,
+          "label": "R9-7950X",
+          "model": "Ryzen 9 7950X",
+          "candidates": [
+            {
+              "model": "R5-7600X",
+              "score": 0.0691
+            },
+            {
+              "model": "R7-9700X",
+              "score": 0.0459
+            },
+            {
+              "model": "R7-7700X",
+              "score": 0.04517
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.04116
+            },
+            {
+              "model": "R5-5500GT",
+              "score": 0.03204
+            }
+          ],
+          "ocrModels": [
+            "R9-7950X"
+          ],
+          "codes": {},
+          "evidence": [
+            "9",
+            "RYZEN",
+            "AMDA",
+            "RYZEN",
+            "9",
+            "7950X",
+            "AMDA",
+            "RYZEN",
+            "SERIES",
+            "PROCESSOR"
+          ],
+          "reason": "accepted",
+          "confidence": "medium"
+        },
+        "gPrinted": [
+          "R5-7600X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R5-7600X"
+        ],
+        "ePrinted": [
+          "R9-7950X"
+        ],
+        "eCoded": [],
+        "eRaw": [
+          "R9-7950X"
+        ],
+        "eRawCodes": []
+      },
+      "v3+gemma": {
+        "label": null,
+        "reason": "gemma_veto",
+        "base": {
+          "accepted": true,
+          "label": "R9-7950X",
+          "model": "Ryzen 9 7950X",
+          "candidates": [
+            {
+              "model": "R5-7600X",
+              "score": 0.0691
+            },
+            {
+              "model": "R7-9700X",
+              "score": 0.0459
+            },
+            {
+              "model": "R7-7700X",
+              "score": 0.04517
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.04116
+            },
+            {
+              "model": "R5-5500GT",
+              "score": 0.03204
+            }
+          ],
+          "ocrModels": [
+            "R9-7950X"
+          ],
+          "codes": {},
+          "evidence": [
+            "9",
+            "RYZEN",
+            "AMDA",
+            "RYZEN",
+            "9",
+            "7950X",
+            "AMDA",
+            "RYZEN",
+            "SERIES",
+            "PROCESSOR"
+          ],
+          "reason": "accepted",
+          "confidence": "medium"
+        },
+        "gPrinted": [
+          "R5-7600X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R5-7600X"
+        ],
+        "ePrinted": [
+          "R9-7950X"
+        ],
+        "eCoded": [],
+        "eRaw": [
+          "R9-7950X"
+        ],
+        "eRawCodes": []
+      },
+      "strict": {
+        "label": null,
+        "reason": "engines_disagree",
+        "base": {
+          "accepted": true,
+          "label": "R9-7950X",
+          "model": "Ryzen 9 7950X",
+          "candidates": [
+            {
+              "model": "R5-7600X",
+              "score": 0.0691
+            },
+            {
+              "model": "R7-9700X",
+              "score": 0.0459
+            },
+            {
+              "model": "R7-7700X",
+              "score": 0.04517
+            },
+            {
+              "model": "R5-8600G",
+              "score": 0.04116
+            },
+            {
+              "model": "R5-5500GT",
+              "score": 0.03204
+            }
+          ],
+          "ocrModels": [
+            "R9-7950X"
+          ],
+          "codes": {},
+          "evidence": [
+            "9",
+            "RYZEN",
+            "AMDA",
+            "RYZEN",
+            "9",
+            "7950X",
+            "AMDA",
+            "RYZEN",
+            "SERIES",
+            "PROCESSOR"
+          ],
+          "reason": "accepted",
+          "confidence": "medium"
+        },
+        "gPrinted": [
+          "R5-7600X"
+        ],
+        "gCoded": [],
+        "gAll": [
+          "R5-7600X"
+        ],
+        "ePrinted": [
+          "R9-7950X"
+        ],
+        "eCoded": [],
+        "eRaw": [
+          "R9-7950X"
+        ],
+        "eRawCodes": []
+      }
+    },
+    "partialIdentity": {
+      "brand": "AMD",
+      "family": "Ryzen 9",
+      "series": "7000 系列"
+    },
+    "reply": "照片中的識別資訊不一致，目前無法確認型號。請把 CPU 表面刻字與盒側貼紙分開近拍。",
+    "visualTop1": "R5-7600X",
+    "topBrand": "AMD",
+    "topBrandScore": 0.9979953765869141,
+    "topFamily": "R7",
+    "topFamilyScore": 0.41768452525138855
+  }
+]

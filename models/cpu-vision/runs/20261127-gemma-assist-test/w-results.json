@@ -1,0 +1,5314 @@
+[
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\散片\\i3-12100_散片_016.jpg",
+  "label": "i3-12100",
+  "sha256": "fb0c90d441edeacdd5a4b7c5dea3696878f057935eea009b838e2e90532e1d25",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i3-12100\nEvidence: Intel Core i3-12100 SRL62 V203H456\nConfidence: high",
+  "truth": "i3-12100",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i3-12100",
+   "seconds": 2.36
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-12100\\盒裝\\i3-12100_盒裝_025.jpg",
+  "label": "i3-12100",
+  "sha256": "c40e62535e2b2889017014d53efe7e348f7dcda0fe9d2efb58fdaa4f1370c305",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i3-12100\nEvidence: i3-12100 LGA1700\nConfidence: high",
+  "truth": "i3-12100",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i3-12100",
+   "method": "strict",
+   "gemmaModel": "i3-12100",
+   "seconds": 0.7
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\盒裝\\i3-13100_盒裝_003.jpg",
+  "label": "i3-13100",
+  "sha256": "ce75590788373f95a3ca53b8d4495a028e367dc4d5e42772e7c96e5c0da5a3a0",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i3-13100\nEvidence: i3-13100 LGA1700\nConfidence: high",
+  "truth": "i3-13100",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i3-13100",
+   "method": "strict",
+   "gemmaModel": "i3-13100",
+   "seconds": 2.81
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\盒裝\\i3-13100_盒裝_021.jpg",
+  "label": "i3-13100",
+  "sha256": "ec9f940771856ad28d95256e1d5ab67013a26020071f791e53453de18ae086da",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i3-13100\nEvidence: i3-13100\nConfidence: high",
+  "truth": "i3-13100",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i3-13100",
+   "method": "strict",
+   "gemmaModel": "i3-13100",
+   "seconds": 2.56
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\盒裝\\i3-13100F_盒裝_039.jpg",
+  "label": "i3-13100F",
+  "sha256": "3ded16324a307ae252e973ce0491e4f9e0d9eb84c25b30d199e0f247032cfc30",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i3-13100F\nEvidence: i3-13100F\nConfidence: high",
+  "truth": "i3-13100F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i3-13100F",
+   "method": "strict",
+   "gemmaModel": "i3-13100F",
+   "seconds": 5.48
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\散片\\i3-14100_散片_025.jpg",
+  "label": "i3-14100",
+  "sha256": "a7d4e9ae3093d379d77d3fd7d7d44796d938b881110ca9af2847dc95fdd6350c",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i3-14100\nEvidence: i3-14100 SRMX1 X331M203 (e4)\nConfidence: high",
+  "truth": "i3-14100",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i3-14100",
+   "method": "strict",
+   "gemmaModel": "i3-14100",
+   "seconds": 2.22
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\散片\\i3-14100_盒裝_028.jpg",
+  "label": "i3-14100",
+  "sha256": "d889829dcc1f6c9f176f90fc17ebae95033e8a3ed7a6664e0b7040e1f81a9364",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i3-14100\nEvidence: i3-14100\nConfidence: high",
+  "truth": "i3-14100",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i3-14100",
+   "seconds": 0.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\盒裝\\i5-12400_盒裝_008.jpg",
+  "label": "i5-12400",
+  "sha256": "6fb192cc6d51ee1a073bd4e2ce46c3b0e80f7661372d01e569e7547adf29fa4f",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-12400\nEvidence: i5-12400 LGA1700\nConfidence: high",
+  "truth": "i5-12400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-12400",
+   "method": "strict",
+   "gemmaModel": "i5-12400",
+   "seconds": 5.75
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\盒裝\\i5-12400_盒裝_011.jpg",
+  "label": "i5-12400",
+  "sha256": "3edeb1a672856727528576cc08619234fab0e38007403e7d37a849a6c4998d4f",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-12400\nEvidence: i5-12400 LGA1700\nConfidence: high",
+  "truth": "i5-12400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-12400",
+   "method": "strict",
+   "gemmaModel": "i5-12400",
+   "seconds": 5.42
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\散片\\i5-12400F_散片_046.jpg",
+  "label": "i5-12400F",
+  "sha256": "e2d2d7b8afd97ae9c4871a944231094baa08e28e2e905b8aeb4d44421bb9d654",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-12400F\nEvidence: I5-12400F\nConfidence: high",
+  "truth": "i5-12400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-12400F",
+   "method": "strict",
+   "gemmaModel": "i5-12400F",
+   "seconds": 2.42
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\散片\\i5-12400F_散片_051.jpg",
+  "label": "i5-12400F",
+  "sha256": "f1e7f576a8466cac864ace22ed969f16a7131caa17d6324bcb33fb180cd05800",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-12400F\nEvidence: Intel Core i5-12400F\nConfidence: high",
+  "truth": "i5-12400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-12400F",
+   "method": "strict",
+   "gemmaModel": "i5-12400F",
+   "seconds": 1.75
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400F\\盒裝\\i5-12400F_盒裝_008.jpg",
+  "label": "i5-12400F",
+  "sha256": "d64d03f73de578bd8d72090418ec65d69c3bfaa86e41d263ac9d210646035aa3",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: i5-12400F\nEvidence: i5-12400F LGA1700\nConfidence: high",
+  "truth": "i5-12400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-12400F",
+   "method": "strict",
+   "gemmaModel": "i5-12400F",
+   "seconds": 2.38
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_006.png",
+  "label": "i5-12500",
+  "sha256": "ae8bc1a6dd1a8b53907dfaa46c2ea3f45fa320ebab364e5238f2f082f39c8634",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-12500\nEvidence: INTEL® CORE™ i5 15-12500 SRL5V V1401597\nConfidence: high",
+  "truth": "i5-12500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-12500",
+   "method": "strict",
+   "gemmaModel": "i5-12500",
+   "seconds": 4.41
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\散片\\i5-12500_散片_009.png",
+  "label": "i5-12500",
+  "sha256": "6cc047c4d154b42c2397fa2d1fbde52327ad1a4767d772b42c3fbeb03a6bb0ce",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-12500\nEvidence: i5-12500\nConfidence: high",
+  "truth": "i5-12500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-12500",
+   "seconds": 1.39
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\盒裝\\i5-12500_散片_043.jpg",
+  "label": "i5-12500",
+  "sha256": "508690b45ba94c33e8e3c85ef4099d6c1da604751b8ea60a0d030ba2b6598171",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-12500\nEvidence: i5-12500 LGA1700\nConfidence: high",
+  "truth": "i5-12500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-12500",
+   "method": "strict",
+   "gemmaModel": "i5-12500",
+   "seconds": 2.23
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12500\\盒裝\\i5-12500_盒裝_024.jpg",
+  "label": "i5-12500",
+  "sha256": "163df9f2e90d1ace60c8f6f8f65fd64a8a5070ebfeb1a7a0bf94e607839ef347",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-12500\nEvidence: i5-12500 LGA1700\nConfidence: high",
+  "truth": "i5-12500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-12500",
+   "method": "strict",
+   "gemmaModel": "i5-12500",
+   "seconds": 2.38
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\盒裝\\i5-12600K_盒裝_014.jpg",
+  "label": "i5-12600K",
+  "sha256": "bf0f031734407747ef739830532418cce8cf465bfcd6f34b39b3d4844e548733",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-12600K\nEvidence: i5-12600K\nConfidence: high",
+  "truth": "i5-12600K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-12600K",
+   "seconds": 3.77
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\盒裝\\i5-12600K_盒裝_016.jpg",
+  "label": "i5-12600K",
+  "sha256": "0b476e099e656d790403c2dbf317b64c007f9dc11f3ed37fbabd1cb6f045e066",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-12600K\nEvidence: i5-12600K LGA1700\nConfidence: high",
+  "truth": "i5-12600K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-12600K",
+   "seconds": 3.11
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\散片\\i5-12600KF_散片_001.jpg",
+  "label": "i5-12600KF",
+  "sha256": "acf6b1c4fb3c901d48d75062aad09c3d6d8c61f3a867208eed81596d2146dbf7",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-12600KF\nEvidence: Intel® Core™ i5-12600KF\nConfidence: high",
+  "truth": "i5-12600KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-12600KF",
+   "seconds": 7.25
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600KF\\盒裝\\i5-12600KF_盒裝_029.jpg",
+  "label": "i5-12600KF",
+  "sha256": "1da8e4edc5f32b20feaf42e868c417ee04ed7cefb9fdfc6f284177ba1f543d62",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-12600KF\nEvidence: i5-12600KF LGA1700\nConfidence: high",
+  "truth": "i5-12600KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-12600KF",
+   "method": "strict",
+   "gemmaModel": "i5-12600KF",
+   "seconds": 0.91
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400\\散片\\i5-13400_散片_002.jpg",
+  "label": "i5-13400",
+  "sha256": "ed58ae395b6de1fd5b93f845977d31a6f51c707abf3a50fc0f12df47a3ae3551",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-13400\nEvidence: i5-13400 SRMBP X314K042 (e4)\nConfidence: high",
+  "truth": "i5-13400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-13400",
+   "seconds": 3.47
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_007.jpg",
+  "label": "i5-13400F",
+  "sha256": "be924093216fb63ca956ff2cb941c734ce6923f6214c2f7fa9209d824a92c310",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-13400F\nEvidence: i5-13400F SRMBN V417D754 (E4)\nConfidence: high",
+  "truth": "i5-13400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-13400F",
+   "seconds": 5.88
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_002.jpg",
+  "label": "i5-13400F",
+  "sha256": "f5b80db7c49ef4fd52a226644f6d21444b85693cea4c2fb5f0047cfac383ed90",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-13400F\nEvidence: i5-13400F LGA1700\nConfidence: high",
+  "truth": "i5-13400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-13400F",
+   "method": "strict",
+   "gemmaModel": "i5-13400F",
+   "seconds": 2.67
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\盒裝\\i5-13400F_盒裝_003.jpg",
+  "label": "i5-13400F",
+  "sha256": "78762e549f71885ea0ea0a5803c57a99d6caf1f6f29b42d88fbdafec951709a6",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-13400F\nEvidence: i5-13400F LGA1700\nConfidence: high",
+  "truth": "i5-13400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-13400F",
+   "method": "strict",
+   "gemmaModel": "i5-13400F",
+   "seconds": 5.03
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13500\\盒裝\\i5-13500_盒裝_004.jpg",
+  "label": "i5-13500",
+  "sha256": "e4f00d7e5d25599a3d576cea25af702c43c7ffbb5156111eb1e55948f4bc264e",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-13500\nEvidence: i5-13500 LGA1700\nConfidence: high",
+  "truth": "i5-13500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-13500",
+   "method": "strict",
+   "gemmaModel": "i5-13500",
+   "seconds": 7.36
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13600K\\盒裝\\i5-13600K_盒裝_003.jpg",
+  "label": "i5-13600K",
+  "sha256": "97db54b0e056e40db5b1c9b817ff27761f8a0473e517f406aa02dfe15cd80237",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel® Core™ i5-13600K\nEvidence: i5-13600K\nConfidence: high",
+  "truth": "i5-13600K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-13600K",
+   "method": "strict",
+   "gemmaModel": "i5-13600K",
+   "seconds": 5.92
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400\\盒裝\\i5-14400_盒裝_002.jpg",
+  "label": "i5-14400",
+  "sha256": "092a209d7037b3ca265263944b748d8f66dc00293eec96cc12199cc3a2ad9c21",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-14400\nEvidence: i5-14400 LGA1700\nConfidence: high",
+  "truth": "i5-14400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-14400",
+   "seconds": 6.19
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\散片\\i5-14400F_散片_002.jpg",
+  "label": "i5-14400F",
+  "sha256": "4734a61fc62e697bab7e9e713e3cac05b81170359a82fdc611fe7910eb606d04",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-14400F\nEvidence: i5-14400F\nConfidence: high",
+  "truth": "i5-14400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-14400F",
+   "seconds": 4.33
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14400F\\盒裝\\i5-14400F_盒裝_004.jpg",
+  "label": "i5-14400F",
+  "sha256": "e0606bcd6c2af3f2f9bab07129744648f3f47a665088c4f269ab20f5145da29d",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-14400F\nEvidence: i5-14400F LGA1700\nConfidence: high",
+  "truth": "i5-14400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-14400F",
+   "method": "strict",
+   "gemmaModel": "i5-14400F",
+   "seconds": 1.16
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14500\\盒裝\\i5-14500_盒裝_001.jpg",
+  "label": "i5-14500",
+  "sha256": "44c822bcfdb807f393c2032d669530c49a62f9c4210d3d1258429059f0a1767d",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-14500\nEvidence: i5-14500 LGA1700\nConfidence: high",
+  "truth": "i5-14500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-14500",
+   "seconds": 7.56
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14500\\盒裝\\i5-14500_盒裝_003.jpg",
+  "label": "i5-14500",
+  "sha256": "077458968392575128a9ceed081eea0b912abf56a18e41bc864a314f675caa4d",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-14500\nEvidence: i5-14500 LGA1700\nConfidence: high",
+  "truth": "i5-14500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-14500",
+   "seconds": 9.92
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600K\\盒裝\\i5-14600K_盒裝_002.jpg",
+  "label": "i5-14600K",
+  "sha256": "41c3d708d6b413efb14fe59da50a01f5bf1ff36a9c247f6e9549657b211b16e9",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-14600K\nEvidence: i5-14600K LGA1700\nConfidence: high",
+  "truth": "i5-14600K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-14600K",
+   "method": "strict",
+   "gemmaModel": "i5-14600K",
+   "seconds": 3.17
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600KF\\散片\\i5-14600KF_散片_005.jpg",
+  "label": "i5-14600KF",
+  "sha256": "cc7317b2cb6b7659f82025c554cd3501dff99872a6d5950794a706080115bfba",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5\nEvidence: i5-14600KF\nConfidence: high",
+  "truth": "i5-14600KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 0.58
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-14600KF\\盒裝\\i5-14600KF_盒裝_004.jpg",
+  "label": "i5-14600KF",
+  "sha256": "ab4bca739b75823e7b8b68fb10e48e7e236df5dddde9284d1fe13311813d1e9e",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i5-14600KF\nEvidence: i5-14600KF LGA1700\nConfidence: high",
+  "truth": "i5-14600KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-14600KF",
+   "seconds": 7.41
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\散片\\i7-12700_散片_004.jpg",
+  "label": "i7-12700",
+  "sha256": "e4d0638ecfd408cb0200479b6eee1345ebe63f3154058fcefb37f8cd45dfdd79",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-12700\nEvidence: i7-12700\nConfidence: high",
+  "truth": "i7-12700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-12700",
+   "method": "strict",
+   "gemmaModel": "i7-12700",
+   "seconds": 3.17
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700\\盒裝\\i7-12700_盒裝_005.jpg",
+  "label": "i7-12700",
+  "sha256": "1ada7e0d682e1696ac818448bf13d05b5c5b4cea0c2c315d511850db7d0914c2",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-12700\nEvidence: i7-12700\nConfidence: high",
+  "truth": "i7-12700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-12700",
+   "method": "strict",
+   "gemmaModel": "i7-12700",
+   "seconds": 1.47
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700F\\盒裝\\i7-12700F_盒裝_005.jpg",
+  "label": "i7-12700F",
+  "sha256": "f479226b82cff1dbac05e85e5c5f0fd1d5daba4ebf9e112e375f5e32a2be8791",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: i7-12700F\nEvidence: i7-12700F LGA1700\nConfidence: high",
+  "truth": "i7-12700F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-12700F",
+   "method": "strict",
+   "gemmaModel": "i7-12700F",
+   "seconds": 3.66
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700K\\盒裝\\i7-12700K_盒裝_003.jpg",
+  "label": "i7-12700K",
+  "sha256": "7ef04139a8144920d7bb0481746cb6eb381f31869996c7a11f7257f6f769beb6",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-12700K\nEvidence: i7-12700K Core i7 12th Gen LGA1700\nConfidence: high",
+  "truth": "i7-12700K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-12700K",
+   "method": "strict",
+   "gemmaModel": "i7-12700K",
+   "seconds": 4.19
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700K\\盒裝\\i7-12700K_盒裝_010.jpg",
+  "label": "i7-12700K",
+  "sha256": "7fcf209d6fc79060301be1c4175c5a641eef9fde83a62812e1c5ca31e186fa6b",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-12700K\nEvidence: i7-12700K\nConfidence: high",
+  "truth": "i7-12700K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-12700K",
+   "method": "strict",
+   "gemmaModel": "i7-12700K",
+   "seconds": 4.95
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\散片\\i7-12700KF_散片_001.jpg",
+  "label": "i7-12700KF",
+  "sha256": "f8fba21ee53099a5ed15c569731d64737cfd7e5917b6e819e4dc179977fe0d02",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-12700KF\nEvidence: i7-12700KF\nConfidence: high",
+  "truth": "i7-12700KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-12700KF",
+   "method": "strict",
+   "gemmaModel": "i7-12700KF",
+   "seconds": 1.41
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-12700KF\\散片\\i7-12700KF_散片_003.jpg",
+  "label": "i7-12700KF",
+  "sha256": "73c6f34e9158c7a884b1e80769a08ae78e3ad1d04d5548d798776daf3fbcdc68",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-12700KF\nEvidence: i7-12700KF\nConfidence: high",
+  "truth": "i7-12700KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700KF",
+   "seconds": 3.25
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_003.jpg",
+  "label": "i7-13700",
+  "sha256": "dbd5f47a10e9bc5c030faa400c15f32a116c8cb2b533c6d7f0aa448d6b1e884c",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-13700\nEvidence: i7-13700 LGA1700\nConfidence: high",
+  "truth": "i7-13700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-13700",
+   "method": "strict",
+   "gemmaModel": "i7-13700",
+   "seconds": 3.88
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700\\盒裝\\i7-13700_盒裝_007.jpg",
+  "label": "i7-13700",
+  "sha256": "50dd21c1458956cf90c8fd35e39ea8eeb6a783ba05db24f7dc2bd39bfada7e19",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-13700\nEvidence: i7-13700 LGA1700\nConfidence: high",
+  "truth": "i7-13700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-13700",
+   "method": "strict",
+   "gemmaModel": "i7-13700",
+   "seconds": 3.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\散片\\i7-13700F_散片_004.jpg",
+  "label": "i7-13700F",
+  "sha256": "957f518bec9550ae6596e75e8dc0f56d1fc171c25efede89c299bd1c55ca6b12",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i7-13700F\nEvidence: Intel Core i7-13700F\nConfidence: high",
+  "truth": "i7-13700F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-13700F",
+   "seconds": 0.83
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\盒裝\\i7-13700F_盒裝_008.jpg",
+  "label": "i7-13700F",
+  "sha256": "d44e024e193132f8eb971f7dd20adcb8457c60d1980962980b100cbc6c9d654e",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-13700F\nEvidence: i7-13700F LGA1700\nConfidence: high",
+  "truth": "i7-13700F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-13700F",
+   "seconds": 3.36
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700F\\盒裝\\i7-13700F_盒裝_009.jpg",
+  "label": "i7-13700F",
+  "sha256": "c9e2d13902e3ec7a97afff4cd89631dc84f465f6c39411b6dc680a1aea9835fd",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-13700F\nEvidence: i7-13700F LGA1700\nConfidence: high",
+  "truth": "i7-13700F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-13700F",
+   "method": "strict",
+   "gemmaModel": "i7-13700F",
+   "seconds": 2.16
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\盒裝\\i7-13700K_盒裝_005.jpg",
+  "label": "i7-13700K",
+  "sha256": "d74ecd33a39e1edf24275035c8047348fce98d542894b82b9654ea2c9736ed94",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i7-13700K\nEvidence: Intel Core i7 13700K SRMB8 X236F933\nConfidence: high",
+  "truth": "i7-13700K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-13700K",
+   "method": "strict",
+   "gemmaModel": "i7-13700K",
+   "seconds": 4.28
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700K\\盒裝\\i7-13700K_盒裝_010.jpg",
+  "label": "i7-13700K",
+  "sha256": "958aadbfcfcfd3cd180ff82709efea490d067ac6f1f06d8abdc4dbbe1fcb683e",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-13700K\nEvidence: i7-13700K LGA1700\nConfidence: high",
+  "truth": "i7-13700K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-13700K",
+   "method": "strict",
+   "gemmaModel": "i7-13700K",
+   "seconds": 1.86
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_001.jpg",
+  "label": "i7-13700KF",
+  "sha256": "c97f89cdaa0fe531233dee9b688a04849bc6a747ffcf26ee2fed2bb306d7bcd4",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-13700KF\nEvidence: i7-13700KF LGA1700\nConfidence: high",
+  "truth": "i7-13700KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-13700KF",
+   "seconds": 4.38
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\盒裝\\i7-13700KF_盒裝_007.jpg",
+  "label": "i7-13700KF",
+  "sha256": "21a86a8de4d3ddc10bf3342fe2da129c686362e09c5f3c8a8ebc032f225c4571",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-13700KF\nEvidence: i7-13700KF LGA1700\nConfidence: high",
+  "truth": "i7-13700KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-13700KF",
+   "method": "strict",
+   "gemmaModel": "i7-13700KF",
+   "seconds": 3.42
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\盒裝\\i7-14700_盒裝_002.jpg",
+  "label": "i7-14700",
+  "sha256": "e0620ff772a5c3c71875e5a3e66117da92ac3e4921cb9fffe44d4a6e8bcab707",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-14700\nEvidence: i7-14700\nConfidence: high",
+  "truth": "i7-14700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-14700",
+   "seconds": 6.14
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\盒裝\\i7-14700_盒裝_005.jpg",
+  "label": "i7-14700",
+  "sha256": "49b0da29696b0629f829da228f372b0aef37c75d75453c6f47150674091a9490",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-14700\nEvidence: i7-14700 / LGA1700\nConfidence: high",
+  "truth": "i7-14700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-14700",
+   "method": "strict",
+   "gemmaModel": "i7-14700",
+   "seconds": 3.91
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700F\\盒裝\\i7-14700F_盒裝_001.jpg",
+  "label": "i7-14700F",
+  "sha256": "5347d8a05fb6745971f2c7b93daf855bb45a0be2ae030003a99f08dd114adfc0",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-14700F\nEvidence: i7-14700F LGA1700\nConfidence: high",
+  "truth": "i7-14700F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-14700F",
+   "method": "strict",
+   "gemmaModel": "i7-14700F",
+   "seconds": 1.73
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700K\\盒裝\\i7-14700K_盒裝_007.jpg",
+  "label": "i7-14700K",
+  "sha256": "60e10bcb929449acb19ae284510cddfe750baa8bcd9c198d51c1f32dafb99f81",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-14700K\nEvidence: i7-14700K 14TH GEN\nConfidence: high",
+  "truth": "i7-14700K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-14700K",
+   "seconds": 7.78
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700KF\\盒裝\\i7-14700KF_盒裝_002.jpg",
+  "label": "i7-14700KF",
+  "sha256": "63ed9da8ec8e390dca9e018d5f10938cc169903ae68c4d16c83dc8f8cad70245",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i7-14700KF\nEvidence: i7-14700KF\nConfidence: high",
+  "truth": "i7-14700KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i7-14700KF",
+   "method": "strict",
+   "gemmaModel": "i7-14700KF",
+   "seconds": 3.72
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\散片\\i9-12900_散片_007.jpg",
+  "label": "i9-12900",
+  "sha256": "0a01593b9f3893eb9ab0f7fc10d47a2f3492141d7832f47b080ff6c5326a4a2e",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-12900\nEvidence: i9-12900 SRL4K\nConfidence: high",
+  "truth": "i9-12900",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900",
+   "method": "strict",
+   "gemmaModel": "i9-12900",
+   "seconds": 4.92
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900\\盒裝\\i9-12900_盒裝_001.jpg",
+  "label": "i9-12900",
+  "sha256": "9b039797ba31108403ef02ff4ebf55494e5ef16f13591aef61afa51c248586f7",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-12900\nEvidence: i9-12900 LGA1700\nConfidence: high",
+  "truth": "i9-12900",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900",
+   "method": "strict",
+   "gemmaModel": "i9-12900",
+   "seconds": 3.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\散片\\i9-12900F_散片_003.jpg",
+  "label": "i9-12900F",
+  "sha256": "6759eeca72db75b14290fc92b575af9050e3c805f0da64f8bafd1408f7b08f06",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-12900F\nEvidence: i9-12900F\nConfidence: high",
+  "truth": "i9-12900F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900F",
+   "method": "strict",
+   "gemmaModel": "i9-12900F",
+   "seconds": 0.86
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900F\\盒裝\\i9-12900F_盒裝_006.jpg",
+  "label": "i9-12900F",
+  "sha256": "f3a41b8ac2d9d4c51e069cec38f532850504e169647f752f8ab1a6a856f8d7f8",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-12900F\nEvidence: i9-12900F\nConfidence: high",
+  "truth": "i9-12900F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900F",
+   "seconds": 2.92
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\散片\\i9-12900KF_散片_006.jpg",
+  "label": "i9-12900KF",
+  "sha256": "60cb076cec65fd0b89ed4e7811edea97e9255e5e257dcf2ccd30aff0885064da",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900KF\nEvidence: INTEL® CORE™ i9-12900KF\nConfidence: high",
+  "truth": "i9-12900KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900KF",
+   "method": "strict",
+   "gemmaModel": "i9-12900KF",
+   "seconds": 3.98
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KF\\盒裝\\i9-12900KF_盒裝_001.jpg",
+  "label": "i9-12900KF",
+  "sha256": "98727e1f677bc6e7dc98a192c87f3a010c75aa4992a040c2951541d9e65c67d4",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-12900KF\nEvidence: i9-12900KF LGA1700\nConfidence: high",
+  "truth": "i9-12900KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900KF",
+   "method": "strict",
+   "gemmaModel": "i9-12900KF",
+   "seconds": 3.78
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900KS\\散片\\i9-12900KS_散片_001.jpg",
+  "label": "i9-12900KS",
+  "sha256": "3d1d42ecd53c43958db77866b3bc11067c3ab43e5e7743b510a95a2692a1a5a5",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-12900KS\nEvidence: INTEL® CORE™ i9 i9-12900KS SRLDD X207N484\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900KS",
+   "seconds": 5.2
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900\\盒裝\\i9-13900_盒裝_004.jpg",
+  "label": "i9-13900",
+  "sha256": "d8f7c2a5f2baabfcbc7ad1c3fea8447e620f5e26b37ee908fd1701c04db96412",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: i9-13900K\nConfidence: high",
+  "truth": "i9-13900",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 9.31
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\散片\\i9-13900F_散片_002.jpg",
+  "label": "i9-13900F",
+  "sha256": "43567a013be61c8561472a6c9973f362e723b17ee0eac01c711f98ad39d3960c",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-13900F\nEvidence: i9-13900F\nConfidence: high",
+  "truth": "i9-13900F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900F",
+   "seconds": 6.66
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\散片\\i9-13900F_散片_004.jpg",
+  "label": "i9-13900F",
+  "sha256": "95a1add2c4a0369140553d078ae212117208ea5b18bd541148950387e1273215",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-13900F\nEvidence: i9-13900F SRMB7 X247K082\nConfidence: high",
+  "truth": "i9-13900F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900F",
+   "seconds": 2.36
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900K\\散片\\i9-13900K_散片_005.jpg",
+  "label": "i9-13900K",
+  "sha256": "d4af0a46b02ffd08cfb758605161457197509f3b383131221e2c42fcf9827fc7",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K SRMBD H X331F623\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 1.44
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900KF\\盒裝\\i9-13900KF_盒裝_005.jpg",
+  "label": "i9-13900KF",
+  "sha256": "fc86e125b5ed520baf8dd845fef07a1ac8e9d747432e2f63ca8c8f56723f1e09",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-13900KF\nEvidence: i9-13900KF LGA1700\nConfidence: high",
+  "truth": "i9-13900KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-13900KF",
+   "method": "strict",
+   "gemmaModel": "i9-13900KF",
+   "seconds": 2.75
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KF\\盒裝\\i9-14900KF_盒裝_005.jpg",
+  "label": "i9-14900KF",
+  "sha256": "6ce646626b26060629ef62c382265d59884719be4299a26e10099b2f3f967cfc",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-14900KF\nEvidence: i9-14900KF LGA1700\nConfidence: high",
+  "truth": "i9-14900KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-14900KF",
+   "method": "strict",
+   "gemmaModel": "i9-14900KF",
+   "seconds": 5.0
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-14900KF\\盒裝\\i9-14900KF_盒裝_007.jpg",
+  "label": "i9-14900KF",
+  "sha256": "490f31a557a5d83866dade2d853a57ebc9f97f9ed6c42db7fe7d77b87f0ff72c",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: i9-14900KF\nEvidence: i9-14900KF LGA1700\nConfidence: high",
+  "truth": "i9-14900KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-14900KF",
+   "method": "strict",
+   "gemmaModel": "i9-14900KF",
+   "seconds": 3.09
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-3200G\\盒裝\\R3-3200G_盒裝_001.jpg",
+  "label": "R3-3200G",
+  "sha256": "0b578ae0ad5c36a87721546fb84a49166311a11cca91fb17747addfdb479e07b",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 7 3700G\nEvidence: AMD RYZEN 7 3700G 2ND GEN PROCESSOR WITH RADEON GRAPHICS\nConfidence: high",
+  "truth": "Ryzen 3 3200G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 3700G",
+   "seconds": 5.25
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4350G-PRO\\散片\\R3-4350G-PRO_散片_002.jpg",
+  "label": "R3-4350G-PRO",
+  "sha256": "d44d5702aa84935a7df6f53fd160c58869ae883bbe347b1516720dc30e6f0b7a",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 3 PRO 4350G\nEvidence: AMD Ryzen 3 PRO 4350G\nConfidence: high",
+  "truth": "Ryzen 3 4350G PRO",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 4.44
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4350G-PRO\\散片\\R3-4350G-PRO_散片_008.jpg",
+  "label": "R3-4350G-PRO",
+  "sha256": "109803320fb20a14f5a85731ae2c24531e2f259313b7ba153f7230eb6f6a68ab",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 3 PRO 4350G\nEvidence: AMD Ryzen 3 PRO 4350G\nConfidence: high",
+  "truth": "Ryzen 3 4350G PRO",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 3 4350G PRO",
+   "method": "strict",
+   "gemmaModel": null,
+   "seconds": 4.05
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3400G\\散片\\R5-3400G_散片_004.jpg",
+  "label": "R5-3400G",
+  "sha256": "494edb68798036d7f62c1bc08fe93933d256a0ee79ac557f71bb9d9de7df1107",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 3400G\nEvidence: YD54600C5H4RFH AX 1939SU5 SHU7016V907187 DIFFUSED IN USA MADE IN CHINA\nConfidence: high",
+  "truth": "Ryzen 5 3400G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 3400G",
+   "seconds": 4.44
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3600\\散片\\R5-3600_散片_005.jpg",
+  "label": "R5-3600",
+  "sha256": "0f3c43cc93943878e2d57e110494c1857e736e12291e6efce9a50b968a2a3f71",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 3600\nEvidence: AMD Ryzen 5 3600\nConfidence: high",
+  "truth": "Ryzen 5 3600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 3600",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 3600",
+   "seconds": 2.19
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-3600\\散片\\R5-3600_散片_007.jpg",
+  "label": "R5-3600",
+  "sha256": "6c47de11a301fc1724b730cb985fed09fdad0828a2a2f577179d63ff15c81683",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 3600\nEvidence: AMD Ryzen 5 3600\nConfidence: high",
+  "truth": "Ryzen 5 3600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 3600",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 3600",
+   "seconds": 2.73
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4500\\盒裝\\R5-4500_盒裝_004.jpg",
+  "label": "R5-4500",
+  "sha256": "a5d46e79ae3a66efed3e1bed473a47902215032fdaafb343d620e4a0c4310c11",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen™ 5 4500\nEvidence: AMD Ryzen™ 5 4500 6 Core, 12 Thread Processor 4.1 GHz Max Boost, 3.6 GHz Base Discrete Graphics Card Required\nConfidence: high",
+  "truth": "Ryzen 5 4500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 4500",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 4500",
+   "seconds": 3.73
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-4600G\\散片\\R5-4600G_散片_001.jpg",
+  "label": "R5-4600G",
+  "sha256": "7c390256712c7117191e89658f1c1ae0c201a54f053ab1107cb959f8f4e2d8a2",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 4600G\nEvidence: AMD Ryzen 5 4600G\nConfidence: high",
+  "truth": "Ryzen 5 4600G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 4600G",
+   "seconds": 2.81
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500GT\\盒裝\\R5-5500GT_盒裝_009.jpg",
+  "label": "R5-5500GT",
+  "sha256": "9b8485180e081c8e25732db0e08440d28f74f37ce7c8e125c36885c40069f43f",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 5 5600\nEvidence: AMD RYZEN 5600\nConfidence: high",
+  "truth": "Ryzen 5 5500GT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5600",
+   "seconds": 7.78
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\R5-5500X3D_散片_003.jpg",
+  "label": "R5-5500X3D",
+  "sha256": "b969999eede826b839d50040cc1e6250e60e55b2e6556f14be798dcf5e015066",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5500X3D\nEvidence: AMD Ryzen 5 5500X3D\nConfidence: high",
+  "truth": "Ryzen 5 5500X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5500X3D",
+   "seconds": 4.08
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500X3D\\散片\\R5-5500X3D_散片_004.jpg",
+  "label": "R5-5500X3D",
+  "sha256": "0060326b0883bdcb07b8074c90f36149a956005f6a17716870bc0a2d26bae82f",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card\nModel: AMD Ryzen 5 5600X3D\nEvidence: AMD RYZEN 5 5600X3D\nConfidence: high",
+  "truth": "Ryzen 5 5500X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5600X3D",
+   "seconds": 3.58
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600\\散片\\R5-5600_散片_005.jpg",
+  "label": "R5-5600",
+  "sha256": "b782fbcf362d41bf512c103e16f409163b9eea10ab759c59d05cdac6eea40ed0",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5600\nEvidence: AMD RYZEN 5 5600\nConfidence: high",
+  "truth": "Ryzen 5 5600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 5600",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 5600",
+   "seconds": 5.41
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600X\\散片\\R5-5600X_散片_006.jpg",
+  "label": "R5-5600X",
+  "sha256": "1ea86ab0869e90e881981c516f25526e7885ace696501228f62822296b143ba8",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Ryzen 5 5600X\nEvidence: Ryzen 5 5600X\nConfidence: high",
+  "truth": "Ryzen 5 5600X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5600X",
+   "seconds": 4.47
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600XT\\散片\\R5-5600XT_散片_002.jpg",
+  "label": "R5-5600XT",
+  "sha256": "4e9fa32273970c5d8f15f9f6179c4fed83ae01cb5f255521fe619bd7370d878a",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5600XT\nEvidence: AMD Ryzen 5 5600XT\nConfidence: high",
+  "truth": "Ryzen 5 5600XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5600XT",
+   "seconds": 1.53
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7500F\\散片\\R5-7500F_散片_004.jpg",
+  "label": "R5-7500F",
+  "sha256": "9b3bd22e8226388198fdc880ef3f80523dbcfc852acf0d332c5445597a343512",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 7500F\nEvidence: AMD Ryzen 5 7500F\nConfidence: high",
+  "truth": "Ryzen 5 7500F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 7500F",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 7500F",
+   "seconds": 3.36
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7500F\\散片\\R5-7500F_散片_007.jpg",
+  "label": "R5-7500F",
+  "sha256": "6e14353a0675defacfda1c992c5e7532ba03bdf9b7f89c82e0001bf24f8aad6d",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 7500F\nEvidence: AMD Ryzen 5 7500F\nConfidence: high",
+  "truth": "Ryzen 5 7500F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 7500F",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 7500F",
+   "seconds": 4.0
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600\\盒裝\\R5-7600_盒裝_002.jpg",
+  "label": "R5-7600",
+  "sha256": "d11f5ada23ef1d0e9a294dd8947dd728f5e210f7b94ecbd997955cf22fc16b52",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 7600\nEvidence: AMD Ryzen 5 7600\nConfidence: high",
+  "truth": "Ryzen 5 7600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 7600",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 7600",
+   "seconds": 7.44
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600X\\散片\\R5-7600X_散片_007.jpg",
+  "label": "R5-7600X",
+  "sha256": "9d65c22dc135bcf75b3d7b1890777dea8e4d91d864469f63dffacbc8159e363e",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 7600X\nEvidence: AMD Ryzen 5 7600X\nConfidence: high",
+  "truth": "Ryzen 5 7600X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 7600X",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 7600X",
+   "seconds": 3.39
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-7600X\\盒裝\\R5-7600X_盒裝_008.jpg",
+  "label": "R5-7600X",
+  "sha256": "7e2104f81829c3fa2a08aa98a57a5f8030f7d4546dd1c960350d6306181545e6",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 7600X\nEvidence: AMD Ryzen 5 7600X\nConfidence: high",
+  "truth": "Ryzen 5 7600X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 7600X",
+   "seconds": 5.17
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8400F\\散片\\R5-8400F_散片_007.jpg",
+  "label": "R5-8400F",
+  "sha256": "00e837aa7b902c062cc643a3ca99165b27ca06d4deb37ff9a062800012292f38",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 8400F\nEvidence: AMD Ryzen 5 8400F\nConfidence: high",
+  "truth": "Ryzen 5 8400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 8400F",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 8400F",
+   "seconds": 2.97
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8500G\\散片\\R5-8500G_散片_001.jpg",
+  "label": "R5-8500G",
+  "sha256": "de38ef22afc48d154946276afd8798498734fd7191b31c51d48fec4534735426",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 8500G\nEvidence: AMD Ryzen 5 8500G\nConfidence: high",
+  "truth": "Ryzen 5 8500G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 8500G",
+   "seconds": 1.42
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8500G\\盒裝\\R5-8500G_盒裝_002.jpg",
+  "label": "R5-8500G",
+  "sha256": "b64a079b5131808a82e698a0bed4893487306a34d119ac5b705a033260d158fe",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card\nModel: AMD Ryzen 5 6600\nEvidence: AMD RYZEN 5 6600 SERIES PROCESSOR WITH AMD RADEON™ GRAPHICS BUILT-IN\nConfidence: high",
+  "truth": "Ryzen 5 8500G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 6600",
+   "seconds": 4.81
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\散片\\R5-8600G_散片_002.jpg",
+  "label": "R5-8600G",
+  "sha256": "e94a38bec0aa6ef4361cdb3bb1b1abaebad7c0a9dfd640be9513e9e1ab493930",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 8600G\nEvidence: AMD Ryzen 5 8600G\nConfidence: high",
+  "truth": "Ryzen 5 8600G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 8600G",
+   "seconds": 1.3
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\散片\\R5-8600G_散片_006.jpg",
+  "label": "R5-8600G",
+  "sha256": "fa2c336326a0345bba9b90e84745b8aca30fe32ccfa87d5539e1fa1abdf074e4",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 8600G\nEvidence: AMD Ryzen 5 8600G\nConfidence: high",
+  "truth": "Ryzen 5 8600G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 8600G",
+   "seconds": 2.31
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8600G\\盒裝\\R5-8600G_盒裝_007.jpg",
+  "label": "R5-8600G",
+  "sha256": "4869ecb804b52459a60f6117bdababf45c3399eba1f2087e9810091e67b85fc4",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card\nModel: AMD Ryzen™ 5 8600G\nEvidence: AMD Ryzen™ 5 8600G\nConfidence: high",
+  "truth": "Ryzen 5 8600G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 8600G",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 8600G",
+   "seconds": 5.88
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\盒裝\\R5-9600X_盒裝_004.jpg",
+  "label": "R5-9600X",
+  "sha256": "aaf83bdcaacb23ba65fb5f92f8bc9feba773f4123fcb85dd14386b01fd4dbb14",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 9600X\nEvidence: AMD Ryzen 5 9600X\nConfidence: high",
+  "truth": "Ryzen 5 9600X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 9600X",
+   "seconds": 5.45
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-4750G-PRO\\散片\\R7-4750G-PRO_散片_004.jpg",
+  "label": "R7-4750G-PRO",
+  "sha256": "0011b96539784c9a74912c9acb6f6ec6c4cca56e0d7a0acacccaefb1db955d66",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 PRO 4750G\nEvidence: AMD Ryzen 7 PRO 4750G\nConfidence: high",
+  "truth": "Ryzen 7 4750G PRO",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 4750G PRO",
+   "method": "strict",
+   "gemmaModel": null,
+   "seconds": 2.38
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\散片\\R7-5700G_散片_005.jpg",
+  "label": "R7-5700G",
+  "sha256": "bbefbfa7afeaf5434fe993b68d902a3858dbcb3418bf38b58c9ca0bee6ce2108",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700G\nEvidence: AMD Ryzen 7 5700G\nConfidence: high",
+  "truth": "Ryzen 7 5700G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5700G",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5700G",
+   "seconds": 3.98
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700G\\盒裝\\R7-5700G_盒裝_009.jpg",
+  "label": "R7-5700G",
+  "sha256": "4938d50fd939141806cb9afbba03b402cae9bb9b2a19aa4fe76f0bc3a16cda3f",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card\nModel: AMD Ryzen 7 5800\nEvidence: AMD RYZEN 7 5800 SERIES PROCESSOR\nConfidence: high",
+  "truth": "Ryzen 7 5700G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5800",
+   "seconds": 4.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X\\散片\\R7-5700X_散片_001.jpg",
+  "label": "R7-5700X",
+  "sha256": "8c94acaa5c71d902fc1d380385f0d9d7d6cef5ace80bca20aa8595be5a2848e3",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 7 7700X\nEvidence: AMD RYZEN 7 7700X\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7700X",
+   "seconds": 9.09
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X\\盒裝\\R7-5700X_盒裝_004.jpg",
+  "label": "R7-5700X",
+  "sha256": "2c3d3b0407a644567dfd8e51ff9092c6323977adbfc1890362d233b10be41165",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5000 Series Processor\nEvidence: AMD RYZEN 5000 SERIES PROCESSOR\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 4.22
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5700X3D\\散片\\R7-5700X3D_散片_005.jpg",
+  "label": "R7-5700X3D",
+  "sha256": "5c59f4f857694b3efada33f69d58d094d70986ea04b2d0e9be07b6b6467bad80",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700X3D\nEvidence: AMD Ryzen 7 5700X3D\nConfidence: high",
+  "truth": "Ryzen 7 5700X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5700X3D",
+   "seconds": 1.75
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_003.jpg",
+  "label": "R7-5800X",
+  "sha256": "e63d8887cf6fb29ff9b6d5de1f39f0d701eb3b02d309c5c9eb7fdd27f574f535",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5800X\nEvidence: AMD RYZEN 7 5800X\nConfidence: high",
+  "truth": "Ryzen 7 5800X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5800X",
+   "seconds": 1.5
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_004.jpg",
+  "label": "R7-5800X",
+  "sha256": "92629f474f4a4bb3145a26979d4c258cacb8cfea78272aa4eb2fdb1419ae627a",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5800X\nEvidence: AMD 21 RYZEN 7 5800X\nConfidence: high",
+  "truth": "Ryzen 7 5800X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5800X",
+   "seconds": 5.91
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_005.jpg",
+  "label": "R7-5800X",
+  "sha256": "475e2fd1f07467dc77bac52072b02604d287fca841b730e5e397072c149fdaef",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5800X\nEvidence: AMD Ryzen 5800X\nConfidence: high",
+  "truth": "Ryzen 7 5800X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 4.61
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800XT\\散片\\R7-5800XT_散片_004.jpg",
+  "label": "R7-5800XT",
+  "sha256": "edaf2b6dfe457d8e1c4fb6b7bbe147f223d6d9f842dad7ae344b482ce7fcd700",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5800XT\nEvidence: AMD Ryzen 7 5800XT\nConfidence: high",
+  "truth": "Ryzen 7 5800XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5800XT",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5800XT",
+   "seconds": 2.88
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\盒裝\\R7-7700_盒裝_001.jpg",
+  "label": "R7-7700",
+  "sha256": "eb1814bcf58f5b4d8c253fae5b993f8e4b1a551acc90d1a27bbc31f34c04b2cb",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 7700\nEvidence: AMD Ryzen 7 7700\nConfidence: high",
+  "truth": "Ryzen 7 7700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 7700",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 7700",
+   "seconds": 4.86
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\盒裝\\R7-7700_盒裝_005.jpg",
+  "label": "R7-7700",
+  "sha256": "c0cfe82b2de3739458aa370e51127143d646c7c0d7ec68bfedee1c8582db15d8",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7000 Series Processor\nEvidence: AMD RYZEN 7000 SERIES PROCESSOR\nConfidence: high",
+  "truth": "Ryzen 7 7700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_001.jpg",
+  "label": "R7-7700X",
+  "sha256": "27659066cf3a8e4895d2d4d9f9a60aca6a4fbf7f7fcd12dd5de13e36dcbf8086",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 7700X\nEvidence: AMD Ryzen 7 7700X\nConfidence: high",
+  "truth": "Ryzen 7 7700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7700X",
+   "seconds": 7.53
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_004.jpg",
+  "label": "R7-7700X",
+  "sha256": "75cc7335d8ec8f27d19aa4940308081da1bb19ec60f691c71d5e2e15cef74bb4",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 7700X\nEvidence: AMD Ryzen 7 7700X\nConfidence: high",
+  "truth": "Ryzen 7 7700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7700X",
+   "seconds": 5.94
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\散片\\R7-7800X3D_散片_009.jpg",
+  "label": "R7-7800X3D",
+  "sha256": "7f25d2340d84eb094376442ba834b0aae977e82500ce0ecb9133bf2c1d3bf72f",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 7800X3D\nEvidence: AMD Ryzen 7 7800X3D\nConfidence: high",
+  "truth": "Ryzen 7 7800X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7800X3D",
+   "seconds": 1.61
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7800X3D\\盒裝\\R7-7800X3D_盒裝_004.jpg",
+  "label": "R7-7800X3D",
+  "sha256": "27b809e88c05b9ebab8a85d77c538172792b1209e87018b2c30a939e036f2d15",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 7800X3D\nEvidence: AMD RYZEN 7 7800X3D\nConfidence: high",
+  "truth": "Ryzen 7 7800X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 7800X3D",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 7800X3D",
+   "seconds": 4.8
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-8700F\\散片\\R7-8700F_散片_003.jpg",
+  "label": "R7-8700F",
+  "sha256": "2a3c879507006c93057fb7dbc3258e2e1011ce1668f92d7fd09d73e34aac50eb",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700F\nEvidence: AMD Ryzen 7 5700F\nConfidence: high",
+  "truth": "Ryzen 7 8700F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5700F",
+   "seconds": 2.28
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9800X3D\\散片\\R7-9800X3D_散片_008.jpg",
+  "label": "R7-9800X3D",
+  "sha256": "396cedc12a200d85a41ebb57a7722c2879bbb70e9d1d8a5f6dd07abf9af695bb",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 9800X3D\nEvidence: AMD Ryzen 7 9800X3D\nConfidence: high",
+  "truth": "Ryzen 7 9800X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 9800X3D",
+   "seconds": 6.45
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9800X3D\\盒裝\\R7-9800X3D_盒裝_003.jpg",
+  "label": "R7-9800X3D",
+  "sha256": "87ff986769bda9992e825bfcc4cad319612bf601d30d0be99149445030ee6555",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 9800X3D\nEvidence: AMD Ryzen 9 9800X3D\nConfidence: high",
+  "truth": "Ryzen 7 9800X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 9800X3D",
+   "seconds": 2.11
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\散片\\R9-5900X_散片_005.jpg",
+  "label": "R9-5900X",
+  "sha256": "df09ec60c5927ba9d7c234450e2c5652b5e470b45d8d9e7a78ba999b51bcaf2b",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 5900X\nEvidence: AMD Ryzen 9 5900X\nConfidence: high",
+  "truth": "Ryzen 9 5900X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 9 5900X",
+   "method": "strict",
+   "gemmaModel": "Ryzen 9 5900X",
+   "seconds": 1.17
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-5900X\\盒裝\\R9-5900X_盒裝_003.jpg",
+  "label": "R9-5900X",
+  "sha256": "fd74f0778c429382907d09c640f11a39d58a747e889366f05ebf92f9baee6372",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 9 5900X\nEvidence: AMD Ryzen 9 5900X 12 Core, 24 Thread, PCIe® 4.0 6.9 GHz Base, 3.9 GHz Boost\nConfidence: high",
+  "truth": "Ryzen 9 5900X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 5900X",
+   "seconds": 6.19
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900\\散片\\R9-7900_散片_002.jpg",
+  "label": "R9-7900",
+  "sha256": "0877899b5536c0a36673fc15428232a728b42f0246816669293ce204596d05d5",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 7900\nEvidence: AMD Ryzen 9 7900\nConfidence: high",
+  "truth": "Ryzen 9 7900",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 9 7900",
+   "method": "strict",
+   "gemmaModel": "Ryzen 9 7900",
+   "seconds": 1.34
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X3D\\散片\\R9-7900X3D_散片_006.jpg",
+  "label": "R9-7900X3D",
+  "sha256": "ebeb52ca9131266849bba4b4f0b0f0526125162498db7a33dfd5aa0f4240f3e1",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 7900X3D\nEvidence: AMD Ryzen 9 7900X3D\nConfidence: high",
+  "truth": "Ryzen 9 7900X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 7900X3D",
+   "seconds": 2.05
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7900X3D\\盒裝\\R9-7900X3D_盒裝_005.jpg",
+  "label": "R9-7900X3D",
+  "sha256": "44cc7c74eecba1e0322aefccf097c82815cd30e4e8428e8e0ec514e613c19726",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 7900X3D\nEvidence: AMD Ryzen 9 7900X3D\nConfidence: high",
+  "truth": "Ryzen 9 7900X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 9 7900X3D",
+   "method": "strict",
+   "gemmaModel": "Ryzen 9 7900X3D",
+   "seconds": 4.53
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_001.jpg",
+  "label": "R9-7950X",
+  "sha256": "e49cb1d39c2833b84896b78410e92a324be8393190fb73362a0f3b9c09e0044e",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7000 Series Processor\nEvidence: AMD Ryzen 7 7700X\nConfidence: high",
+  "truth": "Ryzen 9 7950X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 6.78
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\盒裝\\R9-7950X_盒裝_002.jpg",
+  "label": "R9-7950X",
+  "sha256": "88ad5f1b6700466285b227e846cb5380cb2ed9a9e9a7065850d675a6bcf9d42d",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 7950X\nEvidence: AMD Ryzen 9 7950X\nConfidence: high",
+  "truth": "Ryzen 9 7950X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 9 7950X",
+   "method": "strict",
+   "gemmaModel": "Ryzen 9 7950X",
+   "seconds": 8.92
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\散片\\R9-7950X3D_散片_003.jpg",
+  "label": "R9-7950X3D",
+  "sha256": "538ed19763e59f2259e6f214ce0ae72636b60cd793f9af1e3e944239950ff434",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 7950X3D\nEvidence: AMD Ryzen 9 7950X3D\nConfidence: high",
+  "truth": "Ryzen 9 7950X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 7950X3D",
+   "seconds": 9.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\散片\\R9-7950X3D_散片_006.jpg",
+  "label": "R9-7950X3D",
+  "sha256": "ba0166d8e2eb33cbdaa3c30c0ea33ce54f9e3814d11e3da3fa9ed2e7e5d190a6",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 7950X3D\nEvidence: AMD Ryzen 9 7950X3D\nConfidence: high",
+  "truth": "Ryzen 9 7950X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 7950X3D",
+   "seconds": 1.73
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X\\散片\\R9-9900X_散片_002.jpg",
+  "label": "R9-9900X",
+  "sha256": "630bd0788660d1764b32ba873c8a61703ad84adcb4241049174ef689135a6107",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 9900X\nEvidence: AMD Ryzen 9 9900X\nConfidence: high",
+  "truth": "Ryzen 9 9900X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 9 9900X",
+   "method": "strict",
+   "gemmaModel": "Ryzen 9 9900X",
+   "seconds": 2.56
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X3D\\盒裝\\R9-9900X3D_盒裝_006.jpg",
+  "label": "R9-9900X3D",
+  "sha256": "6be3b0e2d055943c61c0c7b148cafb2968eee7ad90b20f5c45df3ba10b2b8fb7",
+  "class": "test",
+  "analysis": "Category: motherboard|graphics card|CPU|memory|unknown\nModel: AMD Ryzen 9 9900XDX\nEvidence: AMD Ryzen 9 9900XDX Socket AM5 12 Core 24 Thread Processor 140MB Cache, Unlocked\nConfidence: high",
+  "truth": "Ryzen 9 9900X3D",
+  "gemmaSaysCpu": false,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 2.17
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X\\散片\\R9-9950X_散片_004.jpg",
+  "label": "R9-9950X",
+  "sha256": "7c90676648fb44971cfbb1b2ecf49b17cc0c7545744e16e3f4f18c9473f19ce2",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 9950X\nEvidence: AMD Ryzen 9 9950X\nConfidence: high",
+  "truth": "Ryzen 9 9950X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 9 9950X",
+   "method": "strict",
+   "gemmaModel": "Ryzen 9 9950X",
+   "seconds": 2.72
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X\\散片\\R9-9950X_散片_007.jpg",
+  "label": "R9-9950X",
+  "sha256": "dd62e9eef5eb418d780cb761b52aec3a4e1b81a78d01ad3448ddd250de058d56",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 9950X\nEvidence: AMD Ryzen 9 9950X\nConfidence: high",
+  "truth": "Ryzen 9 9950X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 9 9950X",
+   "method": "strict",
+   "gemmaModel": "Ryzen 9 9950X",
+   "seconds": 1.11
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\散片\\R9-9950X3D_散片_005.jpg",
+  "label": "R9-9950X3D",
+  "sha256": "88953ce4f12eeb6ad4742827e9d699296717b78f9dbfee665ed05a1fc143854e",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 9950X3D\nEvidence: AMD Ryzen 9 9950X3D\nConfidence: high",
+  "truth": "Ryzen 9 9950X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 9 9950X3D",
+   "method": "strict",
+   "gemmaModel": "Ryzen 9 9950X3D",
+   "seconds": 1.64
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9950X3D\\散片\\R9-9950X3D_散片_007.jpg",
+  "label": "R9-9950X3D",
+  "sha256": "9283f4726b2731d2521296521c4f7937bb68068aa09977e374c8cd437ae6f52a",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 9950X3D\nEvidence: AMD Ryzen 9 9950X3D\nConfidence: high",
+  "truth": "Ryzen 9 9950X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 9 9950X3D",
+   "method": "strict",
+   "gemmaModel": "Ryzen 9 9950X3D",
+   "seconds": 8.75
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225\\盒裝\\Ultra 5 225_盒裝_004.jpg",
+  "label": "Ultra 5 225",
+  "sha256": "b7a075566ad1c0d4ee8741de568b3dbf93def372b103581ab8d74ec6a2cd63f5",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-12600K\nEvidence: i5-12600K\nConfidence: high",
+  "truth": "Ultra 5 225",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ultra 5 225",
+   "method": "strict",
+   "gemmaModel": "i5-12600K",
+   "seconds": 3.45
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\盒裝\\Ultra 5 225F_盒裝_001.jpg",
+  "label": "Ultra 5 225F",
+  "sha256": "b7c28eb7db50231b93ae37c42996d5b93f004b54ff7ca8e062e9cef5a2301532",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 5\nEvidence: Intel Core Ultra 5\nConfidence: high",
+  "truth": "Ultra 5 225F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 4.33
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225F\\盒裝\\Ultra 5 225F_盒裝_002.jpg",
+  "label": "Ultra 5 225F",
+  "sha256": "50d777c789031f399a5a7802e1f684ddbf9019b89a3798d72299201bb462f117",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra\nEvidence: Intel Core Ultra Series 2 225F LGA1851\nConfidence: high",
+  "truth": "Ultra 5 225F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.76
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 245KF\\盒裝\\Ultra 5 245KF_盒裝_002.jpg",
+  "label": "Ultra 5 245KF",
+  "sha256": "11e51fc5cf6ae98e4d541142b46e21d11879782a8ddb9811394b259bdc7e089c",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i5-12600K\nEvidence: i5-12600K\nConfidence: high",
+  "truth": "Ultra 5 245KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-12600K",
+   "seconds": 5.5
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250KF Plus\\盒裝\\Ultra 5 250KF Plus_盒裝_001.jpg",
+  "label": "Ultra 5 250KF Plus",
+  "sha256": "7b9afdb30c1575f2bfa80bc3f5dc258c2b3729bafa4b69cacc691f2d5511dcd3",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Intel Core Ultra 250KF Plus LGA1851\nEvidence: Intel Core ULTRA 250KF Plus LGA1851\nConfidence: high",
+  "truth": "Ultra 5 250KF Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.62
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\盒裝\\Ultra 7 265K_盒裝_001.jpg",
+  "label": "Ultra 7 265K",
+  "sha256": "5bd561dd942a3793151414f5cbbef3c30b59c8e779b87fb35def91293a14023c",
+  "class": "test",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Intel Core UNLOCKED 265K LGA1851\nEvidence: intel core ultra unlocked series 2 265k lga1851\nConfidence: high",
+  "truth": "Ultra 7 265K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.91
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\盒裝\\Ultra 7 265K_盒裝_002.jpg",
+  "label": "Ultra 7 265K",
+  "sha256": "b90853f039490c8f38634f150a83c78fe2b78b4d2e351312abcfdd3f80d15372",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra\nEvidence: Intel Core Ultra Series 2 265K LGA1851\nConfidence: high",
+  "truth": "Ultra 7 265K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 1.33
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\盒裝\\Ultra 7 265K_盒裝_004.jpg",
+  "label": "Ultra 7 265K",
+  "sha256": "784b102e9dffc8b1a7bf0526395c9c3e75420fdf82aea54962e1e14ce2a868df",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: i7-12700K\nConfidence: high",
+  "truth": "Ultra 7 265K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 3.72
+  }
+ },
+ {
+  "set": "fixedComparisonTest",
+  "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265KF\\盒裝\\Ultra 7 265KF_盒裝_002.jpg",
+  "label": "Ultra 7 265KF",
+  "sha256": "537e110a682fcf329a28e0e726893a6da32756bbddcb2e5a55add10fbc046a36",
+  "class": "test",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra\nEvidence: Intel Core Ultra Series 2 UNLOCKED\nConfidence: high",
+  "truth": "Ultra 7 265KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.73
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R3-3200G\\盒裝\\codex_r2_20261125_R3-3200G_0bd7980cca.png",
+  "label": "R3-3200G",
+  "sha256": "0bd7980cca967ede9caced6ff01f9e27dec87a016dfd42025c792b3ebf3c8771",
+  "class": "legible",
+  "analysis": "Category: CPU|graphics card\nModel: AMD Ryzen 3 3200G\nEvidence: AMD Ryzen 3 3200G with Radeon Vega 8 Graphics\nConfidence: high",
+  "truth": "Ryzen 3 3200G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 3 3200G",
+   "seconds": 5.36
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R3-3200G\\盒裝\\codex_r2_20261125_R3-3200G_359de8f56c.jpg",
+  "label": "R3-3200G",
+  "sha256": "359de8f56c1db025611c537292a61b85b13e33133970586383f4201823ae4530",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Ryzen 9 7950X3D\nEvidence: Ryzen 9 7950X3D\nConfidence: high",
+  "truth": "Ryzen 3 3200G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 7950X3D",
+   "seconds": 10.92
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R3-3200G\\盒裝\\codex_r2_20261125_R3-3200G_efd3768dad.jpg",
+  "label": "R3-3200G",
+  "sha256": "efd3768dad743767fac77eb6b7a6733805765f5bd50a08b96877a1002b102a5b",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card\nModel: AMD Ryzen 7 3700G\nEvidence: AMD Ryzen 7 3700G\nConfidence: high",
+  "truth": "Ryzen 3 3200G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 3700G",
+   "seconds": 4.17
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R3-4100\\盒裝\\codex_r2_20261125_R3-4100_d33ef1049f.jpg",
+  "label": "R3-4100",
+  "sha256": "d33ef1049f96be6e671adedc73ece45728a0ee5f1d9bb2d760bdd7ac45cd132f",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 3 4100\nEvidence: AMD RYZEN 3 4100\nConfidence: high",
+  "truth": "Ryzen 3 4100",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 3 4100",
+   "seconds": 3.02
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-3600\\盒裝\\codex_r2_20261125_R5-3600_7981e2d411.jpg",
+  "label": "R5-3600",
+  "sha256": "7981e2d41105eb31dc86495d5e3362a259cf22e408730200b205f466f2e1f858",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen™ 5 3600\nEvidence: AMD Ryzen™ 5 3600 6 Core, 12 Thread Processor 4.2 GHz Max Boost, 3.6 GHz Base Discrete Graphics Card Required\nConfidence: high",
+  "truth": "Ryzen 5 3600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 3600",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 3600",
+   "seconds": 2.83
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-3600\\盒裝\\codex_r2_20261125_R5-3600_d789ad1c13.jpg",
+  "label": "R5-3600",
+  "sha256": "d789ad1c13677ef54ad362ff89266145ca33cf7c92c539ba898ef6411739f437",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-9700K\nEvidence: Intel Core i7-9700K\nConfidence: high",
+  "truth": "Ryzen 5 3600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-9700K",
+   "seconds": 3.2
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-3600\\盒裝\\codex_r2_20261125_R5-3600_f1fea83416.jpg",
+  "label": "R5-3600",
+  "sha256": "f1fea8341636427945412f7cc821a5aa3782bd864300602d338b64e7a9bf8c0b",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core 2 Duo E8400\nEvidence: Intel Core 2 Duo E8400\nConfidence: high",
+  "truth": "Ryzen 5 3600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.38
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5500X3D\\盒裝\\codex_20261124_R5-5500X3D_87690deaee.webp",
+  "label": "R5-5500X3D",
+  "sha256": "87690deaeeb297f3bf47094cbc84eeafc2df4d8699c67372a5cf1c866a70a005",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5500X3D\nEvidence: AMD Ryzen 5 5500X3D\nConfidence: high",
+  "truth": "Ryzen 5 5500X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5500X3D",
+   "seconds": 3.45
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5500X3D\\盒裝\\codex_r2_20261125_R5-5500X3D_0b65f6d5dd.jpg",
+  "label": "R5-5500X3D",
+  "sha256": "0b65f6d5ddfd35f2ccbda443bc96c3fc7c4dfe243a29cbc0305bd067359381ac",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 5 5600X\nEvidence: AMD Ryzen 5 5600X 3.5GHz SFF Box\nConfidence: high",
+  "truth": "Ryzen 5 5500X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5600X",
+   "seconds": 5.2
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5500X3D\\盒裝\\codex_r2_20261125_R5-5500X3D_3919be5001.jpg",
+  "label": "R5-5500X3D",
+  "sha256": "3919be50011d5afc7f795e11bb374fc0c4c3905fb7afcb238e35ce2b0e3000d0",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5500X3D\nEvidence: AMD Ryzen 5 5500X3D\nConfidence: high",
+  "truth": "Ryzen 5 5500X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 5500X3D",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 5500X3D",
+   "seconds": 4.09
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5500\\盒裝\\codex_20261124_R5-5500_3021a470df.jpg",
+  "label": "R5-5500",
+  "sha256": "3021a470dfcd468bdec8da316d59c7c050841420cba30cb2a5021e640c85e0cb",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5500\nEvidence: AMD Ryzen 5 5500\nConfidence: high",
+  "truth": "Ryzen 5 5500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 5500",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 5500",
+   "seconds": 3.33
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5500\\盒裝\\codex_20261124_R5-5500_701f4e863f.jpg",
+  "label": "R5-5500",
+  "sha256": "701f4e863f339087e25c6dc4a1ab994ca843ed35c65352b8e815b75a3cc26db5",
+  "class": "legible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 5 5500\nEvidence: AMD Ryzen™ 5 5500\nConfidence: high",
+  "truth": "Ryzen 5 5500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 5500",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 5500",
+   "seconds": 5.23
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5500\\盒裝\\codex_20261124_R5-5500_9c1aa1ea5b.jpg",
+  "label": "R5-5500",
+  "sha256": "9c1aa1ea5bae44332976e0b45e115ce58c63d50c3523a1c539e42f9379adc78a",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5500\nEvidence: AMD Ryzen 5 5500\nConfidence: high",
+  "truth": "Ryzen 5 5500",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5500",
+   "seconds": 3.36
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_0f81efc636.jpg",
+  "label": "R5-5600GT",
+  "sha256": "0f81efc63623695d06a1392992edd89744193bd13b2d92d92f56b8e3d0015ba0",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel C2060\nEvidence: Intel C2060\nConfidence: high",
+  "truth": "Ryzen 5 5600GT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.28
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_401bf89d2d.jpg",
+  "label": "R5-5600GT",
+  "sha256": "401bf89d2ddefc3e6b2d2b395107cf653996e252bc8302b8cdc4f3d565e659d5",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card\nModel: Ryzen 5000 Series Processor\nEvidence: Ryzen 5000 Series Processor\nConfidence: high",
+  "truth": "Ryzen 5 5600GT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.58
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_7f84e3bd39.jpg",
+  "label": "R5-5600GT",
+  "sha256": "7f84e3bd39b2d1da7339d2bc85b3e06ebe6ae6e6cd6f238b7b5c43a4a2cf53d5",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5600GT\nEvidence: AMD Ryzen 5 5600GT\nConfidence: high",
+  "truth": "Ryzen 5 5600GT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5600GT",
+   "seconds": 4.22
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_9e904e6020.jpg",
+  "label": "R5-5600GT",
+  "sha256": "9e904e6020f865aecda97f0f1ab718eaec6855db6ffdd905793ce7941bd98a8a",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 9 5900X\nEvidence: AMD Ryzen 9 5900X\nConfidence: high",
+  "truth": "Ryzen 5 5600GT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 5900X",
+   "seconds": 6.38
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600GT\\盒裝\\codex_r2_20261125_R5-5600GT_d9350b7d79.jpg",
+  "label": "R5-5600GT",
+  "sha256": "d9350b7d79d0a60ae3435baf9b925892925a05a9ad6b1e9809ff95a29c751c40",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5600G\nEvidence: AMD Ryzen 5 5600G\nConfidence: high",
+  "truth": "Ryzen 5 5600GT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5600G",
+   "seconds": 3.86
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600G\\盒裝\\codex_r2_20261125_R5-5600G_13d4b4d420.jpg",
+  "label": "R5-5600G",
+  "sha256": "13d4b4d420fce5f9f9832dc6ac9527624673d7e719eb7917f33772c652c62a18",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: 911-000133-A\nEvidence: 911-000133-A\nConfidence: high",
+  "truth": "Ryzen 5 5600G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.5
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600G\\盒裝\\codex_r2_20261125_R5-5600G_24c9914a59.jpg",
+  "label": "R5-5600G",
+  "sha256": "24c9914a59113ac767138486f1bee544343bcee44309523013734a3d8d9d6971",
+  "class": "legible",
+  "analysis": "Category: CPU|graphics card\nModel: AMD Ryzen 5 5600G\nEvidence: AMD Ryzen 5 5600G with Radeon™ Graphics\nConfidence: high",
+  "truth": "Ryzen 5 5600G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 5600G",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 5600G",
+   "seconds": 3.61
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600G\\盒裝\\codex_r2_20261125_R5-5600G_3ca4db18b1.jpg",
+  "label": "R5-5600G",
+  "sha256": "3ca4db18b1cbd3d2bd483234fd2b7dc7a73b55f541ed9e3e3027c4ef1d8d5d6d",
+  "class": "notLegible",
+  "analysis": "Category: graphics card\nModel: AMD Radeon RX 6700 XT\nEvidence: AMD Radeon RX 6700 XT\nConfidence: high",
+  "truth": "Ryzen 5 5600G",
+  "gemmaSaysCpu": false,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.69
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600G\\盒裝\\codex_r2_20261125_R5-5600G_49d4829693.jpg",
+  "label": "R5-5600G",
+  "sha256": "49d4829693275c74c3f4e5937ed8b94d817b31ea9206f50b630dea283edc4578",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Ryzen 5000 Series Processor\nEvidence: Ryzen 5000 Series Processor\nConfidence: high",
+  "truth": "Ryzen 5 5600G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.75
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600G\\盒裝\\codex_r2_20261125_R5-5600G_9c335a659f.jpg",
+  "label": "R5-5600G",
+  "sha256": "9c335a659f4cca93796216a49b198841c5f7db13d9c2ddbd24bcfb091a27a4a3",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Ryzen 5000 Series Processor\nEvidence: Ryzen 5000 Series Processor\nConfidence: high",
+  "truth": "Ryzen 5 5600G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 4.17
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600G\\盒裝\\codex_r2_20261125_R5-5600G_c917183e0b.jpg",
+  "label": "R5-5600G",
+  "sha256": "c917183e0bbc661160b8c5c3e4068d5f094c61875229bad13cef1390bbcf42fb",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5600\nEvidence: AMD RYZEN 5 5600\nConfidence: high",
+  "truth": "Ryzen 5 5600G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5600",
+   "seconds": 6.81
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600XT\\盒裝\\codex_r2_20261125_R5-5600XT_1060c2fd05.jpg",
+  "label": "R5-5600XT",
+  "sha256": "1060c2fd055fa550415164683c48957b0ba14ee1dce9eb300f685f8d076b4945",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-8700K\nEvidence: Intel Core i7-8700K\nConfidence: high",
+  "truth": "Ryzen 5 5600XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-8700K",
+   "seconds": 2.73
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600XT\\盒裝\\codex_r2_20261125_R5-5600XT_30626465d1.jpg",
+  "label": "R5-5600XT",
+  "sha256": "30626465d18134d10ada6ba52f8a52e33183e2303f4e382a1dc834d97d322a08",
+  "class": "legible",
+  "analysis": "Category: CPU|graphics card\nModel: AMD Ryzen™ 5 5600XT\nEvidence: AMD Ryzen™ 5 5600XT\nConfidence: high",
+  "truth": "Ryzen 5 5600XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 5600XT",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 5600XT",
+   "seconds": 1.38
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600XT\\盒裝\\codex_r2_20261125_R5-5600XT_61e26f451d.jpg",
+  "label": "R5-5600XT",
+  "sha256": "61e26f451d0eb0a8cbf6cdfabce7413626a49c6ae2cbd94b399bbb5685f17581",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Ryzen 9 7950X3D\nEvidence: Ryzen 9 7950X3D\nConfidence: high",
+  "truth": "Ryzen 5 5600XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 7950X3D",
+   "seconds": 2.7
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600XT\\盒裝\\codex_r2_20261125_R5-5600XT_9d86cb7d2b.jpg",
+  "label": "R5-5600XT",
+  "sha256": "9d86cb7d2bb66b967464fcb9d64858f457aa1d7ece31a5ac6aab971dd862bc61",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Ryzen 5000 Series Processor\nEvidence: Ryzen 5000 Series Processor\nConfidence: high",
+  "truth": "Ryzen 5 5600XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 2.81
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600XT\\盒裝\\codex_r2_20261125_R5-5600XT_dec0ff2630.jpg",
+  "label": "R5-5600XT",
+  "sha256": "dec0ff2630be4b499fa9ef7d3af9826a5d926b2bb4973e8c44719aa119c5535f",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 5600XT\nEvidence: AMD Ryzen 5 5600XT\nConfidence: high",
+  "truth": "Ryzen 5 5600XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 5600XT",
+   "seconds": 5.59
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600\\盒裝\\codex_r2_20261125_R5-5600_d5b2b4f497.jpg",
+  "label": "R5-5600",
+  "sha256": "d5b2b4f4973785b32e81069ca41dcd276bc12f98003106f2328c6617a4842032",
+  "class": "legible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen™ 5 5600\nEvidence: AMD Ryzen™ 5 5600 6 Core, 12 Thread Processor, 4.4 GHz Max Boost, 3.5 GHz Base Discrete Graphics Card Required\nConfidence: high",
+  "truth": "Ryzen 5 5600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 5600",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 5600",
+   "seconds": 4.67
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-5600\\盒裝\\codex_r2_20261125_R5-5600_f4058f5a02.jpg",
+  "label": "R5-5600",
+  "sha256": "f4058f5a02445ecc88ec6b2ba25609b74b599ccaa09e2215720624577f58bde7",
+  "class": "legible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen™ 5 5600\nEvidence: AMD Ryzen™ 5 5600 6 Core, 12 Thread Processor 4.4 GHz Max Boost, 3.5 GHz Base Discrete Graphics Card Required\nConfidence: high",
+  "truth": "Ryzen 5 5600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 5600",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 5600",
+   "seconds": 3.02
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-7500F\\盒裝\\codex_r2_20261125_R5-7500F_4c20e64e16.jpg",
+  "label": "R5-7500F",
+  "sha256": "4c20e64e16d0f21707683dea0713019663d579eb38fd71c8713986fd2b29be09",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 7500F\nEvidence: AMD Ryzen 5 7500F\nConfidence: high",
+  "truth": "Ryzen 5 7500F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 5 7500F",
+   "seconds": 2.45
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-8400F\\盒裝\\codex_r2_20261125_R5-8400F_247eac56ed.jpg",
+  "label": "R5-8400F",
+  "sha256": "247eac56ed94db364dacce474fc6c0adcdc49667349b89cff2a5405f31ad8493",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5 8400F\nEvidence: AMD Ryzen 5 8400F\nConfidence: high",
+  "truth": "Ryzen 5 8400F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 5 8400F",
+   "method": "strict",
+   "gemmaModel": "Ryzen 5 8400F",
+   "seconds": 3.86
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R5-9600\\盒裝\\claude_20261125_R5-9600_e1d89bc3c6.jpg",
+  "label": "R5-9600",
+  "sha256": "e1d89bc3c6957b2156a8064872e98c7626541c632f87cb31b0c8387026f447d4",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD RYZEN 9000 SERIES PROCESSOR\nEvidence: AMD RYZEN 9000 SERIES PROCESSOR\nConfidence: high",
+  "truth": "Ryzen 5 9600",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 4.0
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700G\\盒裝\\codex_r2_20261125_R7-5700G_15d3512a6a.jpg",
+  "label": "R7-5700G",
+  "sha256": "15d3512a6a2f3c77d9f0edea42b2d6f12bd4210724648f43e37358bd7946bdfb",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core 2 Duo E8400\nEvidence: Intel Core 2 Duo E8400\nConfidence: high",
+  "truth": "Ryzen 7 5700G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.3
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700G\\盒裝\\codex_r2_20261125_R7-5700G_6bff030dbd.jpg",
+  "label": "R7-5700G",
+  "sha256": "6bff030dbd8b425aacdafbab7c7ca22566da99f0746b0c254e4f77a56e8ed3bf",
+  "class": "notLegible",
+  "analysis": "Category: graphics card\nModel: AMD Radeon™ 7 7000G\nEvidence: AMD Radeon™ 7 7000G\nConfidence: high",
+  "truth": "Ryzen 7 5700G",
+  "gemmaSaysCpu": false,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.08
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700G\\盒裝\\codex_r2_20261125_R7-5700G_8223bd8b58.jpg",
+  "label": "R7-5700G",
+  "sha256": "8223bd8b58a7d7c3ea8902056f0c6c46174f0944b1523e72846e729a346cb496",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700G\nEvidence: 100-00000263 EF 2150US 9JY655X10300\nConfidence: high",
+  "truth": "Ryzen 7 5700G",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5700G",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5700G",
+   "seconds": 3.81
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X3D\\盒裝\\codex_r2_20261125_R7-5700X3D_02b4df3ee0.jpg",
+  "label": "R7-5700X3D",
+  "sha256": "02b4df3ee0895c4d616d4ad33db0cab310d4340ccb13bb8fd422363daacc8eef",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700X3D\nEvidence: AMD Ryzen 7 5700X3D\nConfidence: high",
+  "truth": "Ryzen 7 5700X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5700X3D",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5700X3D",
+   "seconds": 3.2
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X3D\\盒裝\\codex_r2_20261125_R7-5700X3D_8a9f51829d.jpg",
+  "label": "R7-5700X3D",
+  "sha256": "8a9f51829da9a68efc669110684a2e4418c1c993c2ccacece7669db55afefe47",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 9 6900X\nEvidence: AMD Ryzen 9 6900X\nConfidence: high",
+  "truth": "Ryzen 7 5700X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 6900X",
+   "seconds": 5.75
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X3D\\盒裝\\codex_r2_20261125_R7-5700X3D_cd6e7fff29.jpg",
+  "label": "R7-5700X3D",
+  "sha256": "cd6e7fff29afa9899f9de4fb239e5529c6c150a19d834da7b8ef01b516f64d17",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700X3D\nEvidence: AMD Ryzen 7 5700X3D\nConfidence: high",
+  "truth": "Ryzen 7 5700X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5700X3D",
+   "seconds": 4.72
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X3D\\盒裝\\codex_r2_20261125_R7-5700X3D_e1b21ec4fc.jpg",
+  "label": "R7-5700X3D",
+  "sha256": "e1b21ec4fc3d76719330ce84ea066082d73fa248543e0284aebb7bd1d07fb362",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "Ryzen 7 5700X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 3.24
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_1854a09dd7.jpg",
+  "label": "R7-5700X",
+  "sha256": "1854a09dd7b18e2e0a6b183bd67d9c6b6ae799baec7b1d419de7c28fbf32fc56",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700X\nEvidence: AMD Ryzen 7 5700X\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5700X",
+   "seconds": 3.2
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_1b3309194a.jpg",
+  "label": "R7-5700X",
+  "sha256": "1b3309194a32edd3325f9560a53b4dc078126e559aaa7f2e218111e552387c65",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5000 Series\nEvidence: AMD RYZEN 5000 SERIES 7\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.05
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_4731e0a8c1.jpg",
+  "label": "R7-5700X",
+  "sha256": "4731e0a8c1085bf5c330742934a290f27e212109380c71b599dea016e1f75267",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 2.69
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_5f065d9563.jpg",
+  "label": "R7-5700X",
+  "sha256": "5f065d956383a2e7c420b31e7fb73bd4aa842afa3b11ee1dfcf97ab586404a70",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 5000 Series Processor 7\nEvidence: AMD Ryzen 5000 Series Processor 7\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 2.78
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_8a1a3eb50d.jpg",
+  "label": "R7-5700X",
+  "sha256": "8a1a3eb50db18047776cac0e1f55e5c8b094a3c8f66b93a88a744f6992b3cadc",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700X\nEvidence: AMD Ryzen 7 5700X\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5700X",
+   "seconds": 4.11
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_d4ebe6e0fa.jpg",
+  "label": "R7-5700X",
+  "sha256": "d4ebe6e0fa4be73d7c1ec432bea634339af7a39efad0d0d68674f30cd63c67f8",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700X\nEvidence: AMD Ryzen 7 5700X\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5700X",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5700X",
+   "seconds": 5.05
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_f48788101a.jpg",
+  "label": "R7-5700X",
+  "sha256": "f48788101ad41bd763e9006b0aef5a632375f45cf24fcc9fca9196e1d300f6ea",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-8700K\nEvidence: Intel Core i7-8700K\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-8700K",
+   "seconds": 2.72
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700X\\盒裝\\codex_r2_20261125_R7-5700X_f960a513fd.jpg",
+  "label": "R7-5700X",
+  "sha256": "f960a513fd8a0413455a8b34c559a58ec238bf64302c76665e1e4a637834076b",
+  "class": "legible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 7 7700X\nEvidence: AMD RYZEN 7 7700X 8 Core, 16 Cene, 16 Thread Processor 4.5 GHz Max Boost, 3.4 GHz Base Discrete Graphics Card Required\nConfidence: high",
+  "truth": "Ryzen 7 5700X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7700X",
+   "seconds": 6.8
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_01c6ce25b0.jpg",
+  "label": "R7-5700",
+  "sha256": "01c6ce25b0b98fbaba923498e9838442a1da41dbf9d123a2765feb92e0a89531",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700\nEvidence: AMD Ryzen 7 5700\nConfidence: high",
+  "truth": "Ryzen 7 5700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5700",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5700",
+   "seconds": 3.97
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_1e70944a3f.jpg",
+  "label": "R7-5700",
+  "sha256": "1e70944a3f1f2331add5725ce912ad057718a567da0be1fab15cf6054b4d722a",
+  "class": "legible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen™ 7 5700\nEvidence: AMD Ryzen™ 7 5700 8 Core, 16 Thread Processor, PCIe® 4.0, 4.6 GHz Max Boost, 3.7 GHz Base Discrete Graphics Card Included\nConfidence: high",
+  "truth": "Ryzen 7 5700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5700",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5700",
+   "seconds": 6.75
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_34a93f17e6.jpg",
+  "label": "R7-5700",
+  "sha256": "34a93f17e6fa3c1e23f8a3823a39aad931c70b7faba1f9e03ffe2b37a111278f",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700\nEvidence: AMD RYZEN 7 5700\nConfidence: high",
+  "truth": "Ryzen 7 5700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5700",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5700",
+   "seconds": 3.02
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_9857d4ecf1.jpg",
+  "label": "R7-5700",
+  "sha256": "9857d4ecf1e71a8ef7ecea8d97fc250ce65c82f21f5bad88575e092843965d86",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-8700K\nEvidence: Intel Core i7-8700K\nConfidence: high",
+  "truth": "Ryzen 7 5700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-8700K",
+   "seconds": 2.55
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_ac5eba71ce.jpg",
+  "label": "R7-5700",
+  "sha256": "ac5eba71ce09ae2b03acb3736cf53fe2cba606321fae4058018cb1ed1fbcd177",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700\nEvidence: AMD Ryzen 7 5700\nConfidence: high",
+  "truth": "Ryzen 7 5700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5700",
+   "seconds": 11.11
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_bb83f65c84.jpg",
+  "label": "R7-5700",
+  "sha256": "bb83f65c84296ec11e601ef41b159e727dfda80e0f8be147f14fd5055edd361f",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5700\nEvidence: AMD RYZEN 7 5700\nConfidence: high",
+  "truth": "Ryzen 7 5700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5700",
+   "seconds": 3.47
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5700\\盒裝\\codex_r2_20261125_R7-5700_fddbc18f52.jpg",
+  "label": "R7-5700",
+  "sha256": "fddbc18f52b6b30698d0d5279009d00e9d8865b431c32e9d1ac3bf5c264ac920",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Ryzen 5000 Series Processor\nEvidence: Ryzen 5000 Series Processor\nConfidence: high",
+  "truth": "Ryzen 7 5700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 4.25
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_r2_20261125_R7-5800X3D_2221bc25a7.jpg",
+  "label": "R7-5800X3D",
+  "sha256": "2221bc25a72378d013b4b14e5eddda70631fb078cf86aafb418d8b8a513719b3",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Apple M2\nEvidence: Apple M2\nConfidence: high",
+  "truth": "Ryzen 7 5800X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 2.44
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_r2_20261125_R7-5800X3D_4a0c29e211.jpg",
+  "label": "R7-5800X3D",
+  "sha256": "4a0c29e21113c8996b16bba11459caa6d77dceb349d777b7a7b723de7effa628",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5800X3D\nEvidence: AMD Ryzen 7 5800X3D\nConfidence: high",
+  "truth": "Ryzen 7 5800X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5800X3D",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5800X3D",
+   "seconds": 3.38
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_r2_20261125_R7-5800X3D_743f4e1db9.jpg",
+  "label": "R7-5800X3D",
+  "sha256": "743f4e1db95005ccd43d63cf028d36159a0006bb21edefca4062ef5afcb6b1b4",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5000 Series Processor\nEvidence: AMD RYZEN 7 5000 SERIES PROCESSOR\nConfidence: high",
+  "truth": "Ryzen 7 5800X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.77
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800X3D\\盒裝\\codex_r2_20261125_R7-5800X3D_ee29c9d824.jpg",
+  "label": "R7-5800X3D",
+  "sha256": "ee29c9d824ac73c56c7132f54719243086d940d641c7662985ed0d7fa8ce41be",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core 2 Duo E8400\nEvidence: Intel Core 2 Duo E8400\nConfidence: high",
+  "truth": "Ryzen 7 5800X3D",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.41
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_03e3421d98.jpg",
+  "label": "R7-5800XT",
+  "sha256": "03e3421d98bcc392e994ddad57f6a7fad52e6c2c34fd7ab08432bc3519375440",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5800XT\nEvidence: AMD RYZEN 7 5800XT\nConfidence: high",
+  "truth": "Ryzen 7 5800XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5800XT",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5800XT",
+   "seconds": 0.86
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_39f6a92532.jpg",
+  "label": "R7-5800XT",
+  "sha256": "39f6a925324bc493d55b02089e76cf66d796e74b3eb46808919a081b2e221895",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Ryzen 5000 Series Processor\nEvidence: Ryzen 5000 Series Processor\nConfidence: high",
+  "truth": "Ryzen 7 5800XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 0.72
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_9002c46277.jpg",
+  "label": "R7-5800XT",
+  "sha256": "9002c462771f9184530cf7253de204b05e165437bbd04b423967a3d9e5b4e3ff",
+  "class": "legible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 7 5800XT\nEvidence: AMD Ryzen™ 7 5800XT\nConfidence: high",
+  "truth": "Ryzen 7 5800XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5800XT",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5800XT",
+   "seconds": 0.94
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800XT\\盒裝\\codex_r2_20261125_R7-5800XT_ee0ef3b6d2.jpg",
+  "label": "R7-5800XT",
+  "sha256": "ee0ef3b6d26af5042b5c6c3e6f482d3ed8571178c7e2fe4525d8604aa49c3672",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5800XT\nEvidence: AMD Ryzen 7 5800XT\nConfidence: high",
+  "truth": "Ryzen 7 5800XT",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5800XT",
+   "seconds": 4.97
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_583e2cec5d.jpg",
+  "label": "R7-5800X",
+  "sha256": "583e2cec5d57bc785f43fd64d0a25733c0e20a8882cbc5b898eba4e0e570ab62",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "Ryzen 7 5800X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 2.55
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_75a21a3d19.jpg",
+  "label": "R7-5800X",
+  "sha256": "75a21a3d19a5bc62d21825524df613a52352e8970ce6f88c76001010885d0261",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5800X\nEvidence: AMD RYZEN 5800X\nConfidence: high",
+  "truth": "Ryzen 7 5800X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 5800X",
+   "seconds": 3.3
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_9e8c463dc1.jpg",
+  "label": "R7-5800X",
+  "sha256": "9e8c463dc11cd991224ae25c1fdc1f9bde6ca152709c15feed8eed8cc6c7443d",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "Ryzen 7 5800X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 2.5
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-5800X\\盒裝\\codex_r2_20261125_R7-5800X_e2cd0c67ce.jpg",
+  "label": "R7-5800X",
+  "sha256": "e2cd0c67ce96c95af3c2516e0ace458e869c9aacf889ad2f27f9dc4cf616bd09",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 5800X\nEvidence: AMD Ryzen 7 5800X\nConfidence: high",
+  "truth": "Ryzen 7 5800X",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 5800X",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 5800X",
+   "seconds": 9.56
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-7700\\盒裝\\codex_r2_20261125_R7-7700_37b7a47141.jpg",
+  "label": "R7-7700",
+  "sha256": "37b7a471410a6ef869855820eea942373c6bb578d4f7eb0b9455b3fd0b6c5afd",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 7700\nEvidence: AMD RYZEN 7700 SERIES PROCESSOR\nConfidence: high",
+  "truth": "Ryzen 7 7700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7700",
+   "seconds": 2.69
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-7700\\盒裝\\codex_r2_20261125_R7-7700_61e18da203.jpg",
+  "label": "R7-7700",
+  "sha256": "61e18da203267520d4b01748e73052a4d9eb98259827e77114a3b373cab0f5d0",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: AMD Ryzen 7 7700\nEvidence: AMD Ryzen 7 7700\nConfidence: high",
+  "truth": "Ryzen 7 7700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7700",
+   "seconds": 14.05
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-7700\\盒裝\\codex_r2_20261125_R7-7700_716f3398b9.jpg",
+  "label": "R7-7700",
+  "sha256": "716f3398b9eb256d6d56eda573d793db957d1d3efec8d2079a4551b017a38058",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 7700\nEvidence: AMD Ryzen 7 7700\nConfidence: high",
+  "truth": "Ryzen 7 7700",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7700",
+   "seconds": 1.41
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-8700F\\盒裝\\codex_r2_20261125_R7-8700F_eb248d1683.jpg",
+  "label": "R7-8700F",
+  "sha256": "eb248d1683cf924f01dfa3facd7983066ad26fae41409f3bbb3e89b053981972",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 8700F\nEvidence: AMD Ryzen 7 8700F\nConfidence: high",
+  "truth": "Ryzen 7 8700F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 8700F",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 8700F",
+   "seconds": 4.19
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R7-8700F\\盒裝\\codex_r2_20261125_R7-8700F_f1acb519cb.jpg",
+  "label": "R7-8700F",
+  "sha256": "f1acb519cb901979032879076b9cf9e142b256aaf3f2dba4f448626e56cd7037",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 8700F\nEvidence: AMD Ryzen 7 8700F\nConfidence: high",
+  "truth": "Ryzen 7 8700F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ryzen 7 8700F",
+   "method": "strict",
+   "gemmaModel": "Ryzen 7 8700F",
+   "seconds": 3.08
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R9-9950X3D2\\盒裝\\codex_r2_20261125_R9-9950X3D2_5c14dd9c7e.jpg",
+  "label": "R9-9950X3D2",
+  "sha256": "5c14dd9c7eb664c3035c9a1a3374ced7f439fb9da70092357a884edaba1434f9",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD RYZEN 5600X DUAL EDITION\nEvidence: AMD RYZEN 5600X\nConfidence: high",
+  "truth": "Ryzen 9 9950X3D2",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 1.0
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R9-9950X3D2\\盒裝\\codex_r2_20261125_R9-9950X3D2_c7cddba633.jpg",
+  "label": "R9-9950X3D2",
+  "sha256": "c7cddba633204f82e17fdf58ad32d851f7e5f43ceed7aab6f21abe65a2e44a56",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 9950X3D2\nEvidence: AMD Ryzen 9 9950X3D2 Dual Edition\nConfidence: high",
+  "truth": "Ryzen 9 9950X3D2",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 2.11
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\R9-9950X3D2\\盒裝\\codex_r2_20261125_R9-9950X3D2_d6d9770738.jpg",
+  "label": "R9-9950X3D2",
+  "sha256": "d6d9770738dd960b347e52c55ddcd2199d7fffed51872984f0a58cfcb8bd0f58",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 9950X3D Dual Edition\nEvidence: AMD Ryzen 9 9950X3D Dual Edition\nConfidence: high",
+  "truth": "Ryzen 9 9950X3D2",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 1.08
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_30f1156c19.jpg",
+  "label": "Ultra 5 225",
+  "sha256": "30f1156c19ca1c4bced2b3498bc03515491eeef204701ed610630382e754c0c0",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel® Processor\nEvidence: Intel® Processor\nConfidence: high",
+  "truth": "Ultra 5 225",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.31
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_d013fed3c2.jpg",
+  "label": "Ultra 5 225",
+  "sha256": "d013fed3c2083153c70d83188b3dd4c84dbe0eef8c89443e06fb930d9d188e5e",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra\nEvidence: Intel Core Ultra Series 2 225 LGA1851\nConfidence: high",
+  "truth": "Ultra 5 225",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 2.0
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_d19327ec4d.jpg",
+  "label": "Ultra 5 225",
+  "sha256": "d19327ec4dbdfc68b66f4ef0f768178288c63471933221b8b7f11cb302706b8a",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 5 225\nEvidence: Intel Core Ultra 5 225 SRQCZ L436H196\nConfidence: high",
+  "truth": "Ultra 5 225",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ultra 5 225",
+   "seconds": 3.38
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_e0629912d6.jpg",
+  "label": "Ultra 5 225",
+  "sha256": "e0629912d67c2d220bc258d3e874615fade75e9f535ffa53849e5d1b63ec04ad",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Intel Core i7-9700K / ASUS PRIME B450M-A WIFI-CSM\nEvidence: Intel Core i7-9700K\nConfidence: high",
+  "truth": "Ultra 5 225",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-9700K",
+   "seconds": 1.66
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_e9d4bfe147.jpg",
+  "label": "Ultra 5 225",
+  "sha256": "e9d4bfe1475bba29dbfa6402054899ff7a95ad501a9dbc692fc7a6eb738b33ef",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i5-12600K\nEvidence: Intel Core i5-12600K\nConfidence: high",
+  "truth": "Ultra 5 225",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-12600K",
+   "seconds": 8.01
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 225\\盒裝\\codex_r2_20261125_Ultra_5_225_f5c3044adf.jpg",
+  "label": "Ultra 5 225",
+  "sha256": "f5c3044adf7db7d038cf6f515b01378df822b929b86f66f6c113907f10596cab",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 5 225\nEvidence: Intel Core Ultra 5 225 LGA1851\nConfidence: high",
+  "truth": "Ultra 5 225",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ultra 5 225",
+   "seconds": 9.05
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 235\\盒裝\\codex_r2_20261125_Ultra_5_235_724b3dc7eb.jpg",
+  "label": "Ultra 5 235",
+  "sha256": "724b3dc7ebfea075dc59cd718efd41661219e919bde79d616ee6e58bb999a072",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 5\nEvidence: Intel Core Ultra Series 2 235\nConfidence: high",
+  "truth": "Ultra 5 235",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 4.25
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_20261124_Ultra_5_250K_Plus_408bbb8b66.jpg",
+  "label": "Ultra 5 250K Plus",
+  "sha256": "408bbb8b665f90e4fc014cc5c855099243981e92d467ba1c596f30d4ea2e1955",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 5 250K Plus\nEvidence: INTEL CORE ULTRA 5 250K PLUS SA4UZ V552G556\nConfidence: high",
+  "truth": "Ultra 5 250K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ultra 5 250K Plus",
+   "seconds": 4.03
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_27ec027896.webp",
+  "label": "Ultra 5 250K Plus",
+  "sha256": "27ec02789607c3e6b165c2fa97d35cab60f87722a1a7005f3143ef63170926f1",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 7 370K Plus\nEvidence: Intel Core Ultra 7 370K Plus\nConfidence: high",
+  "truth": "Ultra 5 250K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ultra 7 370K Plus",
+   "seconds": 3.55
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_4149112e95.webp",
+  "label": "Ultra 5 250K Plus",
+  "sha256": "4149112e95b5184caf7c664b36dd2866c98dd5f9296e795b890ed2024e93dfef",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "Ultra 5 250K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 2.58
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_5ec9c63cb3.webp",
+  "label": "Ultra 5 250K Plus",
+  "sha256": "5ec9c63cb321af1d272a0b1f950cc6db1508e733daf01ea02bb1c0d1a6e35020",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 7 270K Plus\nEvidence: INTEL CORE ULTRA 7 270K PLUS\nConfidence: high",
+  "truth": "Ultra 5 250K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ultra 7 270K Plus",
+   "seconds": 3.91
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 5 250K Plus\\盒裝\\codex_r2_20261125_Ultra_5_250K_Plus_a57e572fec.jpg",
+  "label": "Ultra 5 250K Plus",
+  "sha256": "a57e572fecaee1b885791119de945c1d01f1a47e0f4dbf01f0c138508a2577b5",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Trident Z5 RGB\nEvidence: Trident Z5 RGB\nConfidence: high",
+  "truth": "Ultra 5 250K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 1.97
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 7 270K Plus\\散片\\codex_20261124_Ultra_7_270K_Plus_9a13ea2ffd.jpg",
+  "label": "Ultra 7 270K Plus",
+  "sha256": "9a13ea2ffd44d784fad266463fcb25689d7af2acd8f3255889f51bbc23fe8f8c",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 7 270K Plus\nEvidence: INTEL CORE ULTRA 7 270K PLUS SA4V6 V552G523\nConfidence: high",
+  "truth": "Ultra 7 270K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ultra 7 270K Plus",
+   "seconds": 4.64
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 7 270K Plus\\盒裝\\codex_r2_20261125_Ultra_7_270K_Plus_20b041a911.jpg",
+  "label": "Ultra 7 270K Plus",
+  "sha256": "20b041a91150389f598b58649a1829455c363dc6163c797db0ecfef7a580f049",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 7-235U\nEvidence: Intel Core Ultra 7-235U\nConfidence: high",
+  "truth": "Ultra 7 270K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 1.49
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 7 270K Plus\\盒裝\\codex_r2_20261125_Ultra_7_270K_Plus_8a648d53d3.jpg",
+  "label": "Ultra 7 270K Plus",
+  "sha256": "8a648d53d3589b6e1c244b505dac3f56dc0b1cbf8fef3ad9ac1e4041df74d88d",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Intel Core Ultra 7 270K Plus SA4V6 V552G523\nEvidence: INTEL CORE ULTRA 7 270K PLUS SA4V6 V552G523\nConfidence: high",
+  "truth": "Ultra 7 270K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 2.66
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 7 270K Plus\\盒裝\\codex_r2_20261125_Ultra_7_270K_Plus_d0a199465c.webp",
+  "label": "Ultra 7 270K Plus",
+  "sha256": "d0a199465cf9e18d1b3953c539932829342baffc48001bb3fd8e0a234c021f44",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Intel Core Ultra 7 1708 Plus\nEvidence: Intel Core Ultra 7 1708 Plus S44VG V52G521\nConfidence: high",
+  "truth": "Ultra 7 270K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "Ultra 7 270K Plus",
+   "method": "strict",
+   "gemmaModel": null,
+   "seconds": 2.69
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 7 270K Plus\\盒裝\\codex_r2_20261125_Ultra_7_270K_Plus_db5b3a1d96.webp",
+  "label": "Ultra 7 270K Plus",
+  "sha256": "db5b3a1d9680c9d77d190defca449319f905261a86ee760aaffdd8e7c53cffde",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: i7-12700K\nConfidence: high",
+  "truth": "Ultra 7 270K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 2.75
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 7 270K Plus\\盒裝\\codex_r2_20261125_Ultra_7_270K_Plus_e1639b7db0.jpg",
+  "label": "Ultra 7 270K Plus",
+  "sha256": "e1639b7db0162bfa0dea2ad3b5746b373044c300cb3dca8c088fb5cd696a8aea",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 7-230U Plus\nEvidence: Intel Core Ultra 7-230U Plus\nConfidence: high",
+  "truth": "Ultra 7 270K Plus",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 6.53
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_2e58666d4f.jpg",
+  "label": "Ultra 9 285K",
+  "sha256": "2e58666d4fda4dd5c964c85be49df1b9a506459d2d035bbc1f8a5f0bec1eb196",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra\nEvidence: Intel Core Ultra\nConfidence: high",
+  "truth": "Ultra 9 285K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.36
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 9 285K\\盒裝\\codex_r2_20261125_Ultra_9_285K_97adff9c2d.jpg",
+  "label": "Ultra 9 285K",
+  "sha256": "97adff9c2d5e61ce0643227c790989b01cbb71c4cc8cf6416f3c3eed73d6b477",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 9\nEvidence: Intel Core Ultra 9 28K SRQD5 L434G455\nConfidence: high",
+  "truth": "Ultra 9 285K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 2.62
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\Ultra 9 285\\盒裝\\codex_r2_20261125_Ultra_9_285_04999f30c9.jpg",
+  "label": "Ultra 9 285",
+  "sha256": "04999f30c94997cc8cd39868cc51561e800a32e7dc14531ba50736c4a03121ca",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core Ultra 9 285\nEvidence: INTEL CORE ULTRA 9 285 SRQD4 V625G780\nConfidence: high",
+  "truth": "Ultra 9 285",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ultra 9 285",
+   "seconds": 2.59
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i3-14100F\\散片\\codex_20261124_i3-14100F_dd2d84636e.jpg",
+  "label": "i3-14100F",
+  "sha256": "dd2d84636ed498568915ee3b9088bbc49fd595bc6023a4168728562d6d1931f8",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: i3-14180F\nEvidence: i3-14180F SRMX2 X345Q271\nConfidence: high",
+  "truth": "i3-14100F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i3-14180F",
+   "seconds": 4.55
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i3-14100F\\散片\\codex_20261124_i3-14100F_fbbcfbaaea.jpg",
+  "label": "i3-14100F",
+  "sha256": "fbbcfbaaea223c7e624bba88b894024c86961c0d4b0f55c999bb49bb71081ccb",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i3-14100F\nEvidence: INTEL(R) CORE(TM) i3\nConfidence: high",
+  "truth": "i3-14100F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i3-14100F",
+   "method": "strict",
+   "gemmaModel": "i3-14100F",
+   "seconds": 2.8
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i5-13600KF\\散片\\codex_20261124_i5-13600KF_ae8138b96b.jpg",
+  "label": "i5-13600KF",
+  "sha256": "ae8138b96bd859b42c698f739304eace6a615035e3c0b86536310b1aeed6ea36",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i5-13600KF\nEvidence: i5-13600KF\nConfidence: high",
+  "truth": "i5-13600KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i5-13600KF",
+   "method": "strict",
+   "gemmaModel": "i5-13600KF",
+   "seconds": 1.92
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i5-13600KF\\散片\\codex_20261124_i5-13600KF_ec9c4c1f73.jpg",
+  "label": "i5-13600KF",
+  "sha256": "ec9c4c1f7357350f887dd126d8d195d21bd5d456c65f182a2aa2760bb8ab738e",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Intel Core i5-13600KF\nEvidence: Intel Core i5-13600KF S9MB X399F878\nConfidence: high",
+  "truth": "i5-13600KF",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-13600KF",
+   "seconds": 4.41
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_045973dcf8.jpg",
+  "label": "i5-14400",
+  "sha256": "045973dcf825d6d9bbe1e0e2f447867b8050a4350528bf9628e2bd0d0e36d522",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: i5-14400\nEvidence: i5-14400, 20MB Cache, LGA1700\nConfidence: high",
+  "truth": "i5-14400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-14400",
+   "seconds": 4.52
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_67546d113d.jpg",
+  "label": "i5-14400",
+  "sha256": "67546d113d3b33a90ce2a4b759b956a77736d2f83f4be18db69b3c6075786ae2",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel® Processor with Intel® Thermolösung\nEvidence: Intel® Prozessor mit Intel® Thermolösung\nConfidence: high",
+  "truth": "i5-14400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 7.72
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_78a0ba9d0c.jpg",
+  "label": "i5-14400",
+  "sha256": "78a0ba9d0cd4659af1e60137fdda86dfe88f35ff4fdade88e5ebd5282b75ff4f",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i5-13600K\nEvidence: Intel Core i5-13600K\nConfidence: high",
+  "truth": "i5-14400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-13600K",
+   "seconds": 3.33
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_90a2602406.jpg",
+  "label": "i5-14400",
+  "sha256": "90a260240617afae86c0ae9c2a352486549ea4e4bb3bc4b7961e4a8a30a7c19c",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700\nEvidence: i7-12700\nConfidence: high",
+  "truth": "i5-14400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700",
+   "seconds": 7.31
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_d5fe2f34c9.jpg",
+  "label": "i5-14400",
+  "sha256": "d5fe2f34c989d84bae8be4f16e703ea42eb7cac94279840d9fc4fecdeeb9179c",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-13700K\nEvidence: Intel Core i7-13700K\nConfidence: high",
+  "truth": "i5-14400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-13700K",
+   "seconds": 4.22
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i5-14400\\盒裝\\codex_r2_20261125_i5-14400_d79a6f7b62.jpg",
+  "label": "i5-14400",
+  "sha256": "d79a6f7b62f5505031e47456600236b8fd350ec00fd9e73b019c81eb8ed23ba8",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i5-14400\nEvidence: i5-14400 14TH GEN\nConfidence: high",
+  "truth": "i5-14400",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-14400",
+   "seconds": 5.56
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_0e204697cb.jpg",
+  "label": "i9-12900KS",
+  "sha256": "0e204697cb3667d6acb649d69cdc1ad559745d729bf62e9a61828e94d0e2348c",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel® 600 Series\nEvidence: Intel® 600 Series\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 8.98
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_179b8eb0d8.jpg",
+  "label": "i9-12900KS",
+  "sha256": "179b8eb0d8a6f8c903490754ff9131b803852717607e8969d7510970d344c18c",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: I9-12900KS\nEvidence: I9-12900KS, 30MB Cache, LGA1700\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900KS",
+   "seconds": 4.7
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_1937d99ba9.jpg",
+  "label": "i9-12900KS",
+  "sha256": "1937d99ba99c20810ffb1b8b4e5f38435201926d682c7cc61d7a8c52876afad9",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 9 7950X3D\nEvidence: AMD RYZEN 9 7950X3D\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 7950X3D",
+   "seconds": 0.89
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_5e7d417997.jpg",
+  "label": "i9-12900KS",
+  "sha256": "5e7d41799758f49b3addc22cdc0b0ceb4a7e49b2c801f8ab2bd93c5851321967",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-12900KS\nEvidence: i9-12900KS LGA1700\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900KS",
+   "seconds": 9.19
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_5f83a5e6cc.jpg",
+  "label": "i9-12900KS",
+  "sha256": "5f83a5e6cc0ce9a9b9719bfe0a880552dbfcd17fa4cbd27ba70723041295eb5b",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 2.77
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_65a3c4fc96.jpg",
+  "label": "i9-12900KS",
+  "sha256": "65a3c4fc96bbb80941dda3a1d7f7b1f4573ed9f77fb5623a589cfc1d0aec2c1e",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900KS\nEvidence: i9-12900KS\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900KS",
+   "seconds": 1.45
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_a5b16c57bf.jpg",
+  "label": "i9-12900KS",
+  "sha256": "a5b16c57bf78c16afeacbd0648b7b161e6c7340ca8c06e288a96509cb7d4e035",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 1.0
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_c2e33eb001.jpg",
+  "label": "i9-12900KS",
+  "sha256": "c2e33eb001dfb3d64426f24851d3063d7e9fa4585e7ebfd75c266802a0821173",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: MA290R-001\nEvidence: MA290R-001\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 0.91
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_d488c9f673.jpg",
+  "label": "i9-12900KS",
+  "sha256": "d488c9f673181a306e8992ced9017cc6d08fff4eb742d48194c9720931bc3257",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900K\nEvidence: Intel Core i9 12th Gen\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900K",
+   "seconds": 4.44
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_20261125_i9-12900KS_e54b745cd4.jpg",
+  "label": "i9-12900KS",
+  "sha256": "e54b745cd4c8a0dbb834bd4ac14d415a3c8e0d1d0d5bbee3fa776977a0e42fb3",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900KS\nEvidence: Intel Core i9-12900KS\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900KS",
+   "seconds": 3.61
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_r2_20261125_i9-12900KS_09405d7128.jpg",
+  "label": "i9-12900KS",
+  "sha256": "09405d71283b4ecee81e3a84c58b499cb77cb21746c04d16c8f59f6f55e5901d",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-8700K\nEvidence: Intel Core i7-8700K\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-8700K",
+   "seconds": 2.64
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_r2_20261125_i9-12900KS_129a9d91e1.jpg",
+  "label": "i9-12900KS",
+  "sha256": "129a9d91e1293ea61ee3e53a6836975404247ab1761141daf3a10239c38be6f9",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900K\nEvidence: Intel Core i9-12900K SRLDD V1503381 (S)\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900KS",
+   "method": "strict",
+   "gemmaModel": "i9-12900K",
+   "seconds": 3.5
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_r2_20261125_i9-12900KS_1612bb6f3b.jpg",
+  "label": "i9-12900KS",
+  "sha256": "1612bb6f3b7915e20d5c3fb2b2519c6ab706e154129b6ff1c581c4898dc12257",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-12900KS\nEvidence: i9-12900KS\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900KS",
+   "seconds": 3.49
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900KS\\盒裝\\codex_r2_20261125_i9-12900KS_377d4ee249.jpg",
+  "label": "i9-12900KS",
+  "sha256": "377d4ee249d39c04141b4254c268b2d0a9fed997acffe2c87fe1b0a4c6008465",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel® Core™ i9-12900K SR1DD\nEvidence: Intel® Core™ i9-12900K SR1DD\nConfidence: high",
+  "truth": "i9-12900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 8.39
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_10b7b49c58.jpg",
+  "label": "i9-12900K",
+  "sha256": "10b7b49c5842810c3432a90fc954fc74cbbd4e47a6f87f7d254d4adf2fe15866",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900K\nEvidence: 12900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900K",
+   "seconds": 7.41
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_1508e89fac.jpg",
+  "label": "i9-12900K",
+  "sha256": "1508e89fac61c2f0bdf66d9cd37566dfcf81acbd7e9533b9c0046a7a398bd9a0",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: i9-12900K\nEvidence: i9-12900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900K",
+   "seconds": 7.97
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_31bb32ae5c.jpg",
+  "label": "i9-12900K",
+  "sha256": "31bb32ae5ca56e586a6b0332eebc0e1ea1c3b8062ef2c1a646cce6de289217c1",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Ryzen 7 7700X\nEvidence: Ryzen 7 7700X\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7700X",
+   "seconds": 3.55
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_7e301e3e66.jpg",
+  "label": "i9-12900K",
+  "sha256": "7e301e3e66dce537d83406cca7f1d892cd31afda84b033ed41784019c9f7e51d",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-12900K\nEvidence: i9-12900K SRL4H V136J566\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900K",
+   "method": "strict",
+   "gemmaModel": "i9-12900K",
+   "seconds": 1.77
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_85e751fe86.jpg",
+  "label": "i9-12900K",
+  "sha256": "85e751fe865b0727c9d6b6d4dc9d239d72c7d29cd463595e0562591f41af333d",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 1.16
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_866273cd88.jpg",
+  "label": "i9-12900K",
+  "sha256": "866273cd8838013c9ead2c79f3dc66d133069efa3f15fa70371f2f9156c777da",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900K\nEvidence: i9 12TH GEN CORE UNLOCKED\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900K",
+   "seconds": 7.81
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_aa97ae03a8.jpg",
+  "label": "i9-12900K",
+  "sha256": "aa97ae03a8975c0c9edde90c4f990d9458c1fae1fb5a5fa886848e73a1f5c963",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-12900K\nEvidence: i9-12900K SRL4H X145L679 (E4)\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900K",
+   "seconds": 7.23
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_c367f203c6.jpg",
+  "label": "i9-12900K",
+  "sha256": "c367f203c627d065cce254aa0136c1610b39c9ed8b60c0921595dfa6daf6a08a",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 3.77
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_20261125_i9-12900K_c90092cc62.jpg",
+  "label": "i9-12900K",
+  "sha256": "c90092cc622180094b0337b8507acaed4b8d0bad9c07a070f78d8721c3ba9db5",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900K\nEvidence: Intel Core i9-12900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900K",
+   "seconds": 8.22
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_0a9e830e27.jpg",
+  "label": "i9-12900K",
+  "sha256": "0a9e830e272f89651652ff655958e379c98861e5146abd8417010dc64fdf1b11",
+  "class": "notLegible",
+  "analysis": "Category: motherboard\nModel: Intel C612\nEvidence: Intel C612\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": false,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.56
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_0d6e38c6ee.jpg",
+  "label": "i9-12900K",
+  "sha256": "0d6e38c6eedca8144d4c35ebfb98dd003bdd7e071153ccb9057e7f61f3e2405e",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 3.62
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_28693dea50.jpg",
+  "label": "i9-12900K",
+  "sha256": "28693dea500221c66c260f36c77b8244d773b505f828a853fd9d1d378cde2345",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: i7-12700K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 6.88
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_28bf5666c3.jpg",
+  "label": "i9-12900K",
+  "sha256": "28bf5666c3d5d77f00de2e9537467785cf059a7deece3277b5fa50a718578275",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 2.64
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_29a4a91535.jpg",
+  "label": "i9-12900K",
+  "sha256": "29a4a91535476086d4c62ad7f8008e819d9f30c8d8443adc8135fc0703b7865f",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K 13th GEN\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 4.48
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_369b1902ed.jpg",
+  "label": "i9-12900K",
+  "sha256": "369b1902ed571da3a8d3d287596ad9c45c676fbf91c68838bc40cb974e86a5ca",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 6.3
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_43a3022495.jpg",
+  "label": "i9-12900K",
+  "sha256": "43a3022495d8a46d0dbdc27f570875006bdb7105d1853e62322b58acf4ea4fb3",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900K UNLOCK\nEvidence: Intel Core i9 12900K UNLOCK\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 2.67
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_4fb96e4558.jpg",
+  "label": "i9-12900K",
+  "sha256": "4fb96e45580193268d12003ae83a33ad93f8fe9c34db81037603d7dec9aa0a3b",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 4.44
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_58b4112173.jpg",
+  "label": "i9-12900K",
+  "sha256": "58b4112173d7ddf23b62367002662bca92690a749067ceaa52e3291b48797c95",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900K\nEvidence: i9 12TH GEN CORE UNLOCKED\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900K",
+   "seconds": 7.67
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_5a592841a3.jpg",
+  "label": "i9-12900K",
+  "sha256": "5a592841a384d3f4df23b2f724f89f23fa7f75d213d444235f7ebb28a1cd61c9",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900K\nEvidence: i9-12900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900K",
+   "seconds": 5.39
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_6771f97e7f.jpg",
+  "label": "i9-12900K",
+  "sha256": "6771f97e7f6306a210a8b339cdaa46fa61aebfd2a56c4a335a4098378cf8787f",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Intel Core i9-9900K\nEvidence: Intel Core i9-9900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-9900K",
+   "seconds": 3.72
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_84cb0941a5.jpg",
+  "label": "i9-12900K",
+  "sha256": "84cb0941a568a9c09279452f317aa69c4b03bce9844dfc37efa37652cfbf34f1",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 2.81
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_8708ea5472.jpg",
+  "label": "i9-12900K",
+  "sha256": "8708ea547255822e0bd314f0d0a9bcab005268c01cef286220e0eb37af5d8861",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-9290K\nEvidence: i9-9290K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-9290K",
+   "seconds": 6.16
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_db50bd5101.jpg",
+  "label": "i9-12900K",
+  "sha256": "db50bd510126c7019ab29717f843b722cb1c8883d40becf843a9e12960c4485a",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-12900K\nEvidence: i9-12900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900K",
+   "method": "strict",
+   "gemmaModel": "i9-12900K",
+   "seconds": 5.73
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_de0a856c77.jpg",
+  "label": "i9-12900K",
+  "sha256": "de0a856c77fe04d7699b47f4f553bcbdf12945f527e34e198ecfd730e31f9d0a",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-12900K\nEvidence: i9-12900K LGA1700\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900K",
+   "method": "strict",
+   "gemmaModel": "i9-12900K",
+   "seconds": 2.27
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_de7f44fbaa.jpg",
+  "label": "i9-12900K",
+  "sha256": "de7f44fbaa0f26aaac29b8bb6594b08b530a47321d92013e88b1a6edbe4adaaf",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-12900K\nEvidence: i9-12900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-12900K",
+   "method": "strict",
+   "gemmaModel": "i9-12900K",
+   "seconds": 3.67
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_e6a2be3ab0.jpg",
+  "label": "i9-12900K",
+  "sha256": "e6a2be3ab0c0aa036643cab61dd76b48dfe14c28586e115216643e8251b64176",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12th Gen\nEvidence: Intel Core i9-12th Gen\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.02
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900K\\盒裝\\codex_r2_20261125_i9-12900K_fcbb28a10f.jpg",
+  "label": "i9-12900K",
+  "sha256": "fcbb28a10f845ed73e5b0e7ce07ee2da1ffff99721a3f1b7101821e704985f45",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-12900K\nEvidence: i9-12900K\nConfidence: high",
+  "truth": "i9-12900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900K",
+   "seconds": 3.55
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-12900\\盒裝\\codex_r2_20261125_i9-12900_58bededbbb.jpg",
+  "label": "i9-12900",
+  "sha256": "58bededbbb8b75323777047cda14c06de7c2eaed034ad391295d4c18dfa30b5d",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: i9-12900\nEvidence: i9-12900 LGA1700\nConfidence: high",
+  "truth": "i9-12900",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-12900",
+   "seconds": 3.95
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_55d6810b9e.jpg",
+  "label": "i9-13900KS",
+  "sha256": "55d6810b9e81d13927a5cec5d11cabff041036d3fb2333b9ee07a7c50591c2c2",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900KS\nEvidence: Intel Core i9-13900KS SRMBX\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-13900KS",
+   "method": "strict",
+   "gemmaModel": "i9-13900KS",
+   "seconds": 3.34
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_692b287534.jpg",
+  "label": "i9-13900KS",
+  "sha256": "692b28753425fdfac0c6571cca861ea1bbcd1754944b9e2273e249a6760d9037",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: i9 13th GEN UNLOCKED SPECIAL EDITION\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 3.94
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_20261125_i9-13900KS_8b929bc1e3.jpg",
+  "label": "i9-13900KS",
+  "sha256": "8b929bc1e3c644da79a72ce88cb65babfefaccc661d1ae2effe2b08beee4f8a9",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-8700K\nEvidence: Intel Core i7-8700K\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-8700K",
+   "seconds": 1.27
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_0dc20e1366.jpg",
+  "label": "i9-13900KS",
+  "sha256": "0dc20e13660573e97847163d26c8c1ce478396c981dd514e0e0c14ade13d7f20",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-11700K\nEvidence: Intel Core i7-11700K\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-11700K",
+   "seconds": 2.55
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_14d68ac9e4.jpg",
+  "label": "i9-13900KS",
+  "sha256": "14d68ac9e43b3d5b41045351ca7efed4d95159940113d04022f76f514415a99b",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-8700K\nEvidence: Intel Core i7-8700K\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-8700K",
+   "seconds": 2.27
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_28f0834bd4.jpg",
+  "label": "i9-13900KS",
+  "sha256": "28f0834bd4e8252dc648eb585b0450e6231b49f8b1df64026ab02b9cf0f2362a",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: i9-13900K\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 7.16
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_69d15cb49d.jpg",
+  "label": "i9-13900KS",
+  "sha256": "69d15cb49d6fe3bb0e89bc9a87d0e586cd0c3f5e771c9fce17d08bc695c99713",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900KS\nEvidence: Intel Core i9-13900KS\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-13900KS",
+   "method": "strict",
+   "gemmaModel": "i9-13900KS",
+   "seconds": 3.66
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_6ff6b2caa1.jpg",
+  "label": "i9-13900KS",
+  "sha256": "6ff6b2caa172066c907ce910835adf41d21acbc0ad0239738e64fae5dfd0791e",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-6700K\nEvidence: Intel Core i7-6700K\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-6700K",
+   "seconds": 3.33
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_8236e51cde.jpg",
+  "label": "i9-13900KS",
+  "sha256": "8236e51cde48c109c9344d2352a0c47f760392aaf9d102da9fdc678ee5264136",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-13900KS\nEvidence: i9-13900KS SRMBX X323L907 e4\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-13900KS",
+   "method": "strict",
+   "gemmaModel": "i9-13900KS",
+   "seconds": 2.39
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_a716be5703.png",
+  "label": "i9-13900KS",
+  "sha256": "a716be57033267c8dcc7942b16dcb37ebb44bdea76e2fa5014ffbf5dc1f843e9",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900KS\nEvidence: i9-13900KS SRMDX X248H970 C\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900KS",
+   "seconds": 3.17
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900KS\\盒裝\\codex_r2_20261125_i9-13900KS_f7215bdba8.jpg",
+  "label": "i9-13900KS",
+  "sha256": "f7215bdba84d860416cf547e5f69ef31c18b26061da6c164e8cab3962831b952",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-13900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 5.28
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_01e4e43f08.jpg",
+  "label": "i9-13900K",
+  "sha256": "01e4e43f0840bfb8e3a99b44bc6a4af4c546cd112892d9b08c0343d8c226ee07",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Core i9-13900K\nEvidence: Core i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 1.44
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_0287791817.jpg",
+  "label": "i9-13900K",
+  "sha256": "02877918173522976668397ab8d583040a03097107d0234e7e8567704d3eda77",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: AMD Ryzen 7 7800X3D\nEvidence: AMD RYZEN 7 7800X3D\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 7 7800X3D",
+   "seconds": 3.56
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_15eb6865e6.jpg",
+  "label": "i9-13900K",
+  "sha256": "15eb6865e631fb26c414169484f164a441496507cbf3889e42e055d004bfe9ce",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: i9-13900K\nEvidence: i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-13900K",
+   "method": "strict",
+   "gemmaModel": "i9-13900K",
+   "seconds": 3.44
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_19a8d0f605.jpg",
+  "label": "i9-13900K",
+  "sha256": "19a8d0f605ea85b43dfb9eb36dc55931856b1572659e6abec96e4b4ed4dedcf3",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-13900K\nEvidence: i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-13900K",
+   "method": "strict",
+   "gemmaModel": "i9-13900K",
+   "seconds": 2.91
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_1d62496850.jpg",
+  "label": "i9-13900K",
+  "sha256": "1d62496850806c020036c50e9e8ae1fb2e6edbdcf1ee0d8abe3fee0cd23d6c7c",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K UNLOCKED 13TH GEN\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 7.88
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_363b047081.jpg",
+  "label": "i9-13900K",
+  "sha256": "363b0470811075e05f86d7edfa3ed788729e722e51761b87078d27c6b35a7bdd",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 5.42
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_3a87c26d8b.jpg",
+  "label": "i9-13900K",
+  "sha256": "3a87c26d8baaab2fafcc61373ab6951287183985f972e37efb30bdeb3399e424",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 4.52
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_4a10dd5780.jpg",
+  "label": "i9-13900K",
+  "sha256": "4a10dd57807427914ce8cdd10e14a1e4de5e76bde37b4aa1cb941d36add63255",
+  "class": "notLegible",
+  "analysis": "Category: CPU|graphics card|motherboard|memory|unknown\nModel: Ryzen 9 7950X3D\nEvidence: Ryzen 9 7950X3D\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "Ryzen 9 7950X3D",
+   "seconds": 0.84
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_5721e608a6.jpg",
+  "label": "i9-13900K",
+  "sha256": "5721e608a661fdf01748e62f9f8dcd4f5bedc5f07b0588079e2106eea20deedf",
+  "class": "notLegible",
+  "analysis": "Category: motherboard|memory|unknown\nModel: Intel C602\nEvidence: Intel C602\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": false,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 0.56
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_5768f36fe7.jpg",
+  "label": "i9-13900K",
+  "sha256": "5768f36fe7c0b875fdc655d6ecfb274eb71230ccdd4f7d37d16e5b29b80870b6",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-9900K\nEvidence: Intel Core i9-9900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-9900K",
+   "seconds": 4.66
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_68b3f88597.jpg",
+  "label": "i9-13900K",
+  "sha256": "68b3f88597a088c3021a84b4e3ccee880f6ba5868d9c5e0e480f4c09acab3e1c",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 1.81
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_6b6b6ac031.jpg",
+  "label": "i9-13900K",
+  "sha256": "6b6b6ac031fe60ccc2ca3de3d92a5f4bff74f42250eb5611d9fb8752f9daca0e",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K UNLOCKED\nEvidence: Intel Core i9-13900K UNLOCKED 13TH GEN\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 0.53
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_70ea05dc36.jpg",
+  "label": "i9-13900K",
+  "sha256": "70ea05dc369a77564844ec55e58f6c103614e0bb51582e7dc12273b2ae83d5a3",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-13900K",
+   "method": "strict",
+   "gemmaModel": "i9-13900K",
+   "seconds": 0.62
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_76dbaac342.jpg",
+  "label": "i9-13900K",
+  "sha256": "76dbaac3420425d53b108a17506bf35722dd2d9fcd49d304b2df41bc90bdfa34",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i5-13600K\nEvidence: i5-13600K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i5-13600K",
+   "seconds": 0.83
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_7b5e8089ea.jpg",
+  "label": "i9-13900K",
+  "sha256": "7b5e8089ea364959b1b60a5d114e0b76ab3b714c80e67aede14bc7b72cfd73b4",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Nocturne S14\nEvidence: Intel Nocturne S14\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.42
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_7c1620bc3f.jpg",
+  "label": "i9-13900K",
+  "sha256": "7c1620bc3f95eeeb6c747d306481059137945af7706e0c43bd04c73e4bbc021f",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K SRDH\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 0.66
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_93b4dae621.jpg",
+  "label": "i9-13900K",
+  "sha256": "93b4dae621f4b6e81f7da61624174bea3d7601837961e08b654719a20f3340b8",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 0.59
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_b0de9da87f.jpg",
+  "label": "i9-13900K",
+  "sha256": "b0de9da87fb1a1d0d702ceab01aee4ed68aff107c98891d860f807e4c8a5b899",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-8700K\nEvidence: Intel Core i7-8700K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-8700K",
+   "seconds": 0.55
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_bd15d3e0bd.jpg",
+  "label": "i9-13900K",
+  "sha256": "bd15d3e0bde4b298824b44c3117fdb1d656425db5b471415be69e933f08c7c43",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 3.33
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_c25ccdde28.jpg",
+  "label": "i9-13900K",
+  "sha256": "c25ccdde2846e3bacfb96aed9bdece67d124d30cec75737bb771a93212becb77",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 1.56
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_c64cde8278.jpg",
+  "label": "i9-13900K",
+  "sha256": "c64cde8278da1a603937b516840717f6960e84762c2ef840cc5f43e090017b62",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K UNLOCKED 13TH GEN\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 6.99
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_dbd4de5cd8.jpg",
+  "label": "i9-13900K",
+  "sha256": "dbd4de5cd85783afc0fb0e4d1f121e58db16906977f1a6442697e3a753c43977",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 3.38
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_eb33c9a4f7.jpg",
+  "label": "i9-13900K",
+  "sha256": "eb33c9a4f7a68f1ea00bb62f7c1afd5bbee8a94d373f6816746de3a0f0674bf0",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: Intel Core i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 6.73
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_f00b2da2dd.jpg",
+  "label": "i9-13900K",
+  "sha256": "f00b2da2dd96c58f3902051f9b4d28b6a2a0e4e51be27c390a9c7cfd3f88abec",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 3.34
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_f0fd9d54cc.jpg",
+  "label": "i9-13900K",
+  "sha256": "f0fd9d54cc743e65854c9e808722c10e86c175ca58aaadecf61be2d23ab3a634",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-8700K\nEvidence: i7-8700K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-8700K",
+   "seconds": 3.34
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_f29d575eca.jpg",
+  "label": "i9-13900K",
+  "sha256": "f29d575eca54ab0eae17bdcf373bfed8555b730fc42f37bb9710b0883f1802d3",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-13900K\nEvidence: i9-13900K\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-13900K",
+   "seconds": 7.78
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-13900K\\盒裝\\codex_r2_20261125_i9-13900K_f41948f51f.jpg",
+  "label": "i9-13900K",
+  "sha256": "f41948f51faa656660a720a11b641d5661adf508c71227776a03bd7f04ab9bb8",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core 2 Quad Q9650\nEvidence: Q9650\nConfidence: high",
+  "truth": "i9-13900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": null,
+   "seconds": 3.41
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-14900F\\盒裝\\codex_r2_20261125_i9-14900F_2894295c42.webp",
+  "label": "i9-14900F",
+  "sha256": "2894295c42e831b11ebfc5583b9c164566584622801dc07ece557661358ef2ed",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-14900F\nEvidence: i9-14900F LGA1700\nConfidence: high",
+  "truth": "i9-14900F",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-14900F",
+   "method": "strict",
+   "gemmaModel": "i9-14900F",
+   "seconds": 3.28
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_20261124_i9-14900KS_7359548601.jpg",
+  "label": "i9-14900KS",
+  "sha256": "7359548601b77e1c35d9b0b9c479747ed17c105e95f520b26816a3272319b0d7",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i9-14900KS\nEvidence: Intel Core i9-14900KS SN7R X346P379\nConfidence: high",
+  "truth": "i9-14900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-14900KS",
+   "seconds": 1.27
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_r2_20261125_i9-14900KS_d685c99f3e.jpg",
+  "label": "i9-14900KS",
+  "sha256": "d685c99f3e7415905685963d382869c7cc0cb8363e59115546099ce7b06aa3f0",
+  "class": "notLegible",
+  "analysis": "Category: CPU\nModel: Intel Core i7-12700K\nEvidence: Intel Core i7-12700K\nConfidence: high",
+  "truth": "i9-14900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i7-12700K",
+   "seconds": 10.11
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-14900KS\\盒裝\\codex_r2_20261125_i9-14900KS_e78aee6788.jpg",
+  "label": "i9-14900KS",
+  "sha256": "e78aee67887f7ee5c541bd013fe139f4b6237f3ef93e2d5a1f4f75aea106c107",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-14900KS\nEvidence: i9-14900KS, 36MB Cache, LGA1700\nConfidence: high",
+  "truth": "i9-14900KS",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-14900KS",
+   "method": "strict",
+   "gemmaModel": "i9-14900KS",
+   "seconds": 3.47
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_766d201a05.jpg",
+  "label": "i9-14900K",
+  "sha256": "766d201a05754db42a1d6d394699f20f8026fc670d88a8031d2d5a9cdc1025a7",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-14900K\nEvidence: i9-14900K LGA1700\nConfidence: high",
+  "truth": "i9-14900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": null,
+   "method": null,
+   "gemmaModel": "i9-14900K",
+   "seconds": 4.52
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_b7a7005f37.jpg",
+  "label": "i9-14900K",
+  "sha256": "b7a7005f37c923c86c8a2eb23603e178850e64be44cefedd1d27d836e5aabd29",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-14900K\nEvidence: i9-14900K\nConfidence: high",
+  "truth": "i9-14900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-14900K",
+   "method": "strict",
+   "gemmaModel": "i9-14900K",
+   "seconds": 5.41
+  }
+ },
+ {
+  "set": "blind",
+  "path": "C:/Users/leo20/Desktop/新增資料夾 (2)\\i9-14900K\\盒裝\\codex_r2_20261125_i9-14900K_bdf5bb1e6c.jpg",
+  "label": "i9-14900K",
+  "sha256": "bdf5bb1e6cd8ea0a9e6edfa7404ad5504f6d5666a847e7c6102c6432a0a808f7",
+  "class": "legible",
+  "analysis": "Category: CPU\nModel: i9-14900K\nEvidence: i9-14900K LGA1700\nConfidence: high",
+  "truth": "i9-14900K",
+  "gemmaSaysCpu": true,
+  "W_B_gemma": {
+   "model": "i9-14900K",
+   "method": "strict",
+   "gemmaModel": "i9-14900K",
+   "seconds": 4.92
+  }
+ }
+]

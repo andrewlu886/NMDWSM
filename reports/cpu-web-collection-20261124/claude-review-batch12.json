@@ -1,0 +1,30 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-24",
+  "independentUnitVerified": false,
+  "batch": "web collection batch12 (1 file)",
+  "method": "Re-hashed (match); viewed original and zoomed the window.",
+  "rows": [
+    {
+      "model": "Ultra 5 250K Plus",
+      "appearance": "boxed",
+      "sha256prefix": "20574a7eb8",
+      "reading": {
+        "sSpec": "SA4UZ",
+        "fpo": "V621H877"
+      },
+      "verdict": "pass",
+      "reason": "Real retail box window close-up; all lines sharp; no shop mark. Admit the original as is (no crop). Replaces the not-counted media box 408bbb8b66.",
+      "oldCheck": "Codex listed 7 formal bare FPOs; V621H877 is not among them. The one old box photo is split=null (legacy conflict).",
+      "entityGroup": "web20261124:Ultra 5 250K Plus:box:V621H877"
+    }
+  ],
+  "summary": {
+    "pass": [
+      "Ultra 5 250K Plus box"
+    ]
+  },
+  "notes": [
+    "Nothing admitted."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "reviewer": "claude",
+  "reviewedAt": "2026-11-25",
+  "batch": "round2 boxed batch07 (5 files)",
+  "method": "Re-hashed all 5 (match). Viewed each original.",
+  "rows": [
+    {"model": "i9-12900K", "sha256prefix": "40e4ef6da4", "reading": {"sSpec": "SRL4H", "sn": "828H31P201889", "batch": "V216E100"}, "verdict": "pass", "reason": "Real photo of box label; all fields clear. Differs from admitted U55T8R6303375. i9-12900K box gap of 2 filled.", "entityGroup": "box:828H31P201889"},
+    {"model": "i5-14400", "sha256prefix": "f93a83bcd4", "reading": {"model": "i5-14400 / LGA1700 on box front"}, "verdict": "pass", "reason": "Real photo; model sticker clear, no mosaic in this image; group by source photo.", "entityGroup": "box:src-f93a83bcd4"},
+    {"model": "i5-12600", "sha256prefix": "6ce90ff3fd", "reading": {"model": "i5-12600 / LGA1700 on box front"}, "verdict": "pass", "reason": "Real photo of an empty retail box; model clear. Counts as box appearance; group by source photo.", "entityGroup": "box:src-6ce90ff3fd"},
+    {"model": "R5-5600GT", "sha256prefix": "c24c455eaf", "reading": {"model": "AMD Ryzen 5 5600GT", "sn": "small, about 9MT6848V50073"}, "verdict": "pass", "reason": "Real photo of side label (rotated); model clear, SN too small to be certain; group by source photo.", "entityGroup": "box:src-c24c455eaf"},
+    {"model": "R7-5800XT", "sha256prefix": "1bc6131fe2", "reading": {"model": "AMD Ryzen 7 5800XT", "sn": "small, about 9LQ7782Q40269"}, "verdict": "pass", "reason": "Real photo of box label; model clear, SN small; group by source photo.", "entityGroup": "box:src-1bc6131fe2"}
+  ],
+  "summary": {"pass": 5},
+  "independentUnitVerified": false,
+  "notes": ["Nothing admitted."]
+}

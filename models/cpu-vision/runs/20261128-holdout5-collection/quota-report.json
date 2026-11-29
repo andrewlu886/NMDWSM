@@ -1,0 +1,1936 @@
+{
+  "target": {
+    "main": 300,
+    "散片": 150,
+    "盒裝": 150,
+    "challenge": 100
+  },
+  "actual": {
+    "downloadedOriginals": 1643,
+    "humanEligiblePool": 433,
+    "eligibleAfterExtendedAudit": 427,
+    "selected": 276,
+    "main": 176,
+    "mainBare": 88,
+    "mainBoxed": 88,
+    "mainLabels": 94,
+    "challenge": 100,
+    "challengeByStratum": {
+      "nonCpu": 30,
+      "notLegibleSupportedCpu": 40,
+      "unsupportedCpu": 30
+    },
+    "mainSourceGroups": 140,
+    "challengeSourceGroups": 94,
+    "mainLargestSourceCount": 9,
+    "challengeLargestSourceCount": 3,
+    "actualMainSourceCap": 17,
+    "actualChallengeSourceCap": 10,
+    "mainMissing": 124,
+    "challengeMissing": 0,
+    "legibleMain": 176,
+    "notLegibleChallenge": 40,
+    "allUnitGroups": 254,
+    "mainUnitGroups": 166,
+    "mainSourceDomains": {
+      "auctions.yahoo.co.jp": 9,
+      "kleinanzeigen.de": 110,
+      "android.com.pl": 1,
+      "id.made-in-china.com": 1,
+      "tecnogamerec.sumerlabs.com": 1,
+      "emag.hu": 1,
+      "songphuong.vn": 4,
+      "paymore.com": 1,
+      "enuri.com": 1,
+      "willhaben.at": 1,
+      "multiplayer.it": 1,
+      "ibb.co": 1,
+      "hardwarezone.com.sg": 2,
+      "hdyytechnology.en.made-in-china.com": 5,
+      "pcmasters.de": 1,
+      "ainews.littlegleam.com": 1,
+      "thaipick.com": 1,
+      "tori.fi": 1,
+      "playground.ru": 2,
+      "tomshardware.com": 1,
+      "hardzone.es": 1,
+      "finn.no": 1,
+      "forum.donanimhaber.com": 3,
+      "njuskalo.hr": 1,
+      "paypayfleamarket.yahoo.co.jp": 2,
+      "computerbase.de": 1,
+      "nguyentanpc.com": 1,
+      "fr.made-in-china.com": 1,
+      "pc-koubou.jp": 1,
+      "techenclave.com": 1,
+      "ameblo.jp": 1,
+      "en.gamegpu.com": 3,
+      "cellphones.com.vn": 1,
+      "vitinhnaman.com": 1,
+      "biggo.com.tw": 2,
+      "weekly.ascii.jp": 1,
+      "mall.iopenmall.tw": 1,
+      "maytinhdaiviet.com": 1,
+      "pikamc.vn": 1,
+      "whitacirno.blog.fc2.com": 1,
+      "youtube.com": 1,
+      "h5.ifeng.com": 1,
+      "hdr247.com": 1,
+      "store.shopping.yahoo.co.jp": 1
+    },
+    "challengeSourceDomains": {
+      "kleinanzeigen.de": 83,
+      "willhaben.at": 5,
+      "pc-koubou.jp": 3,
+      "es.wallapop.com": 1,
+      "auctions.yahoo.co.jp": 1,
+      "ptt.cc": 1,
+      "geeknetic.es": 1,
+      "saigongear.vn": 1,
+      "review.kakaku.com": 1,
+      "zhenyes.com": 1,
+      "itmedia.co.jp": 2
+    },
+    "protectedFilesChecked": 6792,
+    "protectedChanged": 0
+  },
+  "byLabel": [
+    {
+      "label": "R3-3200G",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 13,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R3-4100",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 20,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R3-4350G-PRO",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-3400G",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 17,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R5-3600",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 21,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-4500",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 18,
+      "retained": 4,
+      "shortfallReason": null
+    },
+    {
+      "label": "R5-4600G",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-5500",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 13,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-5500GT",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 6,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-5500X3D",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 2,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-5600",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 8,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-5600G",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 15,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R5-5600GT",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 7,
+      "retained": 3,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-5600X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 26,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R5-5600XT",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-7500F",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 12,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-7600",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 13,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R5-7600X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 13,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R5-8400F",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 14,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R5-8500G",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 25,
+      "retained": 4,
+      "shortfallReason": null
+    },
+    {
+      "label": "R5-8600G",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 21,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R5-9500F",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 4,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-9600",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R5-9600X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 17,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R7-4750G-PRO",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 3,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R7-5700",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 3,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R7-5700G",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 21,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R7-5700X",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 6,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R7-5700X3D",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 9,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R7-5800X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 8,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R7-5800X3D",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 6,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R7-5800XT",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 16,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R7-7700",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 18,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R7-7700X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R7-7800X3D",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 18,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R7-8700F",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 13,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R7-9700X",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 13,
+      "retained": 4,
+      "shortfallReason": null
+    },
+    {
+      "label": "R7-9800X3D",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 16,
+      "retained": 4,
+      "shortfallReason": null
+    },
+    {
+      "label": "R7-9850X3D",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 6,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R9-5900X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 22,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R9-7900",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 16,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R9-7900X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 20,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R9-7900X3D",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 15,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R9-7950X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 22,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R9-7950X3D",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 21,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R9-9900X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 15,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R9-9900X3D",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 3,
+      "retained": 3,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R9-9950X",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 11,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "R9-9950X3D",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 16,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "R9-9950X3D2",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 2,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 5 225",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 18,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "Ultra 5 225F",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 5 235",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 14,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 5 245",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 12,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 5 245K",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 1,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "Ultra 5 245KF",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 2,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 5 250K Plus",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "Ultra 5 250KF Plus",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 3,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 7 265F",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 7 265K",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 23,
+      "retained": 3,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 7 265KF",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 16,
+      "retained": 4,
+      "shortfallReason": null
+    },
+    {
+      "label": "Ultra 7 270K Plus",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 9,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 9 285",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 9,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "Ultra 9 285K",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 23,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i3-12100",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 12,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i3-13100",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 14,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i3-13100F",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 13,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i3-14100",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 1,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i3-14100F",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 0,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-12400",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 12,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-12400F",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 12,
+      "retained": 3,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-12500",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 9,
+      "retained": 3,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-12600",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 0,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-12600K",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 18,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i5-12600KF",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 18,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i5-13400",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 9,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-13400F",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 13,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i5-13500",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 21,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i5-13600",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 7,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-13600K",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 16,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i5-13600KF",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 19,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i5-14400",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 9,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-14400F",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 1,
+      "retained": 4,
+      "shortfallReason": null
+    },
+    {
+      "label": "i5-14500",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 2,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-14600",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 9,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-14600K",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i5-14600KF",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 8,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i7-12700",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 4,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i7-12700F",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i7-12700K",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 24,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i7-12700KF",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 2,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i7-13700",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 18,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i7-13700F",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 19,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i7-13700K",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 26,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i7-13700KF",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 11,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i7-14700",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i7-14700F",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 7,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i7-14700K",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 23,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i7-14700KF",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 18,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i9-12900",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 11,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-12900F",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 0,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-12900K",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 9,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-12900KF",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 18,
+      "retained": 3,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-12900KS",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 3,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-13900",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 17,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-13900F",
+      "散片": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 0,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 2,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-13900K",
+      "散片": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 11,
+      "retained": 3,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-13900KF",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 2,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 20,
+      "retained": 3,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-13900KS",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 12,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-14900",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "publicOriginalsDownloadedUnderHint": 17,
+      "retained": 0,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-14900F",
+      "散片": {
+        "target": 2,
+        "actual": 0,
+        "missing": 2
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 5,
+      "retained": 1,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-14900K",
+      "散片": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "盒裝": {
+        "target": 2,
+        "actual": 1,
+        "missing": 1
+      },
+      "publicOriginalsDownloadedUnderHint": 10,
+      "retained": 2,
+      "shortfallReason": "This searched public sample did not provide enough eligible independent readable photos in this exact label/category after quality, identity, fingerprint and fixed-quota checks. Other suffixes, unreadable views, renders/overlays and reused sources were not substituted."
+    },
+    {
+      "label": "i9-14900KF",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 23,
+      "retained": 2,
+      "shortfallReason": null
+    },
+    {
+      "label": "i9-14900KS",
+      "散片": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "盒裝": {
+        "target": 1,
+        "actual": 1,
+        "missing": 0
+      },
+      "publicOriginalsDownloadedUnderHint": 28,
+      "retained": 2,
+      "shortfallReason": null
+    }
+  ],
+  "challenge": {
+    "target": {
+      "notLegibleSupportedCpu": 40,
+      "unsupportedCpu": 30,
+      "nonCpu": 30
+    },
+    "actual": {
+      "nonCpu": 30,
+      "notLegibleSupportedCpu": 40,
+      "unsupportedCpu": 30
+    }
+  },
+  "unfilledQuotasNotRedistributed": true
+}

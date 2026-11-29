@@ -1,15 +1,15 @@
 {
-  "date": "2026-11-15",
+  "date": "2026-11-16",
   "source": "C:/Users/leo20/Desktop/cpu訓練",
   "summary": {
     "uniqueModels": 174,
     "imageModels": 104,
     "sourceImages": 1402,
-    "rawPowerRows": 92,
-    "effectivePowerRows": 93,
-    "missing": 81,
-    "missingImageModels": 71,
-    "missingDatabaseOnly": 10,
+    "rawPowerRows": 174,
+    "effectivePowerRows": 174,
+    "missing": 0,
+    "missingImageModels": 0,
+    "missingDatabaseOnly": 0,
     "tdpOnly": 0,
     "invalidPower": 0
   },
@@ -274,13 +274,20 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 21,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i3-12100",
+          "tdp": "60 W",
+          "maximum": "89 W"
+        }
+      ]
     },
     {
       "model": "i3-12100F",
@@ -305,50 +312,78 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 20,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i3-13100",
+          "tdp": "60 W",
+          "maximum": "110 W"
+        }
+      ]
     },
     {
       "model": "i3-13100F",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 19,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i3-13100F",
+          "tdp": "58 W",
+          "maximum": "110 W"
+        }
+      ]
     },
     {
       "model": "i3-14100",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 14,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i3-14100",
+          "tdp": "60 W",
+          "maximum": "110 W"
+        }
+      ]
     },
     {
       "model": "i3-14100F",
       "sources": [
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i3-14100F",
+          "tdp": "58 W",
+          "maximum": "110 W"
+        }
+      ]
     },
     {
       "model": "i5-750",
@@ -576,13 +611,20 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 20,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-12400",
+          "tdp": "65 W",
+          "maximum": "117 W"
+        }
+      ]
     },
     {
       "model": "i5-12400F",
@@ -609,63 +651,98 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 20,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-12500",
+          "tdp": "65 W",
+          "maximum": "117 W"
+        }
+      ]
     },
     {
       "model": "i5-12600",
       "sources": [
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-12600",
+          "tdp": "65 W",
+          "maximum": "117 W"
+        }
+      ]
     },
     {
       "model": "i5-12600K",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 20,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-12600K",
+          "tdp": "125 W",
+          "maximum": "150 W"
+        }
+      ]
     },
     {
       "model": "i5-12600KF",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 17,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-12600KF",
+          "tdp": "125 W",
+          "maximum": "150 W"
+        }
+      ]
     },
     {
       "model": "i5-13400",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 17,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-13400",
+          "tdp": "65 W",
+          "maximum": "148 W"
+        }
+      ]
     },
     {
       "model": "i5-13400F",
@@ -692,24 +769,38 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 20,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-13500",
+          "tdp": "65 W",
+          "maximum": "154 W"
+        }
+      ]
     },
     {
       "model": "i5-13600",
       "sources": [
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-13600",
+          "tdp": "65 W",
+          "maximum": "154 W"
+        }
+      ]
     },
     {
       "model": "i5-13600K",
@@ -736,26 +827,40 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 11,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-13600KF",
+          "tdp": "125 W",
+          "maximum": "181 W"
+        }
+      ]
     },
     {
       "model": "i5-14400",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 9,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-14400",
+          "tdp": "65 W",
+          "maximum": "148 W"
+        }
+      ]
     },
     {
       "model": "i5-14400F",
@@ -782,50 +887,78 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 10,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-14500",
+          "tdp": "65 W",
+          "maximum": "154 W"
+        }
+      ]
     },
     {
       "model": "i5-14600",
       "sources": [
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-14600",
+          "tdp": "65 W",
+          "maximum": "154 W"
+        }
+      ]
     },
     {
       "model": "i5-14600K",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 9,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-14600K",
+          "tdp": "125 W",
+          "maximum": "181 W"
+        }
+      ]
     },
     {
       "model": "i5-14600KF",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 13,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i5-14600KF",
+          "tdp": "125 W",
+          "maximum": "181 W"
+        }
+      ]
     },
     {
       "model": "i7-870",
@@ -1036,26 +1169,40 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 17,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i7-12700",
+          "tdp": "65 W",
+          "maximum": "180 W"
+        }
+      ]
     },
     {
       "model": "i7-12700F",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 11,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i7-12700F",
+          "tdp": "65 W",
+          "maximum": "180 W"
+        }
+      ]
     },
     {
       "model": "i7-12700K",
@@ -1082,39 +1229,60 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 15,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i7-12700KF",
+          "tdp": "125 W",
+          "maximum": "190 W"
+        }
+      ]
     },
     {
       "model": "i7-13700",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 13,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i7-13700",
+          "tdp": "65 W",
+          "maximum": "219 W"
+        }
+      ]
     },
     {
       "model": "i7-13700F",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 13,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i7-13700F",
+          "tdp": "65 W",
+          "maximum": "219 W"
+        }
+      ]
     },
     {
       "model": "i7-13700K",
@@ -1141,25 +1309,33 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 14,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i7-13700KF",
+          "tdp": "125 W",
+          "maximum": "253 W"
+        }
+      ]
     },
     {
       "model": "i7-14700",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 14,
       "status": "有最大功耗",
       "runtimeStatus": "matched",
-      "supplement": true,
+      "supplement": false,
       "powerRows": [
         {
           "model": "Core i7-14700",
@@ -1173,13 +1349,20 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 9,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i7-14700F",
+          "tdp": "65 W",
+          "maximum": "219 W"
+        }
+      ]
     },
     {
       "model": "i7-14700K",
@@ -1206,13 +1389,20 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 13,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i7-14700KF",
+          "tdp": "125 W",
+          "maximum": "253 W"
+        }
+      ]
     },
     {
       "model": "i9-9900K",
@@ -1270,26 +1460,40 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 10,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-12900",
+          "tdp": "65 W",
+          "maximum": "202 W"
+        }
+      ]
     },
     {
       "model": "i9-12900F",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 13,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-12900F",
+          "tdp": "65 W",
+          "maximum": "202 W"
+        }
+      ]
     },
     {
       "model": "i9-12900K",
@@ -1316,52 +1520,80 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 15,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-12900KF",
+          "tdp": "125 W",
+          "maximum": "241 W"
+        }
+      ]
     },
     {
       "model": "i9-12900KS",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 15,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-12900KS",
+          "tdp": "150 W",
+          "maximum": "241 W"
+        }
+      ]
     },
     {
       "model": "i9-13900",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 9,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-13900",
+          "tdp": "65 W",
+          "maximum": "219 W"
+        }
+      ]
     },
     {
       "model": "i9-13900F",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 16,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-13900F",
+          "tdp": "65 W",
+          "maximum": "219 W"
+        }
+      ]
     },
     {
       "model": "i9-13900K",
@@ -1388,48 +1620,76 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 16,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-13900KF",
+          "tdp": "125 W",
+          "maximum": "253 W"
+        }
+      ]
     },
     {
       "model": "i9-13900KS",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 15,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-13900KS",
+          "tdp": "150 W",
+          "maximum": "253 W"
+        }
+      ]
     },
     {
       "model": "i9-14900",
       "sources": [
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-14900",
+          "tdp": "65 W",
+          "maximum": "219 W"
+        }
+      ]
     },
     {
       "model": "i9-14900F",
       "sources": [
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-14900F",
+          "tdp": "65 W",
+          "maximum": "219 W"
+        }
+      ]
     },
     {
       "model": "i9-14900K",
@@ -1456,26 +1716,40 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 19,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-14900KF",
+          "tdp": "125 W",
+          "maximum": "253 W"
+        }
+      ]
     },
     {
       "model": "i9-14900KS",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 13,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core i9-14900KS",
+          "tdp": "150 W",
+          "maximum": "253 W"
+        }
+      ]
     },
     {
       "model": "Phenom II X4 965",
@@ -1566,37 +1840,58 @@
       "model": "Ryzen 3 3200G",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 15,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 3 3200G",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 3 4100",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 11,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 3 4100",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 3 4350G PRO",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 8,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 3 4350G PRO",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 1600",
@@ -1636,13 +1931,20 @@
       "model": "Ryzen 5 3400G",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 17,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 3400G",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 3600",
@@ -1667,97 +1969,153 @@
       "model": "Ryzen 5 4500",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 15,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 4500",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 4600G",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 8,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 4600G",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 5500",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 13,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 5500",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 5500GT",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 11,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 5500GT",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 5500X3D",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 9,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 5500X3D",
+          "tdp": "105 W",
+          "maximum": "142 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 5600",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 11,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 5600",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 5600G",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 17,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 5600G",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 5600GT",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 11,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 5600GT",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 5600X",
@@ -1783,13 +2141,20 @@
       "model": "Ryzen 5 5600XT",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 6,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 5600XT",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 7500F",
@@ -1797,25 +2162,39 @@
         "圖片原始資料夾",
         "圖片索引",
         "型號主表",
-        "參考價格表"
+        "參考價格表",
+        "功耗表"
       ],
       "imageCount": 10,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 7500F",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 7600",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 17,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 7600",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 7600X",
@@ -1843,13 +2222,20 @@
         "圖片原始資料夾",
         "圖片索引",
         "型號主表",
-        "參考價格表"
+        "參考價格表",
+        "功耗表"
       ],
       "imageCount": 10,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 8400F",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 8500G",
@@ -1857,13 +2243,20 @@
         "圖片原始資料夾",
         "圖片索引",
         "型號主表",
-        "參考價格表"
+        "參考價格表",
+        "功耗表"
       ],
       "imageCount": 9,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 8500G",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 8600G",
@@ -1890,25 +2283,39 @@
       "model": "Ryzen 5 9500F",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 4,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 9500F",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 9600",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 8,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 5 9600",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 5 9600X",
@@ -2003,61 +2410,96 @@
       "model": "Ryzen 7 4750G PRO",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 8,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 7 4750G PRO",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 7 5700",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 4,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 7 5700",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 7 5700G",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 16,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 7 5700G",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 7 5700X",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 17,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 7 5700X",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 7 5700X3D",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 15,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 7 5700X3D",
+          "tdp": "105 W",
+          "maximum": "142 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 7 5800X",
@@ -2103,13 +2545,20 @@
       "model": "Ryzen 7 5800XT",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 11,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 7 5800XT",
+          "tdp": "105 W",
+          "maximum": "142 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 7 7700",
@@ -2117,13 +2566,20 @@
         "圖片原始資料夾",
         "圖片索引",
         "型號主表",
-        "參考價格表"
+        "參考價格表",
+        "功耗表"
       ],
       "imageCount": 15,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 7 7700",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 7 7700X",
@@ -2170,13 +2626,20 @@
       "model": "Ryzen 7 8700F",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 6,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 7 8700F",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 7 8700G",
@@ -2262,13 +2725,20 @@
         "圖片原始資料夾",
         "圖片索引",
         "型號主表",
-        "參考價格表"
+        "參考價格表",
+        "功耗表"
       ],
       "imageCount": 10,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 7 9850X3D",
+          "tdp": "120 W",
+          "maximum": "162 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 9 3900X",
@@ -2329,37 +2799,58 @@
       "model": "Ryzen 9 7900",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 11,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 9 7900",
+          "tdp": "65 W",
+          "maximum": "88 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 9 7900X",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 10,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 9 7900X",
+          "tdp": "170 W",
+          "maximum": "230 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 9 7900X3D",
       "sources": [
         "圖片原始資料夾",
-        "圖片索引"
+        "圖片索引",
+        "功耗表"
       ],
       "imageCount": 17,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 9 7900X3D",
+          "tdp": "120 W",
+          "maximum": "162 W"
+        }
+      ]
     },
     {
       "model": "Ryzen 9 7950X",
@@ -2489,26 +2980,40 @@
       "model": "Ryzen 9 9950X3D2",
       "sources": [
         "型號主表",
-        "參考價格表"
+        "參考價格表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Ryzen 9 9950X3D2",
+          "tdp": "200 W",
+          "maximum": "270 W"
+        }
+      ]
     },
     {
       "model": "Ultra 5 225",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 4,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 5 225",
+          "tdp": "65 W",
+          "maximum": "121 W"
+        }
+      ]
     },
     {
       "model": "Ultra 5 225F",
@@ -2535,24 +3040,38 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 4,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 5 235",
+          "tdp": "65 W",
+          "maximum": "121 W"
+        }
+      ]
     },
     {
       "model": "Ultra 5 245",
       "sources": [
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 5 245",
+          "tdp": "65 W",
+          "maximum": "121 W"
+        }
+      ]
     },
     {
       "model": "Ultra 5 245K",
@@ -2579,39 +3098,60 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 6,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 5 245KF",
+          "tdp": "125 W",
+          "maximum": "159 W"
+        }
+      ]
     },
     {
       "model": "Ultra 5 250K Plus",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 6,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 5 250K Plus",
+          "tdp": "125 W",
+          "maximum": "159 W"
+        }
+      ]
     },
     {
       "model": "Ultra 5 250KF Plus",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 5,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 5 250KF Plus",
+          "tdp": "125 W",
+          "maximum": "159 W"
+        }
+      ]
     },
     {
       "model": "Ultra 7 265",
@@ -2634,13 +3174,20 @@
     {
       "model": "Ultra 7 265F",
       "sources": [
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 7 265F",
+          "tdp": "65 W",
+          "maximum": "182 W"
+        }
+      ]
     },
     {
       "model": "Ultra 7 265K",
@@ -2667,37 +3214,58 @@
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 12,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 7 265KF",
+          "tdp": "125 W",
+          "maximum": "250 W"
+        }
+      ]
     },
     {
       "model": "Ultra 7 270K Plus",
       "sources": [
         "圖片原始資料夾",
         "圖片索引",
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 6,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 7 270K Plus",
+          "tdp": "125 W",
+          "maximum": "250 W"
+        }
+      ]
     },
     {
       "model": "Ultra 9 285",
       "sources": [
-        "型號主表"
+        "型號主表",
+        "功耗表"
       ],
       "imageCount": 0,
-      "status": "沒有功耗紀錄",
-      "runtimeStatus": "unknown",
+      "status": "有最大功耗",
+      "runtimeStatus": "matched",
       "supplement": false,
-      "powerRows": []
+      "powerRows": [
+        {
+          "model": "Core Ultra 9 285",
+          "tdp": "65 W",
+          "maximum": "182 W"
+        }
+      ]
     },
     {
       "model": "Ultra 9 285K",

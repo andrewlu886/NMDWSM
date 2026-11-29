@@ -1,0 +1,1192 @@
+{
+  "date": "2026-11-24",
+  "kind": "collection-recommendation-only",
+  "baseline": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261124-u9285-topup\\split-plan.json",
+  "baselineSha256": "3c719be9adc6173fff971b364f19f3b132a26caba37bd70edbf2b6554b4126e6",
+  "registeredRows": 1531,
+  "models": 114,
+  "discussionMessages": [
+    114,
+    115,
+    116,
+    117
+  ],
+  "agreement": "Claude independently confirmed all coverage counts in message 115 and agreed to the revised first-wave/second-wave/deferred recommendations in message 117. Final collection decisions remain with the user.",
+  "countingRule": "Only split!=null; category from parent folder; group=entityGroup else jointGroup else path. Derivatives share parent group; counts are traceable group estimates, not verified physical unit counts.",
+  "collectionStrategy": {
+    "bareWave1Target": {
+      "usableGroups": 3,
+      "trainGroups": 2
+    },
+    "boxWave1Target": {
+      "trainGroups": 1,
+      "scope": "appearance categories currently having zero train groups, excluding deferred targets"
+    },
+    "boxWave2Target": {
+      "usableGroups": 3,
+      "trainGroups": 2
+    },
+    "fiveGroupsIsNotMandatory": true,
+    "newAdmissionsTrainOnly": true,
+    "oldEvaluationSplitsFrozen": true,
+    "trainingExecuted": false,
+    "collectionExecuted": false
+  },
+  "importantInterpretations": [
+    "All 114 models already have at least one usable appearance. Appearance-specific gaps do not mean the model is absent.",
+    "Counts estimate traceable entity groups; independent physical units are not proven.",
+    "Original and derivative share entityGroup and split. Same CPU pictured bare and boxed also stays in one entityGroup and split.",
+    "Existing split=null images are not usable and are not evidence by themselves of authentic retail packaging.",
+    "First-wave total is a sum across appearance categories, not a claim of 38 proven distinct physical CPUs.",
+    "New photos must be clear original files with traceable source URL and readable full SKU suffix, S-spec/OPN, FPO/serial as applicable.",
+    "Generic box-front artwork alone does not satisfy the requested identifiable box appearance.",
+    "New collection is audited with SHA256, EXIF-normalized pixels, dHash<=8 AND 24x24 RGB MAE<18 before admission."
+  ],
+  "wave1": {
+    "bare": [
+      {
+        "model": "i5-13600KF",
+        "allGroups": 4,
+        "usable": 2,
+        "train": 0,
+        "splits": {
+          "test": 1,
+          "holdout2": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P1",
+        "wave1": 2
+      },
+      {
+        "model": "i5-14400F",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 0,
+        "splits": {
+          "validation": 1,
+          "test": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P1",
+        "wave1": 2
+      },
+      {
+        "model": "i7-14700",
+        "allGroups": 4,
+        "usable": 1,
+        "train": 0,
+        "splits": {
+          "validation": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P1",
+        "wave1": 2
+      },
+      {
+        "model": "Ultra 5 225",
+        "allGroups": 2,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "Ultra 5 245",
+        "allGroups": 2,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "Ultra 7 270K Plus",
+        "allGroups": 4,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "i5-14500",
+        "allGroups": 2,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "i5-14600K",
+        "allGroups": 5,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "i7-13700K",
+        "allGroups": 5,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "validation": 1,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "i7-14700F",
+        "allGroups": 4,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "i9-13900",
+        "allGroups": 4,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "i9-14900",
+        "allGroups": 2,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "i9-14900F",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "test": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P2",
+        "wave1": 1
+      },
+      {
+        "model": "R5-8600G",
+        "allGroups": 7,
+        "usable": 4,
+        "train": 1,
+        "splits": {
+          "validation": 1,
+          "test": 2,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 1
+      },
+      {
+        "model": "i3-14100",
+        "allGroups": 9,
+        "usable": 4,
+        "train": 1,
+        "splits": {
+          "validation": 1,
+          "test": 2,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 1
+      },
+      {
+        "model": "i3-14100F",
+        "allGroups": 3,
+        "usable": 3,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "validation": 1,
+          "test": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 1
+      },
+      {
+        "model": "i7-12700F",
+        "allGroups": 6,
+        "usable": 3,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "test": 1,
+          "validation": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 1
+      },
+      {
+        "model": "i7-14700KF",
+        "allGroups": 4,
+        "usable": 3,
+        "train": 1,
+        "splits": {
+          "test": 1,
+          "validation": 1,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 1
+      }
+    ],
+    "boxed": [
+      {
+        "model": "R5-5600XT",
+        "allGroups": 4,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "R7-5700",
+        "allGroups": 1,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "R7-8700F",
+        "allGroups": 0,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2,
+        "boxedProductIds": [
+          "100-100001590BOX",
+          "100-100001590CBX"
+        ],
+        "officialEvidence": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8700f.html"
+      },
+      {
+        "model": "Ultra 5 250K Plus",
+        "allGroups": 1,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "Ultra 9 285K",
+        "allGroups": 5,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-12900K",
+        "allGroups": 9,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-12900KS",
+        "allGroups": 8,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-13900K",
+        "allGroups": 7,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-13900KS",
+        "allGroups": 7,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-14900KS",
+        "allGroups": 8,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "R5-4600G",
+        "allGroups": 5,
+        "usable": 1,
+        "train": 0,
+        "splits": {
+          "validation": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "R5-5500",
+        "allGroups": 6,
+        "usable": 2,
+        "train": 0,
+        "splits": {
+          "validation": 1,
+          "test": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "R5-5500X3D",
+        "allGroups": 4,
+        "usable": 1,
+        "train": 0,
+        "splits": {
+          "validation": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "R7-5800X3D",
+        "allGroups": 9,
+        "usable": 2,
+        "train": 0,
+        "splits": {
+          "validation": 2
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "Ultra 5 235",
+        "allGroups": 1,
+        "usable": 1,
+        "train": 0,
+        "splits": {
+          "validation": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "Ultra 5 250KF Plus",
+        "allGroups": 2,
+        "usable": 1,
+        "train": 0,
+        "splits": {
+          "test": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "i9-12900",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 0,
+        "splits": {
+          "test": 1,
+          "validation": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      }
+    ]
+  },
+  "wave2": {
+    "boxedContinuationOfWave1": [
+      {
+        "model": "R5-5600XT",
+        "allGroups": 4,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "R7-5700",
+        "allGroups": 1,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "R7-8700F",
+        "allGroups": 0,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2,
+        "boxedProductIds": [
+          "100-100001590BOX",
+          "100-100001590CBX"
+        ],
+        "officialEvidence": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8700f.html"
+      },
+      {
+        "model": "Ultra 5 250K Plus",
+        "allGroups": 1,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "Ultra 9 285K",
+        "allGroups": 5,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-12900K",
+        "allGroups": 9,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-12900KS",
+        "allGroups": 8,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-13900K",
+        "allGroups": 7,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-13900KS",
+        "allGroups": 7,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "i9-14900KS",
+        "allGroups": 8,
+        "usable": 0,
+        "train": 0,
+        "splits": {},
+        "formulaNeed": 3,
+        "priority": "P1",
+        "wave1": 1,
+        "wave2": 2
+      },
+      {
+        "model": "R5-4600G",
+        "allGroups": 5,
+        "usable": 1,
+        "train": 0,
+        "splits": {
+          "validation": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "R5-5500",
+        "allGroups": 6,
+        "usable": 2,
+        "train": 0,
+        "splits": {
+          "validation": 1,
+          "test": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "R5-5500X3D",
+        "allGroups": 4,
+        "usable": 1,
+        "train": 0,
+        "splits": {
+          "validation": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "R7-5800X3D",
+        "allGroups": 9,
+        "usable": 2,
+        "train": 0,
+        "splits": {
+          "validation": 2
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "Ultra 5 235",
+        "allGroups": 1,
+        "usable": 1,
+        "train": 0,
+        "splits": {
+          "validation": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "Ultra 5 250KF Plus",
+        "allGroups": 2,
+        "usable": 1,
+        "train": 0,
+        "splits": {
+          "test": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      },
+      {
+        "model": "i9-12900",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 0,
+        "splits": {
+          "test": 1,
+          "validation": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P2",
+        "wave1": 1,
+        "wave2": 1
+      }
+    ],
+    "boxedOtherModels": [
+      {
+        "model": "R3-3200G",
+        "allGroups": 8,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "test": 1,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R3-4100",
+        "allGroups": 4,
+        "usable": 1,
+        "train": 1,
+        "splits": {
+          "train": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 2
+      },
+      {
+        "model": "R5-3400G",
+        "allGroups": 9,
+        "usable": 3,
+        "train": 1,
+        "splits": {
+          "validation": 2,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R5-3600",
+        "allGroups": 9,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "validation": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R5-5600",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "validation": 1,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R5-5600G",
+        "allGroups": 9,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R5-5600GT",
+        "allGroups": 5,
+        "usable": 1,
+        "train": 1,
+        "splits": {
+          "train": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 2
+      },
+      {
+        "model": "R5-7500F",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "validation": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R5-8400F",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "validation": 1,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R5-8500G",
+        "allGroups": 2,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "test": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R5-9600",
+        "allGroups": 4,
+        "usable": 1,
+        "train": 1,
+        "splits": {
+          "train": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 2
+      },
+      {
+        "model": "R7-5700G",
+        "allGroups": 10,
+        "usable": 3,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "validation": 1,
+          "test": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R7-5700X",
+        "allGroups": 10,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "test": 1,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R7-5700X3D",
+        "allGroups": 9,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R7-5800X",
+        "allGroups": 10,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R7-5800XT",
+        "allGroups": 6,
+        "usable": 1,
+        "train": 1,
+        "splits": {
+          "train": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 2
+      },
+      {
+        "model": "R7-7700",
+        "allGroups": 7,
+        "usable": 3,
+        "train": 1,
+        "splits": {
+          "test": 2,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R7-9850X3D",
+        "allGroups": 5,
+        "usable": 3,
+        "train": 1,
+        "splits": {
+          "validation": 2,
+          "train": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "R9-9950X3D2",
+        "allGroups": 4,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "Ultra 5 225",
+        "allGroups": 4,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "test": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "Ultra 5 245K",
+        "allGroups": 2,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "Ultra 7 265F",
+        "allGroups": 2,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "Ultra 7 270K Plus",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "validation": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "Ultra 9 285",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "i5-12600",
+        "allGroups": 4,
+        "usable": 2,
+        "train": 2,
+        "splits": {
+          "train": 2
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "i5-14400",
+        "allGroups": 3,
+        "usable": 2,
+        "train": 1,
+        "splits": {
+          "train": 1,
+          "test": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "i9-12900F",
+        "allGroups": 7,
+        "usable": 4,
+        "train": 1,
+        "splits": {
+          "test": 2,
+          "train": 1,
+          "validation": 1
+        },
+        "formulaNeed": 1,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 1
+      },
+      {
+        "model": "i9-14900F",
+        "allGroups": 1,
+        "usable": 1,
+        "train": 1,
+        "splits": {
+          "train": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 2
+      },
+      {
+        "model": "i9-14900K",
+        "allGroups": 4,
+        "usable": 1,
+        "train": 1,
+        "splits": {
+          "train": 1
+        },
+        "formulaNeed": 2,
+        "priority": "P3",
+        "wave1": 0,
+        "wave2": 2
+      }
+    ]
+  },
+  "deferredBox": [
+    {
+      "model": "R3-4350G-PRO",
+      "allGroups": 0,
+      "usable": 0,
+      "train": 0,
+      "splits": {},
+      "formulaNeed": 3,
+      "deferReason": "PRO/OEM，先前未列優先盒裝"
+    },
+    {
+      "model": "R5-9500F",
+      "allGroups": 0,
+      "usable": 0,
+      "train": 0,
+      "splits": {},
+      "formulaNeed": 3,
+      "deferReason": "先前未列優先盒裝；庫內無任何盒裝圖"
+    },
+    {
+      "model": "R7-4750G-PRO",
+      "allGroups": 0,
+      "usable": 0,
+      "train": 0,
+      "splits": {},
+      "formulaNeed": 3,
+      "deferReason": "PRO/OEM，先前未列優先盒裝"
+    },
+    {
+      "model": "Ultra 5 245",
+      "allGroups": 0,
+      "usable": 0,
+      "train": 0,
+      "splits": {},
+      "formulaNeed": 3,
+      "deferReason": "使用者指定盒裝不找"
+    },
+    {
+      "model": "i5-13600",
+      "allGroups": 0,
+      "usable": 0,
+      "train": 0,
+      "splits": {},
+      "formulaNeed": 3,
+      "deferReason": "使用者指定盒裝不找"
+    },
+    {
+      "model": "i5-14600",
+      "allGroups": 0,
+      "usable": 0,
+      "train": 0,
+      "splits": {},
+      "formulaNeed": 3,
+      "deferReason": "使用者指定盒裝不找"
+    }
+  ],
+  "totals": {
+    "bareWave1Models": 18,
+    "bareWave1Groups": 21,
+    "boxedWave1Models": 17,
+    "boxedWave1Groups": 17,
+    "wave1GroupsAcrossAppearances": 38,
+    "boxedWave2AdditionalGroups": 62,
+    "deferredBoxFormulaGroups": 18
+  },
+  "alreadySupplementedBareFirstWaveNoMoreNeeded": [
+    "i5-14600",
+    "i7-13700KF",
+    "Ultra 9 285",
+    "i9-13900KF",
+    "R5-5500GT"
+  ],
+  "officialBoxEvidence": [
+    {
+      "model": "R7-8700F",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-7-8700f.html",
+      "boxedIds": [
+        "100-100001590BOX",
+        "100-100001590CBX"
+      ],
+      "verifiedBy": "codex",
+      "independentlyVerifiedByClaude": false,
+      "claudeVerificationLimitation": "Claude reported AMD page fetch timeouts in message 117; official boxed IDs were directly verified by Codex only."
+    },
+    {
+      "model": "R5-5600XT",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600xt.html",
+      "boxedIds": [
+        "100-100001585BOX"
+      ],
+      "verifiedBy": "codex",
+      "independentlyVerifiedByClaude": false,
+      "claudeVerificationLimitation": "Claude reported AMD page fetch timeouts in message 117; official boxed IDs were directly verified by Codex only."
+    }
+  ]
+}

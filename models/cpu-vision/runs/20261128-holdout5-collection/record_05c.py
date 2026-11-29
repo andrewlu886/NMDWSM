@@ -1,0 +1,25 @@
+import collect5 as c
+rows=[]
+def add(n,i,label,cat,note,reading=None,stratum='main',group=None):
+ rows.append(dict(id=f'h5b05-{n:03}-i{i:02}',label=label,category=cat,legibility='notLegible' if stratum=='notLegibleSupportedCpu' else 'legible',stratum=stratum,unitGroup=group or f'h5:page05:{n:03}',reading=reading or ({'model':label} if label else {}),environmentNote=note))
+add(47,1,'Ultra 5 250K Plus','散片','Warm-lit clamshell CPU on dark fabric; actual 250K Plus, query was 250KF Plus',{'model':'Ultra 5 250K Plus','sSpec':'SA4UZ','fpo':'V552G541'})
+add(49,1,'R7-5700G','盒裝','Worn physical retail box, complete SKU on top sticker',{'model':'R7-5700G','serial':'9LY4357S30246'})
+add(50,1,'R7-5700G','散片','Clamshell CPU on dark marble-pattern surface',{'model':'R7-5700G','opn':'100-000000263','batch':'2505SUS','serialTentative':'9AK5128RN322'})
+add(53,2,'R7-5700G','盒裝','Physical box on pale wood, complete SKU on factory label')
+add(54,2,'R7-5800X','盒裝','Physical top sticker sideways on dark wood',{'model':'R7-5800X','serial':'9JD3731T10532'})
+add(59,1,'R7-5800X','散片','Loose CPU on dark shipping foam, complete X model',{'model':'R7-5800X','opn':'100-000000063'})
+add(60,2,'Ultra 7 265KF','散片','Physical CPU on white surface; actual KF, page query265F',{'model':'Ultra 7 265KF','sSpec':'SRQCU','fpo':'L433G293'},group='h5:Ultra7265KF:L433G293')
+add(60,4,'Ultra 7 265F','散片','Different physical CPU from same gallery on white surface, complete F model',{'model':'Ultra 7 265F','sSpec':'SRQCV','fpo':'L447E443'},group='h5:Ultra7265F:L447E443')
+add(61,1,'Ultra 5 225','盒裝','Physical box on pale table in front of black PC')
+add(65,1,'Ultra 5 225','盒裝','Physical purple retail box on white desk',{'model':'Ultra 5 225','fpo':'X441L217'})
+add(65,3,'Ultra 5 225','散片','Same unit handheld close-up, complete non-F model',{'model':'Ultra 5 225','sSpec':'SRQCZ','fpo':'X441L217'})
+add(68,4,'Ultra 5 235','盒裝','Physical package sticker on cream fabric, full model',{'model':'Ultra 5 235','sSpec':'SRQAS','fpo':'X639J933','serial':'U5EQ642401032'})
+add(67,1,'Ultra 5 235T','散片','Physical OEM CPU on antistatic bag; actual unsupported T model, query235',{'model':'Ultra 5 235T','sSpec':'SRQES','fpo':'X620P856'},stratum='unsupportedCpu')
+add(70,1,'Ultra 5 235T','散片','Physical OEM CPU close-up on dark fabric; actual unsupported T model',{'model':'Ultra 5 235T','sSpec':'SRQES','fpo':'X604H571'},stratum='unsupportedCpu')
+add(49,2,None,'非CPU','Physical bequiet cooler retail box on white paper over wood',stratum='nonCpu')
+add(62,1,None,'散片','Physical CPU on pale wood; full model too faint to distinguish confidently',stratum='notLegibleSupportedCpu')
+add(64,1,None,'散片','Small dark CPU in clamshell over glossy wood; full model not robustly readable',stratum='notLegibleSupportedCpu')
+reject=[]
+for n,reason in [(44,'Generic 8000-series render'),(48,'Digital collage and software screenshots'),(51,'Catalog renders and digitally blacked out serial on package'),(52,'Computer-screen photographs'),(57,'Advertising/illustration'),(58,'Amazon screen photograph'),(66,'Catalog case render')]:reject.append({'idPrefix':f'h5b05-{n:03}-','reason':reason})
+reject.extend([{'idPrefix':'h5b05-060-i01','reason':'Only logo graphic'},{'idPrefix':'h5b05-060-i03','reason':'Software screen'},{'idPrefix':'h5b05-061-i02','reason':'Software/calendar screen'}])
+c.save(c.RUN/'human-review-05c.json',{'reviewedRange':'snapshot-all-next14 all five contact pages and selected native follow-ups','eligible':rows,'rejectedGroups':reject,'otherUnselectedReason':'Auxiliary/soft views, stock renders, or extra same-model pool coverage'})

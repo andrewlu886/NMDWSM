@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-27",
+  "action": "replaced live CPU vision model with 20261127-retrain-candidate",
+  "userDecision": "換上新模型",
+  "newModelSha256": "2fca3f9d972fa32d32e55c491fd9da45010df68ba692cfd931967121e2800da7",
+  "newMetadataSha256": "5722273e89edab40c47d88ad1f08ac054e6469e380c1bdde6dc784314f2e7aba",
+  "previousModelSha256": "19af836a437c64939c7c6caf530cdd91d6e72edc8d99130e41ecbdbfa7bdbc6c",
+  "backup": "models/cpu-vision/runs/20261127-live-backup-before-replace",
+  "metadataNote": "candidate metadata plus evaluation.test = fixedComparisonTest (Recognizer reads evaluation.test.fusion), sourceRun and replacedLive fields",
+  "protectedChecked": 2299,
+  "changedOnlyAllowed": [
+    "models\\cpu-vision\\metadata.json",
+    "models\\cpu-vision\\model.pt"
+  ],
+  "unexpectedChanged": [],
+  "smokeTest": "Recognizer loads 114 labels and returns results on 3 formal images",
+  "cpuTests": "27/28 pass; failing test is cpu-image-ui (puppeteer UI test with all API responses mocked, does not load the model)",
+  "deployNote": "model.pt is gitignored; metadata.json is tracked. Nothing committed."
+}

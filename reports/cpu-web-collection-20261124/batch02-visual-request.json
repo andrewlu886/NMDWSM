@@ -1,0 +1,734 @@
+[
+  {
+    "model": "i7-13700K",
+    "appearance": "bare",
+    "sourceUrl": "https://www.club386.com/intel-core-i7-13700k-building-momentum/",
+    "imageUrl": "https://www.club386.com/wp-content/uploads/2022/10/Core-i7-13700K-Hero.jpg",
+    "pageType": "public-photo-needs-visual-review",
+    "reading": {
+      "model": "i7-13700K",
+      "sSpec": "SRMB8",
+      "fpo": "L234E045"
+    },
+    "cropNeeded": false,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.club386.com",
+        "robotsStatus": 200,
+        "robotsSha256": "b6978cedeed8d7a0cdd27d6d09c986763035a1b39c0717a308e4d62ab8a8ac93",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://www.club386.com",
+        "robotsStatus": 200,
+        "robotsSha256": "b6978cedeed8d7a0cdd27d6d09c986763035a1b39c0717a308e4d62ab8a8ac93",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i7-13700K:d1e4717d3a",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700K\\散片\\codex_20261124_i7-13700K_d1e4717d3a.jpg",
+    "sha256": "d1e4717d3ad2a57f0ac00041a8cccfcc6e08c96816d563f70c0a3835e402f4c6",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      1500,
+      1000
+    ],
+    "bytes": 128918,
+    "finalSourceUrl": "https://www.club386.com/intel-core-i7-13700k-building-momentum/",
+    "finalImageUrl": "https://www.club386.com/wp-content/uploads/2022/10/Core-i7-13700K-Hero.jpg",
+    "downloadedUtc": "2026-11-23T19:08:54.575109+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700K\\pending_d1e4717d3a.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-13700K\\散片\\codex_20261124_i7-13700K_d1e4717d3a.jpg",
+      "sha256": "d1e4717d3ad2a57f0ac00041a8cccfcc6e08c96816d563f70c0a3835e402f4c6",
+      "pixelHash": "5dca3b535c02426d378dece6fc57a0d1475058f31445fa2cbeb64d218d5fc3d9",
+      "dhash": "3703716019991763020",
+      "dhashHex": "33663e18d888584c",
+      "width": 1500,
+      "height": 1000
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 9,
+      "comparisons": 1540,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [
+        {
+          "path": "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\散片\\i7-13700KF_散片_005.jpg",
+          "shaMatch": false,
+          "pixelMatch": false,
+          "dhashDistance": 6,
+          "mae24": 9.75925925925926
+        }
+      ],
+      "nearestDhash": [
+        [
+          6,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-13700KF\\散片\\i7-13700KF_散片_005.jpg",
+          9.75925925925926
+        ],
+        [
+          20,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_003.jpg",
+          null
+        ],
+        [
+          20,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-13400F\\散片\\i5-13400F_散片_004.jpg",
+          null
+        ],
+        [
+          21,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-4750G-PRO\\散片\\R7-4750G-PRO_散片_006.jpg",
+          null
+        ],
+        [
+          21,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\散片\\R7-7700X_散片_001.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "L234E045",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:i7-13700K:L234E045",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "rejected-duplicate",
+    "cropBoxXYXY": null,
+    "codexReason": "Matches existing formal image under the agreed dedup threshold."
+  },
+  {
+    "model": "R5-8600G",
+    "appearance": "bare",
+    "sourceUrl": "https://www.windowscentral.com/hardware/cpu-gpu-components/amd-ryzen-5-8600g-review",
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/NLshuWZsToz84YhUp5CZoB.jpg",
+    "pageType": "public-photo-needs-visual-review",
+    "reading": {
+      "model": "Ryzen 5 8600G",
+      "opn": "100-000001237",
+      "batch": "2340SUY",
+      "serial": "9KYQ228V30015"
+    },
+    "cropNeeded": true,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.windowscentral.com",
+        "robotsStatus": 200,
+        "robotsSha256": "64e9d6cc2e8a68d943aa42a8e5dd17717a5a9e4719d49cc17a509d36498e1edb",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://cdn.mos.cms.futurecdn.net",
+        "robotsStatus": 200,
+        "robotsSha256": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f",
+        "error": null
+      }
+    ],
+    "id": "web20261124:R5-8600G:f9f18628b8",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-8600G\\散片\\codex_20261124_R5-8600G_f9f18628b8.jpg",
+    "sha256": "f9f18628b8f41fe1ad690377c7110ef131d96751d208caf1016ca6f3ec9ea220",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      2520,
+      1080
+    ],
+    "bytes": 450442,
+    "finalSourceUrl": "https://www.windowscentral.com/hardware/cpu-gpu-components/amd-ryzen-5-8600g-review",
+    "finalImageUrl": "https://cdn.mos.cms.futurecdn.net/NLshuWZsToz84YhUp5CZoB.jpg",
+    "downloadedUtc": "2026-11-23T19:09:07.016105+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-8600G\\pending_f9f18628b8.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\R5-8600G\\散片\\codex_20261124_R5-8600G_f9f18628b8.jpg",
+      "sha256": "f9f18628b8f41fe1ad690377c7110ef131d96751d208caf1016ca6f3ec9ea220",
+      "pixelHash": "86c044ac98a0a2b929d09746e2c3c518d81e28e4c2f9adc640a7ed301c4a2df3",
+      "dhash": "14599067783591151824",
+      "dhashHex": "ca9a4eccccccc8d0",
+      "width": 2520,
+      "height": 1080
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 9,
+      "comparisons": 1540,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          11,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700X\\盒裝\\R7-7700X_盒裝_008.jpg",
+          null
+        ],
+        [
+          14,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5500\\散片\\R5-5500_散片_003.jpg",
+          null
+        ],
+        [
+          14,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-5600GT\\盒裝\\R5-5600GT_盒裝_002.jpg",
+          null
+        ],
+        [
+          14,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\盒裝\\R5-9600X_盒裝_007.jpg",
+          null
+        ],
+        [
+          14,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-9900X\\盒裝\\R9-9900X_盒裝_006.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "9KYQ228V30015",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:R5-8600G:9KYQ228V30015",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "candidate-for-claude",
+    "cropBoxXYXY": null
+  },
+  {
+    "model": "i3-14100",
+    "appearance": "bare",
+    "sourceUrl": "https://www.phoronix.com/news/Intel-Hybrid-Topology-Mitigate",
+    "imageUrl": "https://www.phoronix.net/image.php?id=intel-14100-14500-amd-ryzen&image=intel_rplr_3_med",
+    "pageType": "public-photo-needs-visual-review",
+    "reading": {
+      "model": "i3-14100",
+      "sSpec": "SRMX1",
+      "fpo": "X341N944"
+    },
+    "cropNeeded": false,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.phoronix.com",
+        "robotsStatus": 200,
+        "robotsSha256": "518526df308bc103fc61a5b2f896da41b4f600ffe61242a82d1c90e4537cecc2",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://www.phoronix.net",
+        "robotsStatus": 200,
+        "robotsSha256": "9daf0aa0880b67812459b3a166af36302b190a1df1d9bfc548f10b2b477dcd7a",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i3-14100:7db926032f",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100\\散片\\codex_20261124_i3-14100_7db926032f.webp",
+    "sha256": "7db926032f3e42de1b8d74af188c6f13a8c569d8ce4e7962078556aa12b33211",
+    "originalFormat": "WEBP",
+    "downloadedSize": [
+      650,
+      439
+    ],
+    "bytes": 15034,
+    "finalSourceUrl": "https://www.phoronix.com/news/Intel-Hybrid-Topology-Mitigate",
+    "finalImageUrl": "https://www.phoronix.net/image.php?id=intel-14100-14500-amd-ryzen&image=intel_rplr_3_med",
+    "downloadedUtc": "2026-11-23T19:09:09.237209+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100\\pending_7db926032f.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100\\散片\\codex_20261124_i3-14100_7db926032f.webp",
+      "sha256": "7db926032f3e42de1b8d74af188c6f13a8c569d8ce4e7962078556aa12b33211",
+      "pixelHash": "d39f3f7e39c7d04c4f9d89a8d5cac25579b856cc9b7fe8df2501a3668c4a95ea",
+      "dhash": "9719287573625038944",
+      "dhashHex": "86e1d88d9fc9e860",
+      "width": 650,
+      "height": 439
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 9,
+      "comparisons": 1540,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-7700\\盒裝\\R7-7700_盒裝_003.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-8400F\\散片\\R5-8400F_散片_004.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X3D\\散片\\R9-7950X3D_散片_008.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R9-7950X\\散片\\R9-7950X_散片_001.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250K Plus\\散片\\web_20261121_topup8_u250b.webp",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "X341N944",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:i3-14100:X341N944",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "superseded-small-resolution",
+    "cropBoxXYXY": null,
+    "codexReason": "A larger original from the same publisher is being fetched."
+  },
+  {
+    "model": "i3-14100F",
+    "appearance": "bare",
+    "sourceUrl": "https://compx.ua/procesor-intel-core-i3-14100f-tray-cm8071505092207-t-2343311/",
+    "imageUrl": "https://compx.ua/image/catalog/products/64/117a086e-fe38-11ee-8f93-001b21ea407b.jpg",
+    "pageType": "public-photo-needs-visual-review",
+    "reading": {
+      "model": "i3-14100F",
+      "sSpec": null,
+      "fpo": null
+    },
+    "cropNeeded": false,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://compx.ua",
+        "robotsStatus": 200,
+        "robotsSha256": "4986c031d899ab130b7e9a883453a914551e62c698f4fe7b6c21e73eefd1506c",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://compx.ua",
+        "robotsStatus": 200,
+        "robotsSha256": "4986c031d899ab130b7e9a883453a914551e62c698f4fe7b6c21e73eefd1506c",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i3-14100F:fbbcfbaaea",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\codex_20261124_i3-14100F_fbbcfbaaea.jpg",
+    "sha256": "fbbcfbaaea223c7e624bba88b894024c86961c0d4b0f55c999bb49bb71081ccb",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      869,
+      986
+    ],
+    "bytes": 125576,
+    "finalSourceUrl": "https://compx.ua/procesor-intel-core-i3-14100f-tray-cm8071505092207-t-2343311/",
+    "finalImageUrl": "https://compx.ua/image/catalog/products/64/117a086e-fe38-11ee-8f93-001b21ea407b.jpg",
+    "downloadedUtc": "2026-11-23T19:09:15.251604+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\pending_fbbcfbaaea.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i3-14100F\\散片\\codex_20261124_i3-14100F_fbbcfbaaea.jpg",
+      "sha256": "fbbcfbaaea223c7e624bba88b894024c86961c0d4b0f55c999bb49bb71081ccb",
+      "pixelHash": "f8c917b89e774bd7b3d48649b335d44e2187a3e28b5de1cc6276313653d9c331",
+      "dhash": "13115047298274099987",
+      "dhashHex": "b602020802130313",
+      "width": 869,
+      "height": 986
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 9,
+      "comparisons": 1540,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          10,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-14100\\散片\\i3-14100_散片_027.jpg",
+          null
+        ],
+        [
+          12,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\散片\\i3-13100F_散片_018.jpg",
+          null
+        ],
+        [
+          14,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R5-9600X\\散片\\R5-9600X_散片_005.jpg",
+          null
+        ],
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250K Plus\\散片\\web_20261121_topup8_u250c.jpg",
+          null
+        ],
+        [
+          16,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600K\\盒裝\\i5-12600K_盒裝_021.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": null,
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": null,
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "rejected-unreadable",
+    "cropBoxXYXY": null,
+    "codexReason": "S-spec and FPO are absent/erased in this shop image; cannot identify a real unit."
+  },
+  {
+    "model": "i7-12700F",
+    "appearance": "bare",
+    "sourceUrl": "https://www.finn.no/recommerce/forsale/item/425964126",
+    "imageUrl": "https://images.finncdn.no/dynamic/1280w/8b/8b60b53b-1108-4c10-963a-72e08a86e213",
+    "pageType": "public-photo-needs-visual-review",
+    "reading": {
+      "model": "i7-12700F",
+      "sSpec": "SRL4R",
+      "fpo": "V206G921"
+    },
+    "cropNeeded": true,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.finn.no",
+        "robotsStatus": 200,
+        "robotsSha256": "d20b0d04057f778e38296a3b0be7cae8eed051f17203a61ebe0536ca0a5bc835",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://images.finncdn.no",
+        "robotsStatus": 404,
+        "robotsSha256": null,
+        "error": null
+      }
+    ],
+    "id": "web20261124:i7-12700F:27deae478f",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-12700F\\散片\\codex_20261124_i7-12700F_27deae478f.jpg",
+    "sha256": "27deae478f5bd004dc2cbfcd3dd5b5419dc7cc4759432d7f2ea393a2aacdbfa7",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      768,
+      1024
+    ],
+    "bytes": 47147,
+    "finalSourceUrl": "https://www.finn.no/recommerce/forsale/item/425964126",
+    "finalImageUrl": "https://images.finncdn.no/dynamic/1280w/8b/8b60b53b-1108-4c10-963a-72e08a86e213",
+    "downloadedUtc": "2026-11-23T19:09:19.394876+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-12700F\\pending_27deae478f.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-12700F\\散片\\codex_20261124_i7-12700F_27deae478f.jpg",
+      "sha256": "27deae478f5bd004dc2cbfcd3dd5b5419dc7cc4759432d7f2ea393a2aacdbfa7",
+      "pixelHash": "9c441df2fc2a74d73338c6490a6e292ba48394c3906f4c235b8c4cc727479303",
+      "dhash": "17398383895353552634",
+      "dhashHex": "f17379f8e46ceefa",
+      "width": 768,
+      "height": 1024
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 9,
+      "comparisons": 1540,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          15,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-4750G-PRO\\散片\\R7-4750G-PRO_散片_003.jpg",
+          null
+        ],
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_007.jpg",
+          null
+        ],
+        [
+          18,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-9850X3D\\散片\\web_20261121_topup8_r9850b.jpg",
+          null
+        ],
+        [
+          18,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100F\\散片\\i3-13100F_散片_004.jpg",
+          null
+        ],
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R3-4100\\散片\\R3-4100_散片_001.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "V206G921",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:i7-12700F:V206G921",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "candidate-for-claude",
+    "cropBoxXYXY": null
+  },
+  {
+    "model": "i7-14700KF",
+    "appearance": "bare",
+    "sourceUrl": "https://tech4gamers.com/core-i7-14700kf-review/",
+    "imageUrl": "https://tech4gamers.com/wp-content/uploads/2024/01/Intel-Core-i7-14700KF-scaled.jpg",
+    "pageType": "public-photo-needs-visual-review",
+    "reading": {
+      "model": "i7-14700KF",
+      "sSpec": "SRN3Y",
+      "fpo": "L335E813"
+    },
+    "cropNeeded": true,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://tech4gamers.com",
+        "robotsStatus": 200,
+        "robotsSha256": "66bcb80fe7887ae88535b5156a60d0c991d104dfe27b03f0b39461376f341ab5",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://tech4gamers.com",
+        "robotsStatus": 200,
+        "robotsSha256": "66bcb80fe7887ae88535b5156a60d0c991d104dfe27b03f0b39461376f341ab5",
+        "error": null
+      }
+    ],
+    "id": "web20261124:i7-14700KF:2f989b0ff7",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700KF\\散片\\codex_20261124_i7-14700KF_2f989b0ff7.jpg",
+    "sha256": "2f989b0ff7dd257f4f0b6472e5335009a74a181691d386a313794955f317165e",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      2560,
+      2117
+    ],
+    "bytes": 470870,
+    "finalSourceUrl": "https://tech4gamers.com/core-i7-14700kf-review/",
+    "finalImageUrl": "https://tech4gamers.com/wp-content/uploads/2024/01/Intel-Core-i7-14700KF-scaled.jpg",
+    "downloadedUtc": "2026-11-23T19:09:20.947409+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700KF\\pending_2f989b0ff7.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\i7-14700KF\\散片\\codex_20261124_i7-14700KF_2f989b0ff7.jpg",
+      "sha256": "2f989b0ff7dd257f4f0b6472e5335009a74a181691d386a313794955f317165e",
+      "pixelHash": "7982d144e458162a71f0762d332c0c3b7fcab393f1378b8666fc11736fa86ae2",
+      "dhash": "2021196945569736160",
+      "dhashHex": "1c0cbbe9c9c9e5e0",
+      "width": 2560,
+      "height": 2117
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 9,
+      "comparisons": 1540,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          17,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i7-14700\\盒裝\\i7-14700_盒裝_009.jpg",
+          null
+        ],
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 225\\盒裝\\Ultra 5 225_盒裝_004.jpg",
+          null
+        ],
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12600\\盒裝\\web_20261116_cpu_images_i512600_box_1.jpg",
+          null
+        ],
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-12900K\\散片\\i9-12900K_散片_007.jpg",
+          null
+        ],
+        [
+          20,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 5 250K Plus\\散片\\web_20261121_topup8_u250b.webp",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "L335E813",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:i7-14700KF:L335E813",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "candidate-for-claude",
+    "cropBoxXYXY": [
+      735,
+      420,
+      1630,
+      1480
+    ],
+    "cropReason": "Exclude bottom-right site watermark and excessive background. Proposed rectangle needs Claude verification; never erase watermark or synthesize pixels."
+  },
+  {
+    "model": "Ultra 7 270K Plus",
+    "appearance": "bare",
+    "sourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-7-270k-plus-review",
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A238%2Ccw%3A1523%2Cch%3A857%2Cq%3A80%2Cw%3A1523/TehFEzQqQSf8s8gbJpeRKo.jpg",
+    "pageType": "public-photo-needs-visual-review",
+    "reading": {
+      "model": "Core Ultra 7 270K Plus",
+      "sSpec": "SA4V6",
+      "fpo": "V552G523"
+    },
+    "cropNeeded": true,
+    "accessChecks": [
+      {
+        "allowed": true,
+        "origin": "https://www.tomshardware.com",
+        "robotsStatus": 200,
+        "robotsSha256": "4c161cd53ed3150b251525eb8599c54024e7dbf68bfe7ef0e8657b5be5133bbc",
+        "error": null
+      },
+      {
+        "allowed": true,
+        "origin": "https://cdn.mos.cms.futurecdn.net",
+        "robotsStatus": 200,
+        "robotsSha256": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f",
+        "error": null
+      }
+    ],
+    "id": "web20261124:Ultra 7 270K Plus:9a13ea2ffd",
+    "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 270K Plus\\散片\\codex_20261124_Ultra_7_270K_Plus_9a13ea2ffd.jpg",
+    "sha256": "9a13ea2ffd44d784fad266463fcb25689d7af2acd8f3255889f51bbc23fe8f8c",
+    "originalFormat": "JPEG",
+    "downloadedSize": [
+      1523,
+      857
+    ],
+    "bytes": 85883,
+    "finalSourceUrl": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-7-270k-plus-review",
+    "finalImageUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A238%2Ccw%3A1523%2Cch%3A857%2Cq%3A80%2Cw%3A1523/TehFEzQqQSf8s8gbJpeRKo.jpg",
+    "downloadedUtc": "2026-11-23T19:09:24.518884+00:00",
+    "imageToPageMatchVerified": true,
+    "sourceDownloadedOriginalConfirmedByUser": false,
+    "independentUnitVerified": false,
+    "trainable": false,
+    "split": null,
+    "claudeReviewStatus": "pending",
+    "reencoded": false,
+    "fetchStatus": "saved-original",
+    "pendingPath": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 270K Plus\\pending_9a13ea2ffd.json",
+    "fingerprint": {
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\Ultra 7 270K Plus\\散片\\codex_20261124_Ultra_7_270K_Plus_9a13ea2ffd.jpg",
+      "sha256": "9a13ea2ffd44d784fad266463fcb25689d7af2acd8f3255889f51bbc23fe8f8c",
+      "pixelHash": "9ecb242fbd9038e83c4fd301d4fe9a932186d8d1863a6ade79ce586f435049ce",
+      "dhash": "2812404002435359201",
+      "dhashHex": "2707aa8a1a0be1e1",
+      "width": 1523,
+      "height": 857
+    },
+    "dedup": {
+      "formalReferences": 1531,
+      "otherPendingReferences": 9,
+      "comparisons": 1540,
+      "threshold": "SHA or EXIF-normalized pixel equality or (dHash<=8 AND 24x24 RGB MAE<18)",
+      "matches": [],
+      "nearestDhash": [
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i5-12400\\盒裝\\i5-12400_盒裝_031.jpg",
+          null
+        ],
+        [
+          19,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i9-13900F\\散片\\i9-13900F_散片_005.jpg",
+          null
+        ],
+        [
+          20,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\R7-5800X\\散片\\R7-5800X_散片_006.jpg",
+          null
+        ],
+        [
+          20,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\Ultra 7 265K\\散片\\Ultra 7 265K_散片_004.jpg",
+          null
+        ],
+        [
+          20,
+          "C:\\Users\\leo20\\Desktop\\cpu訓練\\i3-13100\\散片\\i3-13100_散片_030.jpg",
+          null
+        ]
+      ]
+    },
+    "identifierCheck": {
+      "identifier": "V552G523",
+      "matchesInKnownPlanGroupsAndOcr": [],
+      "limitation": "Legacy plan rows lack FPO fields; OCR is not a complete verified serial registry. Claude must visually cross-check same-model library photos."
+    },
+    "suggestedEntityGroup": "web20261124:Ultra 7 270K Plus:V552G523",
+    "codexVisualInspectionCompleted": true,
+    "codexPrecheck": "candidate-for-claude",
+    "cropBoxXYXY": null
+  }
+]

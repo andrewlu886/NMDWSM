@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "claude",
+  "reviewedUtc": "2026-11-27",
+  "selectionFile": "selection.json",
+  "selectionSha256": "b8540314eb8a3e71f74a7cdf333e704c355722fe47b0c35ef7f20c4d7085fde3",
+  "method": [
+    "sha256 of all 6 paths re-hashed and matched selection.json",
+    "each image viewed at native 600x600; #220 and #457 label regions zoomed",
+    "contact sheets of every formal split-plan row (all splits incl. null) and blind item for i9-12900K (49), i9-13900K (43), R7-5700X (26) viewed for same unit / same shoot",
+    "visible FPOs compared: formal/blind i9-12900K V216G290 V135I198 X139L765 V134K011 X429N916 X145L679 X330M809; i9-13900K X233K604 X241M990 X235K299 L320D085 - none equal V138J633 or X241M338",
+    "pc-koubou product ids 1182046 / 1265809 / 1142781 searched in formal split-plan.json: 0 hits (the one hit of 1265809 in latest-reference-fingerprints.json is a dhash digit coincidence)",
+    "blind R7-5700X 1b3309194a (mercari m50129793285) has the same box+tray layout as #457 but different background, paper set and shoot: not the same photo session"
+  ],
+  "items": [
+    {"id": 94, "decision": "pass", "visualLabel": "i9-12900K", "legibility": "legible", "group": "holdout3:pc-koubou:1182046", "note": "IHS reads INTEL CORE i9 / i9-12900K / SRL4H / V138J633 clearly at native size"},
+    {"id": 96, "decision": "pass", "visualLabel": null, "legibility": "notLegible", "group": "holdout3:pc-koubou:1182046", "note": "pad side only; same unit as #94, never counted as an independent CPU"},
+    {"id": 107, "decision": "pass", "visualLabel": null, "legibility": "notLegible", "group": "holdout3:pc-koubou:1182046", "note": "oblique distant shot, text not readable; same unit as #94"},
+    {"id": 171, "decision": "pass", "visualLabel": null, "legibility": "notLegible", "group": "holdout3:pc-koubou:1265809", "note": "box front shows only i9 / 13TH GEN / UNLOCKED; cannot separate 13900K from 13900KF"},
+    {"id": 220, "decision": "pass", "visualLabel": "i9-13900K", "legibility": "legible", "group": "holdout3:pc-koubou:1265809", "note": "reads i9-13900K / SRMBH / X241M338 (Codex correction from M138 confirmed); the block below is the laser data-matrix, not a mosaic or edit"},
+    {"id": 457, "decision": "pass", "visualLabel": "R7-5700X", "legibility": "legible", "group": "holdout3:pc-koubou:1142781", "note": "box top label reads AMD Ryzen 7 5700X / 8 Core 16 Thread Processor; text is ~12px at native size (human-legible, small for OCR); chip in tray shows only RYZEN"}
+  ],
+  "summary": {"pass": 6, "reject": 0, "legible": 3, "notLegible": 3, "independentCpus": 3},
+  "limitations": [
+    "1403 of 1637 formal rows have no traceable URL; the visual same-unit check covered only formal/blind rows labelled with the same three models",
+    "3 legible images (3 CPUs) cannot estimate accuracy; this set is usable only as a small regression/refusal check"
+  ],
+  "freezeRecommendation": "eligible to freeze as a supplementary set; freezing and any model run remain the user's decision"
+}

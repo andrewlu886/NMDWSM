@@ -1,0 +1,37 @@
+{
+  "reviewer": "claude",
+  "checkedAt": "2026-11-25",
+  "run": "20261125-box-r2-topup",
+  "result": "pass",
+  "method": "Independent script: matched each of the 60 added rows to final-admission-list.json by SHA, re-hashed formal copies and pending sources, checked label/盒裝 folder/entityGroup/train/independentUnitVerified, compared the 1573-row prefix to 20261125-u245-topup, matched every plan path to disk (path-based), re-hashed protected-before, re-ran perceptual dedupe (LANCZOS) vs all other formal images plus all intra pairs.",
+  "baselineSha": "b7298092a20ff1dccc7a4b77e2cd2e65d9e3449e1cc87414b1eacac3a863ddae",
+  "newPlanSha": "815d74115cdbc4956e5d60dc916cb602bd93c00069ee81b5783ee9286942ca46",
+  "baseRows": 1573,
+  "newRows": 1633,
+  "prefixIdentical": true,
+  "added": 60,
+  "rowFailures": [],
+  "inListCoverage": true,
+  "groupsDistinct": true,
+  "groupsOverlapOld": [],
+  "rootScan": 1633,
+  "formalOnDisk": 1633,
+  "formalShaMismatch": 0,
+  "planPathsMissing": 0,
+  "extra": [],
+  "protectedChecked": 6864,
+  "protectedChanged": 0,
+  "perceptualComparisons": 94380,
+  "perceptualHits": [],
+  "intraHits": [],
+  "notes": [
+    "60 rows = 59 quota + 1 extra (i9-12900KS 21737c648d); 60 distinct entityGroups, none in the 1573 baseline.",
+    "No row failed any per-row check."
+  ],
+  "notDone": [
+    "no training",
+    "no install",
+    "no commit/push",
+    "no deletion or moves"
+  ]
+}

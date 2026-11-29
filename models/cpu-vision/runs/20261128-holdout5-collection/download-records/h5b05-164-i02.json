@@ -1,0 +1,43 @@
+{
+  "id": "h5b05-164-i02",
+  "label": "Ultra 7 265K",
+  "stratumHint": "main",
+  "sourceUrl": "https://www.kleinanzeigen.de/s-anzeige/bundle-asrock-z890-intel-core-ultra-7-265k/3565932492-225-9475",
+  "sourceDomain": "kleinanzeigen.de",
+  "sourceGroup": "kleinanzeigen.de:public-owner:6d62b2115f9b1383",
+  "sourceGroupEvidence": "Public profile link plus human environment review required",
+  "publicProfileLinkSha256": "6d62b2115f9b13835cd8b967101c9ec24111326970c8df5b5d77e1e397658267",
+  "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2e70426c-b269-431c-9a3a-aceac56433f9?rule=$_59.JPG",
+  "sourcePageVerified": true,
+  "imageToPageMatchVerified": true,
+  "imageToPageVerification": "Exact immutable image asset URL/path present in saved public HTML",
+  "pageSha256": "7ad517ab02ad50add9518b290f790b9ccfb3f6e1f009643556564b57c5973472",
+  "pagePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\pages\\page-b685d433208e8e2f.html",
+  "sha256": "a8c8a0a830eb1e714aea1221c3133ed8a5f6ab2eefdcfcc958d32a0f64815bc3",
+  "pixelHash": "f9ce31da816b4cfdcae54800ee2bfed3b7d91e9becc63a2578c89f0a1ca203de",
+  "dHash": "78ece0ccccecf8fc",
+  "size": [
+    960,
+    802
+  ],
+  "cachePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261128-holdout5-collection\\download-cache\\h5b05-164-i02_a8c8a0a830.jpg",
+  "fetchStatus": "downloaded-original",
+  "finalImageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2e/2e70426c-b269-431c-9a3a-aceac56433f9?rule=$_59.JPG",
+  "dedup": {
+    "referencesCompared": 2599,
+    "matches": [
+      {
+        "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu\\Ultra 5 250KF Plus\\盒裝\\codex_20261125_Ultra_5_250KF_Plus_ead95bea19.jpg",
+        "label": "Ultra 5 250KF Plus",
+        "sha256": "ead95bea198777a58caab35ed3146abc9050c8b6096b98bc0ae6d75a678e35d0",
+        "dHashDistance": 6,
+        "rgb24Mae": 17.642939814814813,
+        "scopes": [
+          "auto",
+          "cpu-all"
+        ]
+      }
+    ]
+  },
+  "reencoded": false
+}
