@@ -1,0 +1,153 @@
+[
+  {
+    "id": "h7b01-002-i01",
+    "label": "R7-8700F",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-8700F",
+      "opn": "100-000001590",
+      "batch": "EJ 2413SUX",
+      "serialPartial": "?DD838P40564",
+      "serialUncertain": true
+    },
+    "environmentNote": "Physical CPU in plastic tray, checker-pattern desk, mixed light.",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual original-size review for legible truths; contact-sheet object review for non-text challenge."
+  },
+  {
+    "id": "h7b01-006-i03",
+    "label": "R5-3400G",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-3400G",
+      "opn": "YD3400C5M4MFH",
+      "batch": "AX 2003PGS",
+      "serial": "9JD3607S00355"
+    },
+    "environmentNote": "Low-contrast gray CPU surface, natural camera photo.",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual original-size review for legible truths; contact-sheet object review for non-text challenge."
+  },
+  {
+    "id": "h7b01-006-i02",
+    "label": "R5-3400G",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "environmentNote": "CPU underside; identity supported by same gallery front photo h7b01-006-i03.",
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual original-size review for legible truths; contact-sheet object review for non-text challenge."
+  },
+  {
+    "id": "h7b01-021-i01",
+    "label": "Ultra 5 235",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "Ultra 5 235",
+      "sSpec": "SRQAS",
+      "fpo": "V639E020"
+    },
+    "environmentNote": "Dim warm light, full model and FPO manually readable.",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual original-size review for legible truths; contact-sheet object review for non-text challenge."
+  },
+  {
+    "id": "h7b01-021-i02",
+    "label": "Ultra 5 235",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "environmentNote": "CPU underside, same unit as h7b01-021-i01.",
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual original-size review for legible truths; contact-sheet object review for non-text challenge."
+  },
+  {
+    "id": "h7b01-028-i02",
+    "label": "R7-5700X",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-5700X",
+      "opn": "100-000000926",
+      "batch": "BG 2527SUS",
+      "serialPartial": "9ANG576T501??",
+      "serialUncertain": true
+    },
+    "environmentNote": "Installed CPU with scratch marks, complete model clearly visible.",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual original-size review for legible truths; contact-sheet object review for non-text challenge."
+  },
+  {
+    "id": "h7b01-028-i03",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "environmentNote": "RAM sticks on motherboard; CPU not visible.",
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual original-size review for legible truths; contact-sheet object review for non-text challenge."
+  },
+  {
+    "id": "h7b01-016-i04",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "environmentNote": "Reverse side of motherboard, CPU not visible.",
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual original-size review for legible truths; contact-sheet object review for non-text challenge."
+  },
+  {
+    "id": "h7b01-024-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "environmentNote": "Closed PC case with illuminated cooling; no visible CPU package or retail CPU box.",
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual original-size review for legible truths; contact-sheet object review for non-text challenge."
+  }
+]

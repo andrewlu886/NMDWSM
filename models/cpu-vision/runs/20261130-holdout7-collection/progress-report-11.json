@@ -1,0 +1,36 @@
+{
+  "createdAt": "2026-11-30T03:49:25.086674+00:00",
+  "preflight": "preflight-16.json",
+  "uniqueEffectiveManualCandidates": 167,
+  "target": 190,
+  "initialScreeningPercent": 87.9,
+  "addedSincePriorReport": 7,
+  "counts": {
+    "mainBare": 37,
+    "mainBoxed": 40,
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "remaining": {
+    "mainBare": 13,
+    "mainBoxed": 10
+  },
+  "borderlineSeparate": 2,
+  "dedupReferenceMatchesAmongRetained": 0,
+  "candidateFingerprintPairsAmongRetained": 0,
+  "sourceGroupOverCap": 0,
+  "listingOverCap": 0,
+  "mainLabelOverCap": 0,
+  "collectionSession": 23441,
+  "pending": [
+    "Continue batch08 original downloads and native manual review",
+    "Finish 23 remaining main candidates",
+    "Final original-size/source/listing/physical-unit audit and unit cap",
+    "Claude independent review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "modelInferenceExecuted": false,
+  "note": "Count unique manual candidate IDs after current dispositions; download count never counts as completed selection."
+}

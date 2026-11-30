@@ -1,0 +1,35 @@
+[
+  {
+    "id": "h7b07-059-i02",
+    "label": "R9-5900X",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R9-5900X"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Previously unselected fresh public-source image; support confirmed from 114-label metadata, then manually checked original dimensions. No model inference used."
+  },
+  {
+    "id": "h7b07-127-i02",
+    "label": "R9-5900X",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R9-5900X",
+      "opn": "100-000000061",
+      "batch": "2138SUS",
+      "serial": "9JT2378U10296"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Previously unselected fresh public-source image; support confirmed from 114-label metadata, then manually checked original dimensions. No model inference used."
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "selectionPath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\selection-v3.json",
+  "sha256": "a571a1db942fa4521f1d5ff1c7ac0109718b17c5dfd638d8cc8fcc7a4af526f2",
+  "all194PhotoShaMatch": true,
+  "unchangedRetainedRows": 191,
+  "changedExistingIds": [
+    "h7b07-132-i01"
+  ],
+  "allFrozenFlagsFalse": true,
+  "mainCoreImages": 100,
+  "mainCoreUnitGroups": 97,
+  "buckets": {
+    "main-core": 100,
+    "challenge-notLegibleSupportedCpu": 30,
+    "challenge-nonCpu": 30,
+    "challenge-unsupportedCpu": 30,
+    "main-borderline": 4
+  },
+  "prior193PhotosIntact": true,
+  "protectedDiff": {
+    "checkedExistingFiles": 197,
+    "changedFiles": [],
+    "changedOrMissingCount": 0,
+    "scope": "All 193 v2 photos plus selection v1/v2, Claude review and original copy ledger. No old image or old manifest modified; all new writes exclusive.",
+    "priorFullInventoryReport": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\protected-diff.json",
+    "priorExpectedExternalChangesConfirmedByClaude": "#307 confirms old step4 latency.json and latency2.log were his measurement writes."
+  }
+}

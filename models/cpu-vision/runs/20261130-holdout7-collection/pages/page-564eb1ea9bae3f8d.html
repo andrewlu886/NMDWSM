@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<title>Intel Core i7-4770S, socket 1150, Haswell - Teplice | Bazoš.cz</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="description" content="Inzerát č. 226935554: Intel Core i7-4770S, socket 1150, Haswell, Cena: 899 Kč, Lokalita: Teplice. Popis: Použitý a plně funkční procesor Intel Core i7 -."><meta property="og:image" content="https://www.bazos.cz/img/1/554/226935554.jpg"><meta property="og:title" content="Intel Core i7-4770S, socket 1150, Haswell - Teplice">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bazos.cz">
+<meta property="og:description" content="Inzerát č. 226935554: Intel Core i7-4770S, socket 1150, Haswell, Cena: 899 Kč, Lokalita: Teplice. Popis: Použitý a plně funkční procesor Intel Core i7 -.">
+<link rel="canonical" href="https://pc.bazos.cz/inzerat/226935554/intel-core-i7-4770s-socket-1150-haswell.php"><meta property="fb:admins" content="1055875657">
+<meta name="ROBOTS" content="max-image-preview:large">
+<link rel="preload" as="image" href="https://www.bazos.cz/img/1/554/226935554.jpg"><link rel="stylesheet" href="https://www.bazos.cz/bazos71s.css" type="text/css"><link rel="preload" as="image" href="https://www.bazos.cz/obrazky/bazos.svg">
+<link rel="stylesheet" href="https://www.bazos.cz/bazosprint.css" type="text/css" media="print">
+<link rel="icon" href="https://www.bazos.cz/favicon.svg" type="image/svg+xml">
+<link rel="icon" HREF="https://www.bazos.cz/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="https://www.bazos.cz/apple-touch-icon.png">
+<script async src="https://fundingchoicesmessages.google.com/i/pub-3645948300403337?ers=1"></script><script>(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
+<script>
+var xhr = new XMLHttpRequest();
+var naseptavac_value = '';
+function naseptavac(value) {
+  if (value=='')  {
+  	naseptavac_value = '';
+  	document.getElementById('vysledek').innerHTML='';
+  	}
+else {
+	if (naseptavac_value == value) {
+		return false;
+	}
+	naseptavac_value = value;
+	setTimeout(function () {
+		if (naseptavac_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavac_value == value){
+				document.getElementById('vysledek').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggest.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('rubnas=PC&catnas=13&qnas='+encodeURIComponent(naseptavac_value));
+	}, 250);
+}
+}
+
+var naseptavacpsc_value = '';
+function naseptavacpsc(value) {
+  if (value=='')  {
+  	naseptavacpsc_value = '';
+  	document.getElementById('vysledekpsc').innerHTML='<table cellpadding=\"3\" cellspacing=\"0\" class=\"tablenaspsc\"><tr><td class=\"act\" onclick=\"getLocation();\"><b>Inzeráty v okolí</b></td></tr></table>';
+  	}
+else {
+	if (naseptavacpsc_value == value) {
+		return false;
+	}
+	naseptavacpsc_value = value;
+	setTimeout(function () {
+		if (naseptavacpsc_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavacpsc_value == value){
+				document.getElementById('vysledekpsc').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggestpsc.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('qnaspsc='+encodeURIComponent(naseptavacpsc_value));
+	}, 250);
+}
+}
+
+function getLocation() {
+if (navigator.geolocation) {navigator.geolocation.getCurrentPosition(showPosition);}
+else {document.getElementById('hlokalita').value = '';}
+}
+function showPosition(position) {
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4){
+				document.getElementById('hlokalita').value = this.responseText;
+				document.forms['formt'].submit();
+			}
+ 		 };
+		xhr.open("POST", '/zip.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('latitude='+encodeURIComponent(position.coords.latitude)+'&longitude='+encodeURIComponent(position.coords.longitude));
+}
+
+function favouriteadd(value,params,obradresa) {
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4 && this.status == 200){
+				document.getElementById('favour').innerHTML = this.responseText;
+				document.getElementById('obrfavour').src = obradresa;
+			}
+  };
+xhr.open("POST", value);
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send(params);
+}
+
+function odeslatrequest(value,params,overvalue) {
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4){
+				document.getElementById(overvalue).innerHTML = this.responseText;
+			}
+  };
+xhr.open("POST", value);
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send(params);
+}
+function odeslatakci(postaction,value1,value2,value3) {
+document.getElementById('postaction').value = postaction;
+document.getElementById("postv1").value = value1;
+document.getElementById("postv2").value = value2;
+document.getElementById("postv3").value = value3;
+document.formaction.submit();
+}
+</script>
+<script src="https://www.bazos.cz/flickity2.js"></script></head>
+
+<body>
+
+
+<div class="sirka">
+<div class="listalogor">
+<div class="listalogol"><a href="https://www.bazos.cz/" title="Bazos.cz - Inzerce, bazar"><img src="https://www.bazos.cz/obrazky/bazos.svg" width="199" height="34" alt="Bazos.cz - Inzerce, inzeráty"></a></div>
+<div class="listalogom"><b>... bazar pro každého</b></div>
+<div class="listalogop"><a href="https://www.bazos.cz/oblibene.php"><b>Oblíbené inzeráty</b></a> <a href="https://www.bazos.cz/moje-inzeraty.php"><b>Moje inzeráty</b></a> <a href="https://www.bazos.cz/pridat-inzerat.php#PC"><b><span class=pridati>Přidat inzerát</span></b></a></div>
+</div>
+<form name="formt" id="formt" method=get action=/>
+<div class="listah">
+<div class="rubriky">
+<b>
+Co: <span class=vysokoli><span id="vysledek"></span><input type="search" onkeyup="naseptavac(this.value);" id=hledat name=hledat size="17" maxlength="256" value="" autocomplete="off" title="Co? Vyhledávaný výraz"></span>
+
+<select name="rubriky" onchange='this.form.submit();' title="Vyber rubriku">
+<option value="www">Všechny rubriky</option>
+<option value="auto">Auto</option><option value="deti">Děti</option><option value="dum">Dům a zahrada</option><option value="elektro">Elektro</option><option value="foto">Foto</option><option value="hudba">Hudba</option><option value="knihy">Knihy</option><option value="mobil">Mobily</option><option value="motorky">Motorky</option><option value="nabytek">Nábytek</option><option value="obleceni">Oblečení</option><option value="pc" selected>PC</option><option value="prace">Práce</option><option value="reality">Reality</option><option value="sluzby">Služby</option><option value="sport">Sport</option><option value="stroje">Stroje</option><option value="vstupenky">Vstupenky</option><option value="zvirata">Zvířata</option><option value="ostatni">Ostatní</option></select>
+
+Lokalita: <span class=vysokolipsc><span id="vysledekpsc"></span><input type="search" name="hlokalita" id="hlokalita" onkeyup="naseptavacpsc(this.value);" onclick="naseptavacpsc(this.value);" value="" size="4" maxlength="25" autocomplete="off" title="Kde? PSČ (místo)" style="-webkit-appearance: none;"></span>
+Okolí: <input name="humkreis" title="Okolí v km" value="25" size="3" style="width: 25px;"> km
+Cena od: <input name=cenaod title="Cena od Kč" maxlength="12" size="5" value=""> - do: <input name=cenado title="Cena do Kč" maxlength="12" size="5" value=""> Kč <input type="submit" name="Submit" value="Hledat">
+<input type="hidden" name="order" id="order"><input type="hidden" name="crp" id="crp"><input type="hidden" id="kitx" name="kitx" value="ano"></b>
+</div>
+</div>
+</form>
+<div class="drobky"><a href="https://www.bazos.cz/" title="Inzerce Bazoš">Hlavní stránka</a>  > <a href="https://pc.bazos.cz/">PC</a> > <a href="https://pc.bazos.cz/procesor/">Procesory</a> > <b>Inzerát č. 226935554</b></div>
+<br>
+
+
+<div class="flexmain"><div class="menuleft"><div class="nadpismenu">Kategorie</div>
+<div class="barvalmenu">
+<div class="barvaleva">
+<a href="/cd/" >DVD, Blu-ray mechaniky</a>
+<a href="https://foto.bazos.cz/">Fotoaparáty</a>
+<a href="/gps/" >GPS navigace</a>
+<a href="/graficka/" >Grafické karty</a>
+<a href="/hdd/" >Hard disky, SSD</a>
+<a href="/playstation/" >Herní konzole</a>
+<a href="/volanty/" >Herní zařízení</a>
+<a href="/hry/" >Hry</a>
+<a href="/chladic/" >Chladiče</a>
+<a href="/klavesnice/" >Klávesnice</a>
+<a href="/kopirka/" >Kopírovací stroje</a>
+<a href="/monitor/" >LCD monitory</a>
+<a href="https://mobil.bazos.cz/">Mobilní telefony</a>
+<a href="/modem/" >Modemy</a>
+<a href="/mys/" >Myši</a>
+<a href="/notebook/" >Notebooky</a>
+<a href="/pamet/" >Paměti</a>
+<a href="/pc/" >PC, Počítače</a>
+<a href="/procesor/"  id=zvyraznenikat>Procesory</a>
+<a href="/sit/" >Síťové prvky</a>
+<a href="/scaner/" >Scanery</a>
+<a href="/case/" >Skříně, zdroje</a>
+<a href="/software/" >Software</a>
+<a href="/spotrebni/" >Spotřební materiál</a>
+<a href="/tablet/" >Tablety, E-čtečky</a>
+<a href="/tiskarna/" >Tiskárny</a>
+<a href="/wifi/" >Wireless, WiFi</a>
+<a href="/motherboard/" >Základní desky</a>
+<a href="/ups/" >Záložní zdroje</a>
+<a href="/sound/" >Zvukové karty</a>
+<a href="/ostatni/" >Ostatní</a>
+</div></div>
+
+<br><div class="mobilskryt" style="text-align: center;">
+<a style="font-size: 13px;text-decoration: none;color:#000000;" href="https://www.jasminka.cz/kniha/jiri-janca-josef-a-zentrich-herbar-lecivych-rostlin-komplet-1-7dil.html" target="_blank" rel=”nofollow”><b>Knihkupectví Jasmínka</b><br>
+<span style="font-size: 13px;text-decoration: none;color:#ff6600;">
+<span style="color:#000000;">Jiří Janča, Josef A. Zentrich:</span> Herbář léčivých rostlin - komplet 1.-7.díl<br><img src="https://www.jasminka.cz/images/v/herbarcv.jpg" width="100" alt="Knihkupectví Jasmínka" title="Knihkupectví Jasmínka" style="border: 1px solid Black;margin: 4px;">
+<br>
+<img src="https://www.bazos.cz/kosik.svg" alt="Jasminka" height="22" style="border: 0px;"> koupit</span></a></div>
+
+</div><div class="maincontent">
+
+
+<div class="listainzerat inzeratyflex">
+<div class="inzeratydetnadpis"><H1 class=nadpisdetail>Intel Core i7-4770S, socket 1150, Haswell</H1><span class=velikost10> - [25.11. 2026]</span></div>
+<div class="inzeratydetdel"><span onclick="odeslatakci('edit','226935554','pc');return false;" class="paction">Smazat/ Upravit/ Topovat</span></div>
+</div><br><div class="fliobal"><div class="carousel"><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/1/554/226935554.jpg" src="https://www.bazos.cz/img/1/554/226935554.jpg" width="800" height="600" alt="Intel Core i7-4770S, socket 1150, Haswell"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/2/554/226935554.jpg" alt="Intel Core i7-4770S, socket 1150, Haswell - 2"></div></div><div class="flinavigace" id="nahledy1"><img onmouseover="flkty.select(0, false, true );" src="https://www.bazos.cz/img/1t/554/226935554.jpg" alt="Intel Core i7-4770S, socket 1150, Haswell - 1" class="obrazekflithumb"><br><img onmouseover="flkty.select(1, false, true );" src="https://www.bazos.cz/img/2t/554/226935554.jpg" alt="Intel Core i7-4770S, socket 1150, Haswell - 2" class="obrazekflithumb"><br></div></div><script>var flkty = new Flickity( '.carousel', {fullscreen: true,lazyLoad: 1,wrapAround: true,adaptiveHeight: true});</script>
+<div class=popisdetail>Použitý a plně funkční procesor Intel Core i7 - 4770S.<br>
+<br>
+Specifikace -<br>
+<br>
+- 4 jádra, 8 vláken<br>
+<br>
+- 3.1GHz základní takt, Boost 3.90GHz<br>
+<br>
+- socket 1150<br>
+<br>
+- Architektura Haswell<br>
+<br>
+- TDP - 65W<br>
+<br>
+Záruka na odzkoušení 14 dní.</div><br>
+<table width="100%" cellpadding="5" cellspacing="0">
+<tr><td width="35%" valign=top class=listadvlevo>
+<table width="*" cellpadding="0" cellspacing="1">
+<tr><td height="22px" width="25%">Jméno:<br><br></td><td colspan=2><b><span onclick="odeslatakci('rating','19000923','19027936','Petr');return false;" class="paction">Petr</span></b><br><br></td></tr>
+<tr id="overlaytel"><td height="22px" width="25%">Telefon:<br><br></td><td colspan=2><span class=teldetail onclick="odeslatrequest('/ad-phone.php','idi=226935554&idphone=19027936','overlaytel');"><span style="white-space: nowrap;">775... zobraz číslo</span></span><br><br></td></tr>
+<tr><td height="22px" width="25%">Lokalita:</td><td width="9%"><img src="https://www.bazos.cz/obrazky/map.svg" alt="Mapa" height="17"></td><td><a href="https://www.google.com/maps/place/50.621152,13.827667/@50.621152,13.827667,12z/data=!4m2!3m1!1s0x0:0x0" title="Přibližná lokalita" rel="nofollow">415 01</a> <a href="https://pc.bazos.cz/inzeraty/teplice-1/41501/">Teplice</a></td></tr>
+<tr><td height="22px" width="25%"><br>Vidělo:</td><td colspan=2><br>123 lidí</td></tr>
+<tr><td height="22px" width="25%"><br>Cena:</td><td colspan=2><br><b><span translate="no">   899 Kč</span></b></td></tr>
+</table>
+</td>
+
+<td width="*" valign=top class=listadvpravo>
+
+<table cellpadding="0" cellspacing="1">
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/user.svg" alt="Uživatel" height="17"></td><td><form name="formaction" method="post" style="display: inline;"><input type="hidden" id="postaction" name="postaction" value=""><input type="hidden" id="postv1" name="postv1" value=""><input type="hidden" id="postv2" name="postv2" value=""><input type="hidden" id="postv3" name="postv3" value=""></form>
+<span onclick="odeslatakci('rating','19000923','19027936','Petr');return false;" class="paction">Všechny inzeráty a hodnocení uživatele</span></td></tr>
+<tr><td height="22px"><img id="obrfavour" src="https://www.bazos.cz/obrazky/favourite.svg" alt="Oblíbené" height="18"></td><td><span id="favour"><a href="https://www.bazos.cz/oblibene.php" rel="nofollow">Přidat do oblíbených</a></span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/spam.svg" alt="Spam" height="17"></td><td><span onclick="odeslatakci('spam','226935554');return false;" class="paction">Označit špatný inzerát</span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/miscat.svg" alt="Chybná kategorie" height="17"></td><td><span onclick="odeslatakci('category','226935554');return false;" class="paction">Označit chybnou kategorii inzerátu</span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/print.svg" alt="Tisk" height="17"></td><td><a href="#" onclick="window.print()">Vytisknout inzerát</a></td></tr>
+<tr><td height="22px"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpc.bazos.cz%2Finzerat%2F226935554%2Fintel-core-i7-4770s-socket-1150-haswell.php" target="_blank" rel="nofollow"><img src="https://www.bazos.cz/obrazky/facebook.svg" alt="Facebook" height="22"></a></td><td><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpc.bazos.cz%2Finzerat%2F226935554%2Fintel-core-i7-4770s-socket-1150-haswell.php" target="_blank" rel="nofollow">Sdílejte na Facebooku</a></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/mail.svg" alt="Mail" height="17"></td><td><span onclick="odeslatakci('recommend','226935554');return false;" class="paction">Doporučit kamarádovi</span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/similar.svg" alt="Podobné" height="17"></td><td><a href="https://pc.bazos.cz/inzeraty/intel-core/">Vyhledat podobné inzeráty</a></td></tr>
+</table>
+
+</td></tr>
+</table>
+<br>
+
+<script>
+function nahledy() {
+  var na1 = document.getElementById("nahledy1");
+  var na2 = document.getElementById("nahledy2");
+  var na3 = document.getElementById("nahledy3");
+  var na4 = document.getElementById("nahledy4");
+  if (na1.style.display === "none") {
+    na1.style.display = "block";
+    na2.style.display = "block";
+    na3.style.display = "none";
+    na4.style.display = "none";
+  } else {
+    na1.style.display = "none";
+    na2.style.display = "none";
+    na3.style.display = "block";
+    na4.style.display = "block";
+  }
+}
+</script>
+
+
+<div class="kontaktniformular"><div class="oranzovy" id="overlaymail"><b>Kontaktovat inzerenta emailem</b><br><br>
+Kontaktovat emailem může pouze ověřený uživatel.<br>
+<br>
+Vaše telefonní číslo <span class="ztop">*</span><br>
+<input type="text" name="teloverit2" id="teloverit2" maxlength="30" autocomplete="off" onkeydown="if (event.keyCode == 13) odeslatrequest('/ad-mail.php','idi=226935554&teloverit='+encodeURIComponent(document.getElementById('teloverit2').value),'overlaymail');">
+<br><br>
+<button type="button" id="mailbutton" onclick="odeslatrequest('/ad-mail.php','idi=226935554&teloverit='+encodeURIComponent(document.getElementById('teloverit2').value),'overlaymail');">Odeslat</button>
+</div></div>
+
+
+<br>
+
+<div class="podobne">
+<div id="container_one"></div><br><br><div class="listainzerat"><span onclick="odeslatakci('rating','19000923','19027936','Petr');return false;" class="paction">Další inzeráty uživatele</span></div>
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226935596/amd-ryzen-3-2200g-s-vega-gpu-socket-am4-zaruka-12-mesicu.php"><img src="https://www.bazos.cz/img/1t/596/226935596.jpg" class="obrazek" alt="AMD Ryzen 3 2200G s Vega GPU, socket AM4 - ZÁRUKA 12 měsíců" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226935596/amd-ryzen-3-2200g-s-vega-gpu-socket-am4-zaruka-12-mesicu.php">AMD Ryzen 3 2200G s Vega GPU, socket AM4 - ZÁRUKA 12 měsíců</a></span><span class=velikost10> - [25.11. 2026]</span><br>
+<div class=popis>Procesor - AMD Ryzen 3 2200G s Vega GPU
+
+
+
+Pouze procesor v plastové krabičce. Bez chladiče.
+
+
+
+socket AM4
+4 fyzických jader (4 vláken), frekvence 3,5 GHz (3,7 GHz boost)
+14nm FinFET výrobní proces
+TDP 65 W
+integrovaný grafický čip AMD Ra ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   249 Kč</span></b></div>
+<div class="inzeratylok">Teplice<br>415 01</div>
+<div class="inzeratyview">122 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226935596');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226935596');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19000923','19027936','Petr');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226935596','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226935572/intel-core-i7-2600-sandy-bridge-socket-1155.php"><img src="https://www.bazos.cz/img/1t/572/226935572.jpg" class="obrazek" alt="Intel Core i7-2600, Sandy Bridge, socket 1155" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226935572/intel-core-i7-2600-sandy-bridge-socket-1155.php">Intel Core i7-2600, Sandy Bridge, socket 1155</a></span><span class=velikost10> - [25.11. 2026]</span><br>
+<div class=popis>Procesor - Intel Core i7-2600
+
+
+
+Plně funkční a otestovaný procesor. Procesor může nést stopy po montáži nebo drobné škrábance na tepelném rozvaděči(Heatspreader).
+
+
+
+Záruka 12 měsíců.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   499 Kč</span></b></div>
+<div class="inzeratylok">Teplice<br>415 01</div>
+<div class="inzeratyview">119 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226935572');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226935572');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19000923','19027936','Petr');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226935572','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+<br><br>
+<div class="listainzerat">Podobné inzeráty</div>
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227106913/intel-core-i5-7500.php"><img src="https://www.bazos.cz/img/1t/913/227106913.jpg" class="obrazek" alt="Intel Core i5 7500" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227106913/intel-core-i5-7500.php">Intel Core i5 7500</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Počet jader: 4 Frekvence: 3.40 GHz GHz Max. frekvence turba: 3.80 GHz GHz Paměť L3 cache: 6 MB MB TDP: 65 W</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   500 Kč</span></b></div>
+<div class="inzeratylok">Brno<br>628 00</div>
+<div class="inzeratyview">37 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227106913');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227106913');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22706619','23046160','Ji%C5%99%C3%AD');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227106913','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227087287/procesor-intel-core-2-duo-t9900-az-31ghz-socket-479.php"><img src="https://www.bazos.cz/img/1t/287/227087287.jpg" class="obrazek" alt="Procesor Intel Core 2 duo T9900 až 3,1GHz - Socket 479" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227087287/procesor-intel-core-2-duo-t9900-az-31ghz-socket-479.php">Procesor Intel Core 2 duo T9900 až 3,1GHz - Socket 479</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Dobrý den, prodám fuknční procesor Intel Core 2 DUO T9900.
+
+Procesor z generace velmi výkonných čipů Intel Core 2 DUO s novou architekturou 64bit, socket BGA 479, 2 fyzické jádra (2 vlákna), frekvence 3,067 GHz
+Procesory
+T9900 3.1GHz 6MB 35W -100 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  1 000 Kč</span></b></div>
+<div class="inzeratylok">Praha 5<br>150 00</div>
+<div class="inzeratyview">47 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227087287');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227087287');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19037107','19007540','Vladim%C3%ADr+Kudrna');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227087287','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227087270/procesory-intel-socket-1155-i7-2600k-i7-3770k.php"><img src="https://www.bazos.cz/img/1t/270/227087270.jpg" class="obrazek" alt="Procesory intel socket 1155 i7-2600k i7-3770k i7 3770K" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227087270/procesory-intel-socket-1155-i7-2600k-i7-3770k.php">Procesory intel socket 1155 i7-2600k i7-3770k i7 3770K</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Procesory 2. a 3. generace
+LGA1155 socket
+
+Celeron G530 2.4GHz 2MB 65W 170,-
+Celeron G540 2.5GHZ 2MB 6W 190,-
+Celeron G1620 2,7GHz 2MB 55W 200,-
+Celeron G1630 2.8GHz 2MB 55W 250.-
+Pentium G2030 3.0GHz 3MB 55W 200,-
+Pentium G2120 3.1GHz 3MB 55 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  1 500 Kč</span></b></div>
+<div class="inzeratylok">Praha 5<br>150 00</div>
+<div class="inzeratyview">59 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227087270');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227087270');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19037107','19007540','Vladim%C3%ADr+Kudrna');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227087270','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227087208/intel-core-i7-4770-chladic.php"><img src="https://www.bazos.cz/img/1t/208/227087208.jpg" class="obrazek" alt="Intel Core i7-4770 + chladič" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227087208/intel-core-i7-4770-chladic.php">Intel Core i7-4770 + chladič</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodám plně funkční procesor Intel Core i7-4770 (4. generace, architektura Haswell) pro patici LGA 1150.
+
+Počet jader / vláken: 4 jádra / 8 vláken   Frekvence: 3,40 GHz (Turbo Boost až 3,90 GHz)   Cache: 8 MB   Integrovaná grafika: Intel HD Graphic ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   610 Kč</span></b></div>
+<div class="inzeratylok">Benešov<br>257 65</div>
+<div class="inzeratyview">53 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227087208');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227087208');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19072344','19073320','va%C5%A1ek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227087208','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227047467/procesor-intel-core-i7-4770s-3139-ghz-lga-1150-bez-chla.php"><img src="https://www.bazos.cz/img/1t/467/227047467.jpg" class="obrazek" alt="Procesor Intel Core i7-4770S 3,1–3,9 GHz, LGA 1150 bez chla" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227047467/procesor-intel-core-i7-4770s-3139-ghz-lga-1150-bez-chla.php">Procesor Intel Core i7-4770S 3,1–3,9 GHz, LGA 1150 bez chla</a></span><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Prodám plně funkční a otestovaný 4jádrový procesor Intel Core i7-4770S (SR14H, architektura Haswell) do patice Socket LGA 1150. Prodává se pouze samotný procesor bez chladiče.
+Jde o velmi žádanou úspornou variantu „S“ se sníženou spotřebou (TDP pouh ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   649 Kč</span></b></div>
+<div class="inzeratylok">Brno venkov<br>665 01</div>
+<div class="inzeratyview">85 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227047467');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227047467');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22105415','22391638','Trahrab');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227047467','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227034830/intel-core-i7-7700-socket-lga-1151.php"><img src="https://www.bazos.cz/obrazky/empty.gif" class="obrazek" alt="Intel Core i7-7700 (Socket LGA 1151)" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227034830/intel-core-i7-7700-socket-lga-1151.php">Intel Core i7-7700 (Socket LGA 1151)</a></span><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Intel Core i7-7700 (7. generace Kaby Lake).
+Procesor byl vyjmut z plně funkčního PC
+Frekvence: 3,6 GHz (Turbo Boost až 4,2 GHz)
+(TDP): Úsporných 65 W
+Poskytnu záruku na funkčnost ne na kompatibilitu.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  1 200 Kč</span></b></div>
+<div class="inzeratylok">Plzeň<br>323 00</div>
+<div class="inzeratyview">106 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227034830');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227034830');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19154735','19123921','Petr');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227034830','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227009441/intel-core-i3-9100.php"><img src="https://www.bazos.cz/img/1t/441/227009441.jpg?t=1795772284" class="obrazek" alt="Intel Core i3-9100" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227009441/intel-core-i3-9100.php">Intel Core i3-9100</a></span><span class=velikost10> - [27.11. 2026]</span><br>
+<div class=popis>Prodám procesor Intel Core i3-9100.
+
+Procesor vlastním přibližně 3 roky, byl provozován v domácím herním PC. Běžel bez přetaktování, plně funkční.
+
+Specifikace:
+
+4 jádra / 4 vlákna
+základní takt 3.60 GHz
+turbo až 4.20 GHz
+socket LGA1151 v2
+ ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   490 Kč</span></b></div>
+<div class="inzeratylok">Brno<br>602 00</div>
+<div class="inzeratyview">119 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227009441');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227009441');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19230337','19251415','KH');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227009441','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226975966/intel-xeon-w3223-8-core-35-ghz-srffg-mac-pro-71-c2.php"><img src="https://www.bazos.cz/img/1t/966/226975966.jpg" class="obrazek" alt="INTEL XEON W3223 8 Core 3,5 GHz SRFFG - Mac Pro 7,1 (č.2)" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226975966/intel-xeon-w3223-8-core-35-ghz-srffg-mac-pro-71-c2.php">INTEL XEON W3223 8 Core 3,5 GHz SRFFG - Mac Pro 7,1 (č.2)</a></span><span class=velikost10> - [26.11. 2026]</span><br>
+<div class=popis>INTEL XEON W3223 (č.2)
+8 Core 3,5 GHz
+SRFFG
+
+Originální procesor z Apple Mac Pro 7,1
+
+Po přechodu na více jader ho posílám dál
+
+Plně funkční
+
+
+Osobní odběr / Doprava po domluvě...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  1 490 Kč</span></b></div>
+<div class="inzeratylok">Ústí nad Orlicí<br>564 01</div>
+<div class="inzeratyview">123 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226975966');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226975966');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19142270','19265057','Martin');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226975966','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226975959/intel-xeon-w3223-8-core-35-ghz-srffg-mac-pro-71-c1.php"><img src="https://www.bazos.cz/img/1t/959/226975959.jpg" class="obrazek" alt="INTEL XEON W3223 8 Core 3,5 GHz  SRFFG - Mac Pro 7,1  (č.1)" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226975959/intel-xeon-w3223-8-core-35-ghz-srffg-mac-pro-71-c1.php">INTEL XEON W3223 8 Core 3,5 GHz  SRFFG - Mac Pro 7,1  (č.1)</a></span><span class=velikost10> - [26.11. 2026]</span><br>
+<div class=popis>INTEL XEON W3223 (č.1)
+8 Core 3,5 GHz
+SRFFG
+
+Originální procesor z Apple Mac Pro 7,1
+
+Po přechodu na více jader ho posílám dál
+
+Plně funkční (vč. plastového boxu)
+
+
+Osobní odběr / Doprava po domluvě...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  1 590 Kč</span></b></div>
+<div class="inzeratylok">Ústí nad Orlicí<br>564 01</div>
+<div class="inzeratyview">116 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226975959');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226975959');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19142270','19265057','Martin');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226975959','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226971863/intel-core-i7-4790k.php"><img src="https://www.bazos.cz/img/1t/863/226971863.jpg" class="obrazek" alt="Intel Core i7 4790k" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226971863/intel-core-i7-4790k.php">Intel Core i7 4790k</a></span><span class=velikost10> - [26.11. 2026]</span><br>
+<div class=popis>Otestováný funkčni patice LGA 1150 4jádra/8vláken.Osobně Ostrava Poruba jinak pošlu balikovnou po zaplacení zálohy 100kč předem na účet.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  1 150 Kč</span></b></div>
+<div class="inzeratylok">Ostrava<br>708 00</div>
+<div class="inzeratyview">182 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226971863');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226971863');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19129676','19138057','Mojm%C3%ADr');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226971863','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+
+</div>
+
+
+</div></div><br>
+
+&copy;2026 Bazoš -  <b>Inzerce, Bazar Procesory</b><br>
+<a href="https://www.bazos.cz/napoveda.php">Nápověda</a>, <a href="https://www.bazos.cz/dotazy.php">Dotazy</a>, <a href="https://www.bazos.cz/hodnoceni.php">Hodnocení</a>, <a href="https://www.bazos.cz/kontakt.php">Kontakt</a>, <a href="https://www.bazos.cz/reklama.php">Reklama</a>, <a href="https://www.bazos.cz/podminky.php">Podmínky</a>, <a href="https://www.bazos.cz/ochrana-udaju.php">Ochrana údajů</a>, <a href="https://www.bazos.cz/rss.php?rub=pc&cat=13">RSS</a>, <form name="formvkm" id="formvkm" method="post" style="display: inline;"><input type="hidden" name="vkm" value="m"><input type="submit" class="vkm" value="Mobilní verze"></form><br>
+
+Inzeráty PC celkem: <b>45873</b>, za 24 hodin: <b>2314</b><br><br>
+<a href="https://www.bazos.cz/mapa-kategorie.php">Mapa kategorií</a>, <a href="https://pc.bazos.cz/mapa-search.php">Nejvyhledávanější výrazy</a>
+<br>
+Země: <a href="https://pc.bazos.cz">Česká republika</a>, <a href="https://pc.bazos.sk">Slovensko</a>, <a href="https://komputer.bazos.pl">Polsko</a>, <a href="https://pc.bazos.at">Rakousko</a>
+<br>
+<br>
+</div>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZW1QTHKBB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NZW1QTHKBB');
+</script>
+
+</body>
+</html>

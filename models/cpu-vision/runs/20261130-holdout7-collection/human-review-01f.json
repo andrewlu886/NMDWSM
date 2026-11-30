@@ -1,0 +1,169 @@
+[
+  {
+    "id": "h7b01-040-i01",
+    "label": "i7-12700",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-12700",
+      "sSpec": "SRL4Q",
+      "fpo": "V243F829"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-042-i02",
+    "label": "i7-8086K",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-8086K",
+      "sSpec": "SRCX5",
+      "fpo": "L805E165"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-048-i02",
+    "label": "R7-1700",
+    "category": "盒裝",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-1700"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-053-i01",
+    "label": "i7-6700",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-6700",
+      "sSpec": "SR2L2",
+      "fpo": "X729C198"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-059-i01",
+    "label": "Threadripper 1950X",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "Threadripper 1950X"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-046-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Motherboard with empty CPU socket, no CPU installed."
+  },
+  {
+    "id": "h7b01-049-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Raspberry Pi board in plastic case and power adapter."
+  },
+  {
+    "id": "h7b01-055-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Two loose cooling fans."
+  },
+  {
+    "id": "h7b01-063-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Industrial touch-control panel, no CPU package visible."
+  },
+  {
+    "id": "h7b01-066-i02",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "RAM module on desk."
+  },
+  {
+    "id": "h7b01-060-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Siemens industrial control unit exterior."
+  },
+  {
+    "id": "h7b01-047-i03",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Siemens controller rack label and chassis."
+  }
+]

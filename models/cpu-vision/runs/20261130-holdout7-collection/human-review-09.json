@@ -1,0 +1,80 @@
+[
+  {
+    "id": "h7b05-001-i02",
+    "label": "R5-7600",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-7600",
+      "opn": "100-000001015",
+      "batch": "BQ2246SUY"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b05-002-i01",
+    "label": "R7-5800X",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-5800X",
+      "opn": "100-000000063",
+      "batch": "BG2036SUS",
+      "serial": "9JD8602U00276"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b05-001-i03",
+    "label": "R5-7600",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityContextId": "h7b05-001-i02",
+    "sharedUnitWithMain": true
+  },
+  {
+    "id": "h7b05-005-i01",
+    "label": "nonCpu",
+    "category": "其他",
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "object": "Empty-socket motherboard and I/O shield"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b05-078-i03",
+    "label": "nonCpu",
+    "category": "其他",
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "object": "Four physical RAM modules; mousepad logo is printed in the photographed scene"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  }
+]

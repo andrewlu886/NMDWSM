@@ -1,0 +1,34 @@
+{
+  "time": "2026-11-29T19:20:13.545361+00:00",
+  "coreCandidateCount": 124,
+  "rawHumanReviewedUniqueIds": 128,
+  "borderlineCount": 1,
+  "addedSinceLastReport120": 4,
+  "preliminaryPercent": 65.3,
+  "target": 190,
+  "buckets": {
+    "main-core": 45,
+    "notLegibleSupportedCpu-core": 19,
+    "nonCpu-core": 30,
+    "unsupportedCpu-core": 30
+  },
+  "mainCategories": {
+    "盒裝": 17,
+    "散片": 28
+  },
+  "preflightRecord": "preflight-07.json",
+  "inFlight": {
+    "session": 63702,
+    "input": "fetch-input-07.json",
+    "output": "fetch-output-07.json",
+    "images": 332
+  },
+  "pendingChecks": [
+    "remaining native-size confirmation",
+    "manual cross-listing identity/source audit",
+    "finish collection and final dedup",
+    "Claude review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false
+}

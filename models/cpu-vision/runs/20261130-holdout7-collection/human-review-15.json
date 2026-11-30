@@ -1,0 +1,51 @@
+[
+  {
+    "id": "h7b07-039-i03",
+    "label": "R7-9700X",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-9700X"
+    },
+    "identityTextUncertain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-007-i01",
+    "label": "R5-5600G",
+    "category": "盒裝",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-007-i02",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Physical package front only shows family/series; exact SKU confirmed by the same gallery label context, not visible in this chosen image."
+  },
+  {
+    "id": "h7b07-016-i01",
+    "label": "R5-3600",
+    "category": "盒裝",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-016-i02",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Physical package front only shows family/series; exact SKU confirmed by the same gallery label context, not visible in this chosen image."
+  }
+]

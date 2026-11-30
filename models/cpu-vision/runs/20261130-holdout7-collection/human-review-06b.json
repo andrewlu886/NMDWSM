@@ -1,0 +1,136 @@
+[
+  {
+    "id": "h7b06-046-i01",
+    "label": "i5-12500",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i5-12500",
+      "sspec": "SRL5V",
+      "fpo": "X227M471"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b06-079-i01",
+    "label": "Ultra 7 270K Plus",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "Ultra 7 270K Plus"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b06-082-i01",
+    "label": "Ultra 5 245KF",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "Ultra 5 245KF"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b06-125-i01",
+    "label": "Ultra 5 250K Plus",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "Ultra 5 250K Plus"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b06-127-i01",
+    "label": "Ultra 9 285",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "Ultra 9 285",
+      "sspec": "SRQD4",
+      "fpo": "V626G780"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b06-139-i03",
+    "label": "Ultra 7 265K",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "Ultra 7 265K",
+      "fpo": "X531J476",
+      "serial": "U5VQ532704182"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b06-046-i02",
+    "label": "i5-12500",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "identityContextId": "h7b06-046-i01"
+  },
+  {
+    "id": "h7b06-127-i02",
+    "label": "Ultra 9 285",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "identityContextId": "h7b06-127-i01"
+  },
+  {
+    "id": "h7b06-064-i01",
+    "label": "nonCpu",
+    "category": "其他",
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "object": "CPU cooler and mounting bracket"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  }
+]

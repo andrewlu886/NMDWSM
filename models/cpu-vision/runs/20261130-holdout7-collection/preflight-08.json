@@ -1,0 +1,32 @@
+{
+  "humanReviewedUniqueIds": 133,
+  "rawHumanReviewedUniqueIds": 138,
+  "excludedIds": [
+    "h7b03-017-i02",
+    "h7b03-025-i02",
+    "h7b04-020-i02"
+  ],
+  "borderlineIds": [
+    "h7b04-029-i01",
+    "h7b07-025-i03"
+  ],
+  "buckets": {
+    "main-core": 54,
+    "notLegibleSupportedCpu-core": 19,
+    "nonCpu-core": 30,
+    "unsupportedCpu-core": 30
+  },
+  "mainCoreCategories": {
+    "盒裝": 25,
+    "散片": 29
+  },
+  "sourceGroupOverCap": {},
+  "listingOverCap": {},
+  "mainLabelOverCap": {},
+  "referenceFingerprintHits": [],
+  "candidateFingerprintPairs": [],
+  "documentaryIdentityTextHitsRequiringReview": [],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "note": "Preliminary audit only; all flagged source/unit/dedup cases require disposition before final selection."
+}

@@ -1,0 +1,41 @@
+{
+  "humanReviewedUniqueIds": 162,
+  "rawHumanReviewedUniqueIds": 168,
+  "excludedIds": [
+    "h7b03-017-i02",
+    "h7b03-025-i02",
+    "h7b04-020-i02",
+    "h7b07-047-i01"
+  ],
+  "borderlineIds": [
+    "h7b04-029-i01",
+    "h7b07-025-i03"
+  ],
+  "buckets": {
+    "main-core": 72,
+    "notLegibleSupportedCpu-core": 30,
+    "nonCpu-core": 30,
+    "unsupportedCpu-core": 30
+  },
+  "mainCoreCategories": {
+    "盒裝": 37,
+    "散片": 35
+  },
+  "sourceGroupOverCap": {
+    "fril.jp:public-owner:ddb5c5712a7a10ac": 3
+  },
+  "listingOverCap": {},
+  "mainLabelOverCap": {},
+  "referenceFingerprintHits": [],
+  "candidateFingerprintPairs": [],
+  "documentaryIdentityTextHitsRequiringReview": [
+    {
+      "id": "h7b08-008-i01",
+      "field": "serial",
+      "value": "Y988557S40030"
+    }
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "note": "Preliminary audit only; all flagged source/unit/dedup cases require disposition before final selection."
+}

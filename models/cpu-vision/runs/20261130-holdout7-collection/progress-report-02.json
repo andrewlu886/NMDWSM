@@ -1,0 +1,25 @@
+{
+  "time": "2026-11-29T18:58:05.890830+00:00",
+  "humanReviewedUniqueIds": 76,
+  "addedSincePrevious": 9,
+  "preliminaryPercent": 40.0,
+  "target": 190,
+  "buckets": {
+    "main-core": 27,
+    "notLegibleSupportedCpu-core": 9,
+    "nonCpu-core": 24,
+    "unsupportedCpu-core": 16
+  },
+  "mainCategories": {
+    "盒裝": 10,
+    "散片": 17
+  },
+  "pendingChecks": [
+    "sourceGroup/listing/unitGroup limits",
+    "candidate mutual and physical identity dedup",
+    "remaining native-size verification",
+    "Claude review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false
+}

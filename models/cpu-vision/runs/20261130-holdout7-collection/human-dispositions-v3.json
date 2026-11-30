@@ -1,0 +1,15 @@
+{
+  "excluded": [
+    {
+      "id": "h7b08-006-i01",
+      "reason": "Source group fril.jp:public-owner:ddb5c5712a7a10ac already has two retained images across all buckets."
+    },
+    {
+      "id": "h7b08-008-i01",
+      "reason": "Same physical CPU as holdout5: complete serial Y988557S40030 / batch 2424PGE documented in 20261128-holdout5-collection/human-review-04a.json. Excluded despite no fingerprint match."
+    }
+  ],
+  "priorReviewRecordsPreserved": true,
+  "frozen": false,
+  "eligibleForModelRun": false
+}

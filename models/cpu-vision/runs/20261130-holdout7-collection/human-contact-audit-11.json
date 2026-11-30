@@ -1,0 +1,34 @@
+{
+  "contactSheetsViewed": [
+    "sheet-08b-01.jpg",
+    "sheet-08b-02.jpg",
+    "sheet-08b-03.jpg",
+    "sheet-08b-04.jpg",
+    "sheet-08b-05.jpg",
+    "sheet-08b-06.jpg"
+  ],
+  "nativeCandidatesSavedIn": [
+    "human-review-20.json"
+  ],
+  "rejectedExamples": [
+    {
+      "id": "h7b08-025-i01",
+      "reason": "digitally masked serial"
+    },
+    {
+      "id": "h7b08-022-i01",
+      "reason": "digital watermark and identity mask"
+    },
+    {
+      "id": "h7b08-045-i01",
+      "reason": "digital identity mask"
+    },
+    {
+      "id": "h7b08-017-i02",
+      "reason": "digital serial mosaic; only separate clean photo considered"
+    }
+  ],
+  "recognitionExecuted": false,
+  "frozen": false,
+  "eligibleForModelRun": false
+}

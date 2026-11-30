@@ -1,0 +1,165 @@
+[
+  {
+    "id": "h7b01-056-i01",
+    "label": "R5-2600",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-2600",
+      "opn": "YD2600BBM6IAF",
+      "batch": "UA 1922PGT",
+      "serial": "4355107R90216"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-064-i01",
+    "label": "i7-9700K",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-9700K",
+      "sSpec": "SRELT",
+      "fpo": "L919E106"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-078-i04",
+    "label": "R3-2200G",
+    "category": "盒裝",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R3-2200G",
+      "serial": "9HE7682Q80413"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b03-005-i03",
+    "label": "R9-3900XT",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R9-3900XT",
+      "opn": "100-000000277",
+      "batch": "BF 2023SUT",
+      "serial": "9JA3832R00048"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b03-013-i01",
+    "label": "i9-11900KF",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i9-11900KF",
+      "sSpec": "SRKNF",
+      "fpo": "V115H564"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b03-001-i01",
+    "label": "i5-12600K",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i5-12600K",
+      "sSpec": "SRL4T",
+      "fpo": "X202N634"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "environmentNote": "CPU in motherboard rotated 90 degrees; preserve orientation."
+  },
+  {
+    "id": "h7b03-008-i02",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Photographed boxed Zalman cooler and accessories on white background."
+  },
+  {
+    "id": "h7b03-010-i02",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Photographed laptop on white background; CPU hidden."
+  },
+  {
+    "id": "h7b03-011-i02",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Photographed circular RGB cooler and physical carton."
+  },
+  {
+    "id": "h7b03-015-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Disassembled tower cooler and carton on wooden desk."
+  },
+  {
+    "id": "h7b03-016-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Used CPU cooler photographed on white background."
+  }
+]

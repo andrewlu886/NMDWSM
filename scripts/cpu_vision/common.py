@@ -1,5 +1,6 @@
 """CPU recognition: image features provide candidates; readable text confirms identity."""
 import re
+import time
 from pathlib import Path
 import numpy as np
 import torch
@@ -249,6 +250,7 @@ class Recognizer:
 
     @torch.inference_mode()
     def recognize(self, image, gemma_observation=''):
+        started = time.monotonic()
         image = ImageOps.exif_transpose(image).convert('RGB')
         original_size = list(image.size)
         original_image = image.copy()
@@ -260,7 +262,7 @@ class Recognizer:
         brand_scores = (self.brand_head(feature) / self.metadata['brandTemperature']).softmax(1)[0].numpy()
         brand_probabilities = dict(zip(self.metadata['brands'], map(float, brand_scores)))
         image.thumbnail((1280, 1280))
-        readings = self.reader.readtext(np.asarray(image), canvas_size=1280, workers=0)
+        readings = self.reader.readtext(np.asarray(image), canvas_size=1280, workers=0, **({'rotation_info': self.metadata['policy']['ocrRotationInfo']} if self.metadata['policy'].get('ocrRotationInfo') else {}))
         def record_readings(items, size, stage):
             return [{'text': str(text), 'confidence': float(score), 'stage': stage,
                      'coordinateSpace': stage, 'imageSize': list(size),
@@ -302,9 +304,11 @@ class Recognizer:
                 angle=float(np.clip(np.median(angles),-25,25)) if angles else 0
                 crop=crop.rotate(angle,Image.Resampling.BICUBIC,expand=True,fillcolor='white')
                 crop=ImageEnhance.Contrast(crop.convert('L')).enhance(2)
-                scale=min(3,1280/max(crop.size))
-                crop=crop.resize((max(1,round(crop.width*scale)),max(1,round(crop.height*scale))),Image.Resampling.BICUBIC)
-                extra_readings=self.reader.readtext(np.asarray(crop),canvas_size=1280,workers=0)
+                # Small label text needs a larger upscale; the 1280 OCR canvas still bounds the work.
+                scale=min(self.metadata['policy'].get('focusedOcrMaxScale',3),1280/max(crop.size))
+                resample=Image.Resampling.LANCZOS if self.metadata['policy'].get('focusedOcrResample')=='lanczos' else Image.Resampling.BICUBIC
+                crop=crop.resize((max(1,round(crop.width*scale)),max(1,round(crop.height*scale))),resample)
+                extra_readings=self.reader.readtext(np.asarray(crop),canvas_size=1280,workers=0,**({'rotation_info': self.metadata['policy']['ocrRotationInfo']} if self.metadata['policy'].get('ocrRotationInfo') else {}))
                 extra=[(text,float(score)) for _,text,score in extra_readings]
                 crop_records=record_readings(extra_readings,crop.size,'deskewed-upload-crop')
                 for record in crop_records:
@@ -345,4 +349,48 @@ class Recognizer:
                                if target and not result['accepted'] else [])
         result['version'] = self.metadata['version']
         result['validation'] = self.metadata['evaluation']['test']['fusion']
+        small = self.metadata['policy'].get('smallTextRetryBelowPx')
+        heights = [region['nativeTextHeight'] for region in region_results if str(region['id']).startswith('label')]
+        if small and not result['accepted'] and heights and 0 < max(heights) < small and not getattr(self, '_retrying', False):
+            # Small label text the normal pass could not read: one retry with a larger LANCZOS upscale of the same
+            # label regions. An answer of the normal pass is never replaced, and the retry still needs every rule-B check.
+            policy = self.metadata['policy']; saved = dict(policy)
+            policy.update(focusedOcrMaxScale=8, focusedOcrResample='lanczos'); self._retrying = True
+            try:
+                retry = self.recognize(original_image, gemma_observation)
+            finally:
+                policy.clear(); policy.update(saved); self._retrying = False
+            if retry['accepted']:
+                retry['smallTextRetry'] = True
+                return retry
+        policy_get = self.metadata['policy'].get
+        mode = policy_get('rotationRetry')
+        if mode and self.metadata['policy'].get('rotationRetryGate'):
+            # Only photos Gemma calls a CPU whose OCR shows a sideways text box or reads poorly overall.
+            boxes = [np.asarray(box) for box, _, _ in readings]
+            sideways = any(np.ptp(b[:, 1]) > 1.3 * np.ptp(b[:, 0]) for b in boxes)
+            weak = bool(readings) and float(np.mean([score for _, _, score in readings])) < .5
+            # Busy photos (many text boxes, or a slow normal pass) would push the retry past the website's CPU budget.
+            busy = (len(readings) > policy_get('rotationRetryMaxBoxes', 10**9)
+                    or time.monotonic() - started > policy_get('rotationRetryMaxElapsedSec', 10**9))
+            mode = mode if gemma_observation and (sideways or weak) and not busy else None
+        if mode and not result['accepted'] and not getattr(self, '_retrying', False):
+            # Sideways or upside-down labels: re-run the whole pass on the photo turned 90/180/270 degrees ('turn'), or
+            # once with EasyOCR reading every detected box at 90/180/270 as well ('boxes'). Every answering orientation
+            # must name the same model; any disagreement keeps the abstention.
+            policy = self.metadata['policy']; saved = dict(policy); self._retrying = True
+            try:
+                if mode == 'boxes':
+                    policy['ocrRotationInfo'] = [90, 180, 270]
+                    turned = [(None, self.recognize(original_image, gemma_observation))]
+                else:
+                    turned = [(degrees, self.recognize(original_image.transpose(method), gemma_observation)) for degrees, method in
+                              ((90, Image.Transpose.ROTATE_90), (180, Image.Transpose.ROTATE_180), (270, Image.Transpose.ROTATE_270))]
+            finally:
+                policy.clear(); policy.update(saved); self._retrying = False
+            answered = [(degrees, retry) for degrees, retry in turned if retry['accepted']]
+            if answered and len({retry['model'] for _, retry in answered}) == 1:
+                degrees, retry = answered[0]
+                retry['rotationRetryDegrees'] = degrees  # region boxes are in the turned photo's coordinates
+                return retry
         return result

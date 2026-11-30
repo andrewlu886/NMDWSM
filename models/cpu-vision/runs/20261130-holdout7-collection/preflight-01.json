@@ -1,0 +1,34 @@
+{
+  "humanReviewedUniqueIds": 87,
+  "buckets": {
+    "main-core": 29,
+    "notLegibleSupportedCpu-core": 11,
+    "nonCpu-core": 27,
+    "unsupportedCpu-core": 19,
+    "main-borderline": 1
+  },
+  "mainCoreCategories": {
+    "盒裝": 11,
+    "散片": 18
+  },
+  "sourceGroupOverCap": {
+    "fril.jp:public-owner:bbcb1bb4ef6575f2": 4,
+    "auctions.yahoo.co.jp:public-owner:74e4d1b84c2eb346": 3
+  },
+  "listingOverCap": {},
+  "mainLabelOverCap": {},
+  "referenceFingerprintHits": [],
+  "candidateFingerprintPairs": [
+    {
+      "a": "h7b04-015-i01",
+      "b": "h7b04-020-i02",
+      "exact": false,
+      "dHashDistance": 5,
+      "rgb24Mae": 7.220486111111111
+    }
+  ],
+  "documentaryIdentityTextHitsRequiringReview": [],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "note": "Preliminary audit only; all flagged source/unit/dedup cases require disposition before final selection."
+}

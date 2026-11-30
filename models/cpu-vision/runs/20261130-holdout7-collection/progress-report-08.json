@@ -1,0 +1,39 @@
+{
+  "createdAt": "2026-11-29T19:33:02.382220+00:00",
+  "preflight": "preflight-12.json",
+  "uniqueEffectiveManualCandidates": 150,
+  "target": 190,
+  "initialScreeningPercent": 78.9,
+  "addedSincePriorReport": 14,
+  "counts": {
+    "mainBare": 32,
+    "mainBoxed": 33,
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 25,
+    "unsupportedCpu": 30
+  },
+  "remaining": {
+    "mainBare": 18,
+    "mainBoxed": 17,
+    "nonCpu": 0,
+    "notLegibleSupportedCpu": 5,
+    "unsupportedCpu": 0
+  },
+  "borderlineSeparate": 2,
+  "excludedByDisposition": 4,
+  "dedupReferenceMatches": 0,
+  "candidateFingerprintPairs": 0,
+  "sourceGroupOverCap": 0,
+  "listingOverCap": 0,
+  "mainLabelOverCap": 0,
+  "pending": [
+    "Complete remaining 40 candidates",
+    "Native inspection of remaining earlier contact-only challenge/nonCpu candidates",
+    "Final cross-listing physical unit and source leakage review",
+    "Final Claude independent review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "modelInferenceExecuted": false,
+  "note": "Counts represent unique manually screened candidate IDs after preliminary caps and fingerprint audit, not downloaded images or final approved selection."
+}

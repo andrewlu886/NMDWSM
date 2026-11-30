@@ -1,0 +1,51 @@
+{
+  "createdAt": "2026-11-30T03:47:17.636517+00:00",
+  "preflight": "preflight-15.json",
+  "uniqueEffectiveManualCandidates": 160,
+  "target": 190,
+  "initialScreeningPercent": 84.2,
+  "addedSincePriorReport": 1,
+  "nativeQaConfirmedThisReport": 13,
+  "nativeQaRecords": [
+    "native-qa-01.json",
+    "native-qa-02.json"
+  ],
+  "counts": {
+    "mainBare": 33,
+    "mainBoxed": 37,
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "remaining": {
+    "mainBare": 17,
+    "mainBoxed": 13
+  },
+  "borderlineSeparate": 2,
+  "excludedThisReport": [
+    {
+      "id": "h7b08-008-i01",
+      "reason": "Complete serial matches holdout5 physical unit"
+    },
+    {
+      "id": "h7b08-006-i01",
+      "reason": "Source-group maximum exceeded"
+    }
+  ],
+  "dedupReferenceMatchesAmongRetained": 0,
+  "candidateFingerprintPairsAmongRetained": 0,
+  "sourceGroupOverCap": 0,
+  "listingOverCap": 0,
+  "mainLabelOverCap": 0,
+  "collectionSession": 23441,
+  "pending": [
+    "Batch08 public originals downloading; not counted as screened",
+    "Finish 30 remaining main photos",
+    "Remaining original-size QA, manual source and unit audit",
+    "Claude independent review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "modelInferenceExecuted": false,
+  "note": "Only retained unique manually screened candidate IDs count; previous trigger time is not proof that work ran. Permission-review timeout was retried successfully; no prohibited action performed."
+}

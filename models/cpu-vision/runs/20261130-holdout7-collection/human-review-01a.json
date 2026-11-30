@@ -1,0 +1,71 @@
+[
+  {
+    "id": "h7b01-017-i02",
+    "label": "R5-5600X",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5600X",
+      "opn": "100-100000065BOX"
+    },
+    "environmentNote": "Physical AMD retail box held over wooden floor; rotated printed manufacturer label.",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual contact sheet and original-size visual reread, no OCR or model inference"
+  },
+  {
+    "id": "h7b01-023-i01",
+    "label": "R5-3600",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-3600",
+      "opn": "100-000000031",
+      "batch": "BF 1947SUT",
+      "serial": "9HV2611W90065"
+    },
+    "environmentNote": "Hand-held CPU in natural room light; small serial print.",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual contact sheet and original-size visual reread, no OCR or model inference"
+  },
+  {
+    "id": "h7b01-023-i02",
+    "label": "R5-3600",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b01-023-i01",
+    "environmentNote": "Reverse-side photo of same listing/unit; model text absent. Shared unit must be reported separately.",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual contact sheet and original-size visual reread, no OCR or model inference"
+  },
+  {
+    "id": "h7b01-025-i01",
+    "label": "i7-14700K",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-14700K"
+    },
+    "environmentNote": "Angled physical Intel retail box on wood; complete K suffix visible.",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "humanReviewMethod": "Manual contact sheet and original-size visual reread, no OCR or model inference"
+  }
+]

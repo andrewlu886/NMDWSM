@@ -1,0 +1,115 @@
+[
+  {
+    "id": "h7b08-050-i01",
+    "label": "i9-13900KS",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i9-13900KS",
+      "sspec": "SRMBX",
+      "fpo": "X323L907"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b08-051-i03",
+    "label": "i9-12900K",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i9-12900K",
+      "sspec": "SRL4H",
+      "fpo": "X131K191",
+      "serial": "U1RB79320184"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b08-054-i01",
+    "label": "R7-5700G",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-5700G",
+      "opn": "100-000000263",
+      "batch": "2040SUS",
+      "serial": "9JJ7459M10269"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b08-057-i01",
+    "label": "R7-5700G",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-5700G",
+      "opn": "100-000000263",
+      "batch": "2518SUS",
+      "serial": "9AML596Q50032"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b08-075-i01",
+    "label": "R7-5700X3D",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-5700X3D",
+      "opn": "100-000001503",
+      "batch": "2448PGS",
+      "serial": "9MK0612X40495"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b08-078-i01",
+    "label": "i7-13700K",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-13700K"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b08-063-i01",
+    "label": "R7-7700X",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-borderline",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-7700X"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": true,
+    "note": "Complete model visible on physical tray label, but CPU top text is faint/glared; CPU-to-label identity association requires Claude review. Excluded from core progress."
+  }
+]

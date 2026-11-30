@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<title>HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - Kladno | Bazoš.cz</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="description" content="Inzerát č. 227060946: HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz, Cena: 15 999 Kč, Lokalita: Kladno. Popis: Nabízím prémiový, lehký a výkonný."><meta property="og:image" content="https://www.bazos.cz/img/1/946/227060946.jpg"><meta property="og:title" content="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - Kladno">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bazos.cz">
+<meta property="og:description" content="Inzerát č. 227060946: HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz, Cena: 15 999 Kč, Lokalita: Kladno. Popis: Nabízím prémiový, lehký a výkonný.">
+<link rel="canonical" href="https://pc.bazos.cz/inzerat/227060946/hp-omnibook-7-14-ultra-7-255h-32gb-1tb-120hz.php"><meta property="fb:admins" content="1055875657">
+<meta name="ROBOTS" content="max-image-preview:large">
+<link rel="preload" as="image" href="https://www.bazos.cz/img/1/946/227060946.jpg"><link rel="stylesheet" href="https://www.bazos.cz/bazos71s.css" type="text/css"><link rel="preload" as="image" href="https://www.bazos.cz/obrazky/bazos.svg">
+<link rel="stylesheet" href="https://www.bazos.cz/bazosprint.css" type="text/css" media="print">
+<link rel="icon" href="https://www.bazos.cz/favicon.svg" type="image/svg+xml">
+<link rel="icon" HREF="https://www.bazos.cz/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="https://www.bazos.cz/apple-touch-icon.png">
+<script async src="https://fundingchoicesmessages.google.com/i/pub-3645948300403337?ers=1"></script><script>(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
+<script>
+var xhr = new XMLHttpRequest();
+var naseptavac_value = '';
+function naseptavac(value) {
+  if (value=='')  {
+  	naseptavac_value = '';
+  	document.getElementById('vysledek').innerHTML='';
+  	}
+else {
+	if (naseptavac_value == value) {
+		return false;
+	}
+	naseptavac_value = value;
+	setTimeout(function () {
+		if (naseptavac_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavac_value == value){
+				document.getElementById('vysledek').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggest.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('rubnas=PC&catnas=10&qnas='+encodeURIComponent(naseptavac_value));
+	}, 250);
+}
+}
+
+var naseptavacpsc_value = '';
+function naseptavacpsc(value) {
+  if (value=='')  {
+  	naseptavacpsc_value = '';
+  	document.getElementById('vysledekpsc').innerHTML='<table cellpadding=\"3\" cellspacing=\"0\" class=\"tablenaspsc\"><tr><td class=\"act\" onclick=\"getLocation();\"><b>Inzeráty v okolí</b></td></tr></table>';
+  	}
+else {
+	if (naseptavacpsc_value == value) {
+		return false;
+	}
+	naseptavacpsc_value = value;
+	setTimeout(function () {
+		if (naseptavacpsc_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavacpsc_value == value){
+				document.getElementById('vysledekpsc').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggestpsc.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('qnaspsc='+encodeURIComponent(naseptavacpsc_value));
+	}, 250);
+}
+}
+
+function getLocation() {
+if (navigator.geolocation) {navigator.geolocation.getCurrentPosition(showPosition);}
+else {document.getElementById('hlokalita').value = '';}
+}
+function showPosition(position) {
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4){
+				document.getElementById('hlokalita').value = this.responseText;
+				document.forms['formt'].submit();
+			}
+ 		 };
+		xhr.open("POST", '/zip.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('latitude='+encodeURIComponent(position.coords.latitude)+'&longitude='+encodeURIComponent(position.coords.longitude));
+}
+
+function favouriteadd(value,params,obradresa) {
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4 && this.status == 200){
+				document.getElementById('favour').innerHTML = this.responseText;
+				document.getElementById('obrfavour').src = obradresa;
+			}
+  };
+xhr.open("POST", value);
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send(params);
+}
+
+function odeslatrequest(value,params,overvalue) {
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4){
+				document.getElementById(overvalue).innerHTML = this.responseText;
+			}
+  };
+xhr.open("POST", value);
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send(params);
+}
+function odeslatakci(postaction,value1,value2,value3) {
+document.getElementById('postaction').value = postaction;
+document.getElementById("postv1").value = value1;
+document.getElementById("postv2").value = value2;
+document.getElementById("postv3").value = value3;
+document.formaction.submit();
+}
+</script>
+<script src="https://www.bazos.cz/flickity2.js"></script></head>
+
+<body>
+
+
+<div class="sirka">
+<div class="listalogor">
+<div class="listalogol"><a href="https://www.bazos.cz/" title="Bazos.cz - Inzerce, bazar"><img src="https://www.bazos.cz/obrazky/bazos.svg" width="199" height="34" alt="Bazos.cz - Inzerce, inzeráty"></a></div>
+<div class="listalogom"><b>... bazar pro každého</b></div>
+<div class="listalogop"><a href="https://www.bazos.cz/oblibene.php"><b>Oblíbené inzeráty</b></a> <a href="https://www.bazos.cz/moje-inzeraty.php"><b>Moje inzeráty</b></a> <a href="https://www.bazos.cz/pridat-inzerat.php#PC"><b><span class=pridati>Přidat inzerát</span></b></a></div>
+</div>
+<form name="formt" id="formt" method=get action=/>
+<div class="listah">
+<div class="rubriky">
+<b>
+Co: <span class=vysokoli><span id="vysledek"></span><input type="search" onkeyup="naseptavac(this.value);" id=hledat name=hledat size="17" maxlength="256" value="" autocomplete="off" title="Co? Vyhledávaný výraz"></span>
+
+<select name="rubriky" onchange='this.form.submit();' title="Vyber rubriku">
+<option value="www">Všechny rubriky</option>
+<option value="auto">Auto</option><option value="deti">Děti</option><option value="dum">Dům a zahrada</option><option value="elektro">Elektro</option><option value="foto">Foto</option><option value="hudba">Hudba</option><option value="knihy">Knihy</option><option value="mobil">Mobily</option><option value="motorky">Motorky</option><option value="nabytek">Nábytek</option><option value="obleceni">Oblečení</option><option value="pc" selected>PC</option><option value="prace">Práce</option><option value="reality">Reality</option><option value="sluzby">Služby</option><option value="sport">Sport</option><option value="stroje">Stroje</option><option value="vstupenky">Vstupenky</option><option value="zvirata">Zvířata</option><option value="ostatni">Ostatní</option></select>
+
+Lokalita: <span class=vysokolipsc><span id="vysledekpsc"></span><input type="search" name="hlokalita" id="hlokalita" onkeyup="naseptavacpsc(this.value);" onclick="naseptavacpsc(this.value);" value="" size="4" maxlength="25" autocomplete="off" title="Kde? PSČ (místo)" style="-webkit-appearance: none;"></span>
+Okolí: <input name="humkreis" title="Okolí v km" value="25" size="3" style="width: 25px;"> km
+Cena od: <input name=cenaod title="Cena od Kč" maxlength="12" size="5" value=""> - do: <input name=cenado title="Cena do Kč" maxlength="12" size="5" value=""> Kč <input type="submit" name="Submit" value="Hledat">
+<input type="hidden" name="order" id="order"><input type="hidden" name="crp" id="crp"><input type="hidden" id="kitx" name="kitx" value="ano"></b>
+</div>
+</div>
+</form>
+<div class="drobky"><a href="https://www.bazos.cz/" title="Inzerce Bazoš">Hlavní stránka</a>  > <a href="https://pc.bazos.cz/">PC</a> > <a href="https://pc.bazos.cz/notebook/">Notebooky</a> > <b>Inzerát č. 227060946</b></div>
+<br>
+
+
+<div class="flexmain"><div class="menuleft"><div class="nadpismenu">Kategorie</div>
+<div class="barvalmenu">
+<div class="barvaleva">
+<a href="/cd/" >DVD, Blu-ray mechaniky</a>
+<a href="https://foto.bazos.cz/">Fotoaparáty</a>
+<a href="/gps/" >GPS navigace</a>
+<a href="/graficka/" >Grafické karty</a>
+<a href="/hdd/" >Hard disky, SSD</a>
+<a href="/playstation/" >Herní konzole</a>
+<a href="/volanty/" >Herní zařízení</a>
+<a href="/hry/" >Hry</a>
+<a href="/chladic/" >Chladiče</a>
+<a href="/klavesnice/" >Klávesnice</a>
+<a href="/kopirka/" >Kopírovací stroje</a>
+<a href="/monitor/" >LCD monitory</a>
+<a href="https://mobil.bazos.cz/">Mobilní telefony</a>
+<a href="/modem/" >Modemy</a>
+<a href="/mys/" >Myši</a>
+<a href="/notebook/"  id=zvyraznenikat>Notebooky</a>
+<a href="/pamet/" >Paměti</a>
+<a href="/pc/" >PC, Počítače</a>
+<a href="/procesor/" >Procesory</a>
+<a href="/sit/" >Síťové prvky</a>
+<a href="/scaner/" >Scanery</a>
+<a href="/case/" >Skříně, zdroje</a>
+<a href="/software/" >Software</a>
+<a href="/spotrebni/" >Spotřební materiál</a>
+<a href="/tablet/" >Tablety, E-čtečky</a>
+<a href="/tiskarna/" >Tiskárny</a>
+<a href="/wifi/" >Wireless, WiFi</a>
+<a href="/motherboard/" >Základní desky</a>
+<a href="/ups/" >Záložní zdroje</a>
+<a href="/sound/" >Zvukové karty</a>
+<a href="/ostatni/" >Ostatní</a>
+</div></div>
+
+<br><div class="mobilskryt" style="text-align: center;">
+<a style="font-size: 13px;text-decoration: none;color:#000000;" href="https://www.jasminka.cz/kniha/jiri-janca-josef-a-zentrich-herbar-lecivych-rostlin-komplet-1-7dil.html" target="_blank" rel=”nofollow”><b>Knihkupectví Jasmínka</b><br>
+<span style="font-size: 13px;text-decoration: none;color:#ff6600;">
+<span style="color:#000000;">Jiří Janča, Josef A. Zentrich:</span> Herbář léčivých rostlin - komplet 1.-7.díl<br><img src="https://www.jasminka.cz/images/v/herbarcv.jpg" width="100" alt="Knihkupectví Jasmínka" title="Knihkupectví Jasmínka" style="border: 1px solid Black;margin: 4px;">
+<br>
+<img src="https://www.bazos.cz/kosik.svg" alt="Jasminka" height="22" style="border: 0px;"> koupit</span></a></div>
+
+</div><div class="maincontent">
+
+
+<div class="listainzerat inzeratyflex">
+<div class="inzeratydetnadpis"><H1 class=nadpisdetail>HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz</H1><span class=velikost10> - [28.11. 2026]</span></div>
+<div class="inzeratydetdel"><span onclick="odeslatakci('edit','227060946','pc');return false;" class="paction">Smazat/ Upravit/ Topovat</span></div>
+</div><br><div class="fliobal"><div class="carousel"><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/1/946/227060946.jpg" src="https://www.bazos.cz/img/1/946/227060946.jpg" width="430" height="600" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/2/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 2"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/3/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 3"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/4/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 4"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/5/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 5"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/6/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 6"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/7/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 7"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/8/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 8"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/9/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 9"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/10/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 10"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/11/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 11"></div></div><div class="flinavigace" id="nahledy1"><img onmouseover="flkty.select(0, false, true );" src="https://www.bazos.cz/img/1t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 1" class="obrazekflithumb"><br><img onmouseover="flkty.select(1, false, true );" src="https://www.bazos.cz/img/2t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 2" class="obrazekflithumb"><br><img onmouseover="flkty.select(2, false, true );" src="https://www.bazos.cz/img/3t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 3" class="obrazekflithumb"><br><img onmouseover="flkty.select(3, false, true );" src="https://www.bazos.cz/img/4t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 4" class="obrazekflithumb"><br><img onmouseover="flkty.select(4, false, true );" src="https://www.bazos.cz/img/5t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 5" class="obrazekflithumb"><br><div style="margin-left:5px;"><img src="https://www.bazos.cz/obrazky/next.svg" alt="Další" height="20" onclick="nahledy()"></div></div><div class="flinavigace" id="nahledy3" style="display: none;"><img onmouseover="flkty.select(10, false, true );" src="https://www.bazos.cz/img/11t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 11" class="obrazekflithumb"><br><div style="margin-left:5px;"><img src="https://www.bazos.cz/obrazky/next.svg" alt="Další" height="20" onclick="nahledy()"></div></div><div class="flinavigace" id="nahledy2"><img onmouseover="flkty.select(5, false, true );" src="https://www.bazos.cz/img/6t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 6" class="obrazekflithumb"><br><img onmouseover="flkty.select(6, false, true );" src="https://www.bazos.cz/img/7t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 7" class="obrazekflithumb"><br><img onmouseover="flkty.select(7, false, true );" src="https://www.bazos.cz/img/8t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 8" class="obrazekflithumb"><br><img onmouseover="flkty.select(8, false, true );" src="https://www.bazos.cz/img/9t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 9" class="obrazekflithumb"><br><img onmouseover="flkty.select(9, false, true );" src="https://www.bazos.cz/img/10t/946/227060946.jpg" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz - 10" class="obrazekflithumb"><br></div><div class="flinavigace" id="nahledy4" style="display: none;"></div></div><script>var flkty = new Flickity( '.carousel', {fullscreen: true,lazyLoad: 1,wrapAround: true,adaptiveHeight: true});</script>
+<div class=popisdetail>Nabízím prémiový, lehký a výkonný ultrabook ve stříbrném celokovovém provedení. Notebook je ve velmi zachovalém stavu, plně funkční a připravený k okamžitému používání. Součástí nabídky je originální napájecí adaptér a původní krabice.<br>
+​⚙️ Technické parametry (dle diagnostiky):<br>
+• Procesor: Intel® Core™ Ultra 7 255H (16 jader, až 2,0 GHz v základu, AI akcelerátor Intel AI Boost)<br>
+• Operační paměť (RAM): 32 GB (32 768 MB)<br>
+• Úložiště: 1 TB NVMe SSD (KIOXIA)<br>
+• Grafická karta: Intel® Arc™ 140T GPU (16 GB, sdílená paměť 18 326 MB, DirectX 12 Ultimate)<br>
+• Displej: 14" s rozlišením 2880 × 1800 px (32 bit) a obnovovací frekvencí 120 Hz<br>
+• Baterie a výdrž: Stav na snímku 94 % – odhadovaný zbývající čas 4 h 9 min (vyvážený režim)<br>
+• Klávesnice: Podsvícená<br>
+• Zabezpečení: Biometrické zařízení, webkamera s fyzickou krytkou soukromí<br>
+• Operační systém: Windows 11 Home (64bitový, v češtině)<br>
+• Příslušenství: Originální napájecí adaptér + originální krabice<br>
+​🔌 Konektivita a porty:<br>
+• 1× Thunderbolt 4 / USB-C (napájení, přenos dat i obrazu)<br>
+• 1× USB-C<br>
+• 2× klasické USB-A<br>
+• 1× plnohodnotné HDMI<br>
+• 1× kombinovaný 3,5mm audio jack (sluchátka / mikrofon)<br>
+• Bezdrátové sítě: Wi-Fi a Bluetooth<br>
+​⭐ Zhodnocení notebooku:<br>
+HP OmniBook 7 14 je špičkově vybavený kompaktní notebook, který v tenkém kovovém těle ukrývá výkon pracovních stanic. 16jádrový procesor Intel Core Ultra 7 255H s jednotkou Intel AI Boost, 32 GB RAM a rychlé 1TB SSD zajišťují okamžitou odezvu i plynulý multitasking. Grafika Intel Arc 140T zvládne i náročnější grafické operace a hry. Displej 2880 × 1800 px má perfektní barvy a díky 120 Hz je obraz dokonale plynulý. Nechybí velký touchpad, podsvícená klávesnice a krytka kamery.<br>
+​🎯 K čemu je ideální:<br>
+• Náročná kancelářská práce a cestování<br>
+• Grafika, fotografie a střih videa<br>
+• Programování, IT a datová analýza<br>
+• Studium a domácí multimédia</div><br>
+<table width="100%" cellpadding="5" cellspacing="0">
+<tr><td width="35%" valign=top class=listadvlevo>
+<table width="*" cellpadding="0" cellspacing="1">
+<tr><td height="22px" width="25%">Jméno:<br><br></td><td colspan=2><b><span onclick="odeslatakci('rating','19495905','19556373','Milanek');return false;" class="paction">Milanek</span></b><br><br></td></tr>
+<tr id="overlaytel"><td height="22px" width="25%">Telefon:<br><br></td><td colspan=2><span class=teldetail onclick="odeslatrequest('/ad-phone.php','idi=227060946&idphone=19556373','overlaytel');"><span style="white-space: nowrap;">795... zobraz číslo</span></span><br><br></td></tr>
+<tr><td height="22px" width="25%">Lokalita:</td><td width="9%"><img src="https://www.bazos.cz/obrazky/map.svg" alt="Mapa" height="17"></td><td><a href="https://www.google.com/maps/place/50.146876,14.102325/@50.146876,14.102325,12z/data=!4m2!3m1!1s0x0:0x0" title="Přibližná lokalita" rel="nofollow">272 01</a> <a href="https://pc.bazos.cz/inzeraty/kladno-1/27201/">Kladno</a></td></tr>
+<tr><td height="22px" width="25%"><br>Vidělo:</td><td colspan=2><br>73 lidí</td></tr>
+<tr><td height="22px" width="25%"><br>Cena:</td><td colspan=2><br><b><span translate="no">  15 999 Kč</span></b></td></tr>
+</table>
+</td>
+
+<td width="*" valign=top class=listadvpravo>
+
+<table cellpadding="0" cellspacing="1">
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/user.svg" alt="Uživatel" height="17"></td><td><form name="formaction" method="post" style="display: inline;"><input type="hidden" id="postaction" name="postaction" value=""><input type="hidden" id="postv1" name="postv1" value=""><input type="hidden" id="postv2" name="postv2" value=""><input type="hidden" id="postv3" name="postv3" value=""></form>
+<span onclick="odeslatakci('rating','19495905','19556373','Milanek');return false;" class="paction">Všechny inzeráty a hodnocení uživatele</span></td></tr>
+<tr><td height="22px"><img id="obrfavour" src="https://www.bazos.cz/obrazky/favourite.svg" alt="Oblíbené" height="18"></td><td><span id="favour"><a href="https://www.bazos.cz/oblibene.php" rel="nofollow">Přidat do oblíbených</a></span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/spam.svg" alt="Spam" height="17"></td><td><span onclick="odeslatakci('spam','227060946');return false;" class="paction">Označit špatný inzerát</span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/miscat.svg" alt="Chybná kategorie" height="17"></td><td><span onclick="odeslatakci('category','227060946');return false;" class="paction">Označit chybnou kategorii inzerátu</span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/print.svg" alt="Tisk" height="17"></td><td><a href="#" onclick="window.print()">Vytisknout inzerát</a></td></tr>
+<tr><td height="22px"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpc.bazos.cz%2Finzerat%2F227060946%2Fhp-omnibook-7-14-ultra-7-255h-32gb-1tb-120hz.php" target="_blank" rel="nofollow"><img src="https://www.bazos.cz/obrazky/facebook.svg" alt="Facebook" height="22"></a></td><td><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpc.bazos.cz%2Finzerat%2F227060946%2Fhp-omnibook-7-14-ultra-7-255h-32gb-1tb-120hz.php" target="_blank" rel="nofollow">Sdílejte na Facebooku</a></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/mail.svg" alt="Mail" height="17"></td><td><span onclick="odeslatakci('recommend','227060946');return false;" class="paction">Doporučit kamarádovi</span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/similar.svg" alt="Podobné" height="17"></td><td><a href="https://pc.bazos.cz/inzeraty/hp-omnibook/">Vyhledat podobné inzeráty</a></td></tr>
+</table>
+
+</td></tr>
+</table>
+<br>
+
+<script>
+function nahledy() {
+  var na1 = document.getElementById("nahledy1");
+  var na2 = document.getElementById("nahledy2");
+  var na3 = document.getElementById("nahledy3");
+  var na4 = document.getElementById("nahledy4");
+  if (na1.style.display === "none") {
+    na1.style.display = "block";
+    na2.style.display = "block";
+    na3.style.display = "none";
+    na4.style.display = "none";
+  } else {
+    na1.style.display = "none";
+    na2.style.display = "none";
+    na3.style.display = "block";
+    na4.style.display = "block";
+  }
+}
+</script>
+
+
+<div class="kontaktniformular"><div class="oranzovy" id="overlaymail"><b>Kontaktovat inzerenta emailem</b><br><br>
+Kontaktovat emailem může pouze ověřený uživatel.<br>
+<br>
+Vaše telefonní číslo <span class="ztop">*</span><br>
+<input type="text" name="teloverit2" id="teloverit2" maxlength="30" autocomplete="off" onkeydown="if (event.keyCode == 13) odeslatrequest('/ad-mail.php','idi=227060946&teloverit='+encodeURIComponent(document.getElementById('teloverit2').value),'overlaymail');">
+<br><br>
+<button type="button" id="mailbutton" onclick="odeslatrequest('/ad-mail.php','idi=227060946&teloverit='+encodeURIComponent(document.getElementById('teloverit2').value),'overlaymail');">Odeslat</button>
+</div></div>
+
+
+<br>
+
+<div class="podobne">
+<div id="container_one"></div><br><br><div class="listainzerat"><span onclick="odeslatakci('rating','19495905','19556373','Milanek');return false;" class="paction">Další inzeráty uživatele</span></div>
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227061038/zbook-fury-16-g11-i9-14900hx-rtx-5000ada16gb64gb-ram-1tb.php"><img src="https://www.bazos.cz/img/1t/038/227061038.jpg?t=1795876957" class="obrazek" alt="ZBook Fury-16-G11-i9-14900HX, RTX 5000Ada16GB,64GB-RAM-1TB-" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227061038/zbook-fury-16-g11-i9-14900hx-rtx-5000ada16gb64gb-ram-1tb.php">ZBook Fury-16-G11-i9-14900HX, RTX 5000Ada16GB,64GB-RAM-1TB-</a></span><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Hledáte dokonalý vánoční dárek pro profesionála, náročného hráče nebo tvůrce obsahu, nebo si chcete udělat radost tím nejlepším na trhu? Nabízím k prodeji nekompromisní mašinu HP ZBook Fury 16 G11 Mobile Workstation PC.
+​Jedná se o špičkový celokovo ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  54 999 Kč</span></b></div>
+<div class="inzeratylok">Kladno<br>272 01</div>
+<div class="inzeratyview">81 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227061038');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227061038');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19495905','19556373','Milanek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227061038','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227060602/hp-spectre-x360-2-in-1-ultra-7-155h-16-gb-ram1tb-ssd-28k.php"><img src="https://www.bazos.cz/img/1t/602/227060602.jpg?t=1795876485" class="obrazek" alt="HP-Spectre-x360-2-in-1-Ultra-7-155H,-16-GB-RAM,1TB SSD, 2.8K" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227060602/hp-spectre-x360-2-in-1-ultra-7-155h-16-gb-ram1tb-ssd-28k.php">HP-Spectre-x360-2-in-1-Ultra-7-155H,-16-GB-RAM,1TB SSD, 2.8K</a></span><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Nabízím tento použitý funkční notebook plus originální krabici a stylus: HP Spectre x360 2-in-1 16 (Ultra 7 155H, 16 GB RAM, 1 TB SSD, 2.8K OLED 120 Hz). Jde o prémiovou konvertibilní vlajkovou loď značky HP v dobrém stavu, která kombinuje luxusní ce ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  14 999 Kč</span></b></div>
+<div class="inzeratylok">Kladno<br>272 01</div>
+<div class="inzeratyview">69 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227060602');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227060602');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19495905','19556373','Milanek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227060602','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+<br><br>
+<div class="listainzerat">Podobné inzeráty</div>
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227060531/hp-omnibook-5-16-amd-ryzen-ai-7-445-32-gb-ram-1-tb-ssd.php"><img src="https://www.bazos.cz/img/1t/531/227060531.jpg" class="obrazek" alt="HP OmniBook 5 16&quot; (AMD Ryzen AI 7 445, 32 GB RAM, 1 TB SSD" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227060531/hp-omnibook-5-16-amd-ryzen-ai-7-445-32-gb-ram-1-tb-ssd.php">HP OmniBook 5 16&quot; (AMD Ryzen AI 7 445, 32 GB RAM, 1 TB SSD</a></span><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Nabízím tento použitý funkční notebook v dobrém stavu plus originální krabici a originální napájecí adaptér: HP OmniBook 5 16" (AMD Ryzen AI 7 445, 32 GB RAM, 1 TB SSD, 2K OLED). Jedná se o prémiový stroj nové generace zaměřený na extrémní pracovní v ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  15 999 Kč</span></b></div>
+<div class="inzeratylok">Kladno<br>272 01</div>
+<div class="inzeratyview">57 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227060531');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227060531');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19495905','19556373','Milanek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227060531','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226739005/hp-omnibook-ultra-flip-14-core-5-16gb-1-tb-ssd-14.php"><img src="https://www.bazos.cz/img/1t/005/226739005.jpg" class="obrazek" alt="HP OMNIBOOK ULTRA FLIP 14 CORE 5 16GB 1 TB SSD 14&quot;" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226739005/hp-omnibook-ultra-flip-14-core-5-16gb-1-tb-ssd-14.php">HP OMNIBOOK ULTRA FLIP 14 CORE 5 16GB 1 TB SSD 14&quot;</a></span><span class=velikost10> - [21.11. 2026]</span><br>
+<div class=popis>ASUS ZENBOOK 14 UX425EA CORE I3 8GB 256 GB ZÁRUKA FAKTURA
+
+Parametry:
+
+Procesor: Core Ultra 5 226V
+Operační paměť: 16 GB LPDDR5x
+Úložiště: 1 TB
+LCD: 14" OLED 2.8K 2880 x 1800
+
+Operační systém Windows 11 PRO.
+
+Stav:
+
+Notebook je ve stavu  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  27 990 Kč</span></b></div>
+<div class="inzeratylok">Brno<br>616 00</div>
+<div class="inzeratyview">183 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226739005');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226739005');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19583754','20191041','-DAL%C5%A0%C3%8D+INZER%C3%81TY+ZDE');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226739005','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226567649/17hp-omnibook-3ryzen-5-408gb512gbamd-610.php"><img src="https://www.bazos.cz/img/1t/649/226567649.jpg?t=1794923122" class="obrazek" alt="17&quot;_HP OMNIBOOK 3_RYZEN 5 40_8GB_512GB_AMD 610" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226567649/17hp-omnibook-3ryzen-5-408gb512gbamd-610.php">17&quot;_HP OMNIBOOK 3_RYZEN 5 40_8GB_512GB_AMD 610</a></span><span class=velikost10> - [17.11. 2026]</span><br>
+<div class=popis>---JEN VOLAT---***OBŘÍ NOTEBOOK S LUXUSNÍM VÝKONEM***
+VEŠKERÉ FOTOGRAFIE JSOU REÁLNÉ - KUPUJETE CO VIDÍTE. KLIKNUTÍM NA JMÉNO KOUKNĚTE NA DALŠÍ MOJE NABÍDKY.
+Chtěl bych zde nabídnout skvělý ultrabook
+
+HP OmniBook 3 17 (2026)
+
+Výkonný nejnovější ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  12 200 Kč</span></b></div>
+<div class="inzeratylok">Děčín<br>405 02</div>
+<div class="inzeratyview">376 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226567649');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226567649');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19019829','19002800','PC+LEVN%C4%9A');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226567649','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226099259/hp-omnibook-5-flip-intel-core-7-150u-16-gb-ddr5-512-nv.php"><img src="https://www.bazos.cz/img/1t/259/226099259.jpg?t=1795693566" class="obrazek" alt="HP OmniBook 5 Flip Intel Core 7 150U 16/512 GB DOTYK" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226099259/hp-omnibook-5-flip-intel-core-7-150u-16-gb-ddr5-512-nv.php">HP OmniBook 5 Flip Intel Core 7 150U 16/512 GB DOTYK</a></span><span class=velikost10> - [7.11. 2026]</span><br>
+<div class=popis>Nabízím zánovní konvertibilní notebook HP OmniBook 5 Flip 14-fp0014np s minimálníma známkama používání, vypadá jak nový, notebook je pouze 1 rok starý. Je velmi rychlý a má odlehčené prémiové provedení.
+
+K jeho hlavním výhodám patří hlavně využití  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  10 690 Kč</span></b></div>
+<div class="inzeratylok">Kolín<br>281 51</div>
+<div class="inzeratyview">316 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226099259');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226099259');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19518633','19363695','KasiPC');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226099259','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226079040/hp-omnibook-x-flip-16r7-al32gb-7500mhz28k-oled-dotykovy.php"><img src="https://www.bazos.cz/img/1t/040/226079040.jpg?t=1794416052" class="obrazek" alt="Hp OmniBook X Flip 16,R7 Al,32gb-7500MHz,2,8K Oled-DOTYKOVÝ" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226079040/hp-omnibook-x-flip-16r7-al32gb-7500mhz28k-oled-dotykovy.php">Hp OmniBook X Flip 16,R7 Al,32gb-7500MHz,2,8K Oled-DOTYKOVÝ</a></span><span class=velikost10> - <span title="TOP 1x Platí do 13.11. 2026" class="ztop">TOP</span> - [13.11. 2026]</span><br>
+<div class=popis>- PLATÍ DO SMAZÁNÍ - BEZPEČNÝ NÁKUP - ZÁRUKA 22 MĚSÍCŮ - VHODNÝ JAKO VÁNOČNÍ DÁREK - PRO STUDENTY - PRO FOTOGRAFY - OSOBNÍ VYZVEDNUTÍ - ZASLÁNÍ JE MOŽNÉ
+
+- Nabízím téměř NEPOUŽITÝ kovový velmi výkonný dotykový konvertibilní notebook X Flip 16 od HP ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  26 000 Kč</span></b></div>
+<div class="inzeratylok">Česká Lípa<br>470 02</div>
+<div class="inzeratyview">635 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226079040');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226079040');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19024283','19033006','Rokacek+PC');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226079040','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/225859415/hp-omnibook-ultra-14-rok-zaruka.php"><img src="https://www.bazos.cz/img/1t/415/225859415.jpg?t=1794202603" class="obrazek" alt="hp omnibook ultra 14 - rok záruka" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/225859415/hp-omnibook-ultra-14-rok-zaruka.php">hp omnibook ultra 14 - rok záruka</a></span><span class=velikost10> - [1.11. 2026]</span><br>
+<div class=popis>Nabízím k prodeji prémiový a výkonný notebook HP OmniBook Ultra 14 (přesné označení modelové řady 14-fd0740ng). Notebook je ve vynikajícím vizuálním i funkčním stavu, používaný s maximální péčí. 
+Díky modernímu procesoru s integrovanou AI a skvělé v ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  21 000 Kč</span></b></div>
+<div class="inzeratylok">Olomouc<br>779 00</div>
+<div class="inzeratyview">336 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','225859415');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','225859415');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19404214','19354264','Luk%C3%A1%C5%A1');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','225859415','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/225362507/hp-omnibook-x-flip-dotykovy.php"><img src="https://www.bazos.cz/img/1t/507/225362507.jpg?t=1792528354" class="obrazek" alt="HP OmniBook X Flip - dotykový" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/225362507/hp-omnibook-x-flip-dotykovy.php">HP OmniBook X Flip - dotykový</a></span><span class=velikost10> - [20.10. 2026]</span><br>
+<div class=popis>HP OmniBook X Flip AI 16-ar0003nc, jako nový, záruka do 08/2028, 32 GB / 1 TB
+Prodám notebook HP OmniBook X Flip AI 16 (typ ar0003nc, Meteor Silver), koupený v srpnu 2026. Byl pouze rozbalen, bez škrábanců a bez závad.
+Parametry: AMD Ryzen AI 7 350 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  26 500 Kč</span></b></div>
+<div class="inzeratylok">Zlín<br>763 07</div>
+<div class="inzeratyview">276 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','225362507');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','225362507');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','0','20160286','Denisa');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','225362507','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/225087558/hp-omnibook-ultra-14-ryzen-ai-9-16gb-ram-1tb-ssd-touch.php"><img src="https://www.bazos.cz/img/1t/558/225087558.jpg?t=1794409009" class="obrazek" alt="HP OmniBook Ultra 14" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/225087558/hp-omnibook-ultra-14-ryzen-ai-9-16gb-ram-1tb-ssd-touch.php">HP OmniBook Ultra 14</a></span><span class=velikost10> - [14.10. 2026]</span><br>
+<div class=popis>Prodám výkonný a elegantní ultrabook HP OmniBook Ultra 14-fd0750ng v prémiovém hliníkovém provedení Meteor Silver.
+
+Notebook nabízí špičkový procesor AMD Ryzen AI 9, kvalitní 2.2K dotykový displej a rychlý 1TB SSD disk. Ideální pro práci, studium, pr ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  19 000 Kč</span></b></div>
+<div class="inzeratylok">Praha 5<br>155 00</div>
+<div class="inzeratyview">560 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','225087558');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','225087558');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19573100','19636021','Michal+Ladra');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','225087558','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/224909112/hp-omnibook-3.php"><img src="https://www.bazos.cz/img/1t/112/224909112.jpg" class="obrazek" alt="HP OMNIBOOK 3" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/224909112/hp-omnibook-3.php">HP OMNIBOOK 3</a></span><span class=velikost10> - [10.10. 2026]</span><br>
+<div class=popis>Prodám úplně nový HP OMNIBOOK 3 nerozbalený!!!
+Procesor AMD Ryzen 5 40APU , 
+Grafika AMD Radeon , 
+Display 17,3 Full HD IPS , 
+HD 512GB SSD M2
+RAM 8GB DDR5 
+- Operační systém: Windows 11
+Baterie: 41 Wh100%🔋
+-1 rok záruka
+osobní předání v Pra ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  12 500 Kč</span></b></div>
+<div class="inzeratylok">Praha 5<br>150 00</div>
+<div class="inzeratyview">279 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','224909112');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','224909112');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19249493','19272767','Ivan');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','224909112','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+
+</div>
+
+
+</div></div><br>
+
+&copy;2026 Bazoš -  <b>Inzerce, Bazar Notebooky</b><br>
+<a href="https://www.bazos.cz/napoveda.php">Nápověda</a>, <a href="https://www.bazos.cz/dotazy.php">Dotazy</a>, <a href="https://www.bazos.cz/hodnoceni.php">Hodnocení</a>, <a href="https://www.bazos.cz/kontakt.php">Kontakt</a>, <a href="https://www.bazos.cz/reklama.php">Reklama</a>, <a href="https://www.bazos.cz/podminky.php">Podmínky</a>, <a href="https://www.bazos.cz/ochrana-udaju.php">Ochrana údajů</a>, <a href="https://www.bazos.cz/rss.php?rub=pc&cat=10">RSS</a>, <form name="formvkm" id="formvkm" method="post" style="display: inline;"><input type="hidden" name="vkm" value="m"><input type="submit" class="vkm" value="Mobilní verze"></form><br>
+
+Inzeráty PC celkem: <b>45873</b>, za 24 hodin: <b>2314</b><br><br>
+<a href="https://www.bazos.cz/mapa-kategorie.php">Mapa kategorií</a>, <a href="https://pc.bazos.cz/mapa-search.php">Nejvyhledávanější výrazy</a>
+<br>
+Země: <a href="https://pc.bazos.cz">Česká republika</a>, <a href="https://pc.bazos.sk">Slovensko</a>, <a href="https://komputer.bazos.pl">Polsko</a>, <a href="https://pc.bazos.at">Rakousko</a>
+<br>
+<br>
+</div>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZW1QTHKBB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NZW1QTHKBB');
+</script>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "h7b01-003-i01",
+    "label": "i9-13900K",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i9-13900K",
+      "sSpec": "SRMBH",
+      "fpo": "X332M748"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "environmentNote": "Natural physical CPU photograph; full printed SKU manually read, original orientation preserved."
+  },
+  {
+    "id": "h7b01-015-i01",
+    "label": "R9-7950X3D",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R9-7950X3D",
+      "identityTextUncertain": true
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "environmentNote": "Natural physical CPU photograph; full printed SKU manually read, original orientation preserved."
+  },
+  {
+    "id": "h7b01-041-i01",
+    "label": "Xeon E5-2620",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "Xeon E5-2620",
+      "sSpec": "SR0KW",
+      "fpo": "3202B877"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "environmentNote": "Natural physical CPU photograph; full printed SKU manually read, original orientation preserved."
+  },
+  {
+    "id": "h7b01-043-i01",
+    "label": "i7-10700",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-10700",
+      "sSpec": "SRH6Y",
+      "fpo": "X105H573"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "environmentNote": "Natural physical CPU photograph; full printed SKU manually read, original orientation preserved."
+  },
+  {
+    "id": "h7b01-051-i01",
+    "label": "R7-3700X",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-3700X",
+      "opn": "100-000000071",
+      "batch": "BF 1925SUT",
+      "serial": "9HP0848R90338"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "environmentNote": "Natural physical CPU photograph; full printed SKU manually read, original orientation preserved."
+  },
+  {
+    "id": "h7b01-057-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Physical Scythe tower cooler, no CPU visible."
+  },
+  {
+    "id": "h7b01-065-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "PC interior, CPU hidden by cooler."
+  },
+  {
+    "id": "h7b01-071-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "PC case on floor, CPU hidden."
+  },
+  {
+    "id": "h7b01-079-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Industrial controller modules, no CPU package visible."
+  },
+  {
+    "id": "h7b01-083-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Industrial terminal controller assembly, no CPU package visible."
+  }
+]

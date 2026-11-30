@@ -1,0 +1,19 @@
+{
+  "checkedFiles": 37596,
+  "changedOrMissingCount": 2,
+  "differences": [
+    {
+      "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-ocr-step4\\latency.json",
+      "expected": "6b5604275a0c24fb49f984717aefe0c96ff1270086effb44511cbd4a4283c632",
+      "actual": "9b02df3cd663d2e35a6db8b46b6e59a3210f9d455841174e9f10d7e20952c680",
+      "error": "changed"
+    },
+    {
+      "path": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-ocr-step4\\latency2.log",
+      "expected": "725b46bf571e6a21c947a57ccb472dd07ca8ed943a0b9e85ab6857713bfc486b",
+      "actual": "84563dc496e6b33683b8ddcfff005f097c8b6326ebd6a069ca30397e3cd0b034",
+      "error": "changed"
+    }
+  ],
+  "timestamp": "2026-11-30T04:25:33.418830+00:00"
+}

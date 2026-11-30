@@ -1,0 +1,38 @@
+{
+  "createdAt": "2026-11-30T04:05:25.693127+00:00",
+  "preflight": "preflight-21.json",
+  "uniqueEffectiveManualCandidates": 178,
+  "target": 190,
+  "initialScreeningPercent": 93.7,
+  "addedSincePriorReport": 2,
+  "nativeQaConfirmedThisReport": 6,
+  "nativeQaRecord": "native-qa-03.json",
+  "counts": {
+    "mainBare": 42,
+    "mainBoxed": 46,
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "remaining": {
+    "mainBare": 8,
+    "mainBoxed": 4
+  },
+  "borderlineSeparate": 3,
+  "dedupReferenceMatchesAmongRetained": 0,
+  "candidateFingerprintPairsAmongRetained": 0,
+  "sourceGroupOverCap": 0,
+  "listingOverCap": 0,
+  "mainLabelOverCap": 0,
+  "collectionSession": 19582,
+  "pending": [
+    "New batch09 original downloads in progress",
+    "Fill remaining 12 main candidates",
+    "Remaining native QA and final source/listing/unit leakage audit",
+    "Claude independent review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "modelInferenceExecuted": false,
+  "note": "Native QA refinements are now included in preflight identity matching; no model or OCR used. Only retained unique manual candidate IDs count."
+}

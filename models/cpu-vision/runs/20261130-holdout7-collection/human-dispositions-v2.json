@@ -1,0 +1,10 @@
+{
+  "excluded": [
+    {
+      "id": "h7b07-047-i01",
+      "reason": "sourceGroup already has two retained images; adding this new model would exceed the across-bucket source cap"
+    }
+  ],
+  "priorReviewRecordsPreserved": true,
+  "frozen": false
+}

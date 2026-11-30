@@ -1,0 +1,156 @@
+[
+  {
+    "id": "h7b07-115-i02",
+    "label": "R5-9600X",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-9600X",
+      "serial": "9AES191S40406"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "CPU and physical box label both visible; rotated natural photo."
+  },
+  {
+    "id": "h7b07-123-i02",
+    "label": "i5-12600K",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i5-12600K"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true,
+    "note": "Complete model on physical side print; natural rotation."
+  },
+  {
+    "id": "h7b07-132-i01",
+    "label": "i7-13700K",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-13700K"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b07-135-i02",
+    "label": "R5-5500",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5500",
+      "opn": "100-000000457",
+      "batch": "2420SUS",
+      "serial": "9ADP247Q40544"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-125-i03",
+    "label": "R5-3600",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-125-i02",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Selected image has no complete visible model; supported model established from the same listing gallery context, not inferred from folder or title.",
+    "contextIdentityTextUncertain": true
+  },
+  {
+    "id": "h7b07-130-i02",
+    "label": "R5-5600",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-130-i01",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Selected image has no complete visible model; supported model established from the same listing gallery context, not inferred from folder or title.",
+    "contextIdentityTextUncertain": true
+  },
+  {
+    "id": "h7b07-139-i03",
+    "label": "R5-7600",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-139-i02",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Selected image has no complete visible model; supported model established from the same listing gallery context, not inferred from folder or title.",
+    "identityContextReading": {
+      "serial": "9LS3092W20024",
+      "batch": "2243SUY"
+    }
+  },
+  {
+    "id": "h7b07-117-i01",
+    "label": "R5-3600",
+    "category": "盒裝",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-117-i02",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Selected image has no complete visible model; supported model established from the same listing gallery context, not inferred from folder or title.",
+    "identityContextReading": {
+      "serial": "9JC9251R00241"
+    }
+  },
+  {
+    "id": "h7b07-052-i01",
+    "label": "R5-5600G",
+    "category": "盒裝",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-052-i03",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Selected image has no complete visible model; supported model established from the same listing gallery context, not inferred from folder or title.",
+    "sharedUnitWithMain": true
+  }
+]

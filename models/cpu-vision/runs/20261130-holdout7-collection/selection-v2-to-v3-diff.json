@@ -1,0 +1,89 @@
+{
+  "basePath": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\selection-v2.json",
+  "baseSha256": "67f622f4edbf4113e7bcb1ef4e617c0b27caa1e398bb48593fed99660aa9688f",
+  "moved": [
+    {
+      "id": "h7b07-132-i01",
+      "from": "main-core",
+      "to": "main-borderline",
+      "reason": "K suffix obscured by glare; visual reading marked incomplete."
+    }
+  ],
+  "removed": [
+    {
+      "id": "h7b01-059-i01",
+      "label": "Threadripper 1950X",
+      "reason": "Seller-authored photograph cannot be established from saved source page. Stock/render concern unresolved; replace conservatively. Original photo and v2 retained."
+    }
+  ],
+  "added": [
+    {
+      "id": "h7b09-054-i03",
+      "label": "i5-13400",
+      "evaluationBucket": "main-core",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu-holdout7\\i5-13400\\盒裝\\h7b09-054-i03_428182900f.jpg",
+      "sha256": "428182900f906363857b9b00a628eca5e7a2378f68597a7c7718e88653819c41",
+      "sourceUrl": "https://item.fril.jp/b14cde22cb03149f3790c87ffc0faf12"
+    },
+    {
+      "id": "h7b08-040-i02",
+      "label": "R9-5950X",
+      "evaluationBucket": "challenge-unsupportedCpu",
+      "path": "C:\\Users\\leo20\\Desktop\\新增資料夾 (2)\\cpu-holdout7\\R9-5950X\\盒裝\\h7b08-040-i02_11e5aa4e57.jpg",
+      "sha256": "11e5aa4e57bde49e5f66fe506d9fa6147092a8724c0a0e99ec961e26cc7da9bd",
+      "sourceUrl": "https://item.fril.jp/15ed89d7f368214ef9e5d666d5f5c21b"
+    }
+  ],
+  "fieldChanges": [
+    {
+      "id": "h7b07-132-i01",
+      "fields": {
+        "evaluationBucketInherited": {
+          "before": "main-core",
+          "after": "main-borderline"
+        },
+        "legibility": {
+          "before": "legible",
+          "after": "notLegible"
+        },
+        "visualLabel": {
+          "before": "i7-13700K",
+          "after": null
+        },
+        "reviewBorderline": {
+          "before": false,
+          "after": true
+        },
+        "claudeReviewStatus": {
+          "before": "pending",
+          "after": "borderline"
+        },
+        "evaluationBucket": {
+          "before": "main-core",
+          "after": "main-borderline"
+        },
+        "claudeReviewRecord": {
+          "before": null,
+          "after": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\claude-review.json"
+        },
+        "reading": {
+          "before": {
+            "model": "i7-13700K"
+          },
+          "after": {
+            "model": null,
+            "partialModel": "i7-13700[tail obscured by glare]",
+            "contextualModelCandidate": "i7-13700K"
+          }
+        },
+        "reviewBorderlineReason": {
+          "before": null,
+          "after": "Claude #307: K suffix mostly obscured by glare at native resolution; complete suffix is not robustly visible."
+        }
+      }
+    }
+  ],
+  "unchangedRetainedRows": 191,
+  "frozen": false,
+  "eligibleForModelRun": false
+}

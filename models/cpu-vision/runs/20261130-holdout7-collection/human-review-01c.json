@@ -1,0 +1,52 @@
+[
+  {
+    "id": "h7b01-013-i02",
+    "label": "R7-9850X3D",
+    "category": "盒裝",
+    "stratum": "main",
+    "reading": {
+      "model": "R7-9850X3D"
+    },
+    "environmentNote": "Physical box back side on desk, printed label shows full 9850X3D.",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-022-i02",
+    "label": "R5-7600",
+    "category": "盒裝",
+    "stratum": "main",
+    "reading": {
+      "model": "R5-7600",
+      "serialPartial": "9MG6369R70005",
+      "serialUncertain": true
+    },
+    "environmentNote": "Sideways printed AMD manufacturer label on real retail box.",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-034-i02",
+    "label": "R5-7600X3D",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "reading": {
+      "model": "R5-7600X3D",
+      "opn": "100-000001721",
+      "batch": "BS 2433PGY",
+      "serial": "9MG9554T40222"
+    },
+    "environmentNote": "CPU held in hand; readable 7600X3D is absent from official supported labels.",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  }
+]

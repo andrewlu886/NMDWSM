@@ -156,3 +156,6 @@ models/cpu-vision/model.pt.tmp
 models/cpu-vision/ocr/
 /data/cpu-library/
 __pycache__/
+
+# Regenerable OCR result caches from evaluation harnesses
+models/cpu-vision/runs/*/ocr-cache/

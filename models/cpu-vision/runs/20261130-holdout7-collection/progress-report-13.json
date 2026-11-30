@@ -1,0 +1,38 @@
+{
+  "createdAt": "2026-11-30T04:00:45.769973+00:00",
+  "preflight": "preflight-19.json",
+  "supportedLabelAudit": "supported-label-audit-01.json",
+  "uniqueEffectiveManualCandidates": 176,
+  "target": 190,
+  "initialScreeningPercent": 92.6,
+  "addedSincePriorReport": 4,
+  "counts": {
+    "mainBare": 41,
+    "mainBoxed": 45,
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "remaining": {
+    "mainBare": 9,
+    "mainBoxed": 5
+  },
+  "borderlineSeparate": 3,
+  "dedupReferenceMatchesAmongRetained": 0,
+  "candidateFingerprintPairsAmongRetained": 0,
+  "sourceGroupOverCap": 0,
+  "listingOverCap": 0,
+  "mainLabelOverCap": 0,
+  "supportedLabelConflicts": 0,
+  "collectionSession": 60548,
+  "pending": [
+    "Batch09 public listing pages in progress",
+    "Fill remaining 14 main candidates",
+    "Final original-size QA and source/listing/physical-unit leakage audit",
+    "Claude independent review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "modelInferenceExecuted": false,
+  "note": "Only unique retained human-screened IDs count. Labels checked against the 114-label metadata table without running any model. Batch08 originals complete; no automatic inference used."
+}

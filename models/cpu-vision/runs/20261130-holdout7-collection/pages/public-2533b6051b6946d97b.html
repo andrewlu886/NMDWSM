@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<title>Procesory bazar - PC - strana 5 | Bazoš.cz</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="description" content="Kategorie Procesory bazar. Vybírejte z 963 inzerátů. Prodej snadno a rychle na Bazoši. Přes půl milionů uživatelů za den - strana 5."><meta property="og:title" content="Procesory bazar - PC">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bazos.cz">
+<meta property="og:description" content="Kategorie Procesory bazar. Vybírejte z 963 inzerátů. Prodej snadno a rychle na Bazoši. Přes půl milionů uživatelů za den - strana 5.">
+<link rel="canonical" href="https://pc.bazos.cz/procesor/160/"><meta property="fb:admins" content="1055875657">
+<link rel="stylesheet" href="https://www.bazos.cz/bazos71s.css" type="text/css"><link rel="preload" as="image" href="https://www.bazos.cz/obrazky/bazos.svg">
+<link rel="stylesheet" href="https://www.bazos.cz/bazosprint.css" type="text/css" media="print">
+<link rel="icon" href="https://www.bazos.cz/favicon.svg" type="image/svg+xml">
+<link rel="icon" HREF="https://www.bazos.cz/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="https://www.bazos.cz/apple-touch-icon.png">
+<script async src="https://fundingchoicesmessages.google.com/i/pub-3645948300403337?ers=1"></script><script>(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "z7swtl3rz0");
+    clarity('set', 'pp', '40');
+</script><script async="async" src="https://www.google.com/adsense/search/ads.js"></script>
+<script type="text/javascript" charset="utf-8">
+(function(g,o){g[o]=g[o]||function(){(g[o]['q']=g[o]['q']||[]).push(
+  arguments)},g[o]['t']=1*new Date})(window,'_googCsa');
+</script><script>
+var xhr = new XMLHttpRequest();
+var naseptavac_value = '';
+function naseptavac(value) {
+  if (value=='')  {
+  	naseptavac_value = '';
+  	document.getElementById('vysledek').innerHTML='';
+  	}
+else {
+	if (naseptavac_value == value) {
+		return false;
+	}
+	naseptavac_value = value;
+	setTimeout(function () {
+		if (naseptavac_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavac_value == value){
+				document.getElementById('vysledek').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggest.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('rubnas=PC&catnas=13&qnas='+encodeURIComponent(naseptavac_value));
+	}, 250);
+}
+}
+
+var naseptavacpsc_value = '';
+function naseptavacpsc(value) {
+  if (value=='')  {
+  	naseptavacpsc_value = '';
+  	document.getElementById('vysledekpsc').innerHTML='<table cellpadding=\"3\" cellspacing=\"0\" class=\"tablenaspsc\"><tr><td class=\"act\" onclick=\"getLocation();\"><b>Inzeráty v okolí</b></td></tr></table>';
+  	}
+else {
+	if (naseptavacpsc_value == value) {
+		return false;
+	}
+	naseptavacpsc_value = value;
+	setTimeout(function () {
+		if (naseptavacpsc_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavacpsc_value == value){
+				document.getElementById('vysledekpsc').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggestpsc.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('qnaspsc='+encodeURIComponent(naseptavacpsc_value));
+	}, 250);
+}
+}
+
+function getLocation() {
+if (navigator.geolocation) {navigator.geolocation.getCurrentPosition(showPosition);}
+else {document.getElementById('hlokalita').value = '';}
+}
+function showPosition(position) {
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4){
+				document.getElementById('hlokalita').value = this.responseText;
+				document.forms['formt'].submit();
+			}
+ 		 };
+		xhr.open("POST", '/zip.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('latitude='+encodeURIComponent(position.coords.latitude)+'&longitude='+encodeURIComponent(position.coords.longitude));
+}
+
+var agent_value = '';
+function agentclick() {
+  if (document.getElementById('agentmail').value=='')  {
+  	document.getElementById("agentmail").focus();
+    return false;
+  	}
+else {
+agent_value = document.getElementById('agentmail').value;
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4){
+				document.getElementById('overlay').innerHTML = this.responseText;
+			}
+  };
+xhr.open("POST", '/agent.php');
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send('hledat=&rubrikav=PC&hlokalita=&humkreis=&cenaod=&cenado=&cat=13&typ=&agentmail='+encodeURIComponent(agent_value));
+}
+}
+
+function odeslatrequest(value,params) {
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4){
+				document.getElementById('overlay').innerHTML = this.responseText;
+			}
+  };
+xhr.open("POST", value);
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send(params);
+}
+function overlay() {
+	el = document.getElementById("overlay");
+	el.style.display = (el.style.display == "inline") ? "none" : "inline";
+}
+function odeslatakci(postaction,value1,value2,value3) {
+document.getElementById('postaction').value = postaction;
+document.getElementById("postv1").value = value1;
+document.getElementById("postv2").value = value2;
+document.getElementById("postv3").value = value3;
+document.formaction.submit();
+}
+</script>
+</head>
+
+<body>
+
+
+<div class="sirka">
+<div class="listalogor">
+<div class="listalogol"><a href="https://www.bazos.cz/" title="Bazos.cz - Inzerce, bazar"><img src="https://www.bazos.cz/obrazky/bazos.svg" width="199" height="34" alt="Bazos.cz - Inzerce, inzeráty"></a></div>
+<div class="listalogom"><b>... bazar pro každého</b></div>
+<div class="listalogop"><a href="https://www.bazos.cz/oblibene.php"><b>Oblíbené inzeráty</b></a> <a href="https://www.bazos.cz/moje-inzeraty.php"><b>Moje inzeráty</b></a> <a href="https://www.bazos.cz/pridat-inzerat.php#PC"><b><span class=pridati>Přidat inzerát</span></b></a></div>
+</div>
+<form name="formt" id="formt" method=get >
+<div class="listah">
+<div class="rubriky">
+<b>
+Co: <span class=vysokoli><span id="vysledek"></span><input type="search" onkeyup="naseptavac(this.value);" id=hledat name=hledat size="17" maxlength="256" value="" autocomplete="off" title="Co? Vyhledávaný výraz"></span>
+
+<select name="rubriky" onchange='this.form.submit();' title="Vyber rubriku">
+<option value="www">Všechny rubriky</option>
+<option value="auto">Auto</option><option value="deti">Děti</option><option value="dum">Dům a zahrada</option><option value="elektro">Elektro</option><option value="foto">Foto</option><option value="hudba">Hudba</option><option value="knihy">Knihy</option><option value="mobil">Mobily</option><option value="motorky">Motorky</option><option value="nabytek">Nábytek</option><option value="obleceni">Oblečení</option><option value="pc" selected>PC</option><option value="prace">Práce</option><option value="reality">Reality</option><option value="sluzby">Služby</option><option value="sport">Sport</option><option value="stroje">Stroje</option><option value="vstupenky">Vstupenky</option><option value="zvirata">Zvířata</option><option value="ostatni">Ostatní</option></select>
+
+Lokalita: <span class=vysokolipsc><span id="vysledekpsc"></span><input type="search" name="hlokalita" id="hlokalita" onkeyup="naseptavacpsc(this.value);" onclick="naseptavacpsc(this.value);" value="" size="4" maxlength="25" autocomplete="off" title="Kde? PSČ (místo)" style="-webkit-appearance: none;"></span>
+Okolí: <input name="humkreis" title="Okolí v km" value="25" size="3" style="width: 25px;"> km
+Cena od: <input name=cenaod title="Cena od Kč" maxlength="12" size="5" value=""> - do: <input name=cenado title="Cena do Kč" maxlength="12" size="5" value=""> Kč <input type="submit" name="Submit" value="Hledat">
+<input type="hidden" name="order" id="order"><input type="hidden" name="crp" id="crp"><input type="hidden" id="kitx" name="kitx" value="ano"></b>
+</div>
+</div>
+</form>
+<div class="drobky"><a href="https://www.bazos.cz/" title="Inzerce Bazoš">Hlavní stránka</a>  > <a href="https://pc.bazos.cz">PC</a> > <h1 class="nadpiskategorie">Procesory</h1></div>
+<br>
+
+
+<div class="flexmain"><div class="menuleft"><div class="nadpismenu">Kategorie</div>
+<div class="barvalmenu">
+<div class="barvaleva">
+<a href="/cd/" >DVD, Blu-ray mechaniky</a>
+<a href="https://foto.bazos.cz/">Fotoaparáty</a>
+<a href="/gps/" >GPS navigace</a>
+<a href="/graficka/" >Grafické karty</a>
+<a href="/hdd/" >Hard disky, SSD</a>
+<a href="/playstation/" >Herní konzole</a>
+<a href="/volanty/" >Herní zařízení</a>
+<a href="/hry/" >Hry</a>
+<a href="/chladic/" >Chladiče</a>
+<a href="/klavesnice/" >Klávesnice</a>
+<a href="/kopirka/" >Kopírovací stroje</a>
+<a href="/monitor/" >LCD monitory</a>
+<a href="https://mobil.bazos.cz/">Mobilní telefony</a>
+<a href="/modem/" >Modemy</a>
+<a href="/mys/" >Myši</a>
+<a href="/notebook/" >Notebooky</a>
+<a href="/pamet/" >Paměti</a>
+<a href="/pc/" >PC, Počítače</a>
+<a href="/procesor/"  id=zvyraznenikat>Procesory</a>
+<a href="/sit/" >Síťové prvky</a>
+<a href="/scaner/" >Scanery</a>
+<a href="/case/" >Skříně, zdroje</a>
+<a href="/software/" >Software</a>
+<a href="/spotrebni/" >Spotřební materiál</a>
+<a href="/tablet/" >Tablety, E-čtečky</a>
+<a href="/tiskarna/" >Tiskárny</a>
+<a href="/wifi/" >Wireless, WiFi</a>
+<a href="/motherboard/" >Základní desky</a>
+<a href="/ups/" >Záložní zdroje</a>
+<a href="/sound/" >Zvukové karty</a>
+<a href="/ostatni/" >Ostatní</a>
+</div></div>
+
+<br><div class="mobilskryt" style="text-align: center;">
+<a style="font-size: 13px;text-decoration: none;color:#000000;" href="https://www.jasminka.cz/kniha/jiri-janca-josef-a-zentrich-herbar-lecivych-rostlin-komplet-1-7dil.html" target="_blank" rel=”nofollow”><b>Knihkupectví Jasmínka</b><br>
+<span style="font-size: 13px;text-decoration: none;color:#ff6600;">
+<span style="color:#000000;">Jiří Janča, Josef A. Zentrich:</span> Herbář léčivých rostlin - komplet 1.-7.díl<br><img src="https://www.jasminka.cz/images/v/herbarcv.jpg" width="100" alt="Knihkupectví Jasmínka" title="Knihkupectví Jasmínka" style="border: 1px solid Black;margin: 4px;">
+<br>
+<img src="https://www.bazos.cz/kosik.svg" alt="Jasminka" height="22" style="border: 0px;"> koupit</span></a></div>
+
+</div><div class="maincontent">
+
+
+<div class="listainzerat inzeratyflex">
+<div class="inzeratynadpis"><img src="https://www.bazos.cz/obrazky/list.gif" width="18" height="16" alt="List inzerátů" class=gallerylista> <form name="formgal" id="formgal" method="post" style="display: inline;"><input type="hidden" name="gal" value="g"><input type="image" alt="Submit" src="https://www.bazos.cz/obrazky/gallery.gif" width="18" height="16" class="gallerylist inputgal"></form> Zobrazeno 161-200 inzerátů z 963</div>
+<div class="inzeratycena"><b><span onclick="document.getElementById('order').value=1;document.forms['formt'].submit();" class="paction">Cena</span></b></div>
+<div class="inzeratylok">Lokalita</div>
+<div class="inzeratyview"><span onclick="document.getElementById('order').value=3;document.forms['formt'].submit();" class="paction">Zobrazeno</span></div>
+</div><form name="formaction" method="post" style="display: inline;"><input type="hidden" id="postaction" name="postaction" value=""><input type="hidden" id="postv1" name="postv1" value=""><input type="hidden" id="postv2" name="postv2" value=""><input type="hidden" id="postv3" name="postv3" value=""></form><button type="button" onclick="odeslatrequest('/agent.php','teloverit=');overlay();">Nové inzeráty e-mailem</button>
+	<div id="overlay">
+     <div></div>
+</div>
+
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226918851/set-intel-core-i7-9700f-8-jader-zakladni-deska-asrock.php"><img src="https://www.bazos.cz/img/1t/851/226918851.jpg" class="obrazek" alt="Set Intel Core i7-9700F (8 jader) + základní deska ASRock" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226918851/set-intel-core-i7-9700f-8-jader-zakladni-deska-asrock.php">Set Intel Core i7-9700F (8 jader) + základní deska ASRock</a></h2><span class=velikost10> - [25.11. 2026]</span><br>
+<div class=popis>Prodám plně funkční a otestovaný základ herního nebo pracovního PC – osmijádrový procesor Intel Core i7-9700F spolu se základní deskou ASRock B360M Pro4. Komponenty byly provozovány v čisté, nekuřácké sestavě bez přetaktování. Důvodem prodeje je přec ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  3 700 Kč</span></b></div>
+<div class="inzeratylok">Hodonín<br>695 01</div>
+<div class="inzeratyview">286 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226918851');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226918851');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19286090','19313661','Ond%C5%99ej');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226918851');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226918800/amd-i-intel-procesory-dohledejte-si-na-wwwcpu-worldcom.php"><img src="https://www.bazos.cz/img/1t/800/226918800.jpg" class="obrazek" alt="AMD i Intel procesory - dohledejte si na www.cpu-world.com" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226918800/amd-i-intel-procesory-dohledejte-si-na-wwwcpu-worldcom.php">AMD i Intel procesory - dohledejte si na www.cpu-world.com</a></h2><span class=velikost10> - [25.11. 2026]</span><br>
+<div class=popis>Po upgradech počítačů nabízím funkční procesory (neručím za kompatibilitu, ale za funkčnost). Zadejte kod a najdete si specifikaci viz stránka v nadpisu. Inzerát platí do smazání.
+
+AMD X3 Phenom II 720 Black Edition HDZ720WFK3DGI - cena 500,-
+
+AM ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">V textu</span></b></div>
+<div class="inzeratylok">Praha - východ<br>250 66</div>
+<div class="inzeratyview">117 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226918800');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226918800');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19066549','19066996','Jan');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226918800');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226918225/procesor-intel-celeron-g550.php"><img src="https://www.bazos.cz/img/1t/225/226918225.jpg" class="obrazek" alt="Procesor Intel Celeron G550" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226918225/procesor-intel-celeron-g550.php">Procesor Intel Celeron G550</a></h2><span class=velikost10> - [25.11. 2026]</span><br>
+<div class=popis>Prodám procesor Intel Celeron G550 do patice LGA1155. Plně funkční.
+
+Poštovné - dobírka 150,-Kč, platba předem na účet 100,-Kč.
+
+V případě zájmu mě prosím kontaktujte na email. Děkuji.
+
+Inzerát platí do smazání!!!</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   200 Kč</span></b></div>
+<div class="inzeratylok">Praha - východ<br>251 62</div>
+<div class="inzeratyview">108 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226918225');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226918225');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19002293','19030768','IK');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226918225');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226914968/amd-x4-9600.php"><img src="https://www.bazos.cz/img/1t/968/226914968.jpg" class="obrazek" alt="Amd x4 9600" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226914968/amd-x4-9600.php">Amd x4 9600</a></h2><span class=velikost10> - [25.11. 2026]</span><br>
+<div class=popis>AMD Phenom X4 9600
+
+s kódovým označením modelu HD9600WCJ4BGD</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   150 Kč</span></b></div>
+<div class="inzeratylok">Tábor<br>392 01</div>
+<div class="inzeratyview">105 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226914968');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226914968');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19014159','19015620','karel');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226914968');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226914080/Ctyrjadro-Intel-Xeon-E5430-socket-775-4x-266-Ghz.php"><img src="https://www.bazos.cz/img/1t/080/226914080.jpg" class="obrazek" alt="Ctyrjadro Intel Xeon E5430, socket 775, 4x 2,66 Ghz" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226914080/Ctyrjadro-Intel-Xeon-E5430-socket-775-4x-266-Ghz.php">Ctyrjadro Intel Xeon E5430, socket 775, 4x 2,66 Ghz</a></h2><span class=velikost10> - [25.11. 2026]</span><br>
+<div class=popis>Prodam ctyrjadrovy procesor Intel Xeon E5430, 2,66 Ghz/ 12MB/1333 Mhz, upraveny do patice 775 s teplovodivou pastou.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   500 Kč</span></b></div>
+<div class="inzeratylok">Brno<br>602 00</div>
+<div class="inzeratyview">84 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226914080');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226914080');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19009302','19008112','Jarek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226914080');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226913111/cpu-intel-core-i5-3330s-270ghzs1155.php"><img src="https://www.bazos.cz/img/1t/111/226913111.jpg" class="obrazek" alt="CPU - Intel Core I5-3330S, 2.70GHz./S:1155 &amp; DDR3." width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226913111/cpu-intel-core-i5-3330s-270ghzs1155.php">CPU - Intel Core I5-3330S, 2.70GHz./S:1155 &amp; DDR3.</a></h2><span class=velikost10> - [25.11. 2026]</span><br>
+<div class=popis>Plně funkční procesor./
+  Jilemnice</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   200 Kč</span></b></div>
+<div class="inzeratylok">Semily<br>514 01</div>
+<div class="inzeratyview">118 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226913111');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226913111');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19010329','19020891','775+196+485');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226913111');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226912293/intel-core-i7-940.php"><img src="https://www.bazos.cz/img/1t/293/226912293.jpg" class="obrazek" alt="Intel Core i7-940" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226912293/intel-core-i7-940.php">Intel Core i7-940</a></h2><span class=velikost10> - [25.11. 2026]</span><br>
+<div class=popis>Intel Core i7, 4 fyzická jádra (8 logických procesorů - HTT), jádro Bloomfield, frekvence 2.93GHz, QuickPath 4800 MT/s, 8MB L3 (4x 256kB L2) cache, 45nm výrobní proces, integrovaný DDR3 paměťový řadič do 1600MHz.
+
+
+Plně funkční, záruka 30 dní.
+
+ ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   199 Kč</span></b></div>
+<div class="inzeratylok">Vyškov<br>683 05</div>
+<div class="inzeratyview">116 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226912293');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226912293');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19098392','19054631','Miroslav');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226912293');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226911576/ryzen-5700x-predani-v-plzni-nebo-okoli.php"><img src="https://www.bazos.cz/img/1t/576/226911576.jpg" class="obrazek" alt="Ryzen 5700x - Předání v Plzni nebo okolí" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226911576/ryzen-5700x-predani-v-plzni-nebo-okoli.php">Ryzen 5700x - Předání v Plzni nebo okolí</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>AMD Ryzen 7 5700
+AMD Ryzen 7 5700 Cezanne je nejvhodnější do PC sestav pro hráče nebo pokročilé uživatele, kteří pracují s náročným softwarem. Čip v sobě ukrývá 8 jader a potřebný výkon pro výpočetní operace vydá frekvence 3,7 GHz. Při vytížení se a ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  2 999 Kč</span></b></div>
+<div class="inzeratylok">Plzeň<br>301 00</div>
+<div class="inzeratyview">333 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226911576');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226911576');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22010978','22288013','Martin+Urb%C3%A1nek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226911576');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226911366/procesor-amd-7950x3d.php"><img src="https://www.bazos.cz/img/1t/366/226911366.jpg?t=1795633713" class="obrazek" alt="Procesor AMD 7950x3D" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226911366/procesor-amd-7950x3d.php">Procesor AMD 7950x3D</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám procesor 7950x3D 16 jader 24 vláken. Osobní předání Pardubice.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  11 000 Kč</span></b></div>
+<div class="inzeratylok">Pardubice<br>530 03</div>
+<div class="inzeratyview">147 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226911366');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226911366');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19336727','19370318','Kuba');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226911366');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226911212/cpu-intel-i3-14100-socket-1700-grafika-zaruka-do-102027.php"><img src="https://www.bazos.cz/img/1t/212/226911212.jpg" class="obrazek" alt="CPU Intel i3-14100, socket 1700, grafika, záruka do 10/2027" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226911212/cpu-intel-i3-14100-socket-1700-grafika-zaruka-do-102027.php">CPU Intel i3-14100, socket 1700, grafika, záruka do 10/2027</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Krátce použitý na běžnou práci a multimedia, výkonný, nízká spotřeba a minimální nároky na chlazení.
+
+Procesor 4 jádrový, 8 vláken, 3,8GHz (TDP 110W), Boost 4,7 GHz, 12MB L3 cache, intel UHD Graphics 730, socket Intel 1700, Raptor Lake
+Socket Inte ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  2 690 Kč</span></b></div>
+<div class="inzeratylok">Ostrava<br>700 30</div>
+<div class="inzeratyview">123 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226911212');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226911212');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19103616','19108291','chevy');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226911212');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226909834/ryzen-5-1600.php"><img src="https://www.bazos.cz/img/1t/834/226909834.jpg" class="obrazek" alt="Ryzen 5 1600" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226909834/ryzen-5-1600.php">Ryzen 5 1600</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám AMD Ryzen 5 1600 + chladič
+
+Prodám procesor AMD Ryzen 5 1600 včetně chladiče.
+
+- 6 jader / 12 vláken
+- Frekvence: 3,2 GHz (Turbo až 3,6 GHz)
+- Socket AM4
+- Plně funkční, otestovaný
+- Součástí prodeje je také chladič
+
+Procesor je v dobrém stavu ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   500 Kč</span></b></div>
+<div class="inzeratylok">Praha 10<br>106 00</div>
+<div class="inzeratyview">203 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226909834');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226909834');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19102142','19140219','Vladyslav+Sanislo');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226909834');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226908614/cpu-intel-core-i5-9400f-6-jader-41-ghz-lga-1151.php"><img src="https://www.bazos.cz/img/1t/614/226908614.jpg" class="obrazek" alt="CPU Intel Core i5-9400F – 6 jader, 4,1 GHz, LGA 1151" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226908614/cpu-intel-core-i5-9400f-6-jader-41-ghz-lga-1151.php">CPU Intel Core i5-9400F – 6 jader, 4,1 GHz, LGA 1151</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám šestijádrový procesor Intel Core i5-9400F 9. generace. Procesor je plně funkční, otestovaný a bez vad.
+
+Vhodný pro herní i pracovní počítače nebo upgrade stávající sestavy.
+
+Specifikace:
+
+Model: Intel Core i5-9400F
+
+Počet jader: 6
+
+P ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  1 290 Kč</span></b></div>
+<div class="inzeratylok">Třebíč<br>676 02</div>
+<div class="inzeratyview">137 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226908614');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226908614');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19324082','19356092','Karel');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226908614');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226902040/procesor-amd-fx-8350.php"><img src="https://www.bazos.cz/img/1t/040/226902040.jpg?t=1795541920" class="obrazek" alt="Procesor AMD FX-8350" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226902040/procesor-amd-fx-8350.php">Procesor AMD FX-8350</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Plně funkční výkonný osmijádrový procesor architektury Vishera určený pro socket AM3+. Nabízí 8 jader, základní frekvenci 4,0 GHz a Turbo Core až 4,2 GHz, díky čemuž byl ve své době jedním z nejvýkonnějších procesorů platformy AM3+. Disponuje 16 MB c ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   890 Kč</span></b></div>
+<div class="inzeratylok">Rychnov nad Kněžnou<br>516 01</div>
+<div class="inzeratyview">144 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226902040');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226902040');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19283484','19310760','David');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226902040');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226901317/prodano-i5-11400f-s-originalnim-balenim-a-chladicem.php"><img src="https://www.bazos.cz/img/1t/317/226901317.jpg" class="obrazek" alt="PRODÁNO - i5 11400f s originálním balením a chladičem" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226901317/prodano-i5-11400f-s-originalnim-balenim-a-chladicem.php">PRODÁNO - i5 11400f s originálním balením a chladičem</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám procesor Intel Core i5-11400F, který i dnes s přehledem zvládá hraní moderních her a běžnou práci za zlomek ceny nových dílů. Má plnohodnotných 6 výkonných jader/12 vláken, díky nimž nabízí dostatek výkonu pro moderní hry i multitasking, žádné ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  2 000 Kč</span></b></div>
+<div class="inzeratylok">Blansko<br>678 01</div>
+<div class="inzeratyview">182 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226901317');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226901317');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19399409','19441395','Filip');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226901317');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226892902/intel-core-i9-10850k.php"><img src="https://www.bazos.cz/img/1t/902/226892902.jpg?t=1795525353" class="obrazek" alt="Intel Core i9 10850K" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226892902/intel-core-i9-10850k.php">Intel Core i9 10850K</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Procesor 10 jádrový, 20 vláken, 3,6GHz (TDP 125W), Boost 5,2 GHz, 20MB L3 cache, intel UHD Graphics 630 1200 MHz, socket Intel 1200, Comet Lake
+
+V dalším emailu prodávám i desku pro tento CPU.
+
+Kontaktujte mě na WhatsApp nebo volejte. Neposílejte ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  5 990 Kč</span></b></div>
+<div class="inzeratylok">Praha 6<br>160 00</div>
+<div class="inzeratyview">152 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226892902');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226892902');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19168981','19059827','JZ');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226892902');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226882073/intel-core-i7.php"><img src="https://www.bazos.cz/img/1t/073/226882073.jpg" class="obrazek" alt="Intel core i7" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226882073/intel-core-i7.php">Intel core i7</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám použitý procesor intel core i7 7800x.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   599 Kč</span></b></div>
+<div class="inzeratylok">Praha 5<br>155 00</div>
+<div class="inzeratyview">195 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226882073');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226882073');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19018026','19027093','Luk%C3%A1%C5%A1+Kr%C3%A1l');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226882073');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226877232/intel-xeon-x3430-24ghz-socket-1156-slblj.php"><img src="https://www.bazos.cz/img/1t/232/226877232.jpg" class="obrazek" alt="Intel Xeon X3430 2.4GHz Socket 1156 SLBLJ" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226877232/intel-xeon-x3430-24ghz-socket-1156-slblj.php">Intel Xeon X3430 2.4GHz Socket 1156 SLBLJ</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám 100% funkční testovaný procesor Intel Xeon X3430 2.4GHz Socket 1156 SLBLJ.
+Zaslání poštou nebo Zásilkovnou možné za příplatek.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   99 Kč</span></b></div>
+<div class="inzeratylok">Břeclav<br>690 02</div>
+<div class="inzeratyview">125 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226877232');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226877232');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19021954','19002873','Honza');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226877232');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226876798/predam-procesor-intelxeone3-1290v2.php"><img src="https://www.bazos.cz/img/1t/798/226876798.jpg" class="obrazek" alt="Predám procesor Intel Xeon E3-1290V2" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226876798/predam-procesor-intelxeone3-1290v2.php">Predám procesor Intel Xeon E3-1290V2</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Predám procesor Intel Xeon E3 1290 V2 3.70GHz. Kontakt mailom... mam 4ks cena je za 1ks poslem cez zasilkovnu iba na dobierku!!! Osobne iba Jablunkov a okolie alebo Ostravice okolie + dohoda</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  1 000 Kč</span></b></div>
+<div class="inzeratylok">Frýdek - Místek<br>739 61</div>
+<div class="inzeratyview">146 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226876798');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226876798');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19232339','19299879','jojo');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226876798');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226875346/ryzen-5-1500x.php"><img src="https://www.bazos.cz/img/1t/346/226875346.jpg" class="obrazek" alt="Ryzen 5 1500x" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226875346/ryzen-5-1500x.php">Ryzen 5 1500x</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám plně funkční procesor Ryzen 5 1500x, AM4 patice, možnost zaslat nebo osobní předání</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   750 Kč</span></b></div>
+<div class="inzeratylok">České Budějovice<br>370 01</div>
+<div class="inzeratyview">155 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226875346');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226875346');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19090868','19095719','Filip');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226875346');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226873754/procesor-i3-3240.php"><img src="https://www.bazos.cz/img/1t/754/226873754.jpg" class="obrazek" alt="Procesor i3 3240" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226873754/procesor-i3-3240.php">Procesor i3 3240</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám procesor i3 3240,Plně funkční vyndán z PC po upgradu.Možnost předání v ČB nebo mohu poslat přes zásilkovou za 70kč.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   250 Kč</span></b></div>
+<div class="inzeratylok">České Budějovice<br>370 08</div>
+<div class="inzeratyview">136 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226873754');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226873754');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19071811','19072729','Radek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226873754');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+<div id="container_one" class="container"></div>
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226873728/procesor-i3-3220.php"><img src="https://www.bazos.cz/img/1t/728/226873728.jpg" class="obrazek" alt="Procesor i3 3220" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226873728/procesor-i3-3220.php">Procesor i3 3220</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám procesor i3 3220,Plně funkční vyndán z PC po upgradu.Možnost předání v ČB nebo mohu poslat přes zásilkovou za 70kč.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   200 Kč</span></b></div>
+<div class="inzeratylok">České Budějovice<br>370 08</div>
+<div class="inzeratyview">133 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226873728');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226873728');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19071811','19072729','Radek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226873728');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226873701/procesor-intel-xeon-e5-2650v4.php"><img src="https://www.bazos.cz/img/1t/701/226873701.jpg" class="obrazek" alt="Procesor Intel Xeon E5-2650V4" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226873701/procesor-intel-xeon-e5-2650v4.php">Procesor Intel Xeon E5-2650V4</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Prodám procesor Intel Xeon E5-2650v4
+LGA2011-3
+Procesor je otestovaný
+12 jader 24 vláken
+Nejlépe osobně Zlín/Olomouc či Zásilkovna</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">Dohodou</span></b></div>
+<div class="inzeratylok">Zlín<br>763 15</div>
+<div class="inzeratyview">130 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226873701');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226873701');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19123113','19130574','Filip');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226873701');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226872059/procesor-amd-athlon-ii-x2-250-adx2500ck23gm.php"><img src="https://www.bazos.cz/img/1t/059/226872059.jpg" class="obrazek" alt="Procesor AMD Athlon II X2 250 / ADX2500CK23GM" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226872059/procesor-amd-athlon-ii-x2-250-adx2500ck23gm.php">Procesor AMD Athlon II X2 250 / ADX2500CK23GM</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Technické parametry
+Patice: AM3 socket
+
+Kódové označení: Regor
+
+Počet jader procesoru: 2
+
+Pracovní frekvence [MHz]: 3 000
+
+Specifikace výrobce
+
+Model
+Výrobce procesoru: AMD
+
+Modelové označení: Athlon II X2
+
+Patice: AM3 socket
+
+Kódov ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   250 Kč</span></b></div>
+<div class="inzeratylok">Ostrava<br>721 00</div>
+<div class="inzeratyview">137 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226872059');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226872059');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19017040','19005231','P%C5%A1%C4%8Dolka');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226872059');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226867689/amd-ryzen-5-2600x-s-chladicem.php"><img src="https://www.bazos.cz/img/1t/689/226867689.jpg?t=1795495249" class="obrazek" alt="AMD ryzen 5  2600x s chladičem" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226867689/amd-ryzen-5-2600x-s-chladicem.php">AMD ryzen 5  2600x s chladičem</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>Plně funkční rozprodávám pc po dílech.
+Preferuji osobní předání, případně poštovné dopředu a odešlu.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   800 Kč</span></b></div>
+<div class="inzeratylok">Tachov<br>349 58</div>
+<div class="inzeratyview">194 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226867689');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226867689');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19095846','19099578','JP');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226867689');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226866402/amd-ryzen-threadripper-1920x-box-novy-odpocet-dph.php"><img src="https://www.bazos.cz/img/1t/402/226866402.jpg?t=1795940399" class="obrazek" alt="AMD Ryzen Threadripper 1920X (BOX) - NOVÝ" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226866402/amd-ryzen-threadripper-1920x-box-novy-odpocet-dph.php">AMD Ryzen Threadripper 1920X (BOX) - NOVÝ</a></h2><span class=velikost10> - [24.11. 2026]</span><br>
+<div class=popis>nabízím k prodeji procesor AMD Ryzen Threadripper 1920X (kódové označení: YD192XA8AEWOZ). Jedná se o nové, nikdy nepoužitý procesor v originálním balení (BOX) s neporušenou pečetí.
+
+
+Hlavní přednosti:
+
+    Jádra/Vlákna: 12 jader / 24 vláken
+
+  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   690 Kč</span></b></div>
+<div class="inzeratylok">Praha 10<br>101 00</div>
+<div class="inzeratyview">213 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226866402');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226866402');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19191926','19208584','Rastislav');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226866402');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226863333/procesor-intel-core-i7-10700.php"><img src="https://www.bazos.cz/img/1t/333/226863333.jpg" class="obrazek" alt="Procesor Intel Core i7-10700" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226863333/procesor-intel-core-i7-10700.php">Procesor Intel Core i7-10700</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Intel Core i7-10700 – 8 jader / 16 vláken
+
+Výkonný procesor Intel Core i7-10700 s 8 jádry a 16 vlákny, vhodný pro herní počítače i náročnější pracovní sestavy.
+
+8 jader / 16 vláken
+
+Základní frekvence 2,9 GHz
+
+Maximální Turbo frekvence až 4,8 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  3 500 Kč</span></b></div>
+<div class="inzeratylok">Tachov<br>347 01</div>
+<div class="inzeratyview">189 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226863333');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226863333');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19139739','19149464','Miroslav+Ter%C4%8D');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226863333');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226859538/r9-5900xtultra-9-285ki7-ultra-5-235ultra-5-225.php"><img src="https://www.bazos.cz/img/1t/538/226859538.jpg?t=1795903078" class="obrazek" alt="Ultra 9 285K+i7-Ultra 5 235+Ultra 5 225" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226859538/r9-5900xtultra-9-285ki7-ultra-5-235ultra-5-225.php">Ultra 9 285K+i7-Ultra 5 235+Ultra 5 225</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Predám
+Intel Core Ultra 5 235 – 150 euro.
+Intel Core Ultra 5 225 – 100 euro.
+Intel Core Ultra 9 285K - 330 euro.
+Pri kúpe poskytnem 7 dni záruku na odskúšanie že všetko funguje ako fungovať má.
+Cena pevná.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">V textu</span></b></div>
+<div class="inzeratylok">Slovensko<br>987 65</div>
+<div class="inzeratyview">162 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226859538');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226859538');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19231573','19153665','Klik+sem');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226859538');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226859457/intel-core-i5-12400f-lga-1700.php"><img src="https://www.bazos.cz/img/1t/457/226859457.jpg?t=1795555260" class="obrazek" alt="intel core i5 12400F LGA 1700 s chladičem" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226859457/intel-core-i5-12400f-lga-1700.php">intel core i5 12400F LGA 1700 s chladičem</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Prodám procesor intel i5 12400 F s box chladičem na procesor. Bohužel krabičku už nemám. Byl kupovaný na Alze v roce 2024, od té doby v mém PC.
+
+Procesor je zcela funkční, jen už mi nevyhovoval na profesionální práci. Proto jsem přešel na silnější. ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  2 400 Kč</span></b></div>
+<div class="inzeratylok">Praha 10<br>100 00</div>
+<div class="inzeratyview">431 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226859457');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226859457');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19101700','19285765','Jakub');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226859457');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226858195/amd-ryzen-5-1600-af-12-nm-originalni-chladic-am4.php"><img src="https://www.bazos.cz/img/1t/195/226858195.jpg" class="obrazek" alt="AMD Ryzen 5 1600 AF (12 nm) + originální chladič – AM4" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226858195/amd-ryzen-5-1600-af-12-nm-originalni-chladic-am4.php">AMD Ryzen 5 1600 AF (12 nm) + originální chladič – AM4</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Prodám procesor AMD Ryzen 5 1600 ve verzi AF (YD1600BBM6IAF), tedy novější 12nm revizi Zen+. Výkonem odpovídá Ryzenu 5 2600. K němu dávám originální chladič AMD Wraith Stealth.
+
+- 6 jader / 12 vláken, 3,2 GHz (boost 3,6 GHz), 16 MB L3 cache
+- pati ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   500 Kč</span></b></div>
+<div class="inzeratylok">Vyškov<br>683 01</div>
+<div class="inzeratyview">182 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226858195');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226858195');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19243918','22129780','Jan');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226858195');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226857557/koupim-5800x3d.php"><img src="https://www.bazos.cz/obrazky/empty.gif" class="obrazek" alt="Koupím 5800x3d" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226857557/koupim-5800x3d.php">Koupím 5800x3d</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Koupím 5800x3d cenu nabídněte.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  5 000 Kč</span></b></div>
+<div class="inzeratylok">Hodonín<br>698 01</div>
+<div class="inzeratyview">158 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226857557');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226857557');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','0','22629900','Jaroslav');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226857557');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226856103/intel-core-i7-9700k-chladic-oboji-v-zaruce.php"><img src="https://www.bazos.cz/img/1t/103/226856103.jpg?t=1795459148" class="obrazek" alt="Intel Core I7-9700K + Chladič (obojí v záruce)" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226856103/intel-core-i7-9700k-chladic-oboji-v-zaruce.php">Intel Core I7-9700K + Chladič (obojí v záruce)</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Prodávám CPU I7-9700K + Chladič 
+
+Stav: použité, plně funkční, bez vad.
+Otestované v OCCT
+
+Prodávám jako firma. Ke zboží dostanete řádný doklad o koupi a poskytuji záruku 24 měsíců nejde o „záruku na dobré slovo“. Případná reklamace se řeší řádn ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  3 300 Kč</span></b></div>
+<div class="inzeratylok">Vsetín<br>756 22</div>
+<div class="inzeratyview">171 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226856103');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226856103');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19144375','19154836','Erik+Machala');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226856103');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226856052/intel-core-i9-13900kf-nzxt-kraken-240-v-zaruce.php"><img src="https://www.bazos.cz/img/1t/052/226856052.jpg?t=1795459221" class="obrazek" alt="Intel Core i9-13900KF + NZXT KRAKEN 240 (obojí v záruce)" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226856052/intel-core-i9-13900kf-nzxt-kraken-240-v-zaruce.php">Intel Core i9-13900KF + NZXT KRAKEN 240 (obojí v záruce)</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Prodávám CPU Intel Core i9-13900KF + NZXT KRAKEN 240 (MOUNTING KIT PUZE NA LGA 1700)
+
+Stav: použité, plně funkční, bez vad.
+Otestované v OCCT
+
+Prodávám jako firma. Ke zboží dostanete řádný doklad o koupi a poskytuji záruku 24 měsíců nejde o „zár ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  8 000 Kč</span></b></div>
+<div class="inzeratylok">Vsetín<br>756 22</div>
+<div class="inzeratyview">178 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226856052');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226856052');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19144375','19154836','Erik+Machala');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226856052');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226854081/intel-e2180.php"><img src="https://www.bazos.cz/img/1t/081/226854081.jpg" class="obrazek" alt="Intel E2180" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226854081/intel-e2180.php">Intel E2180</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>procesor Intel Pentium Dual-Core E2180, počet jader: 2, frekvence 2,0 GHz, 1MB cache, patice LGA775</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   10 Kč</span></b></div>
+<div class="inzeratylok">Brno<br>623 00</div>
+<div class="inzeratyview">128 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226854081');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226854081');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19154021','19165811','Jan');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226854081');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226853650/intel-core-i7-10700k.php"><img src="https://www.bazos.cz/img/1t/650/226853650.jpg?t=1795824359" class="obrazek" alt="Intel Core i7-10700K" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226853650/intel-core-i7-10700k.php">Intel Core i7-10700K</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Prodám Intel Core i7-10700K
+
+Úplně bezchybný funkční Procesor
+
+Procesor je bez problémů. Ideální spíše pro herní i běžné PC.
+
+Osobní předání v Praze a nebo možnost poslat poštou (Zásilkovnou).
+
+V případě zájmu nebo dotazů mi napište.</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  4 799 Kč</span></b></div>
+<div class="inzeratylok">Praha - západ<br>252 42</div>
+<div class="inzeratyview">177 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226853650');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226853650');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22260046','22560123','Adam');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226853650');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226853630/zakladni-deska-procesor-i7-9700f.php"><img src="https://www.bazos.cz/img/1t/630/226853630.jpg?t=1795453402" class="obrazek" alt="Základní deska + procesor i7 9700f" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226853630/zakladni-deska-procesor-i7-9700f.php">Základní deska + procesor i7 9700f</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Prodám základní desku MSI MAG B365M MORTAR s procesorem i7 9700f
+je to dost výkoný procesor s 8 jádry a 8 vlákny
+podpora ram ddr4
+super pro stavbu herního i celkem dost výkoného pc 
+procesor byl chazen voďákem takže nebyl nijak přehříván
+pro víc ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  4 200 Kč</span></b></div>
+<div class="inzeratylok">Olomouc<br>783 32</div>
+<div class="inzeratyview">211 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226853630');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226853630');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19545103','21931558','ji%C5%99%C3%AD+neoral');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226853630');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226853221/intel-core-i7-3820.php"><img src="https://www.bazos.cz/img/1t/221/226853221.jpg" class="obrazek" alt="Intel® Core™ i7-3820" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226853221/intel-core-i7-3820.php">Intel® Core™ i7-3820</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Odkaz na parametry - 
+https://www.intel.com/content/www/us/en/products/sku/63698/intel-core-i73820-processor-10m-cache-up-to-3-80-ghz/specifications.html</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   200 Kč</span></b></div>
+<div class="inzeratylok">Ostrava<br>700 30</div>
+<div class="inzeratyview">143 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226853221');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226853221');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19045944','19044665','Adam');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226853221');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226853191/intel-core-i5-760-socket-1156.php"><img src="https://www.bazos.cz/img/1t/191/226853191.jpg" class="obrazek" alt="Intel Core i5-760 socket 1156" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226853191/intel-core-i5-760-socket-1156.php">Intel Core i5-760 socket 1156</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Prodám ve skvělém stavu vč. chladiče.
+Odkaz na parametry:
+https://www.techpowerup.com/cpu-specs/core-i5-760.c707</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   200 Kč</span></b></div>
+<div class="inzeratylok">Ostrava<br>700 30</div>
+<div class="inzeratyview">135 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226853191');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226853191');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19045944','19044665','Adam+Kalvach');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226853191');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226850920/procesor-deska-ram.php"><img src="https://www.bazos.cz/img/1t/920/226850920.jpg" class="obrazek" alt="Procesor + deska + RAM" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226850920/procesor-deska-ram.php">Procesor + deska + RAM</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Dobrý den,
+
+prodám komponenty níže. Pouze jako celek. Není problém předvést funkčnost. Stále v PC.
+
+i5-10600k
+Gigabyte Z490 Aorus Elite AC
+G.Skill Trident Z RGB 32 GB (4 x 8 GB) DDR4-3600 CL18
+
+Předpokládám, že záruční faktury na RAM dohledám ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  12 500 Kč</span></b></div>
+<div class="inzeratylok">Chrudim<br>537 03</div>
+<div class="inzeratyview">204 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226850920');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226850920');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19428762','19475068','David');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226850920');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226848538/intel-core-i3-3250.php"><img src="https://www.bazos.cz/img/1t/538/226848538.jpg" class="obrazek" alt="Intel Core i3 3250" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226848538/intel-core-i3-3250.php">Intel Core i3 3250</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Prodám plně funkční procesor. Možnost zaslat na Zásilkovnu nebo Balíkovnu. Osobní předání ve Val. Kloboukách.
+
+Paramtery:
+Socket: Intel 1155
+Frekvence procesoru: 3,5 GHz (3,5 GHz)
+Typ integrované grafické karty: Intel HD Graphics 2500</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   250 Kč</span></b></div>
+<div class="inzeratylok">Zlín<br>766 01</div>
+<div class="inzeratyview">145 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226848538');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226848538');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19034933','19047581','Ji%C5%99%C3%AD+Cmajd%C3%A1lka');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226848538');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226847729/thermal-grizzly-intel-13th14th-gen-cpu-contact-frame.php"><img src="https://www.bazos.cz/img/1t/729/226847729.jpg" class="obrazek" alt="Thermal Grizzly Intel 13th/14th Gen CPU Contact Frame" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226847729/thermal-grizzly-intel-13th14th-gen-cpu-contact-frame.php">Thermal Grizzly Intel 13th/14th Gen CPU Contact Frame</a></h2><span class=velikost10> - [23.11. 2026]</span><br>
+<div class=popis>Dobrý den,
+
+nabízím k prodeji kvalitní kontaktní rámeček Thermal Grizzly Intel 13th/14th Gen CPU Contact Frame, určený pro procesory Intel s paticí LGA1700.
+
+Jedná se o prémiovou variantu vyrobenou z precizně frézovaného hliníku, nikoliv o levněj ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">   400 Kč</span></b></div>
+<div class="inzeratylok">Hodonín<br>695 01</div>
+<div class="inzeratyview">175 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226847729');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226847729');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19234539','19739103','Luk%C3%A1%C5%A1');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226847729');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+<div id="container_two" class="container"></div>
+<script type="text/javascript" charset="utf-8">
+var pageOptions = {
+  'pubId': 'pub-3645948300403337',
+  'query' : "Procesory",
+  "channel": "9153444560",  'linkTarget' : '_blank',
+  'personalizedAds' : false,
+  'adsafe': 'medium',
+  'ivt': false,
+'styleId' : '6171314811',  'adPage': 5,
+  'hl': 'cs'
+};
+
+var adblock1 = {
+  'container': 'container_one',
+  'width': 'auto',
+  'maxTop' : 2
+};
+
+var adblock2 = {
+  'container': 'container_two',
+  'width': 'auto',
+  'number' : 2
+};
+
+_googCsa('ads', pageOptions, adblock1, adblock2);</script>
+
+<br><div class="strankovani">Stránka: <a href="/procesor/120/"><b>Předchozí</b></a> <a href="/procesor/">1</a> <a href="/procesor/40/">2</a> <a href="/procesor/80/">3</a> <a href="/procesor/120/">4</a> <b><span class=cisla>5</span></b> <a href="/procesor/200/">6</a> <a href="/procesor/240/">7</a> <a href="/procesor/280/">8</a> <a href="/procesor/320/">9</a> <a href="/procesor/360/">10</a> <a href="/procesor/400/">11</a> <a href="/procesor/440/">12</a> <a href="/procesor/200/"><b>Další</b></a></div><br><br><br>
+
+
+</div></div><br>
+
+&copy;2026 Bazoš -  <b>Inzerce, Bazar Procesory</b><br>
+<a href="https://www.bazos.cz/napoveda.php">Nápověda</a>, <a href="https://www.bazos.cz/dotazy.php">Dotazy</a>, <a href="https://www.bazos.cz/hodnoceni.php">Hodnocení</a>, <a href="https://www.bazos.cz/kontakt.php">Kontakt</a>, <a href="https://www.bazos.cz/reklama.php">Reklama</a>, <a href="https://www.bazos.cz/podminky.php">Podmínky</a>, <a href="https://www.bazos.cz/ochrana-udaju.php">Ochrana údajů</a>, <a href="https://www.bazos.cz/rss.php?rub=pc&cat=13">RSS</a>, <form name="formvkm" id="formvkm" method="post" style="display: inline;"><input type="hidden" name="vkm" value="m"><input type="submit" class="vkm" value="Mobilní verze"></form><br>
+
+Inzeráty PC celkem: <b>45873</b>, za 24 hodin: <b>2314</b><br><br>
+<a href="https://www.bazos.cz/mapa-kategorie.php">Mapa kategorií</a>, <a href="https://pc.bazos.cz/mapa-search.php">Nejvyhledávanější výrazy</a>
+<br>
+Země: <a href="https://pc.bazos.cz">Česká republika</a>, <a href="https://pc.bazos.sk">Slovensko</a>, <a href="https://komputer.bazos.pl">Polsko</a>, <a href="https://pc.bazos.at">Rakousko</a>
+<br>
+<br>
+</div>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZW1QTHKBB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NZW1QTHKBB');
+</script>
+
+</body>
+</html>

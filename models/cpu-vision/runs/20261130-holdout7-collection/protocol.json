@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "seed": 2026113007,
+  "inheritedFormat": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261129-holdout6-collection\\selection-v2.json",
+  "mainTarget": 100,
+  "mainCategoryTargets": {
+    "散片": 50,
+    "盒裝": 50
+  },
+  "challengeTarget": 90,
+  "challengeQuotas": {
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "mainLabelMaximum": 2,
+  "sourceGroupMaximum": 2,
+  "listingMaximum": 2,
+  "unitMaximum": 2,
+  "capsAcrossAllBuckets": true,
+  "preferOneViewPerUnit": true,
+  "kleinanzeigenPreference": "Reduce substantially below holdout6 86%; try at most50% main, advisory rather than user-specified hard quota. Report actual distribution and any deficit.",
+  "selectionMethod": "Seeded label/category search order; inspect ordinary physical photos without filtering on OCR success, rotation or pixel-size thresholds. Main must have complete human-readable supported SKU incl suffix. Borderline separate from core. No digital watermarks, overlays, renders, screenshots or edited SKU.",
+  "referenceScopes": [
+    "all formal images including disabled rows and pending files",
+    "fixedTest",
+    "blind",
+    "holdout3",
+    "holdout4 incl rejected/unselected",
+    "holdout5 incl rejected/unselected",
+    "holdout6 incl rejected/unselected",
+    "distractor",
+    "retake",
+    "user review",
+    "all web collections",
+    "20261129-rule-b4b/b4-raw.json image references",
+    "20261129-holdout6-eval image references"
+  ],
+  "unselectedPoolPolicy": "Inventory allowed, but no inference-exposed photo and no unapproved historical exact/near/identity/source leakage exemption. Prefer entirely new listing/photos when uncertainty remains.",
+  "fingerprintRule": "sha256 OR EXIF-normalized RGB pixel hash OR (dHash<=8 AND24x24 RGB MAE<18); manual crop/rotation/identity/listing review also required",
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "recognitionExecuted": false,
+  "trainingExecuted": false,
+  "loginOrVerificationBypassAllowed": false,
+  "photoRoot": "C:/Users/leo20/Desktop/新增資料夾 (2)/cpu-holdout7"
+}

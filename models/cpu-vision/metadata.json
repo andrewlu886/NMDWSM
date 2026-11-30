@@ -148,7 +148,12 @@
     "allowBrand": true,
     "brandMinProbability": 0.7,
     "ruleBMinConfidence": 0.5,
-    "gemmaCorroborates": true
+    "gemmaCorroborates": true,
+    "smallTextRetryBelowPx": 20,
+    "rotationRetry": "boxes",
+    "rotationRetryGate": true,
+    "rotationRetryMaxBoxes": 30,
+    "rotationRetryMaxElapsedSec": 7
   },
   "baselinePolicy": {
     "topK": 1,

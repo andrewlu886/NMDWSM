@@ -1,0 +1,35 @@
+{
+  "createdAt": "2026-11-29T19:37:36.749584+00:00",
+  "preflight": "preflight-13.json",
+  "uniqueEffectiveManualCandidates": 159,
+  "target": 190,
+  "initialScreeningPercent": 83.7,
+  "addedSincePriorReport": 9,
+  "counts": {
+    "mainBare": 33,
+    "mainBoxed": 36,
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "remaining": {
+    "mainBare": 17,
+    "mainBoxed": 14
+  },
+  "borderlineSeparate": 2,
+  "dedupReferenceMatches": 0,
+  "candidateFingerprintPairs": 0,
+  "sourceGroupOverCap": 0,
+  "listingOverCap": 0,
+  "mainLabelOverCap": 0,
+  "pending": [
+    "Collect remaining 31 main photos",
+    "Native-size final QA on earlier contact-only challenge records",
+    "Manual source and cross-listing physical unit audit",
+    "Claude independent review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "modelInferenceExecuted": false,
+  "note": "Unique manual-screen candidate count after preliminary exclusions, not download count; final acceptance remains pending. Public catalog collector now reuses existing cached records to avoid exclusive-create conflicts."
+}

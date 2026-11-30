@@ -1,0 +1,28 @@
+{
+  "time": "2026-11-29T19:09:59.283225+00:00",
+  "coreCandidateCount": 106,
+  "rawHumanReviewedUniqueIds": 110,
+  "borderlineCount": 1,
+  "addedSinceLastReport83": 23,
+  "preliminaryPercent": 55.8,
+  "target": 190,
+  "buckets": {
+    "main-core": 41,
+    "notLegibleSupportedCpu-core": 15,
+    "nonCpu-core": 30,
+    "unsupportedCpu-core": 20
+  },
+  "mainCategories": {
+    "盒裝": 15,
+    "散片": 26
+  },
+  "preflightRecord": "preflight-03.json",
+  "pendingChecks": [
+    "remaining original-size checks for contact-sheet-only candidates",
+    "manual cross-listing physical identity review including readings not fully legible",
+    "finish collecting and final dedup",
+    "Claude review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false
+}

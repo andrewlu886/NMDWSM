@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<title>Procesor ultra bazar - PC | Bazoš.cz</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="description" content="PC - Procesor ultra bazar. Vybírejte z 313 inzerátů. Prodej snadno a rychle na Bazoši. Přes půl milionů uživatelů za den."><meta property="og:title" content="Procesor ultra bazar - PC">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bazos.cz">
+<meta property="og:description" content="PC - Procesor ultra bazar. Vybírejte z 313 inzerátů. Prodej snadno a rychle na Bazoši. Přes půl milionů uživatelů za den.">
+<link rel="canonical" href="https://pc.bazos.cz/inzeraty/procesor-ultra/"><meta property="fb:admins" content="1055875657">
+<link rel="stylesheet" href="https://www.bazos.cz/bazos71s.css" type="text/css"><link rel="preload" as="image" href="https://www.bazos.cz/obrazky/bazos.svg">
+<link rel="stylesheet" href="https://www.bazos.cz/bazosprint.css" type="text/css" media="print">
+<link rel="icon" href="https://www.bazos.cz/favicon.svg" type="image/svg+xml">
+<link rel="icon" HREF="https://www.bazos.cz/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="https://www.bazos.cz/apple-touch-icon.png">
+<script async src="https://fundingchoicesmessages.google.com/i/pub-3645948300403337?ers=1"></script><script>(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "z7swtl3rz0");
+    clarity('set', 'pp', '40');
+</script><script async="async" src="https://www.google.com/adsense/search/ads.js"></script>
+<script type="text/javascript" charset="utf-8">
+(function(g,o){g[o]=g[o]||function(){(g[o]['q']=g[o]['q']||[]).push(
+  arguments)},g[o]['t']=1*new Date})(window,'_googCsa');
+</script><script>
+var xhr = new XMLHttpRequest();
+var naseptavac_value = '';
+function naseptavac(value) {
+  if (value=='')  {
+  	naseptavac_value = '';
+  	document.getElementById('vysledek').innerHTML='';
+  	}
+else {
+	if (naseptavac_value == value) {
+		return false;
+	}
+	naseptavac_value = value;
+	setTimeout(function () {
+		if (naseptavac_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavac_value == value){
+				document.getElementById('vysledek').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggest.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('rubnas=PC&catnas=&qnas='+encodeURIComponent(naseptavac_value));
+	}, 250);
+}
+}
+
+var naseptavacpsc_value = '';
+function naseptavacpsc(value) {
+  if (value=='')  {
+  	naseptavacpsc_value = '';
+  	document.getElementById('vysledekpsc').innerHTML='<table cellpadding=\"3\" cellspacing=\"0\" class=\"tablenaspsc\"><tr><td class=\"act\" onclick=\"getLocation();\"><b>Inzeráty v okolí</b></td></tr></table>';
+  	}
+else {
+	if (naseptavacpsc_value == value) {
+		return false;
+	}
+	naseptavacpsc_value = value;
+	setTimeout(function () {
+		if (naseptavacpsc_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavacpsc_value == value){
+				document.getElementById('vysledekpsc').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggestpsc.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('qnaspsc='+encodeURIComponent(naseptavacpsc_value));
+	}, 250);
+}
+}
+
+function getLocation() {
+if (navigator.geolocation) {navigator.geolocation.getCurrentPosition(showPosition);}
+else {document.getElementById('hlokalita').value = '';}
+}
+function showPosition(position) {
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4){
+				document.getElementById('hlokalita').value = this.responseText;
+				document.forms['formt'].submit();
+			}
+ 		 };
+		xhr.open("POST", '/zip.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('latitude='+encodeURIComponent(position.coords.latitude)+'&longitude='+encodeURIComponent(position.coords.longitude));
+}
+
+var agent_value = '';
+function agentclick() {
+  if (document.getElementById('agentmail').value=='')  {
+  	document.getElementById("agentmail").focus();
+    return false;
+  	}
+else {
+agent_value = document.getElementById('agentmail').value;
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4){
+				document.getElementById('overlay').innerHTML = this.responseText;
+			}
+  };
+xhr.open("POST", '/agent.php');
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send('hledat=procesor ultra&rubrikav=PC&hlokalita=&humkreis=&cenaod=&cenado=&cat=&typ=&agentmail='+encodeURIComponent(agent_value));
+}
+}
+
+function odeslatrequest(value,params) {
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4){
+				document.getElementById('overlay').innerHTML = this.responseText;
+			}
+  };
+xhr.open("POST", value);
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send(params);
+}
+function overlay() {
+	el = document.getElementById("overlay");
+	el.style.display = (el.style.display == "inline") ? "none" : "inline";
+}
+function odeslatakci(postaction,value1,value2,value3) {
+document.getElementById('postaction').value = postaction;
+document.getElementById("postv1").value = value1;
+document.getElementById("postv2").value = value2;
+document.getElementById("postv3").value = value3;
+document.formaction.submit();
+}
+</script>
+</head>
+
+<body>
+
+
+<div class="sirka">
+<div class="listalogor">
+<div class="listalogol"><a href="https://www.bazos.cz/" title="Bazos.cz - Inzerce, bazar"><img src="https://www.bazos.cz/obrazky/bazos.svg" width="199" height="34" alt="Bazos.cz - Inzerce, inzeráty"></a></div>
+<div class="listalogom"><b>... bazar pro každého</b></div>
+<div class="listalogop"><a href="https://www.bazos.cz/oblibene.php"><b>Oblíbené inzeráty</b></a> <a href="https://www.bazos.cz/moje-inzeraty.php"><b>Moje inzeráty</b></a> <a href="https://www.bazos.cz/pridat-inzerat.php#PC"><b><span class=pridati>Přidat inzerát</span></b></a></div>
+</div>
+<form name="formt" id="formt" method=get action="https://pc.bazos.cz/">
+<div class="listah">
+<div class="rubriky">
+<b>
+Co: <span class=vysokoli><span id="vysledek"></span><input type="search" onkeyup="naseptavac(this.value);" id=hledat name=hledat size="17" maxlength="256" value="procesor ultra" autocomplete="off" title="Co? Vyhledávaný výraz"></span>
+
+<select name="rubriky" onchange='this.form.submit();' title="Vyber rubriku">
+<option value="www">Všechny rubriky</option>
+<option value="auto">Auto</option><option value="deti">Děti</option><option value="dum">Dům a zahrada</option><option value="elektro">Elektro</option><option value="foto">Foto</option><option value="hudba">Hudba</option><option value="knihy">Knihy</option><option value="mobil">Mobily</option><option value="motorky">Motorky</option><option value="nabytek">Nábytek</option><option value="obleceni">Oblečení</option><option value="pc" selected>PC</option><option value="prace">Práce</option><option value="reality">Reality</option><option value="sluzby">Služby</option><option value="sport">Sport</option><option value="stroje">Stroje</option><option value="vstupenky">Vstupenky</option><option value="zvirata">Zvířata</option><option value="ostatni">Ostatní</option></select>
+
+Lokalita: <span class=vysokolipsc><span id="vysledekpsc"></span><input type="search" name="hlokalita" id="hlokalita" onkeyup="naseptavacpsc(this.value);" onclick="naseptavacpsc(this.value);" value="" size="4" maxlength="25" autocomplete="off" title="Kde? PSČ (místo)" style="-webkit-appearance: none;"></span>
+Okolí: <input name="humkreis" title="Okolí v km" value="25" size="3" style="width: 25px;"> km
+Cena od: <input name=cenaod title="Cena od Kč" maxlength="12" size="5" value=""> - do: <input name=cenado title="Cena do Kč" maxlength="12" size="5" value=""> Kč <input type="submit" name="Submit" value="Hledat">
+<input type="hidden" name="order" id="order"><input type="hidden" name="crp" id="crp"><input type="hidden" id="kitx" name="kitx" value="ano"></b>
+</div>
+</div>
+</form>
+<div class="drobky"><a href="https://www.bazos.cz/" title="Inzerce Bazoš">Hlavní stránka</a>  > <a href="https://pc.bazos.cz">PC</a> > <h1 class="nadpiskategorie">procesor ultra</h1></div>
+<br>
+
+
+<div class="flexmain"><div class="menuleft"><div class="nadpismenu">Kategorie</div>
+<div class="barvalmenu">
+<div class="barvaleva">
+<a href="/cd/" >DVD, Blu-ray mechaniky</a>
+<a href="https://foto.bazos.cz/">Fotoaparáty</a>
+<a href="/gps/" >GPS navigace</a>
+<a href="/graficka/" >Grafické karty</a>
+<a href="/hdd/" >Hard disky, SSD</a>
+<a href="/playstation/" >Herní konzole</a>
+<a href="/volanty/" >Herní zařízení</a>
+<a href="/hry/" >Hry</a>
+<a href="/chladic/" >Chladiče</a>
+<a href="/klavesnice/" >Klávesnice</a>
+<a href="/kopirka/" >Kopírovací stroje</a>
+<a href="/monitor/" >LCD monitory</a>
+<a href="https://mobil.bazos.cz/">Mobilní telefony</a>
+<a href="/modem/" >Modemy</a>
+<a href="/mys/" >Myši</a>
+<a href="/notebook/" >Notebooky</a>
+<a href="/pamet/" >Paměti</a>
+<a href="/pc/" >PC, Počítače</a>
+<a href="/procesor/" >Procesory</a>
+<a href="/sit/" >Síťové prvky</a>
+<a href="/scaner/" >Scanery</a>
+<a href="/case/" >Skříně, zdroje</a>
+<a href="/software/" >Software</a>
+<a href="/spotrebni/" >Spotřební materiál</a>
+<a href="/tablet/" >Tablety, E-čtečky</a>
+<a href="/tiskarna/" >Tiskárny</a>
+<a href="/wifi/" >Wireless, WiFi</a>
+<a href="/motherboard/" >Základní desky</a>
+<a href="/ups/" >Záložní zdroje</a>
+<a href="/sound/" >Zvukové karty</a>
+<a href="/ostatni/" >Ostatní</a>
+</div></div>
+
+<br><div class="mobilskryt" style="text-align: center;">
+<a style="font-size: 13px;text-decoration: none;color:#000000;" href="https://www.jasminka.cz/kniha/jiri-janca-josef-a-zentrich-herbar-lecivych-rostlin-komplet-1-7dil.html" target="_blank" rel=”nofollow”><b>Knihkupectví Jasmínka</b><br>
+<span style="font-size: 13px;text-decoration: none;color:#ff6600;">
+<span style="color:#000000;">Jiří Janča, Josef A. Zentrich:</span> Herbář léčivých rostlin - komplet 1.-7.díl<br><img src="https://www.jasminka.cz/images/v/herbarcv.jpg" width="100" alt="Knihkupectví Jasmínka" title="Knihkupectví Jasmínka" style="border: 1px solid Black;margin: 4px;">
+<br>
+<img src="https://www.bazos.cz/kosik.svg" alt="Jasminka" height="22" style="border: 0px;"> koupit</span></a></div>
+
+</div><div class="maincontent">
+
+
+<div class="listainzerat inzeratyflex">
+<div class="inzeratynadpis"><img src="https://www.bazos.cz/obrazky/list.gif" width="18" height="16" alt="List inzerátů" class=gallerylista> <form name="formgal" id="formgal" method="post" style="display: inline;"><input type="hidden" name="gal" value="g"><input type="image" alt="Submit" src="https://www.bazos.cz/obrazky/gallery.gif" width="18" height="16" class="gallerylist inputgal"></form> Zobrazeno 1-40 inzerátů z 313</div>
+<div class="inzeratycena"><b><span onclick="document.getElementById('order').value=1;document.forms['formt'].submit();" class="paction">Cena</span></b></div>
+<div class="inzeratylok">Lokalita</div>
+<div class="inzeratyview"><span onclick="document.getElementById('order').value=3;document.forms['formt'].submit();" class="paction">Zobrazeno</span></div>
+</div><form name="formaction" method="post" style="display: inline;"><input type="hidden" id="postaction" name="postaction" value=""><input type="hidden" id="postv1" name="postv1" value=""><input type="hidden" id="postv2" name="postv2" value=""><input type="hidden" id="postv3" name="postv3" value=""></form><button type="button" onclick="odeslatrequest('/agent.php','teloverit=');overlay();">Nové inzeráty e-mailem</button>
+	<div id="overlay">
+     <div></div>
+</div>
+
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226797899/herni-pc-intel-7-265kf-rtx-5070-ti-32gb-2tb-zaruka-24.php"><img src="https://www.bazos.cz/img/1t/899/226797899.jpg?t=1795358682" class="obrazek" alt="Herní PC - INTEL 7 265KF, RTX 5070 Ti, 32GB, 2TB, záruka 24" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226797899/herni-pc-intel-7-265kf-rtx-5070-ti-32gb-2tb-zaruka-24.php">Herní PC - INTEL 7 265KF, RTX 5070 Ti, 32GB, 2TB, záruka 24</a></h2><span class=velikost10> - <span title="TOP 5x Platí do 17.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prodám kompletně nový herní počítač s <b>procesor</b>em Intel Core <b>ultra</b> 7 265KF a grafikou RTX 5070 Ti s 16 GB paměti. Jde o novou OEM sestavu ASUS ROG G700, ze které jsem vyndal původní RTX 5090, protože ji používám na AI výpočty, a místo ní jsem dokoupil ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  56 990 Kč</span></b></div>
+<div class="inzeratylok">Praha 5<br>150 00</div>
+<div class="inzeratyview">1812 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226797899');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226797899');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19655280','19726853','Tom%C3%A1%C5%A1');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226797899');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227092234/novy-herni-pc-i5-14600k-rtx-4070-s-32gb-ddr5-2tb-ssd.php"><img src="https://www.bazos.cz/img/1t/234/227092234.jpg?t=1795949258" class="obrazek" alt="NOVÝ HERNÍ PC - i5-14600K, RTX 4070 S, 32GB DDR5, 2TB SSD" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/227092234/novy-herni-pc-i5-14600k-rtx-4070-s-32gb-ddr5-2tb-ssd.php">NOVÝ HERNÍ PC - i5-14600K, RTX 4070 S, 32GB DDR5, 2TB SSD</a></h2><span class=velikost10> - <span title="TOP 3x Platí do 17.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>📸 Více foto k vidění na IG @blakkjack_cz
+
+Zbrusu nový herní PC pro gaming v 1440p rozlišení. Profesionálně sestavený ze špičkových komponent, vymazlený do posledního detailu. Kompletně v bílé barvě, včetně zakázkové kabeláže ke zdroji, vyrobené na  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  44 990 Kč</span></b></div>
+<div class="inzeratylok">Praha 4<br>140 00</div>
+<div class="inzeratyview">110 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227092234');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227092234');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19066770','19047147','Tade%C3%A1%C5%A1');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227092234');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226905052/lenovo-t14s-gen-5-i5-16gb-zaruka-lenovo-2028.php"><img src="https://www.bazos.cz/img/1t/052/226905052.jpg?t=1795792341" class="obrazek" alt="█ Lenovo T14s gen 5 (U5, 16GB, záruka Lenovo 2028) █" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226905052/lenovo-t14s-gen-5-i5-16gb-zaruka-lenovo-2028.php">█ Lenovo T14s gen 5 (U5, 16GB, záruka Lenovo 2028) █</a></h2><span class=velikost10> - <span title="TOP 4x Platí do 16.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prémiová záruka přímo u Lenova do března 2028. ThinkPad T14s Gen 5 s <b>procesor</b>em Intel Core <b>ultra</b> 5 se 400nitovým displejem. Jsem plátce DPH, cena je vč. DPH.
+
+Parametry:
+• CPU Intel core <b>ultra</b> 5 125U 12 jáder 14 vláken! 1,6 - 4,3Ghz (2P+8E +2LPE - ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  20 900 Kč</span></b></div>
+<div class="inzeratylok">Brno<br>621 00</div>
+<div class="inzeratyview">608 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226905052');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226905052');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19000392','22687881','Jakub+R.');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226905052');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226892100/12-jadro-core-ultra-7-155u-32gb-ddr5-1tb-14-zaruka.php"><img src="https://www.bazos.cz/img/1t/100/226892100.jpg?t=1795523911" class="obrazek" alt="12 jádro Core Ultra 7 155U, 32GB DDR5, 1TB, 14&quot; - záruka" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226892100/12-jadro-core-ultra-7-155u-32gb-ddr5-1tb-14-zaruka.php">12 jádro Core Ultra 7 155U, 32GB DDR5, 1TB, 14&quot; - záruka</a></h2><span class=velikost10> - <span title="TOP 4x Platí do 16.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>MOŽNO ODKOUPIT VÁŠ POČÍTAČ NEBO NOTEBOOK A ODEČÍST HO Z CENY MÉHO ZBOŽÍ!
+
+Prodám tento použitý extrémně výkonný malý 14" Lenovo Thinkpad T14s Gen 5. Velmi dobrý stav, sem tam škrábaneček na víku. Plně funkční. Vyčištěšný od prachu + nový thermalpad ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  24 999 Kč</span></b></div>
+<div class="inzeratylok">Praha 10<br>102 00</div>
+<div class="inzeratyview">851 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226892100');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226892100');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19122480','19190606','DenisM');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226892100');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226798519/herni-pc-intel-7-265kf-rtx-5070-32gb-2tb-zaruka-24m.php"><img src="https://www.bazos.cz/img/1t/519/226798519.jpg?t=1795359456" class="obrazek" alt="Herní PC - INTEL 7 265KF, RTX 5070, 32GB, 2TB, záruka 24m" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226798519/herni-pc-intel-7-265kf-rtx-5070-32gb-2tb-zaruka-24m.php">Herní PC - INTEL 7 265KF, RTX 5070, 32GB, 2TB, záruka 24m</a></h2><span class=velikost10> - <span title="TOP 4x Platí do 14.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prodám kompletně nový herní počítač s <b>procesor</b>em Intel Core <b>ultra</b> 7 265KF a grafikou RTX 5070. Jde o novou OEM sestavu Asus ROG G700, ze které jsem vyndal původní RTX 5090, protože ji používám na AI výpočty, a místo ní jsem dokoupil novou kartu RTX 5 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  49 990 Kč</span></b></div>
+<div class="inzeratylok">Praha 5<br>150 00</div>
+<div class="inzeratyview">1267 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226798519');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226798519');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19655280','19726853','Tom%C3%A1%C5%A1');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226798519');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226375908/herni-pc-ryzen-7-9700x-rtx-5060ti-16gb-32gb-ram-1tb-ssd.php"><img src="https://www.bazos.cz/img/1t/908/226375908.jpg?t=1795521659" class="obrazek" alt="HERNÍ PC- Ryzen 7 9700X, RTX 5060Ti 16GB, 32GB RAM, 1TB SSD" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226375908/herni-pc-ryzen-7-9700x-rtx-5060ti-16gb-32gb-ram-1tb-ssd.php">HERNÍ PC- Ryzen 7 9700X, RTX 5060Ti 16GB, 32GB RAM, 1TB SSD</a></h2><span class=velikost10> - <span title="TOP 5x Platí do 8.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>ZÁRUKA 24 MĚSÍCŮ, FAKTURA S DPH
+
+Nabízím k prodeji nově sestavený, výkonný herní počítač s moderním <b>procesor</b>em AMD Ryzen 7 9700X a grafickou kartou NVIDIA GeForce RTX 5060 Ti s 16 GB vlastní paměti. Sestava je osazena 32 GB rychlé DDR5 RAM, rychlým ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  57 990 Kč</span></b></div>
+<div class="inzeratylok">Ostrava<br>702 00</div>
+<div class="inzeratyview">2320 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226375908');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226375908');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19117090','19123615','PC');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226375908');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227101867/lenovo-thinkpad-t495s-ryzen-7-vega-10-16gbddr4.php"><img src="https://www.bazos.cz/img/1t/867/227101867.jpg?t=1795962625" class="obrazek" alt="Lenovo Thinkpad T495s / Ryzen 7 / Vega 10 / 16GB_DDR4" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/227101867/lenovo-thinkpad-t495s-ryzen-7-vega-10-16gbddr4.php">Lenovo Thinkpad T495s / Ryzen 7 / Vega 10 / 16GB_DDR4</a></h2><span class=velikost10> - <span title="TOP 1x Platí do 6.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Nabízím k prodeji <b>ultra</b>book s velmi nízkou hmotností a pevným tělem.
+
++magnesium-hořčíkové šasi, kovové panty
++Thunderbolt 3.0(možnost doku, či externí grafické karty,apod.)
++Velmi rychlý SSD disk
++Podsvícená klávesnice
++IPS displej s FullHD ro ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  4 499 Kč</span></b></div>
+<div class="inzeratylok">Třebíč<br>675 60</div>
+<div class="inzeratyview">51 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227101867');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227101867');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19031011','19003852','Milan');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227101867');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226684444/msi-cyborg-15core-7-24016gbssdrtx-5050-8gb.php"><img src="https://www.bazos.cz/img/1t/444/226684444.jpg?t=1795587118" class="obrazek" alt="240HZ_OMEN MAX 16_RYZEN AI 7 350_32GB_RTX 5070 Ti 12GB" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226684444/msi-cyborg-15core-7-24016gbssdrtx-5050-8gb.php">240HZ_OMEN MAX 16_RYZEN AI 7 350_32GB_RTX 5070 Ti 12GB</a></h2><span class=velikost10> - <span title="TOP 2x Platí do 5.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>---JEN VOLAT---***(ODPOČET DPH 39421KČ)***MEGA CENA***
+VEŠKERÉ FOTOGRAFIE JSOU REÁLNÉ - KUPUJETE CO VIDÍTE. KLIKNUTÍM NA JMÉNO KOUKNĚTE NA DALŠÍ MOJE NABÍDKY
+Chtěl bych zde nabídnout vysoce výkonný notebook pro hraní her na vysoké detaily
+
+OMEN M ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  47 700 Kč</span></b></div>
+<div class="inzeratylok">Děčín<br>405 02</div>
+<div class="inzeratyview">1117 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226684444');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226684444');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19019829','19002800','PC+LEVN%C4%9A');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226684444');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227055440/asus-vivobook-s16-oled-s5606ca-oled046x-zaruka.php"><img src="https://www.bazos.cz/img/1t/440/227055440.jpg?t=1795869072" class="obrazek" alt="Asus Vivobook S16 OLED (S5606CA-OLED046X) záruka" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/227055440/asus-vivobook-s16-oled-s5606ca-oled046x-zaruka.php">Asus Vivobook S16 OLED (S5606CA-OLED046X) záruka</a></h2><span class=velikost10> - <span title="TOP 1x Platí do 5.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Asus Vivobook S16 OLED (S5606CA-OLED046X) černý
+
+notebook je jako nový, minimálně používaný - nekuřácké prostředí bez domácích mazlíčků
+kompletní prodejní balení včetně krabice a originálního adapteru
+
+celokovový,  16" úhlopříčka • sdílená grafi ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  18 999 Kč</span></b></div>
+<div class="inzeratylok">Tachov<br>349 01</div>
+<div class="inzeratyview">122 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227055440');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227055440');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19011445','19029048','Ji%C5%99%C3%AD+Li%C5%A1ka');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227055440');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227040346/rtx-5090-24gbalienware-18-area-51u9-275hx32gb2tb18.php"><img src="https://www.bazos.cz/img/1t/346/227040346.jpg?t=1795870425" class="obrazek" alt="18&quot; ALIENWARE 18 AREA-51_U9-275HX_32GB_2TB_RTX 5090 24GB" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/227040346/rtx-5090-24gbalienware-18-area-51u9-275hx32gb2tb18.php">18&quot; ALIENWARE 18 AREA-51_U9-275HX_32GB_2TB_RTX 5090 24GB</a></h2><span class=velikost10> - <span title="TOP 1x Platí do 5.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>---JEN VOLAT---***ULTIMÁTNÍ HERNÍ MONSTRUM***POUZE JEDEN KUS S TOUTO SLEVOU***
+VEŠKERÉ FOTOGRAFIE JSOU REÁLNÉ - KUPUJETE CO VIDÍTE. KLIKNUTÍM NA JMÉNO KOUKNĚTE NA DALŠÍ MOJE NABÍDKY.
+Chtěl bych zde nabídnout brutální herní notebook pro hraní her ve ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  82 000 Kč</span></b></div>
+<div class="inzeratylok">Děčín<br>405 02</div>
+<div class="inzeratyview">251 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227040346');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227040346');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19019829','19002800','PC+LEVN%C4%9A');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227040346');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/225215966/oled-240hzalienware-16x-aurorau9-290hx32gbrtx-5070-8gb.php"><img src="https://www.bazos.cz/img/1t/966/225215966.jpg?t=1794915485" class="obrazek" alt="OLED 240HZ_ALIENWARE 16X AURORA_U9-290HX_32GB_RTX 5070 8GB" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/225215966/oled-240hzalienware-16x-aurorau9-290hx32gbrtx-5070-8gb.php">OLED 240HZ_ALIENWARE 16X AURORA_U9-290HX_32GB_RTX 5070 8GB</a></h2><span class=velikost10> - <span title="TOP 4x Platí do 5.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>---JEN VOLAT---***HERNÍ NOVINKA 2026***K DISPOZICI POSLEDNÍ KUS***CZ LOKALIZACE***
+VEŠKERÉ FOTOGRAFIE JSOU REÁLNÉ - KUPUJETE CO VIDÍTE. KLIKNUTÍM NA JMÉNO KOUKNĚTE NA DALŠÍ MOJE NABÍDKY.
+Chtěl bych zde nabídnout brutální herní notebook pro hraní he ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  44 400 Kč</span></b></div>
+<div class="inzeratylok">Děčín<br>405 02</div>
+<div class="inzeratyview">2639 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','225215966');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','225215966');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19019829','19002800','PC+LEVN%C4%9A');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','225215966');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226910804/herni-pc-setup-2-aoc-monitor-rx-7600-xt-16-gb.php"><img src="https://www.bazos.cz/img/1t/804/226910804.jpg?t=1795726897" class="obrazek" alt="Herní PC SETUP – 2× AOC monitor – RX 7600 XT 16 GB" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226910804/herni-pc-setup-2-aoc-monitor-rx-7600-xt-16-gb.php">Herní PC SETUP – 2× AOC monitor – RX 7600 XT 16 GB</a></h2><span class=velikost10> - <span title="TOP 1x Platí do 3.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prodám kompletní herní PC setup včetně dvou monitorů a herního příslušenství. Počítač je vhodný na hraní moderních her, práci i běžné používání.
+
+💻 PC sestava
+
+* Grafická karta: AMD Radeon RX 7600 XT 16 GB
+* <b>procesor</b>: AMD Ryzen 5 3600 (6 jader / ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  23 000 Kč</span></b></div>
+<div class="inzeratylok">Brno venkov<br>666 03</div>
+<div class="inzeratyview">347 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226910804');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226910804');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19177291','19191888','Radim');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226910804');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226162206/komplet-pc-dell-optiplex-7060-sff-s-24-dell-ultrasharp.php"><img src="https://www.bazos.cz/img/1t/206/226162206.jpg?t=1795787547" class="obrazek" alt="Komplet PC: Dell OptiPlex 7060 SFF s 24&quot; Dell UltraSharp" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226162206/komplet-pc-dell-optiplex-7060-sff-s-24-dell-ultrasharp.php">Komplet PC: Dell OptiPlex 7060 SFF s 24&quot; Dell UltraSharp</a></h2><span class=velikost10> - <span title="TOP 2x Platí do 3.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prodám kompletní, plně funkční a velmi svižnou počítačovou sestavu – ideální na kancelářskou práci, home office nebo studium.
+
+Počítač Dell OptiPlex 7060 SFF:
+• <b>procesor</b>: Intel Core i7-8700 (6 jader / 12 vláken, až 4.6 GHz)
+• RAM: 32 GB DDR4 (4x8 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  7 500 Kč</span></b></div>
+<div class="inzeratylok">Praha 10<br>109 00</div>
+<div class="inzeratyview">1134 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226162206');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226162206');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','21267586','21477866','Hans');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226162206');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/225943515/herni-pc-i7-12700k-rtx-3070-aorus-ddr4.php"><img src="https://www.bazos.cz/img/1t/515/225943515.jpg?t=1795760593" class="obrazek" alt="I9 12900k RTX 5060 32GB RAM DDR5" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/225943515/herni-pc-i7-12700k-rtx-3070-aorus-ddr4.php">I9 12900k RTX 5060 32GB RAM DDR5</a></h2><span class=velikost10> - <span title="TOP 2x Platí do 2.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>🧙‍♂️ EXTRÉMNÍ HERNÍ MAŠINA i9 + RTX 5060 v unikátním HARRY POTTER designu
+Hledáte počítač, který zvládne úplně všechno na maximum, je stoprocentně připravený na budoucnost a zároveň bude největší ozdobou vašeho pokoje? Prodám tento zakázkově stavěný ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  35 000 Kč</span></b></div>
+<div class="inzeratylok">Liberec<br>463 42</div>
+<div class="inzeratyview">1710 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','225943515');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','225943515');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19102162','21113966','Martna');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','225943515');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226908549/herni-pc-ultra-5-245k-rtx-5060-ti-32gb-ddr5.php"><img src="https://www.bazos.cz/img/1t/549/226908549.jpg?t=1795859597" class="obrazek" alt="HERNI PC ULTRA 5 245K RTX 5060 TI 32GB DDR5" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226908549/herni-pc-ultra-5-245k-rtx-5060-ti-32gb-ddr5.php">HERNI PC ULTRA 5 245K RTX 5060 TI 32GB DDR5</a></h2><span class=velikost10> - <span title="TOP 1x Platí do 2.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prodám moderní herní sestavu ve velmi pěkném stavu. Počítač je plně funkční, bez závad a připravený k okamžitému používání.
+
+PROČ PRÁVĚ TATO SESTAVA?
+Moderní <b>procesor</b> Intel Core <b>ultra</b>.
+Nová platforma Intel LGA1851.
+Rychlé DDR5 paměti 6000 MHz.
+ ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  28 000 Kč</span></b></div>
+<div class="inzeratylok">Ústí nad Labem<br>400 11</div>
+<div class="inzeratyview">962 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226908549');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226908549');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','0','20230405','..');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226908549');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/225705173/notebook-asus-zen-s-oled-displejem-ultratenky.php"><img src="https://www.bazos.cz/img/1t/173/225705173.jpg?t=1794167401" class="obrazek" alt="Notebook Asus ZEN s OLED displejem / ultratenký" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/225705173/notebook-asus-zen-s-oled-displejem-ultratenky.php">Notebook Asus ZEN s OLED displejem / ultratenký</a></h2><span class=velikost10> - <span title="TOP 4x Platí do 30.11. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prodám 3,5 roku starý notebook Asus ZEN model UX3402ZA. <b>ultra</b> tenký s perfektním OLED displejem  14" a rozlišením 2880x1800. Výkon zajištěn <b>procesor</b>em Intel i7 12-té generace. operační paměť 16GB a SSD disk kapacity 512GB. Notebook byl používán převá ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  10 000 Kč</span></b></div>
+<div class="inzeratylok">Beroun<br>266 01</div>
+<div class="inzeratyview">2852 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','225705173');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','225705173');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19450301','19499631','Jaroslav+Kratochv%C3%ADl');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','225705173');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/224590990/lenovo-legion-pro-5-ultra9-275hx-32gb-rtx5070ti-12gb.php"><img src="https://www.bazos.cz/img/1t/990/224590990.jpg?t=1795445298" class="obrazek" alt="Lenovo Legion PRO 5 Ultra9 275HX / 32GB / RTX5070Ti 12GB" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/224590990/lenovo-legion-pro-5-ultra9-275hx-32gb-rtx5070ti-12gb.php">Lenovo Legion PRO 5 Ultra9 275HX / 32GB / RTX5070Ti 12GB</a></h2><span class=velikost10> - <span title="TOP 1x Platí do 30.11. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prodám níže uvedený notebook, kupovaný v únoru 2026, od novoty na stojanu, nepřenášen, používaný s externím monitorem, téměř neotvíraný. Originální balení, krabice, v záruce. Nevyužitý.
+
+Lenovo Legion PRO 5 16IAX10H <b>ultra</b>9 275HX/32GB/SSD 1TB/16" WQ ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  49 900 Kč</span></b></div>
+<div class="inzeratylok">Frýdek - Místek<br>738 01</div>
+<div class="inzeratyview">1130 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','224590990');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','224590990');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19093285','19004304','Libor');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','224590990');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226340270/lenovo-thinkpad-t14s-2-in-1-g1-i532gb1tbw11-novy.php"><img src="https://www.bazos.cz/img/1t/270/226340270.jpg?t=1794579936" class="obrazek" alt="Lenovo ThinkPad T14s 2-in-1 G1 | i5/32GB/1TB/W11 | NOVÝ" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/226340270/lenovo-thinkpad-t14s-2-in-1-g1-i532gb1tbw11-novy.php">Lenovo ThinkPad T14s 2-in-1 G1 | i5/32GB/1TB/W11 | NOVÝ</a></h2><span class=velikost10> - <span title="TOP 3x Platí do 30.11. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>NOVÝ, ORIG ZABALENÝ
+3 ROKY ON-SITE ZÁRUKA
+UNIKÁTNÍ KONFIGURACE NA TRHU
+
+Konfigurace v krátkosti:
+Lenovo ThinkPad T14s 2-in-1 G1 / 21R4S2J200 / Intel Core <b>ultra</b> 5 235U / 32GB LPDDR5 / 1TB SSD M.2 2280 / 14" WUXGA (1920x1200) / 4G LTE / Intel Grap ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  55 499 Kč</span></b></div>
+<div class="inzeratylok">Plzeň<br>323 00</div>
+<div class="inzeratyview">1236 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226340270');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226340270');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19258136','19240990','Lenovo+Plze%C5%88');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226340270');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227111301/prodam-herni-pc-ryzen-7-7800x3d-rtx-5070-32-gb-ddr5.php"><img src="https://www.bazos.cz/img/1t/301/227111301.jpg" class="obrazek" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5" width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/227111301/prodam-herni-pc-ryzen-7-7800x3d-rtx-5070-32-gb-ddr5.php">Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodávám výkonné herní PC v dobrém stavu. Je plně funkční a v klidu má nízké teploty. Zvládne všechny nové hry ve vysokých detailech, i na QHD a <b>ultra</b>wide monitorech.
+
+Sestava:
+
+	•	<b>procesor</b>: AMD Ryzen 7 7800X3D (8 jader, jeden z nejlepších herních pr ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  42 000 Kč</span></b></div>
+<div class="inzeratylok">Vyškov<br>683 21</div>
+<div class="inzeratyview">6 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227111301');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227111301');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22532525','22856695','Maty%C3%A1%C5%A1');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227111301');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227104422/herni-sestava-zaruka-22-mes.php"><img src="https://www.bazos.cz/img/1t/422/227104422.jpg?t=1795967350" class="obrazek" alt="Herní sestava + záruka 22 měs." width="170" height="128"></a>
+<h2 class=nadpis><a href="/inzerat/227104422/herni-sestava-zaruka-22-mes.php">Herní sestava + záruka 22 měs.</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Kompletní GAMING SETUP – RTX 5070 Ti 16GB | Ryzen 7 7800X3D | ASUS ROG 240Hz | TOP STAV
+
+Prodám kompletní prémiový herní setup ve špičkovém stavu. Veškeré vybavení je plně funkční a udržované. Sestava je ideální pro náročné hráče, hraní ve 2K i 4K, ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  80 000 Kč</span></b></div>
+<div class="inzeratylok">Zlín<br>763 26</div>
+<div class="inzeratyview">59 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227104422');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227104422');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22707149','23046733','Pavel');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227104422');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+<div id="container_one" class="container"></div>
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227102392/dell-xps-13-7390-2in1-2v1-dotykovy-4k-displej-512gboffic.php"><img src="https://www.bazos.cz/img/1t/392/227102392.jpg" class="obrazek" alt="Dell XPS 13 7390 2in1 2v1 / Dotykový 4K displej/ 512GB/Offic" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227102392/dell-xps-13-7390-2in1-2v1-dotykovy-4k-displej-512gboffic.php">Dell XPS 13 7390 2in1 2v1 / Dotykový 4K displej/ 512GB/Offic</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Nejvyšší řada manažerských <b>ultra</b>booků od Dellu s váhou lehce nad 1kg.
+
+Nainstalovaný balíček Microsoft Office Pro Plus 2024 (Word, Excel,…)
+
++Prémiové hliníkové tělo – elegantní design a kvalitní zpracování
++Špičkový 13,4" 4K dotykový displej, 5 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  8 999 Kč</span></b></div>
+<div class="inzeratylok">Třebíč<br>675 60</div>
+<div class="inzeratyview">38 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227102392');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227102392');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19031011','19003852','Milan');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227102392');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227102167/lenovo-thinkpad-a285.php"><img src="https://www.bazos.cz/img/1t/167/227102167.jpg" class="obrazek" alt="Lenovo ThinkPad A285" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227102167/lenovo-thinkpad-a285.php">Lenovo ThinkPad A285</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Nabízím k prodeji <b>ultra</b>book ve velmi tenkém těle s váhou kolem 1kg
+
++magnesium-hořčíkové šasi, kovové panty
++Thunderbolt 3.0(možnost doku, či externí grafické karty,apod.)
++velmi rychlý SSD disk
++87% původní kapacity baterie (pouze 185 nabíjecíc ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  3 999 Kč</span></b></div>
+<div class="inzeratylok">Třebíč<br>675 60</div>
+<div class="inzeratyview">35 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227102167');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227102167');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19031011','19003852','Milan');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227102167');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227102066/hp-elitebook-835-g7.php"><img src="https://www.bazos.cz/img/1t/066/227102066.jpg" class="obrazek" alt="HP EliteBook 835 G7" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227102066/hp-elitebook-835-g7.php">HP EliteBook 835 G7</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Nabízím k prodeji <b>ultra</b>book s pevným tělem a váhou lehce přes 1kg.
+
++celokovové tělo
++Velmi rychlý NVMe disk
++IPS displej s FullHD rozlišením
++Velká baterie, reálná kapacita 41Wh (pouze 93 nabíjecích cyklů)
++Možnost odemykání NTB obličejem (Win ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  3 499 Kč</span></b></div>
+<div class="inzeratylok">Třebíč<br>675 60</div>
+<div class="inzeratyview">41 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227102066');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227102066');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19031011','19003852','Milan');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227102066');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227100195/dell-latitude-7450-top-vybava-novy.php"><img src="https://www.bazos.cz/img/1t/195/227100195.jpg?t=1795960463" class="obrazek" alt="Dell Latitude 7450 Top výbava, nový" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227100195/dell-latitude-7450-top-vybava-novy.php">Dell Latitude 7450 Top výbava, nový</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodám úplně nový notebook Dell Latitude 7450 včetně kompletního balení a krabice.
+
+<b>procesor</b>: Intel vPro <b>ultra</b> 7 165U (12 jader). 
+​Operační paměť (RAM): 32 GB LPDDR5x (6400 MHz). Paměť je integrovaná na základní desce bez možnosti dalšího rozšíření. ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  18 990 Kč</span></b></div>
+<div class="inzeratylok">Brno venkov<br>664 11</div>
+<div class="inzeratyview">36 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227100195');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227100195');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19535354','19594511','Adam');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227100195');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/226115315/msi-claw-a1m.php"><img src="https://www.bazos.cz/img/1t/315/226115315.jpg?t=1795348680" class="obrazek" alt="(PRODÁNO) MSI Claw a1m" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/226115315/msi-claw-a1m.php">(PRODÁNO) MSI Claw a1m</a></h2><span class=velikost10> - <span title="TOP 4x Platí do 29.11. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prodám MSI Claw A1M-056 – jako nový + USB-C Dock
+
+PŘI RYCHLÉM JEDNÁNÍ SLEVA JISTÁ!
+
+Prodám herní handheld MSI Claw ve špičkovém stavu, prakticky jako nový. Zařízení je ve skvělé kondici, baterie má perfektní výdrž a vše funguje bez problémů.
+
+Díky Wi ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">Dohodou</span></b></div>
+<div class="inzeratylok">Brno venkov<br>664 64</div>
+<div class="inzeratyview">1464 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226115315');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226115315');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19890075','19971687','Radek+Horsk%C3%BD');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226115315');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227092408/herni-pc-5700x-rtx-4060-8gb-gskill-16gb-1tbn.php"><img src="https://www.bazos.cz/img/1t/408/227092408.jpg" class="obrazek" alt="Herní PC - 5700X / RTX 4060 8GB / Gskill 16GB / 1TB
+" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227092408/herni-pc-5700x-rtx-4060-8gb-gskill-16gb-1tbn.php">Herní PC - 5700X / RTX 4060 8GB / Gskill 16GB / 1TB
+</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Oranžově vyladěný kontrast v matně černé skříni KRUX okamžitě zaujme na každém stolu. Sestava nabízí plynulý zážitek ve Full HD rozlišení – v CS2 se můžete spolehnout na 300+ FPS a v Cyberpunku na <b>ultra</b> detaily dosáhnete 75+ FPS. O nízké teploty se s ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  28 500 Kč</span></b></div>
+<div class="inzeratylok">Olomouc<br>779 00</div>
+<div class="inzeratyview">49 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227092408');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227092408');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22035146','22314620','ErelenCZ');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227092408');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227089901/lenovo-g550.php"><img src="https://www.bazos.cz/img/1t/901/227089901.jpg?t=1795947402" class="obrazek" alt="Lenovo G550" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227089901/lenovo-g550.php">Lenovo G550</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodám Notebook Lenovo G550.Notebook je v Grafitove barvě,<b>procesor</b> Intel Core-Duo T6600 2.20Ghz,Grafika NVIDIA GeForce G210M,Ram 4Gb DDR3,HDD Hitachi 320GB bez vadných sektorů-po Testu,Numerická klávesnice,Bluetooth,wifi,čtečka paměťových karet,Multi ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  1 900 Kč</span></b></div>
+<div class="inzeratylok">Hradec Králové<br>500 02</div>
+<div class="inzeratyview">61 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227089901');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227089901');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19014234','19001130','pavel');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227089901');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227089040/herni-pc-rtx-2070i7-9700f512gb-ssd16-gb-ram600w.php"><img src="https://www.bazos.cz/img/1t/040/227089040.jpg" class="obrazek" alt="Herní PC - RTX 2070/i7-9700F/512GB SSD/16 GB RAM/600W" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227089040/herni-pc-rtx-2070i7-9700f512gb-ssd16-gb-ram600w.php">Herní PC - RTX 2070/i7-9700F/512GB SSD/16 GB RAM/600W</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Dobrý den
+
+Prodám své PC jelikož jsem pořídíl nové. Ze starého jsem něco nechal něco doplnil nové (disk, chladič). PC je krásně tiché a stále dostačující na hraní her ve FullHD. Má krásné osvětlení jednak větráků ale i na desce je ARGB.Jedinou kosm ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  14 500 Kč</span></b></div>
+<div class="inzeratylok">Praha 4<br>149 00</div>
+<div class="inzeratyview">66 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227089040');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227089040');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19283430','19310695','Pavel');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227089040');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227085465/tablet-samsung-galaxy-tab-s9-fe-128gb-124-sedy-jako-novy.php"><img src="https://www.bazos.cz/img/1t/465/227085465.jpg" class="obrazek" alt="Tablet Samsung Galaxy TAB S9 FE+ 128GB 12.4&quot; sedy jako novy" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227085465/tablet-samsung-galaxy-tab-s9-fe-128gb-124-sedy-jako-novy.php">Tablet Samsung Galaxy TAB S9 FE+ 128GB 12.4&quot; sedy jako novy</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>prodám velice hezky Tablet Samsung Galaxy TAB S9FE plus 12,4 palce (SM-X610), ve stavu nového. Zadne oděrky nebo škrábance. NA displeji nalepeno ochraně sklo Panzerglass, další sklo přidám rezervní. Kompletní baleni, pouzdro + Originál Samsung pouzdr ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  9 999 Kč</span></b></div>
+<div class="inzeratylok">Česká Lípa<br>470 01</div>
+<div class="inzeratyview">63 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227085465');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227085465');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19054604','19056244','tab+S9FE%2B');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227085465');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227082631/msi-mag-b860-tomahawk-wifi-lga-1851-zaruka-do-122028.php"><img src="https://www.bazos.cz/img/1t/631/227082631.jpg" class="obrazek" alt="MSI MAG B860 TOMAHAWK WIFI (LGA 1851) – ZÁRUKA do 12/2028" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227082631/msi-mag-b860-tomahawk-wifi-lga-1851-zaruka-do-122028.php">MSI MAG B860 TOMAHAWK WIFI (LGA 1851) – ZÁRUKA do 12/2028</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodám moderní a skvěle vybavenou základní desku MSI MAG B860 TOMAHAWK WIFI pro <b>procesor</b>y Intel (patice LGA 1851). Deska je z oblíbené odolné řady Tomahawk, ideální pro výkonnou herní i pracovní sestavu.
+Záruka, stav a balení:
+• Prodloužená záruka 36 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  2 500 Kč</span></b></div>
+<div class="inzeratylok">Jablonec nad Nisou<br>466 01</div>
+<div class="inzeratyview">60 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227082631');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227082631');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19035675','19039065','Pepa');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227082631');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227080881/hp-elitebook-660-g11-16-ultra-7-165u-512gb-16gb-ddr5-zaruka.php"><img src="https://www.bazos.cz/img/1t/881/227080881.jpg" class="obrazek" alt="HP EliteBook 660 G11 16“ Ultra 7 165u 512GB 16GB DDR5 Záruka" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227080881/hp-elitebook-660-g11-16-ultra-7-165u-512gb-16gb-ddr5-zaruka.php">HP EliteBook 660 G11 16“ Ultra 7 165u 512GB 16GB DDR5 Záruka</a></h2><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Nabízíme zánovní notebook HP EliteBook 660 G11, stříbrné provedení. Nejnovější verze DDR5 s <b>procesor</b>em Intel <b>ultra</b>. CZ distribuce, česká podsvícená klávesnice, záruka HP OnSite (oprava do druhého pracovního dne na místě) do 09/2029.
+Včetně origináln ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  15 990 Kč</span></b></div>
+<div class="inzeratylok">Zlín<br>760 05</div>
+<div class="inzeratyview">59 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227080881');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227080881');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19000292','19001255','pczlin%40email.cz');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227080881');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227065579/hp-probook-460-g11-zanovni-v-zaruce.php"><img src="https://www.bazos.cz/img/1t/579/227065579.jpg?t=1795886206" class="obrazek" alt="HP ProBook 460 G11 - zánovní (v záruce)" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227065579/hp-probook-460-g11-zanovni-v-zaruce.php">HP ProBook 460 G11 - zánovní (v záruce)</a></h2><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Prodám zánovní notebook HP 16" ProBook 460 G11. V záruce do 26.7.2027. Včetně adaptéru. Používal jsem ho příležitostně k práci, nyní ho již nevyužiji.
+
+Detailní parametry:
+<b>procesor</b> Intel Core <b>ultra</b> 5 125U, 16" IPS matný displej 1920 × 1200, RAM 16 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  14 000 Kč</span></b></div>
+<div class="inzeratylok">Praha 10<br>109 00</div>
+<div class="inzeratyview">73 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227065579');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227065579');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19108284','19113617','Pavel');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227065579');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227063430/vykonny-herni-pc-i7-10700f32gb-ddr4-rtx3080.php"><img src="https://www.bazos.cz/img/1t/430/227063430.jpg?t=1795881585" class="obrazek" alt="Výkonný herní pc i7 10700f,32gb ddr4 Rtx3080" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227063430/vykonny-herni-pc-i7-10700f32gb-ddr4-rtx3080.php">Výkonný herní pc i7 10700f,32gb ddr4 Rtx3080</a></h2><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Dobrý den, prodám kompletně otestovaný, plně funkční a skvěle vypadající herní počítač v novém kabátě. Počítač je ideální na hraní veškerých nejnovějších her ve vysokém rozlišení (QHD/4K) na <b>ultra</b> detaily, streamování nebo střih videa.
+Počítač byl n ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  33 999 Kč</span></b></div>
+<div class="inzeratylok">Havlíčkův Brod<br>582 91</div>
+<div class="inzeratyview">128 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227063430');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227063430');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19207324','19225914','Patrik');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227063430');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227062539/dell-lat-7480-top-stav-i7ssd-nvme-256gbram-16gbwin11pro.php"><img src="https://www.bazos.cz/img/1t/539/227062539.jpg?t=1795880128" class="obrazek" alt="Dell Lat. 7480 TOP STAV, i7,SSD NVMe 256GB,RAM 16GB,WIN11PRO" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227062539/dell-lat-7480-top-stav-i7ssd-nvme-256gbram-16gbwin11pro.php">Dell Lat. 7480 TOP STAV, i7,SSD NVMe 256GB,RAM 16GB,WIN11PRO</a></h2><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Nabízím <b>ultra</b>book v krásném stavu bez poškození, vše funkční
+
+Notebook v těle z hořčíkové slitiny
+14 palců jasný IPS s Full HD rozlišením
+Klávesnice je podsvícená a má české znaky.(žádné přelepy)
+Batere s dlouhou vydrží několik hod/dle využití - ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  4 290 Kč</span></b></div>
+<div class="inzeratylok">Praha 4<br>140 00</div>
+<div class="inzeratyview">81 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227062539');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227062539');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19211736','19217989','David');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227062539');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227061524/notebook-ninkear-n14-pro-i7-16gb-1tb-ssd-win11.php"><img src="https://www.bazos.cz/img/1t/524/227061524.jpg" class="obrazek" alt="Notebook Ninkear N14 Pro i7 16GB 1TB SSD Win11" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227061524/notebook-ninkear-n14-pro-i7-16gb-1tb-ssd-win11.php">Notebook Ninkear N14 Pro i7 16GB 1TB SSD Win11</a></h2><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Predám notebook Ninkear N14 Pro — výkonný, ľahký a tenký laptop, ideálny na prácu, školu aj bežné použitie.
+
+Špecifikácia:
+• <b>procesor</b> Intel Core i7-1165G7 (4 jadrá)
+• 16 GB RAM, 1 TB SSD
+• 14,1" Full HD displej s úzkymi rámikmi
+• Windows 11 už  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  10 902 Kč</span></b></div>
+<div class="inzeratylok">Brno<br>602 00</div>
+<div class="inzeratyview">56 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227061524');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227061524');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19428237','19474489','Patrik');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227061524');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227060946/hp-omnibook-7-14-ultra-7-255h-32gb-1tb-120hz.php"><img src="https://www.bazos.cz/img/1t/946/227060946.jpg" class="obrazek" alt="HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227060946/hp-omnibook-7-14-ultra-7-255h-32gb-1tb-120hz.php">HP OmniBook 7 14 – Ultra 7 255H, 32GB, 1TB, 120Hz</a></h2><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Nabízím prémiový, lehký a výkonný <b>ultra</b>book ve stříbrném celokovovém provedení. Notebook je ve velmi zachovalém stavu, plně funkční a připravený k okamžitému používání. Součástí nabídky je originální napájecí adaptér a původní krabice.
+​⚙️ Technické ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  15 999 Kč</span></b></div>
+<div class="inzeratylok">Kladno<br>272 01</div>
+<div class="inzeratyview">73 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227060946');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227060946');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19495905','19556373','Milanek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227060946');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227060602/hp-spectre-x360-2-in-1-ultra-7-155h-16-gb-ram1tb-ssd-28k.php"><img src="https://www.bazos.cz/img/1t/602/227060602.jpg?t=1795876485" class="obrazek" alt="HP-Spectre-x360-2-in-1-Ultra-7-155H,-16-GB-RAM,1TB SSD, 2.8K" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227060602/hp-spectre-x360-2-in-1-ultra-7-155h-16-gb-ram1tb-ssd-28k.php">HP-Spectre-x360-2-in-1-Ultra-7-155H,-16-GB-RAM,1TB SSD, 2.8K</a></h2><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Nabízím tento použitý funkční notebook plus originální krabici a stylus: HP Spectre x360 2-in-1 16 (<b>ultra</b> 7 155H, 16 GB RAM, 1 TB SSD, 2.8K OLED 120 Hz). Jde o prémiovou konvertibilní vlajkovou loď značky HP v dobrém stavu, která kombinuje luxusní ce ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  14 999 Kč</span></b></div>
+<div class="inzeratylok">Kladno<br>272 01</div>
+<div class="inzeratyview">69 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227060602');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227060602');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19495905','19556373','Milanek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227060602');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227060443/hp-omen-transcend-14-rtx-5060-intel-core-ultra-7-255h-32.php"><img src="https://www.bazos.cz/img/1t/443/227060443.jpg" class="obrazek" alt="HP OMEN Transcend 14 (RTX 5060, Intel Core Ultra 7 255H, 32" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227060443/hp-omen-transcend-14-rtx-5060-intel-core-ultra-7-255h-32.php">HP OMEN Transcend 14 (RTX 5060, Intel Core Ultra 7 255H, 32</a></h2><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Nabízím tento použitý funkční herní notebook v dobrém stavu plus originální krabici a originální napájecí adaptér: HP OMEN Transcend 14 (RTX 5060, Intel Core <b>ultra</b> 7 255H, 32 GB RAM, 1 TB SSD, 3K OLED 120 Hz). Jedná se o prémiový, <b>ultra</b>kompaktní hern ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  26 999 Kč</span></b></div>
+<div class="inzeratylok">Kladno<br>272 01</div>
+<div class="inzeratyview">123 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227060443');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227060443');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19495905','19556373','Milanek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227060443');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227057164/prodam-starsi-herni-pocitac-top-stav-jak-novy-zaruka.php"><img src="https://www.bazos.cz/img/1t/164/227057164.jpg" class="obrazek" alt="Prodam Starsi herni počítač top stav jak novy Zaruka........" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227057164/prodam-starsi-herni-pocitac-top-stav-jak-novy-zaruka.php">Prodam Starsi herni počítač top stav jak novy Zaruka........</a></h2><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Prodam Starsi herni počítač top stav jak novy.
+Rozjede jakékoliv hry na Full hd (1080p
+Zaruka do Leden 2027
+
+K pc je 
+klavesnice
+mys
+monitor
+sluchatka
+
+
+PARAMETRY
+<b>procesor</b>
+Intel i7 3770
+Grafika
+AMD XFX 470 8gb
+Zdroj 550w 80+
+Ram 16GB ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  5 000 Kč</span></b></div>
+<div class="inzeratylok">Písek<br>399 01</div>
+<div class="inzeratyview">124 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227057164');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227057164');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19148667','19132992','Lukas+Weber');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227057164');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="/inzerat/227056514/hp-zbook-fury-17-g8-i7-11850h-rtx-a2000-64gb-ram-1tb-ssd-dph.php"><img src="https://www.bazos.cz/img/1t/514/227056514.jpg" class="obrazek" alt="HP ZBook Fury 17 G8 i7-11850H RTX A2000 64GB RAM 1TB SSD DPH" width="170" height="128" loading="lazy"></a>
+<h2 class=nadpis><a href="/inzerat/227056514/hp-zbook-fury-17-g8-i7-11850h-rtx-a2000-64gb-ram-1tb-ssd-dph.php">HP ZBook Fury 17 G8 i7-11850H RTX A2000 64GB RAM 1TB SSD DPH</a></h2><span class=velikost10> - [28.11. 2026]</span><br>
+<div class=popis>Nabízím k prodeji extrémně výkonnou mobilní pracovní stanici HP ZBook Fury 17 G8 v elegantní šedé barvě. Jedná se o profesionální notebook navržený pro ty nejnáročnější úkoly, rendering, 3D grafiku, simulace, střih videa nebo hraní nejnovějších her n ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  29 990 Kč</span></b></div>
+<div class="inzeratylok">Zlín<br>760 05</div>
+<div class="inzeratyview">71 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227056514');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227056514');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19000292','19001255','pczlin%40email.cz');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227056514');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+<div id="container_two" class="container"></div>
+<script type="text/javascript" charset="utf-8">
+var pageOptions = {
+  'pubId': 'pub-3645948300403337',
+  'query' : "procesor ultra",
+  "channel": "4719857758",  'linkTarget' : '_blank',
+  'personalizedAds' : false,
+  'adsafe': 'medium',
+  'ivt': false,
+'styleId' : '6171314811',  'hl': 'cs'
+};
+
+var adblock1 = {
+  'container': 'container_one',
+  'width': 'auto',
+  'maxTop' : 2
+};
+
+var adblock2 = {
+  'container': 'container_two',
+  'width': 'auto',
+  'number' : 2
+};
+
+_googCsa('ads', pageOptions, adblock1, adblock2);</script>
+
+<br><div class="strankovani">Stránka: <b><span class=cisla>1</span></b> <span onclick="document.getElementById('kitx').value='ne';document.getElementById('crp').value=40;document.forms['formt'].submit();" class="paction">2</span> <span onclick="document.getElementById('kitx').value='ne';document.getElementById('crp').value=80;document.forms['formt'].submit();" class="paction">3</span> <span onclick="document.getElementById('kitx').value='ne';document.getElementById('crp').value=120;document.forms['formt'].submit();" class="paction">4</span> <span onclick="document.getElementById('kitx').value='ne';document.getElementById('crp').value=160;document.forms['formt'].submit();" class="paction">5</span> <span onclick="document.getElementById('kitx').value='ne';document.getElementById('crp').value=200;document.forms['formt'].submit();" class="paction">6</span> <span onclick="document.getElementById('kitx').value='ne';document.getElementById('crp').value=240;document.forms['formt'].submit();" class="paction">7</span> <span onclick="document.getElementById('kitx').value='ne';document.getElementById('crp').value=280;document.forms['formt'].submit();" class="paction">8</span> <span onclick="document.getElementById('kitx').value='ne';document.getElementById('crp').value=40;document.forms['formt'].submit();" class="paction"><b>Další</b></span></div><br><br><br>
+
+
+</div></div><br>
+
+&copy;2026 Bazoš -  <b>Inzerce, Bazar </b><br>
+<a href="https://www.bazos.cz/napoveda.php">Nápověda</a>, <a href="https://www.bazos.cz/dotazy.php">Dotazy</a>, <a href="https://www.bazos.cz/hodnoceni.php">Hodnocení</a>, <a href="https://www.bazos.cz/kontakt.php">Kontakt</a>, <a href="https://www.bazos.cz/reklama.php">Reklama</a>, <a href="https://www.bazos.cz/podminky.php">Podmínky</a>, <a href="https://www.bazos.cz/ochrana-udaju.php">Ochrana údajů</a>, <span onclick="odeslatakci('rss','&hledat=procesor+ultra');return false;" class="paction">RSS</span>, <form name="formvkm" id="formvkm" method="post" style="display: inline;"><input type="hidden" name="vkm" value="m"><input type="submit" class="vkm" value="Mobilní verze"></form><br>
+
+Inzeráty PC celkem: <b>45873</b>, za 24 hodin: <b>2314</b><br><br>
+<a href="https://www.bazos.cz/mapa-kategorie.php">Mapa kategorií</a>, <a href="https://pc.bazos.cz/mapa-search.php">Nejvyhledávanější výrazy</a>
+<br>
+Země: <a href="https://pc.bazos.cz">Česká republika</a>, <a href="https://pc.bazos.sk">Slovensko</a>, <a href="https://komputer.bazos.pl">Polsko</a>, <a href="https://pc.bazos.at">Rakousko</a>
+<br>
+<br>
+</div>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZW1QTHKBB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NZW1QTHKBB');
+</script>
+
+</body>
+</html>

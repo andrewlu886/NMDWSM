@@ -1,0 +1,72 @@
+{
+ "reviewer": "claude",
+ "date": "2026-11-30",
+ "selection": "selection-v2.json",
+ "selectionSha256": "67f622f4edbf4113e7bcb1ef4e617c0b27caa1e398bb48593fed99660aa9688f",
+ "method": "All 193 items viewed on contact sheets (main 2x2 at 780px, challenge 3x2 at 600px); small or oblique text zoomed at native resolution (h7b07-132-i01, h7b07-018-i02, h7b07-059-i02, h7b01-013-i02, h7b07-017-i01, h7b05-016-i02). No OCR, classifier, Gemma or recognition was run on any holdout7 image.",
+ "buckets": {
+  "main-core": 100,
+  "challenge-notLegibleSupportedCpu": 30,
+  "challenge-nonCpu": 30,
+  "challenge-unsupportedCpu": 30,
+  "main-borderline": 3
+ },
+ "corrections": [
+  {
+   "id": "h7b07-132-i01",
+   "label": "i7-13700K",
+   "from": "main-core",
+   "to": "main-borderline",
+   "reason": "Box-front model plate: \"13700\" is clear but the K is mostly under a glare patch at native resolution; the complete suffix is not robustly visible. Same rule as earlier borderline moves; replace with another clear core image if the 100-core quota should hold."
+  }
+ ],
+ "advisories": [
+  {
+   "id": "h7b01-059-i01",
+   "note": "Threadripper 1950X (unsupportedCpu) looks like a clean product/stock photo (white background, studio lighting, carrier frame). Please confirm it is the seller's own photograph, not a manufacturer render; if unsure, replace."
+  },
+  {
+   "id": "h7b07-059-i02",
+   "note": "R9-5900X box label is small (640px source) and oblique; \"9 5900X\" is readable on zoom, so it stays in core, but it is near the borderline edge."
+  },
+  {
+   "id": "main-core unit pairs",
+   "note": "Three same-unit pairs in core: h7b07-067-i01/i03 (i5-12600KF), h7b07-012-i02/i03 (i7-12700F), h7b09-009-i01/i02 (i3-13100F). Report per-unit beside per-image."
+  },
+  {
+   "id": "h7b08-037-i01 / h7b08-050-i01",
+   "note": "Same seller, both i9-13900KS, different FPO (X323L905 vs X323L907): different units, within the sourceGroup cap of 2."
+  }
+ ],
+ "verdict": {
+  "main-core": "pass except h7b07-132-i01: the other 99 labels match the visible printed model with complete suffix",
+  "main-borderline": "pass: h7b04-029-i01 (9900X3D faint laser text), h7b07-025-i03 (5600GT, GT faint), h7b08-063-i01 (7700X tray label readable, IHS glare) correctly kept out of core",
+  "challenge-nonCpu": "pass: 30 items, no CPU model text (coolers, RAM, boards, PLCs, laptops, cases)",
+  "challenge-notLegibleSupportedCpu": "pass: 30 items, pin/land sides or generic box fronts with series only, no model line",
+  "challenge-unsupportedCpu": "pass: 30 items, labels all outside metadata.json labels, complete model visible"
+ },
+ "checks": {
+  "sha256AllMatch": true,
+  "mainLabelsAllSupported": true,
+  "unsupportedLabelsNoneSupported": true,
+  "maxPerLabelMainCore": 2,
+  "maxPerSourceGroup": 2,
+  "maxPerUnitGroup": 2,
+  "mainCoreSources": {
+   "willhaben.at": 13,
+   "fril.jp": 59,
+   "auctions.yahoo.co.jp": 15,
+   "kleinanzeigen.de": 13
+  },
+  "independentDedup": {
+   "referencesCompared": 3033,
+   "unreadable": 0,
+   "weakHits": 1,
+   "genuineHits": 0,
+   "mutualWithinSelection": 0,
+   "note": "refs = formal split, blind set+pool, holdout3, holdout4, holdout5 v2, holdout6 v2, all 938 b4-raw dev rows, cpu folder; the single weak hit (h7b04-015-i01 R7-7700 vs formal R5-9600, dHash 46/256, MAE 12.7) is a different SKU on the generic AM5 lid layout, not a duplicate"
+  }
+ },
+ "protectedDiffNote": "runs/20261129-ocr-step4/latency.json and latency2.log were written by Claude's rotation-retry latency measurement (2026-11-30 02:40), not by the collection; expected.",
+ "recommendation": "Apply the one correction (move or replace h7b07-132-i01) and confirm h7b01-059-i01 provenance, then ready to freeze. Freezing and the single final run remain the user's decision; the run uses the shipped policy (t50g + small-text retry + gated box-rotation retry)."
+}

@@ -1,0 +1,17 @@
+{
+  "referencePaths": 23462,
+  "referenceUniqueSha256": 18007,
+  "selectedIncludingBorderline": 193,
+  "referenceMatches": [],
+  "candidatePairs": [],
+  "unresolvedReferencePaths": 0,
+  "unreadableReferences": 0,
+  "criteria": "SHA256 OR EXIF-transposed RGB pixel hash OR (dHash<=8 AND RGB24 MAE<18)",
+  "sourceUnitAudit": "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\source-unit-audit-01.json",
+  "limitations": [
+    "No fingerprint algorithm proves physical independence when identity is unreadable or undocumented.",
+    "Cross-platform reposts without readable identity remain possible; Claude must independently check photographic environments."
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false
+}

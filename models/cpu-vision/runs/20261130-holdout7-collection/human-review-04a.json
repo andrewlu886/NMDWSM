@@ -1,0 +1,81 @@
+[
+  {
+    "id": "h7b04-001-i02",
+    "label": "R9-7900",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R9-7900",
+      "serial": "9LS1408V20274"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b04-002-i01",
+    "label": "R7-5800X",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-5800X",
+      "identityTextPhysicallyCovered": true
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b04-004-i01",
+    "label": "R5-5600X",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5600X",
+      "opn": "100-000000065",
+      "batch": "BG 2107SUS",
+      "serial": "9JJ2957N10123"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b04-002-i02",
+    "label": "R7-5800X",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b04-002-i01",
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "CPU reverse-side image, same unit documented by clear front view in same listing."
+  },
+  {
+    "id": "h7b04-004-i02",
+    "label": "R5-5600X",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b04-004-i01",
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "CPU reverse-side image, same unit documented by clear front view in same listing."
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "time": "2026-11-29T19:15:05.429553+00:00",
+  "coreCandidateCount": 120,
+  "rawHumanReviewedUniqueIds": 124,
+  "borderlineCount": 1,
+  "addedSinceLastReport106": 14,
+  "preliminaryPercent": 63.2,
+  "target": 190,
+  "buckets": {
+    "main-core": 42,
+    "notLegibleSupportedCpu-core": 18,
+    "nonCpu-core": 30,
+    "unsupportedCpu-core": 30
+  },
+  "mainCategories": {
+    "盒裝": 15,
+    "散片": 27
+  },
+  "preflightRecord": "preflight-05.json",
+  "pendingChecks": [
+    "remaining original-size confirmation for contact-sheet-only candidates",
+    "manual physical identity and cross-listing source review",
+    "collection completion and final dedup",
+    "Claude review"
+  ],
+  "inFlight": "140 fresh supported-CPU listing pages, batch07; wait for detail-output-07.json before building image input.",
+  "frozen": false,
+  "eligibleForModelRun": false
+}

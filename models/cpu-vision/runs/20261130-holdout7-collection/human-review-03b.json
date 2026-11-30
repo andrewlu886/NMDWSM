@@ -1,0 +1,73 @@
+[
+  {
+    "id": "h7b01-075-i01",
+    "label": "R7-3700X",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-3700X",
+      "batch": "BF 2022PGS",
+      "serial": "9HZ3901R00165"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b03-020-i01",
+    "label": "i7-9700KF",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-9700KF",
+      "sSpec": "SRG16",
+      "fpo": "X012E474"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b03-017-i02",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Heap of real used CPU coolers, no overlaid text."
+  },
+  {
+    "id": "h7b03-019-i01",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Physical laptop photographed in room, CPU hidden."
+  },
+  {
+    "id": "h7b03-025-i02",
+    "label": null,
+    "category": null,
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "notApplicable",
+    "reading": {},
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "environmentNote": "Three real AMD coolers on white background, no overlaid text."
+  }
+]

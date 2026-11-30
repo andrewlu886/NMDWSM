@@ -84,6 +84,49 @@ class RecognitionTests(unittest.TestCase):
         self.assertEqual(recognizer.reader.calls, 1)
         self.assertFalse(result['guided']['receivedGemma'])
 
+    def test_small_text_retry_only_runs_after_an_abstention_on_small_label_text(self):
+        def recognizer_for(threshold):
+            recognizer = self.guided_recognizer('unused')
+            recognizer.metadata['policy']['smallTextRetryBelowPx'] = threshold
+            class Reader:
+                calls = 0
+                def readtext(self, image, **kwargs):
+                    # Only a large upscale of the 20px label line resolves the full model.
+                    self.calls += 1
+                    text = 'Intel Core i5-12400F' if image.shape[1] >= 600 else 'Intel Core i5-1240'
+                    return [([[20, 20], [100, 20], [100, 40], [20, 40]], text, 0.99)]
+            recognizer.reader = Reader()
+            return recognizer
+        recognizer = recognizer_for(25)
+        result = recognizer.recognize(Image.new('RGB', (200, 100)))
+        self.assertTrue(result['accepted'])
+        self.assertEqual(result['model'], 'i5-12400F')
+        self.assertTrue(result['smallTextRetry'])
+        self.assertNotIn('focusedOcrMaxScale', recognizer.metadata['policy'])
+        recognizer = recognizer_for(15)
+        self.assertFalse(recognizer.recognize(Image.new('RGB', (200, 100)))['accepted'])
+        recognizer = recognizer_for(None)
+        self.assertFalse(recognizer.recognize(Image.new('RGB', (200, 100)))['accepted'])
+
+    def test_box_rotation_retry_is_gated_and_capped(self):
+        def recognizer_for(**policy):
+            recognizer = self.guided_recognizer('unused')
+            recognizer.metadata['policy'].update(rotationRetry='boxes', rotationRetryGate=True, **policy)
+            class Reader:
+                def readtext(self, image, **kwargs):
+                    # Sideways label: only reading each box turned resolves the model.
+                    turned = bool(kwargs.get('rotation_info'))
+                    text, score = ('Intel Core i5-12400F', 0.99) if turned else ('lntel Cnre', 0.4)
+                    return [([[20, 10], [40, 10], [40, 90], [20, 90]], text, score)]
+            recognizer.reader = Reader()
+            return recognizer
+        result = recognizer_for().recognize(Image.new('RGB', (200, 100)), 'Category: CPU\nModel: unknown')
+        self.assertTrue(result['accepted'])
+        self.assertEqual(result['model'], 'i5-12400F')
+        # No Gemma CPU observation, or a photo over the text-box cap, keeps the abstention.
+        self.assertFalse(recognizer_for().recognize(Image.new('RGB', (200, 100)))['accepted'])
+        self.assertFalse(recognizer_for(rotationRetryMaxBoxes=0).recognize(Image.new('RGB', (200, 100)), 'Category: CPU')['accepted'])
+
     def test_direct_answers_require_clear_ocr_and_preserve_physical_coordinates(self):
         policy = {'topK': 1, 'ocrMinConfidence': 0.3, 'enabled': True}
         for score in [0.3, 0.6, 0.84]:

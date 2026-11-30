@@ -1,0 +1,51 @@
+[
+  {
+    "id": "h7b09-037-i01",
+    "label": "i5-14400F",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i5-14400F",
+      "sspec": "SRN47",
+      "fpo": "X349M600"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b09-038-i02",
+    "label": "i9-13900K",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i9-13900K",
+      "sspec": "SRMBH",
+      "fpo": "X243K013"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b09-055-i01",
+    "label": "R5-4500",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-4500",
+      "opn": "100-000000644",
+      "batch": "2245SUS",
+      "serial": "9ACF359M40065"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  }
+]

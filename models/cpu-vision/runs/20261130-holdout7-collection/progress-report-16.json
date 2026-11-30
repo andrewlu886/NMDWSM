@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-30T04:17:30.233034+00:00",
+  "humanReviewedUniqueIds": 190,
+  "target": 190,
+  "initialScreeningPercent": 100,
+  "newCandidatesThisTurn": 5,
+  "mainCoreCategories": {
+    "散片": 50,
+    "盒裝": 50
+  },
+  "challenge": {
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "borderlineSeparate": 3,
+  "nativeQaPending": 24,
+  "preflight": "preflight-23.json",
+  "remaining": [
+    "24 earlier candidates need native-size QA",
+    "Complete source/listing/unit identity and gallery verification",
+    "Final selection, copy receipts, protected diff, Claude review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "collectionComplete": false,
+  "note": "190 is a preliminary candidate count, not final acceptance or inference readiness."
+}

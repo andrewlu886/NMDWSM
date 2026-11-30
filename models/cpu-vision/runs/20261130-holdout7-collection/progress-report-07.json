@@ -1,0 +1,35 @@
+{
+  "time": "2026-11-29T19:24:50.385156+00:00",
+  "coreCandidateCount": 136,
+  "rawHumanReviewedUniqueIds": 141,
+  "borderlineCount": 2,
+  "addedSinceLastReport124": 12,
+  "preliminaryPercent": 71.6,
+  "target": 190,
+  "buckets": {
+    "main-core": 55,
+    "notLegibleSupportedCpu-core": 21,
+    "nonCpu-core": 30,
+    "unsupportedCpu-core": 30
+  },
+  "mainCategories": {
+    "盒裝": 26,
+    "散片": 29
+  },
+  "preflightRecord": "preflight-09.json",
+  "inFlight": {
+    "session": 63702,
+    "input": "fetch-input-07.json",
+    "output": "fetch-output-07.json",
+    "images": 332
+  },
+  "nextReview": "batch07 photos after h7b07-046; review-07b covers first 80 new images. Build next contact-sheet input excluding review-07a and review-07b IDs.",
+  "pendingChecks": [
+    "remaining native-size confirmation",
+    "manual cross-listing identity/source audit",
+    "finish collection and final dedup",
+    "Claude review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false
+}

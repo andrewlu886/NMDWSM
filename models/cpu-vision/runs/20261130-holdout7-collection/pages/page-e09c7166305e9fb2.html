@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<title>Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - Vyškov | Bazoš.cz</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="description" content="Inzerát č. 227111301: Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5, Cena: 42 000 Kč, Lokalita: Vyškov. Popis: Prodávám výkonné herní PC v."><meta property="og:image" content="https://www.bazos.cz/img/1/301/227111301.jpg"><meta property="og:title" content="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - Vyškov">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bazos.cz">
+<meta property="og:description" content="Inzerát č. 227111301: Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5, Cena: 42 000 Kč, Lokalita: Vyškov. Popis: Prodávám výkonné herní PC v.">
+<link rel="canonical" href="https://pc.bazos.cz/inzerat/227111301/prodam-herni-pc-ryzen-7-7800x3d-rtx-5070-32-gb-ddr5.php"><meta property="fb:admins" content="1055875657">
+<meta name="ROBOTS" content="max-image-preview:large">
+<link rel="preload" as="image" href="https://www.bazos.cz/img/1/301/227111301.jpg"><link rel="stylesheet" href="https://www.bazos.cz/bazos71s.css" type="text/css"><link rel="preload" as="image" href="https://www.bazos.cz/obrazky/bazos.svg">
+<link rel="stylesheet" href="https://www.bazos.cz/bazosprint.css" type="text/css" media="print">
+<link rel="icon" href="https://www.bazos.cz/favicon.svg" type="image/svg+xml">
+<link rel="icon" HREF="https://www.bazos.cz/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="https://www.bazos.cz/apple-touch-icon.png">
+<script async src="https://fundingchoicesmessages.google.com/i/pub-3645948300403337?ers=1"></script><script>(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
+<script>
+var xhr = new XMLHttpRequest();
+var naseptavac_value = '';
+function naseptavac(value) {
+  if (value=='')  {
+  	naseptavac_value = '';
+  	document.getElementById('vysledek').innerHTML='';
+  	}
+else {
+	if (naseptavac_value == value) {
+		return false;
+	}
+	naseptavac_value = value;
+	setTimeout(function () {
+		if (naseptavac_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavac_value == value){
+				document.getElementById('vysledek').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggest.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('rubnas=PC&catnas=12&qnas='+encodeURIComponent(naseptavac_value));
+	}, 250);
+}
+}
+
+var naseptavacpsc_value = '';
+function naseptavacpsc(value) {
+  if (value=='')  {
+  	naseptavacpsc_value = '';
+  	document.getElementById('vysledekpsc').innerHTML='<table cellpadding=\"3\" cellspacing=\"0\" class=\"tablenaspsc\"><tr><td class=\"act\" onclick=\"getLocation();\"><b>Inzeráty v okolí</b></td></tr></table>';
+  	}
+else {
+	if (naseptavacpsc_value == value) {
+		return false;
+	}
+	naseptavacpsc_value = value;
+	setTimeout(function () {
+		if (naseptavacpsc_value != value) {
+			return false;
+		}
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4 && naseptavacpsc_value == value){
+				document.getElementById('vysledekpsc').innerHTML = this.responseText;
+			}
+ 		 };
+		xhr.open("POST", '/suggestpsc.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('qnaspsc='+encodeURIComponent(naseptavacpsc_value));
+	}, 250);
+}
+}
+
+function getLocation() {
+if (navigator.geolocation) {navigator.geolocation.getCurrentPosition(showPosition);}
+else {document.getElementById('hlokalita').value = '';}
+}
+function showPosition(position) {
+		xhr.onreadystatechange = function() {
+ 		 if (this.readyState == 4){
+				document.getElementById('hlokalita').value = this.responseText;
+				document.forms['formt'].submit();
+			}
+ 		 };
+		xhr.open("POST", '/zip.php');
+		xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+		xhr.send('latitude='+encodeURIComponent(position.coords.latitude)+'&longitude='+encodeURIComponent(position.coords.longitude));
+}
+
+function favouriteadd(value,params,obradresa) {
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4 && this.status == 200){
+				document.getElementById('favour').innerHTML = this.responseText;
+				document.getElementById('obrfavour').src = obradresa;
+			}
+  };
+xhr.open("POST", value);
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send(params);
+}
+
+function odeslatrequest(value,params,overvalue) {
+xhr.onreadystatechange = function() {
+  if (this.readyState == 4){
+				document.getElementById(overvalue).innerHTML = this.responseText;
+			}
+  };
+xhr.open("POST", value);
+xhr.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+xhr.send(params);
+}
+function odeslatakci(postaction,value1,value2,value3) {
+document.getElementById('postaction').value = postaction;
+document.getElementById("postv1").value = value1;
+document.getElementById("postv2").value = value2;
+document.getElementById("postv3").value = value3;
+document.formaction.submit();
+}
+</script>
+<script src="https://www.bazos.cz/flickity2.js"></script></head>
+
+<body>
+
+
+<div class="sirka">
+<div class="listalogor">
+<div class="listalogol"><a href="https://www.bazos.cz/" title="Bazos.cz - Inzerce, bazar"><img src="https://www.bazos.cz/obrazky/bazos.svg" width="199" height="34" alt="Bazos.cz - Inzerce, inzeráty"></a></div>
+<div class="listalogom"><b>... bazar pro každého</b></div>
+<div class="listalogop"><a href="https://www.bazos.cz/oblibene.php"><b>Oblíbené inzeráty</b></a> <a href="https://www.bazos.cz/moje-inzeraty.php"><b>Moje inzeráty</b></a> <a href="https://www.bazos.cz/pridat-inzerat.php#PC"><b><span class=pridati>Přidat inzerát</span></b></a></div>
+</div>
+<form name="formt" id="formt" method=get action=/>
+<div class="listah">
+<div class="rubriky">
+<b>
+Co: <span class=vysokoli><span id="vysledek"></span><input type="search" onkeyup="naseptavac(this.value);" id=hledat name=hledat size="17" maxlength="256" value="" autocomplete="off" title="Co? Vyhledávaný výraz"></span>
+
+<select name="rubriky" onchange='this.form.submit();' title="Vyber rubriku">
+<option value="www">Všechny rubriky</option>
+<option value="auto">Auto</option><option value="deti">Děti</option><option value="dum">Dům a zahrada</option><option value="elektro">Elektro</option><option value="foto">Foto</option><option value="hudba">Hudba</option><option value="knihy">Knihy</option><option value="mobil">Mobily</option><option value="motorky">Motorky</option><option value="nabytek">Nábytek</option><option value="obleceni">Oblečení</option><option value="pc" selected>PC</option><option value="prace">Práce</option><option value="reality">Reality</option><option value="sluzby">Služby</option><option value="sport">Sport</option><option value="stroje">Stroje</option><option value="vstupenky">Vstupenky</option><option value="zvirata">Zvířata</option><option value="ostatni">Ostatní</option></select>
+
+Lokalita: <span class=vysokolipsc><span id="vysledekpsc"></span><input type="search" name="hlokalita" id="hlokalita" onkeyup="naseptavacpsc(this.value);" onclick="naseptavacpsc(this.value);" value="" size="4" maxlength="25" autocomplete="off" title="Kde? PSČ (místo)" style="-webkit-appearance: none;"></span>
+Okolí: <input name="humkreis" title="Okolí v km" value="25" size="3" style="width: 25px;"> km
+Cena od: <input name=cenaod title="Cena od Kč" maxlength="12" size="5" value=""> - do: <input name=cenado title="Cena do Kč" maxlength="12" size="5" value=""> Kč <input type="submit" name="Submit" value="Hledat">
+<input type="hidden" name="order" id="order"><input type="hidden" name="crp" id="crp"><input type="hidden" id="kitx" name="kitx" value="ano"></b>
+</div>
+</div>
+</form>
+<div class="drobky"><a href="https://www.bazos.cz/" title="Inzerce Bazoš">Hlavní stránka</a>  > <a href="https://pc.bazos.cz/">PC</a> > <a href="https://pc.bazos.cz/pc/">PC, Počítače</a> > <b>Inzerát č. 227111301</b></div>
+<br>
+
+
+<div class="flexmain"><div class="menuleft"><div class="nadpismenu">Kategorie</div>
+<div class="barvalmenu">
+<div class="barvaleva">
+<a href="/cd/" >DVD, Blu-ray mechaniky</a>
+<a href="https://foto.bazos.cz/">Fotoaparáty</a>
+<a href="/gps/" >GPS navigace</a>
+<a href="/graficka/" >Grafické karty</a>
+<a href="/hdd/" >Hard disky, SSD</a>
+<a href="/playstation/" >Herní konzole</a>
+<a href="/volanty/" >Herní zařízení</a>
+<a href="/hry/" >Hry</a>
+<a href="/chladic/" >Chladiče</a>
+<a href="/klavesnice/" >Klávesnice</a>
+<a href="/kopirka/" >Kopírovací stroje</a>
+<a href="/monitor/" >LCD monitory</a>
+<a href="https://mobil.bazos.cz/">Mobilní telefony</a>
+<a href="/modem/" >Modemy</a>
+<a href="/mys/" >Myši</a>
+<a href="/notebook/" >Notebooky</a>
+<a href="/pamet/" >Paměti</a>
+<a href="/pc/"  id=zvyraznenikat>PC, Počítače</a>
+<a href="/procesor/" >Procesory</a>
+<a href="/sit/" >Síťové prvky</a>
+<a href="/scaner/" >Scanery</a>
+<a href="/case/" >Skříně, zdroje</a>
+<a href="/software/" >Software</a>
+<a href="/spotrebni/" >Spotřební materiál</a>
+<a href="/tablet/" >Tablety, E-čtečky</a>
+<a href="/tiskarna/" >Tiskárny</a>
+<a href="/wifi/" >Wireless, WiFi</a>
+<a href="/motherboard/" >Základní desky</a>
+<a href="/ups/" >Záložní zdroje</a>
+<a href="/sound/" >Zvukové karty</a>
+<a href="/ostatni/" >Ostatní</a>
+</div></div>
+
+<br><div class="mobilskryt" style="text-align: center;">
+<a style="font-size: 13px;text-decoration: none;color:#000000;" href="https://www.jasminka.cz/kniha/jiri-janca-josef-a-zentrich-herbar-lecivych-rostlin-komplet-1-7dil.html" target="_blank" rel=”nofollow”><b>Knihkupectví Jasmínka</b><br>
+<span style="font-size: 13px;text-decoration: none;color:#ff6600;">
+<span style="color:#000000;">Jiří Janča, Josef A. Zentrich:</span> Herbář léčivých rostlin - komplet 1.-7.díl<br><img src="https://www.jasminka.cz/images/v/herbarcv.jpg" width="100" alt="Knihkupectví Jasmínka" title="Knihkupectví Jasmínka" style="border: 1px solid Black;margin: 4px;">
+<br>
+<img src="https://www.bazos.cz/kosik.svg" alt="Jasminka" height="22" style="border: 0px;"> koupit</span></a></div>
+
+</div><div class="maincontent">
+
+
+<div class="listainzerat inzeratyflex">
+<div class="inzeratydetnadpis"><H1 class=nadpisdetail>Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5</H1><span class=velikost10> - [29.11. 2026]</span></div>
+<div class="inzeratydetdel"><span onclick="odeslatakci('edit','227111301','pc');return false;" class="paction">Smazat/ Upravit/ Topovat</span></div>
+</div><br><div class="fliobal"><div class="carousel"><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/1/301/227111301.jpg" src="https://www.bazos.cz/img/1/301/227111301.jpg" width="384" height="600" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/2/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 2"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/3/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 3"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/4/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 4"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/5/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 5"></div><div class="carousel-cell"><img class="carousel-cell-image" data-flickity-lazyload="https://www.bazos.cz/img/6/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 6"></div></div><div class="flinavigace" id="nahledy1"><img onmouseover="flkty.select(0, false, true );" src="https://www.bazos.cz/img/1t/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 1" class="obrazekflithumb"><br><img onmouseover="flkty.select(1, false, true );" src="https://www.bazos.cz/img/2t/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 2" class="obrazekflithumb"><br><img onmouseover="flkty.select(2, false, true );" src="https://www.bazos.cz/img/3t/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 3" class="obrazekflithumb"><br><img onmouseover="flkty.select(3, false, true );" src="https://www.bazos.cz/img/4t/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 4" class="obrazekflithumb"><br><img onmouseover="flkty.select(4, false, true );" src="https://www.bazos.cz/img/5t/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 5" class="obrazekflithumb"><br></div><div class="flinavigace" id="nahledy2"><img onmouseover="flkty.select(5, false, true );" src="https://www.bazos.cz/img/6t/301/227111301.jpg" alt="Prodám herní PC – Ryzen 7 7800X3D, RTX 5070, 32 GB DDR5 - 6" class="obrazekflithumb"><br></div></div><script>var flkty = new Flickity( '.carousel', {fullscreen: true,lazyLoad: 1,wrapAround: true,adaptiveHeight: true});</script>
+<div class=popisdetail>Prodávám výkonné herní PC v dobrém stavu. Je plně funkční a v klidu má nízké teploty. Zvládne všechny nové hry ve vysokých detailech, i na QHD a ultrawide monitorech.<br>
+<br>
+Sestava:<br>
+<br>
+	•	Procesor: AMD Ryzen 7 7800X3D (8 jader, jeden z nejlepších herních procesorů)<br>
+	•	Grafika: NVIDIA GeForce RTX 5070 12 GB (Infinity)<br>
+	•	RAM: 32 GB DDR5 Patriot Viper Venom, 6000 MHz CL30<br>
+	•	Úložiště: 1 TB M.2 NVMe SSD Samsung 990 EVO Plus<br>
+	•	Základní deska: Gigabyte B650 Eagle<br>
+	•	Chlazení: NZXT Kraken Elite V2, vodník s LCD displejem (ukazuje teploty CPU a GPU)<br>
+	•	Zdroj: ADATA XPG Kyber 850 W (80+ Gold), s rezervou i na silnější grafiku<br>
+	•	Skříň: darkFlash s proskleným bokem a RGB ventilátory vepředu<br>
+	•	Systém: Windows 11 Home<br>
+<br>
+Komponenty jsou koupené na Alze, doklady k nim mám.<br>
+<br>
+PC prodávám bez monitoru, myši a klávesnice.<br>
+<br>
+Cena: 42 000 Kč, cena k jednání<br>
+Předání: pouze osobně v Zelené Hoře a okolí, PC neposílám.<br>
+<br>
+V případě zájmu pište.</div><br>
+<table width="100%" cellpadding="5" cellspacing="0">
+<tr><td width="35%" valign=top class=listadvlevo>
+<table width="*" cellpadding="0" cellspacing="1">
+<tr><td height="22px" width="25%">Jméno:<br><br></td><td colspan=2><b><span onclick="odeslatakci('rating','22532525','22856695','Maty%C3%A1%C5%A1');return false;" class="paction">Matyáš</span></b><br><br></td></tr>
+<tr id="overlaytel"><td height="22px" width="25%">Telefon:<br><br></td><td colspan=2><span class=teldetail onclick="odeslatrequest('/ad-phone.php','idi=227111301&idphone=22856695','overlaytel');"><span style="white-space: nowrap;">777... zobraz číslo</span></span><br><br></td></tr>
+<tr><td height="22px" width="25%">Lokalita:</td><td width="9%"><img src="https://www.bazos.cz/obrazky/map.svg" alt="Mapa" height="17"></td><td><a href="https://www.google.com/maps/place/49.320646,17.034645/@49.320646,17.034645,12z/data=!4m2!3m1!1s0x0:0x0" title="Přibližná lokalita" rel="nofollow">683 21</a> <a href="https://pc.bazos.cz/inzeraty/pustim%C4%9B%C5%99/68321/">Vyškov</a></td></tr>
+<tr><td height="22px" width="25%"><br>Vidělo:</td><td colspan=2><br>6 lidí</td></tr>
+<tr><td height="22px" width="25%"><br>Cena:</td><td colspan=2><br><b><span translate="no">  42 000 Kč</span></b></td></tr>
+</table>
+</td>
+
+<td width="*" valign=top class=listadvpravo>
+
+<table cellpadding="0" cellspacing="1">
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/user.svg" alt="Uživatel" height="17"></td><td><form name="formaction" method="post" style="display: inline;"><input type="hidden" id="postaction" name="postaction" value=""><input type="hidden" id="postv1" name="postv1" value=""><input type="hidden" id="postv2" name="postv2" value=""><input type="hidden" id="postv3" name="postv3" value=""></form>
+<span onclick="odeslatakci('rating','22532525','22856695','Maty%C3%A1%C5%A1');return false;" class="paction">Všechny inzeráty a hodnocení uživatele</span></td></tr>
+<tr><td height="22px"><img id="obrfavour" src="https://www.bazos.cz/obrazky/favourite.svg" alt="Oblíbené" height="18"></td><td><span id="favour"><a href="https://www.bazos.cz/oblibene.php" rel="nofollow">Přidat do oblíbených</a></span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/spam.svg" alt="Spam" height="17"></td><td><span onclick="odeslatakci('spam','227111301');return false;" class="paction">Označit špatný inzerát</span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/miscat.svg" alt="Chybná kategorie" height="17"></td><td><span onclick="odeslatakci('category','227111301');return false;" class="paction">Označit chybnou kategorii inzerátu</span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/print.svg" alt="Tisk" height="17"></td><td><a href="#" onclick="window.print()">Vytisknout inzerát</a></td></tr>
+<tr><td height="22px"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpc.bazos.cz%2Finzerat%2F227111301%2Fprodam-herni-pc-ryzen-7-7800x3d-rtx-5070-32-gb-ddr5.php" target="_blank" rel="nofollow"><img src="https://www.bazos.cz/obrazky/facebook.svg" alt="Facebook" height="22"></a></td><td><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpc.bazos.cz%2Finzerat%2F227111301%2Fprodam-herni-pc-ryzen-7-7800x3d-rtx-5070-32-gb-ddr5.php" target="_blank" rel="nofollow">Sdílejte na Facebooku</a></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/mail.svg" alt="Mail" height="17"></td><td><span onclick="odeslatakci('recommend','227111301');return false;" class="paction">Doporučit kamarádovi</span></td></tr>
+<tr><td height="22px"><img src="https://www.bazos.cz/obrazky/similar.svg" alt="Podobné" height="17"></td><td><a href="https://pc.bazos.cz/inzeraty/hern%C3%AD-pc/">Vyhledat podobné inzeráty</a></td></tr>
+</table>
+
+</td></tr>
+</table>
+<br>
+
+<script>
+function nahledy() {
+  var na1 = document.getElementById("nahledy1");
+  var na2 = document.getElementById("nahledy2");
+  var na3 = document.getElementById("nahledy3");
+  var na4 = document.getElementById("nahledy4");
+  if (na1.style.display === "none") {
+    na1.style.display = "block";
+    na2.style.display = "block";
+    na3.style.display = "none";
+    na4.style.display = "none";
+  } else {
+    na1.style.display = "none";
+    na2.style.display = "none";
+    na3.style.display = "block";
+    na4.style.display = "block";
+  }
+}
+</script>
+
+
+<div class="kontaktniformular"><div class="oranzovy" id="overlaymail"><b>Kontaktovat inzerenta emailem</b><br><br>
+Kontaktovat emailem může pouze ověřený uživatel.<br>
+<br>
+Vaše telefonní číslo <span class="ztop">*</span><br>
+<input type="text" name="teloverit2" id="teloverit2" maxlength="30" autocomplete="off" onkeydown="if (event.keyCode == 13) odeslatrequest('/ad-mail.php','idi=227111301&teloverit='+encodeURIComponent(document.getElementById('teloverit2').value),'overlaymail');">
+<br><br>
+<button type="button" id="mailbutton" onclick="odeslatrequest('/ad-mail.php','idi=227111301&teloverit='+encodeURIComponent(document.getElementById('teloverit2').value),'overlaymail');">Odeslat</button>
+</div></div>
+
+
+<br>
+
+<div class="podobne">
+<div id="container_one"></div><br><br><div class="listainzerat"><span onclick="odeslatakci('rating','22532525','22856695','Maty%C3%A1%C5%A1');return false;" class="paction">Další inzeráty uživatele</span></div>
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227085219/prodam-zakriveny-herni-monitor-hp-x27c-27-165-hz.php"><img src="https://www.bazos.cz/img/1t/219/227085219.jpg" class="obrazek" alt="Prodám zakřivený herní monitor HP X27c – 27&quot;, 165 Hz" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227085219/prodam-zakriveny-herni-monitor-hp-x27c-27-165-hz.php">Prodám zakřivený herní monitor HP X27c – 27&quot;, 165 Hz</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodávám herní monitor HP X27c v dobrém stavu, plně funkční, bez vadných pixelů. Šetrně používaný, bez poškrábání.
+
+Parametry:
+
+	•	Úhlopříčka 27", zakřivený, zakřivení 1500R
+	•	Rozlišení Full HD (1920 × 1080)
+	•	Obnovovací frekvence 165 Hz, odezva 1  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  2 500 Kč</span></b></div>
+<div class="inzeratylok">Vyškov<br>683 21</div>
+<div class="inzeratyview">52 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227085219');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227085219');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22532525','22856695','Maty%C3%A1%C5%A1');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227085219','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/226987737/moza-r3-direct-drive-volant-pedaly-spojka-sr-p-lite.php"><img src="https://www.bazos.cz/img/1t/737/226987737.jpg?t=1795974143" class="obrazek" alt="MOZA R3 Direct Drive volant + pedály + spojka SR-P Lite" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/226987737/moza-r3-direct-drive-volant-pedaly-spojka-sr-p-lite.php">MOZA R3 Direct Drive volant + pedály + spojka SR-P Lite</a></span><span class=velikost10> - [26.11. 2026]</span><br>
+<div class=popis>Prodám kompletní direct drive sadu MOZA R3 Bundle (PC) + přikoupený spojkový pedál SR-P Lite. Plně funkční, bez technických vad. Základna má drobné kosmetické oděrky od používání (viz fotky), na funkci to nemá žádný vliv. Kupováno na Alze.
+
+Obsah:
+
+	 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  5 000 Kč</span></b></div>
+<div class="inzeratylok">Vyškov<br>683 21</div>
+<div class="inzeratyview">244 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','226987737');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','226987737');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22532525','22856695','Maty%C3%A1%C5%A1');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','226987737','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+<br><br>
+<div class="listainzerat">Podobné inzeráty</div>
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227110747/ryzen-9-5900x16gbm2-1tbmsi-rtx-3070-ventus-3x-oc-8g.php"><img src="https://www.bazos.cz/img/1t/747/227110747.jpg?t=1795976070" class="obrazek" alt="Ryzen 9 5900X,16GB,M.2 1TB,MSI RTX 3070 Ventus 3X OC 8G" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227110747/ryzen-9-5900x16gbm2-1tbmsi-rtx-3070-ventus-3x-oc-8g.php">Ryzen 9 5900X,16GB,M.2 1TB,MSI RTX 3070 Ventus 3X OC 8G</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Dobrý den,
+
+prodám výkonný herní PC, který bez problémů zvládne všechny aktuální herní tituly a to jak ve FullHD, tak i ve 2K rozlišení.
+V pc je Win 11 Pro. PC je plně funkční a připravený k používání. Jen zapnou a bavit se. 
+RGB osvětlení se dá  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  24 600 Kč</span></b></div>
+<div class="inzeratylok">Uherské Hradiště<br>686 03</div>
+<div class="inzeratyview">25 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227110747');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227110747');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19087400','19090301','Radek');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227110747','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227110075/herni-pc-rx-9070-xt-ryzen-9600x-32gb-ddr5-zaruka.php"><img src="https://www.bazos.cz/img/1t/075/227110075.jpg" class="obrazek" alt="Herní PC – RX 9070 XT / Ryzen 9600X / 32GB DDR5 / ZÁRUKA" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227110075/herni-pc-rx-9070-xt-ryzen-9600x-32gb-ddr5-zaruka.php">Herní PC – RX 9070 XT / Ryzen 9600X / 32GB DDR5 / ZÁRUKA</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Výkonná a moderní herní sestava vhodná pro hraní ve 1440p (někde i 4K) na ultra detaily bez kompromisů.
+Sestaveno z nových a kvalitních komponent, ideální i pro náročnější práci.
+
+✅ Ihned k odběru
+📄 Faktura + záruka 2 roky
+🔇 Velmi tichý chod
+🌡️ ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  49 990 Kč</span></b></div>
+<div class="inzeratylok">Frýdek - Místek<br>738 01</div>
+<div class="inzeratyview">31 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227110075');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227110075');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','0','19138547','PixelAssembly');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227110075','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227108471/herni-pc.php"><img src="https://www.bazos.cz/img/1t/471/227108471.jpg" class="obrazek" alt="Herní pc" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227108471/herni-pc.php">Herní pc</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodám výkonný herní pc
+DEEPCOOL CG530 4F černá (pc case) 
+GIGABYTE B650 eagle (základní deska)
+AMD Ryzen 5 7600 (procesor)
+DEEPCOOL AK400 digit se (chladič)
+Kingston fury 2x8gb cl30 6000Mhz DDR5 (ramky)
+GIGABYTE NVIDIA GeForce RTX 5060 GAMING  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  48 999 Kč</span></b></div>
+<div class="inzeratylok">Karviná<br>735 41</div>
+<div class="inzeratyview">34 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227108471');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227108471');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22713460','23053675','Martin');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227108471','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227106338/vykonne-herni-pc-jako-darek-pod-stromecek.php"><img src="https://www.bazos.cz/img/1t/338/227106338.jpg?t=1795969702" class="obrazek" alt="Výkonné herní PC jako dárek pod stromeček" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227106338/vykonne-herni-pc-jako-darek-pod-stromecek.php">Výkonné herní PC jako dárek pod stromeček</a></span><span class=velikost10> - <span title="TOP 1x Platí do 6.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>AMD Ryzen 5 9600X (6 jader, 12 vláken, base clock 3,9 Ghz, boost clock 5,4 GHz, TDP 65W) 
+MB GIGABYTE B850 EAGLE WIFI7 ICE - socket AMD AM5, rozměr ATX, 4× DDR5, 8200MHz (OC), 4× PCIe x16, 4× SATA III, 3× M.2, RJ-45 (LAN) 2,5Gbps, 2× USB 3.2 Gen 2,  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  24 990 Kč</span></b></div>
+<div class="inzeratylok">Praha - západ<br>254 01</div>
+<div class="inzeratyview">62 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227106338');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227106338');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19593718','19658714','Alexandr');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227106338','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227105186/herni-pc-ryzen-7-5700x-rtx-4070-16gb-1tb-ssd.php"><img src="https://www.bazos.cz/img/1t/186/227105186.jpg" class="obrazek" alt="Herní PC | Ryzen 7 5700x, RTX 4070, 16GB, 1TB SSD" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227105186/herni-pc-ryzen-7-5700x-rtx-4070-16gb-1tb-ssd.php">Herní PC | Ryzen 7 5700x, RTX 4070, 16GB, 1TB SSD</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodám parádní herní počítač, který si poradí s každou hrou. Díky kvalitnímu chlazení má PC velmi dobré teploty a je i velmi tichý. Na PC je předinstalován Windows 11 se všemi ovladači, vše je tak rovnou připraveno ke hraní.
+
+Kód: PC277
+
+Specifik ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  31 990 Kč</span></b></div>
+<div class="inzeratylok">Praha 4<br>140 00</div>
+<div class="inzeratyview">49 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227105186');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227105186');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','21286375','19469707','Ond%C5%99ej');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227105186','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227104499/herni-pc-ryzen-7-9700x-rtx-5060-ti-16gb-32gb-ddr5-7200.php"><img src="https://www.bazos.cz/img/1t/499/227104499.jpg?t=1795967561" class="obrazek" alt="Herní PC Ryzen 7 9700X | RTX 5060 Ti 16GB | 32GB DDR5 7200 |" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227104499/herni-pc-ryzen-7-9700x-rtx-5060-ti-16gb-32gb-ddr5-7200.php">Herní PC Ryzen 7 9700X | RTX 5060 Ti 16GB | 32GB DDR5 7200 |</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodám výkonné herní PC v bílém provedení, sestavené z kvalitních značkových komponent zakoupených na Alze. Počítač je používaný cca 1,5 roku, šetrně, plně funkční, bez jakýchkoliv vad. Vhodný na hraní ve 1440p, streamování, střih videa i náročnější  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  51 990 Kč</span></b></div>
+<div class="inzeratylok">Praha 9<br>190 00</div>
+<div class="inzeratyview">73 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227104499');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227104499');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22708380','23046871','Ihnat');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227104499','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227104422/herni-sestava-zaruka-22-mes.php"><img src="https://www.bazos.cz/img/1t/422/227104422.jpg?t=1795967350" class="obrazek" alt="Herní sestava + záruka 22 měs." width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227104422/herni-sestava-zaruka-22-mes.php">Herní sestava + záruka 22 měs.</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Kompletní GAMING SETUP – RTX 5070 Ti 16GB | Ryzen 7 7800X3D | ASUS ROG 240Hz | TOP STAV
+
+Prodám kompletní prémiový herní setup ve špičkovém stavu. Veškeré vybavení je plně funkční a udržované. Sestava je ideální pro náročné hráče, hraní ve 2K i 4K, ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  80 000 Kč</span></b></div>
+<div class="inzeratylok">Zlín<br>763 26</div>
+<div class="inzeratyview">59 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227104422');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227104422');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','22707149','23046733','Pavel');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227104422','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227104366/vykonny-herni-pc-i5-14400f32gb-ramrtx-5060-ti-16gb1tb-ssd.php"><img src="https://www.bazos.cz/img/1t/366/227104366.jpg?t=1795966528" class="obrazek" alt="VÝKONNÝ HERNÍ PC I5 14400F/32GB RAM/RTX 5060-TI 16GB/1TB SSD" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227104366/vykonny-herni-pc-i5-14400f32gb-ramrtx-5060-ti-16gb1tb-ssd.php">VÝKONNÝ HERNÍ PC I5 14400F/32GB RAM/RTX 5060-TI 16GB/1TB SSD</a></span><span class=velikost10> - <span title="TOP 1x Platí do 6.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>PRODÁM TENTO HERNÍ POČÍTAČ ->
+
+Dobrý den,
+
+POČÍTAČ JE VÝKONNÝ A ZVLÁDNE OPRAVDU ÚPLNĚ VŠECHNO S PŘEHLEDEM :) NA QHD IDEÁLNÍ VOLBA :)
+
+HOTOVÝ PC - NEMUSÍTE SE O NIC STARAT :)
+
+POČÍTAČ JE ODZKOUŠEN A PŘIPRAVEN K PRODEJI VČETNĚ ZÁRUKY DO: 30.9.2 ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  33 000 Kč</span></b></div>
+<div class="inzeratylok">Hodonín<br>695 01</div>
+<div class="inzeratyview">47 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227104366');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227104366');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19094076','19097692','ML');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227104366','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227096908/herni-sestava-a-2x-monitor-prislusenstvi.php"><img src="https://www.bazos.cz/img/1t/908/227096908.jpg?t=1795974619" class="obrazek" alt="Herní sestava a 2x monitor + příslušenství" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227096908/herni-sestava-a-2x-monitor-prislusenstvi.php">Herní sestava a 2x monitor + příslušenství</a></span><span class=velikost10> - <span title="TOP 1x Platí do 6.12. 2026" class="ztop">TOP</span> - [29.11. 2026]</span><br>
+<div class=popis>Prodám svou herní sestavu, včetně dvou monitoru, a veškerého příslušenství.
+Pc a vše zakoupeno v jeden den 22.03.2026 takže ještě v záruce a druhy monitor zakoupeny o par měsíců později 01.11.2026 FAKTURY dodám mezi fotky.
+Důvod prodej není čas a p ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  42 000 Kč</span></b></div>
+<div class="inzeratylok">Praha 10<br>109 00</div>
+<div class="inzeratyview">81 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227096908');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227096908');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19245759','19254815','Vl%C3%A1%C4%8Fa');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227096908','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+<div class="inzeraty inzeratyflex">
+<div class="inzeratynadpis"><a href="https://pc.bazos.cz/inzerat/227095030/asus-rog-gr70-9955hx3d-64gb-1tb-rtx-5070.php"><img src="https://www.bazos.cz/img/1t/030/227095030.jpg" class="obrazek" alt="ASUS ROG GR70 - 9955HX3D / 64GB / 1TB / RTX 5070" width="170" height="128"></a>
+<span class=nadpis><a href="https://pc.bazos.cz/inzerat/227095030/asus-rog-gr70-9955hx3d-64gb-1tb-rtx-5070.php">ASUS ROG GR70 - 9955HX3D / 64GB / 1TB / RTX 5070</a></span><span class=velikost10> - [29.11. 2026]</span><br>
+<div class=popis>Prodám výkonný mini herní PC ASUS ROG GR70.
+
+ASUS ROG GR70 MiniPC
+
+CPU: AMD Ryzen 9 9955HX3D Processor, 65W TDP
+RAM: 64GB
+SSD: 1TB M.2 NVMe PCIe
+GPU: NVIDIA RTX 5070 8GB - TGP 100W + 15W Dynamic Boost
+Wifi: Wi-Fi 7(Gig+), Bluetooth 5.4
+LAN:  ...</div><br><br>
+</div>
+<div class="inzeratycena"><b><span translate="no">  47 000 Kč</span></b></div>
+<div class="inzeratylok">Teplice<br>415 01</div>
+<div class="inzeratyview">54 x</div>
+<div class="inzeratyakce">
+<span onclick="odeslatakci('spam','227095030');return false;" class="akce paction">Označit špatný inzerát</span> <span onclick="odeslatakci('category','227095030');return false;" class="akce paction">Chybnou kategorii</span> <span onclick="odeslatakci('rating','19056664','19058104','J.T.');return false;" class="akce paction">Ohodnotit uživatele</span> <span onclick="odeslatakci('edit','227095030','pc');return false;" class="akce paction">Smazat/Upravit/Topovat</span>
+</div>
+</div>
+
+
+</div>
+
+
+</div></div><br>
+
+&copy;2026 Bazoš -  <b>Inzerce, Bazar PC, Počítače</b><br>
+<a href="https://www.bazos.cz/napoveda.php">Nápověda</a>, <a href="https://www.bazos.cz/dotazy.php">Dotazy</a>, <a href="https://www.bazos.cz/hodnoceni.php">Hodnocení</a>, <a href="https://www.bazos.cz/kontakt.php">Kontakt</a>, <a href="https://www.bazos.cz/reklama.php">Reklama</a>, <a href="https://www.bazos.cz/podminky.php">Podmínky</a>, <a href="https://www.bazos.cz/ochrana-udaju.php">Ochrana údajů</a>, <a href="https://www.bazos.cz/rss.php?rub=pc&cat=12">RSS</a>, <form name="formvkm" id="formvkm" method="post" style="display: inline;"><input type="hidden" name="vkm" value="m"><input type="submit" class="vkm" value="Mobilní verze"></form><br>
+
+Inzeráty PC celkem: <b>45873</b>, za 24 hodin: <b>2314</b><br><br>
+<a href="https://www.bazos.cz/mapa-kategorie.php">Mapa kategorií</a>, <a href="https://pc.bazos.cz/mapa-search.php">Nejvyhledávanější výrazy</a>
+<br>
+Země: <a href="https://pc.bazos.cz">Česká republika</a>, <a href="https://pc.bazos.sk">Slovensko</a>, <a href="https://komputer.bazos.pl">Polsko</a>, <a href="https://pc.bazos.at">Rakousko</a>
+<br>
+<br>
+</div>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZW1QTHKBB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NZW1QTHKBB');
+</script>
+
+</body>
+</html>

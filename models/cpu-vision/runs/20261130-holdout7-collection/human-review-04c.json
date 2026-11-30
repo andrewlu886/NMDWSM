@@ -1,0 +1,83 @@
+[
+  {
+    "id": "h7b04-008-i01",
+    "label": "R3-3100",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R3-3100",
+      "opn": "100-000000284",
+      "batch": "BF 1939PGT",
+      "serial": "Y936597P00063"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b04-009-i01",
+    "label": "R5-3400G",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-3400G",
+      "opn": "YD3400C5M4MFH",
+      "batch": "AX 1944PGS",
+      "serial": "9JA8490000309"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b04-017-i01",
+    "label": "R3-3200G",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R3-3200G",
+      "opn": "YD3200C5M4MFH",
+      "batch": "AX 2005SUS",
+      "serial": "9HY5016N00264"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b04-009-i02",
+    "label": "R5-3400G",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b04-009-i01",
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b04-017-i02",
+    "label": "R3-3200G",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b04-017-i01",
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  }
+]

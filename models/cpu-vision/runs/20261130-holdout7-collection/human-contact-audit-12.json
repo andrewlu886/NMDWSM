@@ -1,0 +1,38 @@
+{
+  "contactSheetsViewed": [
+    "sheet-08c-01.jpg",
+    "sheet-08c-02.jpg",
+    "sheet-08c-03.jpg",
+    "sheet-08c-04.jpg",
+    "sheet-08c-05.jpg",
+    "sheet-08c-06.jpg",
+    "sheet-08c-07.jpg",
+    "sheet-08c-08.jpg",
+    "sheet-08c-09.jpg",
+    "sheet-08c-10.jpg",
+    "sheet-08c-11.jpg",
+    "sheet-08c-12.jpg"
+  ],
+  "nativeCandidatesSavedIn": [
+    "human-review-21.json"
+  ],
+  "additionalNativeNotSelected": [
+    {
+      "id": "h7b08-106-i02",
+      "reading": {
+        "model": "i5-12400F",
+        "sspec": "SRL4W",
+        "fpo": "X449M181"
+      },
+      "reason": "i5-12400F already has two main candidates; complete suffix manually verified, not i5-12400."
+    }
+  ],
+  "notSelectedReasons": [
+    "digital identity masks and text overlays",
+    "renders/screenshots/PC assemblies without visible CPU",
+    "source group or main label quota already reached"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "recognitionExecuted": false
+}

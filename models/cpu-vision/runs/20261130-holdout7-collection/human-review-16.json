@@ -1,0 +1,226 @@
+[
+  {
+    "id": "h7b07-047-i01",
+    "label": "R5-5500GT",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5500GT",
+      "opn": "100-000001489"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextPhysicallyCovered": true,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b07-049-i01",
+    "label": "i9-14900KF",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i9-14900KF",
+      "sspec": "SRN49",
+      "fpo": "X422P124"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-054-i02",
+    "label": "R5-8500G",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-8500G",
+      "serial": "9ACE264X30571"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-060-i02",
+    "label": "R7-5700",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-5700",
+      "serial": "9ABF067W30005"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-064-i01",
+    "label": "i9-13900KF",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i9-13900KF"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b07-052-i03",
+    "label": "R5-5600G",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5600G"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b07-067-i01",
+    "label": "i5-12600KF",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i5-12600KF",
+      "sspec": "SRL4U",
+      "fpo": "X147L527"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-067-i03",
+    "label": "i5-12600KF",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i5-12600KF"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "sameUnitAs": "h7b07-067-i01",
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b07-069-i03",
+    "label": "i7-14700K",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-14700K",
+      "sspec": "SRN3X",
+      "fpo": "X438H601"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-077-i02",
+    "label": "R5-5500",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5500",
+      "serial": "9JY8245020204"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-049-i02",
+    "label": "i9-14900KF",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-049-i01",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Exact model is not visible in selected image; confirmed only by the same listing gallery context."
+  },
+  {
+    "id": "h7b07-060-i01",
+    "label": "R7-5700",
+    "category": "盒裝",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-060-i02",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Exact model is not visible in selected image; confirmed only by the same listing gallery context."
+  },
+  {
+    "id": "h7b07-069-i02",
+    "label": "i7-14700K",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-069-i03",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Exact model is not visible in selected image; confirmed only by the same listing gallery context."
+  },
+  {
+    "id": "h7b07-077-i01",
+    "label": "R5-5500",
+    "category": "盒裝",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-077-i02",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Exact model is not visible in selected image; confirmed only by the same listing gallery context."
+  }
+]

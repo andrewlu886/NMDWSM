@@ -1,0 +1,68 @@
+[
+  {
+    "id": "h7b06-109-i01",
+    "label": "R5-9600X",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-9600X",
+      "opn": "100-000001405",
+      "batch": "BY2547PGY",
+      "serial": "9MV4035W50173"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Shipping seal is a physical sticker in the photographed scene, not digital text overlay."
+  },
+  {
+    "id": "h7b06-109-i02",
+    "label": "R5-9600X",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b06-109-i01",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-015-i02",
+    "label": "R9-7950X3D",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b01-015-i01",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b05-058-i02",
+    "label": "i5-14400",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b05-058-i01",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  }
+]

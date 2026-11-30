@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "id": "h7b03-017-i02",
+      "reason": "sourceGroup cap: retain only two photos from this public owner across all buckets"
+    },
+    {
+      "id": "h7b03-025-i02",
+      "reason": "sourceGroup cap: retain only two photos from this public owner across all buckets"
+    },
+    {
+      "id": "h7b04-020-i02",
+      "reason": "dHash 5 / RGB MAE 7.220486111111111 against h7b04-015-i01, and sourceGroup over cap; conservatively exclude despite visibly different model text"
+    },
+    {
+      "id": "h7b07-047-i01",
+      "reason": "sourceGroup already has two retained images; adding this new model would exceed the across-bucket source cap"
+    },
+    {
+      "id": "h7b08-006-i01",
+      "reason": "Source group fril.jp:public-owner:ddb5c5712a7a10ac already has two retained images across all buckets."
+    },
+    {
+      "id": "h7b08-008-i01",
+      "reason": "Same physical CPU as holdout5: complete serial Y988557S40030 / batch 2424PGE documented in 20261128-holdout5-collection/human-review-04a.json. Excluded despite no fingerprint match."
+    },
+    {
+      "id": "h7b08-075-i01",
+      "reason": "Source group fril.jp:public-owner:ddb5c5712a7a10ac already has two retained photographs across all buckets; retain in rejected audit only."
+    }
+  ],
+  "additionalContactSheetDecisions": [
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\human-contact-audit-08.json",
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\human-contact-audit-11.json",
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\human-contact-audit-12.json",
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\human-contact-audit-13.json",
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\human-contact-audit-15.json",
+    "C:\\Users\\leo20\\Documents\\GitHub\\NMDWSM\\models\\cpu-vision\\runs\\20261130-holdout7-collection\\human-contact-audit-16.json"
+  ],
+  "note": "Downloaded but unreviewed or unselected pool files are not asserted eligible. All original files retained."
+}

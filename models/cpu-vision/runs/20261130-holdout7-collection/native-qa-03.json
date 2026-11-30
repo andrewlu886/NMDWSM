@@ -1,0 +1,55 @@
+{
+  "rows": [
+    {
+      "id": "h7b03-011-i02",
+      "nativeInspected": true,
+      "manualRecheck": "confirmed",
+      "note": "Physical Raijintek cooler, packaging and mount; no CPU visible."
+    },
+    {
+      "id": "h7b03-015-i01",
+      "nativeInspected": true,
+      "manualRecheck": "confirmed",
+      "note": "Physical Scythe cooler disassembled with box on ordinary table."
+    },
+    {
+      "id": "h7b03-016-i01",
+      "nativeInspected": true,
+      "manualRecheck": "confirmed",
+      "note": "Physical AVC cooler on white background."
+    },
+    {
+      "id": "h7b01-042-i02",
+      "nativeInspected": true,
+      "manualRecheck": "confirmed",
+      "reading": {
+        "model": "i7-8086K",
+        "sspec": "SRCX5",
+        "fpo": "L805E165"
+      }
+    },
+    {
+      "id": "h7b01-048-i02",
+      "nativeInspected": true,
+      "manualRecheck": "confirmed",
+      "reading": {
+        "model": "R7-1700"
+      },
+      "identityTextUncertain": true
+    },
+    {
+      "id": "h7b01-053-i01",
+      "nativeInspected": true,
+      "manualRecheck": "confirmed",
+      "reading": {
+        "model": "i7-6700",
+        "sspec": "SR2L2",
+        "fpo": "X729C198"
+      }
+    }
+  ],
+  "newCandidates": 0,
+  "recognitionExecuted": false,
+  "frozen": false,
+  "eligibleForModelRun": false
+}

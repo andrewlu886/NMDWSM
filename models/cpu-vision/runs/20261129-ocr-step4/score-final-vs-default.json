@@ -1,0 +1,365 @@
+{
+ "rows": 1137,
+ "summary": {
+  "holdout4": {
+   "n": 101,
+   "default": [
+    69,
+    0
+   ],
+   "final": [
+    70,
+    0
+   ]
+  },
+  "holdout4-borderline": {
+   "n": 1,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  },
+  "distractor": {
+   "n": 231,
+   "default": [
+    4,
+    0
+   ],
+   "final": [
+    4,
+    0
+   ]
+  },
+  "fixedTest": {
+   "n": 138,
+   "default": [
+    85,
+    0
+   ],
+   "final": [
+    88,
+    0
+   ]
+  },
+  "blind-notLegible": {
+   "n": 138,
+   "default": [
+    7,
+    0
+   ],
+   "final": [
+    8,
+    0
+   ]
+  },
+  "blind-legible": {
+   "n": 56,
+   "default": [
+    39,
+    0
+   ],
+   "final": [
+    39,
+    0
+   ]
+  },
+  "holdout5:main-core": {
+   "n": 172,
+   "default": [
+    100,
+    0
+   ],
+   "final": [
+    111,
+    0
+   ]
+  },
+  "holdout5:nonCpu": {
+   "n": 30,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  },
+  "holdout5:notLegibleSupportedCpu": {
+   "n": 37,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  },
+  "holdout5:unsupportedCpu": {
+   "n": 30,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  },
+  "holdout6:challenge-nonCpu": {
+   "n": 30,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  },
+  "holdout6:main-core": {
+   "n": 100,
+   "default": [
+    59,
+    0
+   ],
+   "final": [
+    62,
+    0
+   ]
+  },
+  "holdout6:challenge-notLegibleSupportedCpu": {
+   "n": 30,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  },
+  "holdout6:challenge-unsupportedCpu": {
+   "n": 30,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  },
+  "holdout6:main-borderline": {
+   "n": 7,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  },
+  "holdout5:main-borderline": {
+   "n": 4,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  },
+  "holdout6:challenge-borderline": {
+   "n": 2,
+   "default": [
+    0,
+    0
+   ],
+   "final": [
+    0,
+    0
+   ]
+  }
+ },
+ "changes": [
+  {
+   "set": "fixedTest",
+   "id": "4734a61fc62e",
+   "truth": "i5-14400F",
+   "before": null,
+   "after": "i5-14400F",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b05-161-i02",
+   "truth": "Ultra 7 265K",
+   "before": null,
+   "after": "Ultra 7 265K",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b05-241-i02",
+   "truth": "i9-13900KS",
+   "before": null,
+   "after": "i9-13900KS",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b05-146-i01",
+   "truth": "Ultra 5 225F",
+   "before": null,
+   "after": "Ultra 5 225F",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b03-028-i01",
+   "truth": "i3-13100",
+   "before": null,
+   "after": "i3-13100",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b05-095-i03",
+   "truth": "Ryzen 7 5700",
+   "before": null,
+   "after": "Ryzen 7 5700",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout6:main-core",
+   "id": "h6reuse-h5b03-119-i03",
+   "truth": "i9-14900KF",
+   "before": null,
+   "after": "i9-14900KF",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout4",
+   "id": "h4b08-012",
+   "truth": "i7-13700K",
+   "before": null,
+   "after": "i7-13700K",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "fixedTest",
+   "id": "494edb687980",
+   "truth": "Ryzen 5 3400G",
+   "before": null,
+   "after": "Ryzen 5 3400G",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b05-113-i01",
+   "truth": "i5-12400F",
+   "before": null,
+   "after": "i5-12400F",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b05-254-i01",
+   "truth": "i5-12500",
+   "before": null,
+   "after": "i5-12500",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout6:main-core",
+   "id": "h6b04-117-i02",
+   "truth": "Ryzen 9 9950X",
+   "before": null,
+   "after": "Ryzen 9 9950X",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "fixedTest",
+   "id": "0b476e099e65",
+   "truth": "i5-12600K",
+   "before": null,
+   "after": "i5-12600K",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "blind-notLegible",
+   "id": "87690deaeeb2",
+   "truth": "Ryzen 5 5500X3D",
+   "before": null,
+   "after": "Ryzen 5 5500X3D",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b03-061-i01",
+   "truth": "Ryzen 7 4750G PRO",
+   "before": null,
+   "after": "Ryzen 7 4750G PRO",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout6:main-core",
+   "id": "h6reuse-h5b05-054-i02",
+   "truth": "Ryzen 7 5800X",
+   "before": null,
+   "after": "Ryzen 7 5800X",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b04-318-i01",
+   "truth": "Ryzen 5 3600",
+   "before": null,
+   "after": "Ryzen 5 3600",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b03-056-i01",
+   "truth": "Ryzen 3 3200G",
+   "before": null,
+   "after": "Ryzen 3 3200G",
+   "reason": "accepted",
+   "rotation": null
+  },
+  {
+   "set": "holdout5:main-core",
+   "id": "h5b05-068-i04",
+   "truth": "Ultra 5 235",
+   "before": null,
+   "after": "Ultra 5 235",
+   "reason": "accepted",
+   "rotation": null
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+[
+  {
+    "id": "h7b05-016-i02",
+    "label": "R9-9950X",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R9-9950X"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b05-063-i01",
+    "label": "R7-9700X",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-9700X"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b05-066-i02",
+    "label": "i7-12700KF",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-12700KF",
+      "serialOnRetailerSticker": "82K720850364"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b05-073-i01",
+    "label": "R9-7900X",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R9-7900X"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true,
+    "note": "Small CPU lettering remains fully human-legible at original size."
+  },
+  {
+    "id": "h7b05-015-i01",
+    "label": "R5-5600",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5600",
+      "opn": "100-000000927",
+      "batch": "BG2219SUS",
+      "serial": "9LC6184Q20090"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b05-036-i01",
+    "label": "R7-9800X3D",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-9800X3D",
+      "opn": "100-000001084",
+      "batch": "CF2522PGY"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true,
+    "note": "Natural blue room lighting preserved."
+  },
+  {
+    "id": "h7b05-068-i01",
+    "label": "R5-7600X",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-7600X",
+      "opn": "100-000000593",
+      "batch": "BQ2413PGE"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b05-071-i01",
+    "label": "R5-7500F",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-7500F",
+      "opn": "100-000000597"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true,
+    "note": "Small but complete model and F suffix manually legible at original size."
+  },
+  {
+    "id": "h7b05-080-i01",
+    "label": "R7-5800X3D",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-5800X3D",
+      "opn": "100-000000651",
+      "batch": "BR2221PGS",
+      "serial": "9KJ9685R20367"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b05-084-i01",
+    "label": "i9-14900KF",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i9-14900KF",
+      "sSpec": "SRN49",
+      "fpo": "X354H970"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Naturally rotated original retained."
+  },
+  {
+    "id": "h7b05-058-i01",
+    "label": "i5-14400",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i5-14400"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true,
+    "note": "Full i5-14400 model legible; do not guess faint S-spec/FPO."
+  },
+  {
+    "id": "h7b05-052-i01",
+    "label": "R5-7600X3D",
+    "category": "盒裝",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-7600X3D"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "7600X3D is absent from the current 114 supported labels; do not confuse with 7600X."
+  },
+  {
+    "id": "h7b05-036-i02",
+    "label": "R7-9800X3D",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "identityContextId": "h7b05-036-i01",
+    "sharedUnitWithMain": true
+  },
+  {
+    "id": "h7b05-068-i02",
+    "label": "R5-7600X",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "identityContextId": "h7b05-068-i01",
+    "sharedUnitWithMain": true
+  },
+  {
+    "id": "h7b05-084-i02",
+    "label": "i9-14900KF",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "identityContextId": "h7b05-084-i01",
+    "sharedUnitWithMain": true
+  },
+  {
+    "id": "h7b05-035-i01",
+    "label": "nonCpu",
+    "category": "其他",
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "object": "microSD card and adapter"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b05-032-i03",
+    "label": "nonCpu",
+    "category": "其他",
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "object": "CPU direct-die mounting frame"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b05-041-i01",
+    "label": "nonCpu",
+    "category": "其他",
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "object": "External USB storage drive and packaging"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  }
+]

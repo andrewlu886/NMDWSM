@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-11-30T04:25:16.561825+00:00",
+  "humanReviewedUniqueIds": 190,
+  "target": 190,
+  "initialScreeningPercent": 100,
+  "newCandidatesThisTurn": 0,
+  "nativeQaCompletedThisTurn": 24,
+  "nativeQaPending": 0,
+  "mainCoreCategories": {
+    "散片": 50,
+    "盒裝": 50
+  },
+  "challenge": {
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "borderlineSeparate": 3,
+  "mainUnitGroups": 97,
+  "challengeUnitGroups": 90,
+  "sharedChallengeImagesWithMain": 26,
+  "sourceUnitAudit": "source-unit-audit-01.json",
+  "fingerprintAudit": "dedup-final-check-01.json",
+  "sourceCapViolations": 0,
+  "listingCapViolations": 0,
+  "unitCapViolations": 0,
+  "mainLabelCapViolations": 0,
+  "referenceFingerprintMatches": 0,
+  "candidateFingerprintPairs": 0,
+  "unresolvedReferencePaths": 0,
+  "mainSourceDomains": {
+    "willhaben.at": 13,
+    "fril.jp": 59,
+    "auctions.yahoo.co.jp": 15,
+    "kleinanzeigen.de": 13
+  },
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "collectionComplete": false,
+  "protectedCheckProcessSession": 22399,
+  "deliveryScript": "deliver7_v2.py",
+  "remaining": [
+    "Protected SHA check in progress; wait for protected-diff.json without restarting this process",
+    "Run deliver7_v2.py only after protected report exists; inspect any changed/missing entries honestly",
+    "Check final copy ledger and send Claude selection SHA/stats/dedup, then pause automation"
+  ]
+}

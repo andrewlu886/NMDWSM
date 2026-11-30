@@ -1,0 +1,18 @@
+{
+  "excluded": [
+    {
+      "id": "h7b03-017-i02",
+      "reason": "sourceGroup cap: retain only two photos from this public owner across all buckets"
+    },
+    {
+      "id": "h7b03-025-i02",
+      "reason": "sourceGroup cap: retain only two photos from this public owner across all buckets"
+    },
+    {
+      "id": "h7b04-020-i02",
+      "reason": "dHash 5 / RGB MAE 7.220486111111111 against h7b04-015-i01, and sourceGroup over cap; conservatively exclude despite visibly different model text"
+    }
+  ],
+  "priorReviewRecordsPreserved": true,
+  "frozen": false
+}

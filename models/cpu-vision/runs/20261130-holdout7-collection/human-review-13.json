@@ -1,0 +1,49 @@
+[
+  {
+    "id": "h7b07-004-i01",
+    "label": "i7-14700KF",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-14700KF"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-005-i01",
+    "label": "R5-5600",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5600",
+      "opn": "100-000000927",
+      "batch": "BG2424PGT",
+      "serial": "9AEG374R40719"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b07-005-i02",
+    "label": "R5-5600",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "identityContextId": "h7b07-005-i01",
+    "sharedUnitWithMain": true,
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  }
+]

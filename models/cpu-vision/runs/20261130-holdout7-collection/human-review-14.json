@@ -1,0 +1,166 @@
+[
+  {
+    "id": "h7b07-007-i02",
+    "label": "R5-5600G",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5600G"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b07-008-i01",
+    "label": "i7-12700",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-12700"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b07-011-i01",
+    "label": "i7-14700KF",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-14700KF"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityContextId": "h7b07-011-i02",
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b07-012-i02",
+    "label": "i7-12700F",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-12700F",
+      "sSpec": "SRL4R",
+      "fpo": "X326L978",
+      "serial": "U3B95H8303154"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "unitContextId": "h7b07-012"
+  },
+  {
+    "id": "h7b07-012-i03",
+    "label": "i7-12700F",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-12700F",
+      "sSpec": "SRL4R",
+      "fpo": "X326L978"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "unitContextId": "h7b07-012",
+    "note": "Same physical unit as boxed label view; keep grouped, not independent."
+  },
+  {
+    "id": "h7b07-016-i02",
+    "label": "R5-3600",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-3600"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b07-017-i01",
+    "label": "i7-12700KF",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-12700KF"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true,
+    "note": "Box side and visible CPU say KF, not K; manual truth overrides discovery hint."
+  },
+  {
+    "id": "h7b07-018-i02",
+    "label": "R9-7950X",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R9-7950X"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true,
+    "note": "Original upside-down label view retained."
+  },
+  {
+    "id": "h7b07-028-i02",
+    "label": "R7-9800X3D",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R7-9800X3D"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true,
+    "note": "Clean reverse view only; front with digital overlay is excluded."
+  },
+  {
+    "id": "h7b07-025-i03",
+    "label": "R5-5600GT",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-borderline",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-5600GT",
+      "opn": "100-000001488",
+      "batch": "EF2347SUS",
+      "serial": "9ABL064W30293"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": true,
+    "borderlineReason": "Faint model suffix GT; human reading differs from discovery hint 5600G. Claude must confirm complete suffix before any core decision.",
+    "discoveryHintConflict": true
+  }
+]

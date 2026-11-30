@@ -1,0 +1,35 @@
+{
+  "createdAt": "2026-11-30T04:09:47.922571+00:00",
+  "preflight": "preflight-22.json",
+  "uniqueEffectiveManualCandidates": 185,
+  "target": 190,
+  "initialScreeningPercent": 97.4,
+  "addedSincePriorReport": 7,
+  "counts": {
+    "mainBare": 45,
+    "mainBoxed": 50,
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "remaining": {
+    "mainBare": 5,
+    "mainBoxed": 0
+  },
+  "borderlineSeparate": 3,
+  "dedupReferenceMatchesAmongRetained": 0,
+  "candidateFingerprintPairsAmongRetained": 0,
+  "sourceGroupOverCap": 0,
+  "listingOverCap": 0,
+  "mainLabelOverCap": 0,
+  "collectionSession": 19582,
+  "pending": [
+    "Review remaining batch09 native photos for last five bare CPUs",
+    "Finish native QA and full manual source/listing/unit leakage audit",
+    "Prepare selection and submit Claude independent review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "modelInferenceExecuted": false,
+  "note": "Unique retained human-screened IDs only; paired i3-13100F box/CPU marked same unit. Not final approved selection."
+}

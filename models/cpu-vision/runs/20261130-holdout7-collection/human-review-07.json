@@ -1,0 +1,169 @@
+[
+  {
+    "id": "h7b04-026-i01",
+    "label": "R3-5300GE",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R3-5300GE"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true
+  },
+  {
+    "id": "h7b04-028-i01",
+    "label": "R5-8600G",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "R5-8600G"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "identityTextUncertain": true,
+    "note": "Naturally sideways original retained; full model incl G is human-readable at native size."
+  },
+  {
+    "id": "h7b04-028-i02",
+    "label": "R5-8600G",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "identityContextId": "h7b04-028-i01"
+  },
+  {
+    "id": "h7b04-029-i01",
+    "label": "R9-9900X3D",
+    "category": "散片",
+    "stratum": "main",
+    "evaluationBucket": "main-borderline",
+    "legibility": "legible",
+    "reading": {
+      "model": "R9-9900X3D"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": true,
+    "identityTextUncertain": true,
+    "note": "Full model can be read, but low contrast/glare merits separate borderline review.",
+    "borderlineReason": "Low contrast/glare on model line; kept outside core."
+  },
+  {
+    "id": "h7b04-029-i02",
+    "label": "R9-9900X3D",
+    "category": "散片",
+    "stratum": "notLegibleSupportedCpu",
+    "evaluationBucket": "notLegibleSupportedCpu-core",
+    "legibility": "notLegible",
+    "reading": {
+      "model": null
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false,
+    "identityContextId": "h7b04-029-i01"
+  },
+  {
+    "id": "h7b01-077-i01",
+    "label": "i7-6700",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i7-6700",
+      "sSpec": "SR2L2",
+      "fpo": "X611B128"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-088-i01",
+    "label": "i3-8100",
+    "category": "散片",
+    "stratum": "unsupportedCpu",
+    "evaluationBucket": "unsupportedCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "i3-8100",
+      "sSpec": "SR3N5",
+      "fpo": "X838E791"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b06-085-i01",
+    "label": "Ultra 7 270K Plus",
+    "category": "盒裝",
+    "stratum": "main",
+    "evaluationBucket": "main-core",
+    "legibility": "legible",
+    "reading": {
+      "model": "Ultra 7 270K Plus"
+    },
+    "humanReviewed": true,
+    "nativeInspected": true,
+    "reviewBorderline": false,
+    "note": "Only clean physical front selected; digitally masked serial-label view is excluded."
+  },
+  {
+    "id": "h7b01-074-i01",
+    "label": "nonCpu",
+    "category": "其他",
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "object": "Siemens industrial touch-panel controller"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-084-i01",
+    "label": "nonCpu",
+    "category": "其他",
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "object": "Computer power-supply assembly"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  },
+  {
+    "id": "h7b01-073-i04",
+    "label": "nonCpu",
+    "category": "其他",
+    "stratum": "nonCpu",
+    "evaluationBucket": "nonCpu-core",
+    "legibility": "legible",
+    "reading": {
+      "object": "CPU heatsink/fan assembly"
+    },
+    "humanReviewed": true,
+    "nativeInspected": false,
+    "reviewBorderline": false
+  }
+]

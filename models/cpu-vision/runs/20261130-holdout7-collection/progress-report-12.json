@@ -1,0 +1,36 @@
+{
+  "createdAt": "2026-11-30T03:55:33.367290+00:00",
+  "preflight": "preflight-18.json",
+  "uniqueEffectiveManualCandidates": 172,
+  "target": 190,
+  "initialScreeningPercent": 90.5,
+  "addedSincePriorReport": 5,
+  "counts": {
+    "mainBare": 40,
+    "mainBoxed": 42,
+    "nonCpu": 30,
+    "notLegibleSupportedCpu": 30,
+    "unsupportedCpu": 30
+  },
+  "remaining": {
+    "mainBare": 10,
+    "mainBoxed": 8
+  },
+  "borderlineSeparate": 3,
+  "dedupReferenceMatchesAmongRetained": 0,
+  "candidateFingerprintPairsAmongRetained": 0,
+  "sourceGroupOverCap": 0,
+  "listingOverCap": 0,
+  "mainLabelOverCap": 0,
+  "collectionSession": 23441,
+  "pending": [
+    "Review final batch08 originals arriving after review-08c snapshot",
+    "Fill 18 remaining main candidates",
+    "Final native/source/listing/unit identity review",
+    "Claude independent review"
+  ],
+  "frozen": false,
+  "eligibleForModelRun": false,
+  "modelInferenceExecuted": false,
+  "note": "Count unique retained manually screened candidate IDs, not downloaded originals; borderline separate."
+}
