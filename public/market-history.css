@@ -1,0 +1,147 @@
+/* Market search history: a bubble opens a left drawer; everything outside it is dimmed and inert until it closes. */
+.market-history-bubble {
+    position: fixed;
+    top: var(--market-bubble-top, 15px);
+    left: 22px;
+    z-index: 2102;
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #3b82f6, var(--site-primary-hover));
+    color: #fff;
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    cursor: pointer;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.market-history-bubble:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 14px 28px rgba(37, 99, 235, 0.42); }
+.market-history-bubble:focus-visible { outline: 3px solid #93c5fd; outline-offset: 3px; }
+.market-history-bubble svg {
+    width: 26px;
+    height: 26px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform .4s cubic-bezier(.22, 1, .36, 1);
+}
+.market-history-open .market-history-bubble svg { transform: rotate(-360deg); }
+
+
+.market-history-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2100;
+    background: rgba(15, 23, 42, 0.3);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s ease, visibility 0s linear .3s;
+}
+
+.market-history-drawer {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2101;
+    display: flex;
+    flex-direction: column;
+    width: clamp(320px, 28.5vw, 480px);
+    max-width: calc(100vw - 40px);
+    box-sizing: border-box;
+    background: var(--site-card);
+    border-right: 1px solid var(--site-border);
+    box-shadow: 18px 0 40px rgba(15, 23, 42, 0.18);
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform .35s cubic-bezier(.22, 1, .36, 1), visibility 0s linear .35s;
+}
+.market-history-drawer:focus { outline: none; }
+
+.market-history-open { overflow: hidden; }
+.market-history-open .market-history-backdrop { opacity: 1; visibility: visible; transition: opacity .3s ease; }
+.market-history-open .market-history-drawer { transform: none; visibility: visible; transition: transform .35s cubic-bezier(.22, 1, .36, 1); }
+
+.market-history-head {
+    padding: var(--market-bubble-top, 15px) 22px 16px 94px;
+    border-bottom: 1px solid var(--site-border);
+    background: linear-gradient(180deg, #eff6ff, var(--site-card));
+}
+.market-history-head h2 { display: flex; align-items: center; min-height: 56px; margin: 0 0 6px; line-height: 1.3; color: var(--site-navy); font-size: 1.3rem; letter-spacing: .02em; }
+.market-history-head p { margin: 0; color: var(--site-muted); font-size: .8rem; line-height: 1.5; }
+
+.market-history-status:empty { display: none; }
+.market-history-status { margin: 0; padding: 40px 24px; color: var(--site-muted); text-align: center; }
+
+.market-history-list { flex: 1; overflow-y: auto; overscroll-behavior: contain; }
+
+.market-history-drawer .history-entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 22px;
+    border: 0;
+    border-bottom: 1px solid var(--site-border);
+    border-radius: 0;
+    background: transparent;
+    transition: background .2s ease;
+}
+.market-history-drawer .history-entry:hover { background: #f8fafc; }
+
+.market-history-summary { display: grid; gap: 4px; min-width: 0; }
+.market-history-summary strong {
+    overflow: hidden;
+    color: var(--site-navy);
+    font-size: 1.12rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.market-history-meta { color: var(--site-primary); font-size: .82rem; }
+.market-history-exclude {
+    justify-self: start;
+    max-width: 100%;
+    overflow: hidden;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: var(--site-slate);
+    font-size: .76rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.market-history-drawer .history-actions { display: grid; gap: 6px; }
+.market-history-drawer button:not(.market-history-bubble) {
+    padding: 5px 12px;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    background: #eff6ff;
+    color: var(--site-primary-hover);
+    font: inherit;
+    font-size: .82rem;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease;
+}
+.market-history-drawer button:hover { background: #dbeafe; }
+.market-history-drawer button:focus-visible { outline: 3px solid #93c5fd; outline-offset: 1px; }
+.market-history-drawer button.is-danger { border-color: #fecaca; background: #fff5f5; color: #b91c1c; }
+.market-history-drawer button.is-danger:hover { background: #fee2e2; }
+
+.market-history-foot { padding: 12px 22px; border-top: 1px solid var(--site-border); text-align: right; }
+.market-history-foot:has(button[hidden]) { display: none; }
+.market-history-foot button[hidden] { display: none; }
+
+/* When the logo reaches the left edge, the bubble floats at the bottom-left instead of covering it. */
+.market-bubble-floating .market-history-bubble { top: auto; bottom: 24px; left: 20px; }
+.market-bubble-floating .market-history-drawer { top: var(--market-header-bottom, 128px); }
+.market-bubble-floating .market-history-head { padding: 18px 22px 16px; }
+.market-bubble-floating .market-history-head h2 { min-height: 0; margin: 6px 0 4px; }
+.market-bubble-floating .market-history-list { padding-bottom: 92px; }
+.market-bubble-floating .market-history-foot { display: flex; align-items: center; justify-content: flex-end; min-height: 104px; box-sizing: border-box; }
+.market-bubble-floating .market-history-drawer:has(.market-history-foot button:not([hidden])) .market-history-list { padding-bottom: 0; }

@@ -40,7 +40,7 @@ test('market page button, Enter, URL keyword, results, history and failures work
       } else if (url.pathname === '/scrape') {
         contentType = 'text/html';
         body = html;
-      } else if (url.hostname === 'localhost' && /^\/(?:history-store\.js|market-search-policy\.js|style\.css|site-theme\.css|history\.css|market-page\.css)$/.test(url.pathname)) {
+      } else if (url.hostname === 'localhost' && /^\/(?:history-store\.js|market-search-policy\.js|style\.css|site-theme\.css|history\.css|market-page\.css|market-history\.(?:js|css))$/.test(url.pathname)) {
         contentType = url.pathname.endsWith('.js') ? 'application/javascript' : 'text/css';
         body = fs.readFileSync(path.join(publicDir, url.pathname.slice(1)), 'utf8');
       }
