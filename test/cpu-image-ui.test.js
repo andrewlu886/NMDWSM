@@ -27,6 +27,12 @@ test('CPU upload preserves the full image; structured verification advances valu
     await page.goto('http://localhost:3999/chat');await page.click('.ai-chat-launcher');
     const send=text=>page.evaluate(value=>{const input=document.querySelector('#ai-chat-input');input.value=value;input.form.requestSubmit();},text);
     const reply=()=>page.$eval('.ai-chat-message.assistant:last-child',node=>node.textContent);
+    // Some answers arrive after an API lookup, so wait for a new assistant message rather than the input state.
+    const say=async text=>{
+      const before=await page.$$eval('.ai-chat-message.assistant',nodes=>nodes.length);await send(text);
+      await page.waitForFunction(count=>document.querySelectorAll('.ai-chat-message.assistant').length>count&&document.querySelector('.ai-chat-messages').lastElementChild.matches('.ai-chat-message.assistant')&&!document.querySelector('#ai-chat-input').disabled,{},before);
+      return reply();
+    };
     const upload=async(paste=false)=>{
       await page.evaluate(async isPaste=>{
         const canvas=document.createElement('canvas');canvas.width=800;canvas.height=400;
@@ -63,10 +69,12 @@ test('CPU upload preserves the full image; structured verification advances valu
     await page.waitForFunction(()=>!document.querySelector('#ai-chat-input').disabled);
     assert.match(await reply(),/GPU型號/,'verified CPU photo advances the power wizard');
     assert.equal(bodies.at(-1).imageIntent,'cpu');
+    assert.match(await say('我要算瓦數'),/請提供GPU型號/,'asking again keeps the power-wizard progress');
+    assert.match(await say('是'),/請輸入完整GPU型號/,'a bare yes at the GPU step asks for the model instead of searching for it');
     recognition={...recognition,status:'conflict',model:null,candidates:['i5-12400','i5-12400F'],requiresConfirmation:true};
-    await send('我要算瓦數');await upload();await send('');
+    await say('重新開始');await upload();await send('');
     await page.waitForFunction(()=>!document.querySelector('#ai-chat-input').disabled);
-    await send('是');assert.match(await reply(),/多個候選/,'yes cannot choose one conflicting power-wizard candidate');
+    assert.match(await say('是'),/多個候選/,'yes cannot choose one conflicting power-wizard candidate');
     await page.click('.ai-chat-clear');
     const beforePaste=bodies.length;
     await page.$eval('#ai-chat-input',field=>{field.value='幫我看這張圖片';});

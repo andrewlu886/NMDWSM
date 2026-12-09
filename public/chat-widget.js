@@ -701,6 +701,12 @@
             }
             flow.confirmationSource = modelVerified ? 'model' : 'user';
         }
+        // A bare yes/no (often meant for an earlier photo) is not a model name; ask for the model instead of looking it up.
+        if (/^(?:是|是的|對|沒錯|確認|好|不是|不對)[。！!？?\s]*$/.test(text)) {
+            const label = category === 'cpu' ? 'CPU' : 'GPU';
+            appendPowerReply(`目前在問${label}型號，請輸入完整${label}型號${category === 'gpu' ? '（沒有獨立顯卡可輸入「內顯」）' : ''}；要重新計算可以說「重新開始」。`);
+            return;
+        }
         flow[category + 'Model'] = text;
         saveInterfaceState({ powerFlow: flow });
         const match = await requestPowerModel(category, text);
@@ -2170,6 +2176,8 @@
                         return;
                     }
                     powerFlow.pendingPhotoId = userHistory.id;
+                    // handlePowerText reads this when the user answers "是" to the photo's candidates.
+                    if (expected === 'cpu' && data.cpuRecognition) powerFlow.cpuRecognition = data.cpuRecognition;
                     saveInterfaceState({ powerFlow });
                     if (observed?.status === 'verified' && !observed.requiresConfirmation && observed.model) {
                         appendPowerReply(`已辨識為 ${observed.model}，正在帶入瓦數計算。`);
