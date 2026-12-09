@@ -1,7 +1,6 @@
 // Query the public Yahoo auction index with image-catalog keywords and verify each matching detail page.
 const fs = require('node:fs');
 const path = require('node:path');
-const { setTimeout: sleep } = require('node:timers/promises');
 const axios = require('axios');
 const cheerio = require('cheerio');
 const store = require('./db');
@@ -10,6 +9,7 @@ const { parseHit, applyItemPage } = require('./parse-yahoo');
 const { stripContacts } = require('./parse-coolaler');
 const { saveParsed, sha256 } = require('./store-listing');
 const { robotsPolicy } = require('./collect-ptt');
+const { createCrawlRequest } = require('./crawl-request');
 
 const BASE = 'https://tw.bid.yahoo.com';
 const UA = 'NMDWSM-used-parts-collection/1.0 (user-directed reference collection; OpenAI Codex)';
@@ -45,22 +45,8 @@ async function main() {
   const terms = searchTerms(scope);
   const key = fs.readFileSync(path.join(CACHE, 'seller-hmac.key'), 'utf8').trim();
   const db = store.open();
-  let runId, requests = 0, lastRequest = 0, policy, reason, saved = 0;
+  let runId, requester, policy, reason, saved = 0;
   const startedAt = new Date().toISOString();
-  const fetchPublic = async pathname => {
-    if (requests >= maxRequests) throw new Error('本批請求額度用完，已儲存進度');
-    if (policy && !policy.allowed(pathname)) throw new Error('robots.txt 不允許 ' + pathname);
-    const wait = (policy?.delay || 3500) - (Date.now() - lastRequest);
-    if (wait > 0) await sleep(wait);
-    lastRequest = Date.now();
-    requests++;
-    const response = await axios.get(BASE + pathname, { headers: { 'User-Agent': UA, 'Accept-Language': 'zh-TW' },
-      responseType: 'text', maxRedirects: 0, maxContentLength: 6 * 1024 * 1024, timeout: 20000, validateStatus: () => true });
-    if ([404,410].includes(response.status) && /^\/item\/\d+$/.test(pathname)) return null;
-    if (response.status !== 200) throw new Error('HTTP ' + response.status + ' ' + pathname);
-    if (response.headers['cf-mitigated'] === 'challenge' || /<title>\s*(?:Just a moment|Access Denied)/i.test(response.data)) throw new Error('遇到驗證頁');
-    return response.data;
-  };
   try {
     await db.exec("PRAGMA busy_timeout=20000; PRAGMA foreign_keys=ON;" +
       "CREATE TABLE IF NOT EXISTS used_yahoo_market_state (id INTEGER PRIMARY KEY CHECK(id=1), scope_sha256 TEXT NOT NULL, term_index INTEGER NOT NULL, page INTEGER NOT NULL);");
@@ -73,6 +59,14 @@ async function main() {
     }
     runId = (await db.run('INSERT INTO used_crawl_runs (source_id,mode,started_at,parser_version) VALUES (?,?,?,?)',
       [SOURCE, 'catalog_incremental', startedAt, VERSION])).lastID;
+    requester = await createCrawlRequest({ db, source: SOURCE, maxRequests, delay: 3500,
+      request: pathname => axios.get(BASE + pathname, { headers: { 'User-Agent': UA, 'Accept-Language': 'zh-TW' },
+        responseType: 'text', maxRedirects: 0, maxContentLength: 6 * 1024 * 1024, timeout: 20000, validateStatus: () => true }) });
+    const fetchPublic = pathname => requester.fetch(pathname, {
+      allowed: policy?.allowed, minDelay: policy?.delay || 3500,
+      missing: /^\/item\/\d+$/.test(pathname) ? [404, 410] : [],
+      onRequest: requests => db.run('UPDATE used_crawl_runs SET requests=? WHERE id=?', [requests, runId])
+    });
     const robots = await fetchPublic('/robots.txt');
     policy = robotsPolicy(robots);
     await db.run('UPDATE used_sources SET robots_checked_at=?,robots_sha256=? WHERE id=?', [startedAt, sha256(robots), SOURCE]);
@@ -118,25 +112,25 @@ async function main() {
         parsed.title = stripContacts(parsed.title) || row.model_text;
         await db.exec('BEGIN IMMEDIATE');
         try {
-          await saveParsed(db, { sourceId: SOURCE, parserVersion: VERSION, key, runId, listingId: id, url: BASE + itemPath, html, parsed });
+          if (await saveParsed(db, { sourceId: SOURCE, parserVersion: VERSION, key, runId, listingId: id, url: BASE + itemPath, html, parsed })) saved++;
           await db.exec('COMMIT');
         } catch (error) { await db.exec('ROLLBACK'); throw error; }
-        saved++;
       }
       if (hits.length >= 40 && newOnPage && page < 3) page++;
       else { termIndex = (termIndex + 1) % terms.length; page = 1; searched++; }
       await db.run('UPDATE used_yahoo_market_state SET term_index=?,page=? WHERE id=1', [termIndex, page]);
     }
   } catch (error) {
-    reason = error.message;
+    reason = error.message || error.code || error.name;
     console.error(reason);
   } finally {
-    if (runId) await db.run('UPDATE used_crawl_runs SET finished_at=?,status=?,stop_reason=?,requests=?,cursor=? WHERE id=?',
-      [new Date().toISOString(), reason ? 'stopped' : 'finished', reason || null, requests,
-        JSON.stringify(await db.get('SELECT term_index,page FROM used_yahoo_market_state WHERE id=1')), runId]);
-    await db.close();
+    try {
+      if (runId) await db.run('UPDATE used_crawl_runs SET finished_at=?,status=?,stop_reason=?,requests=?,cursor=? WHERE id=?',
+        [new Date().toISOString(), reason ? 'stopped' : 'finished', reason || null, requester?.requests ?? 0,
+          JSON.stringify(await db.get('SELECT term_index,page FROM used_yahoo_market_state WHERE id=1')), runId]);
+    } finally { await db.close(); }
   }
-  console.log(JSON.stringify({ runId, terms: terms.length, requests, saved, reason }));
+  console.log(JSON.stringify({ runId, terms: terms.length, requests: requester?.requests ?? 0, saved, reason }));
 }
 
 main().catch(error => { console.error(error.message); process.exitCode = 1; });

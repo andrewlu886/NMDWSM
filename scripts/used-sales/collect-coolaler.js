@@ -1,6 +1,6 @@
 // Collect Coolaler (滄者極限) used-sale threads for CPU, GPU, RAM and motherboards into data/used-sales.db.
 // Polite by construction: robots.txt is read and honoured first, one request at a time with a fixed delay, an
-// honest User-Agent, and the run stops (never retries around it) on a login wall, a challenge page, 403 or 429.
+// honest User-Agent, and bounded backoff for temporary network and HTTP errors.
 //   node scripts/used-sales/collect-coolaler.js --since=2025-01-01 [--max-requests=400] [--delay=5000]
 const axios = require('axios');
 const cheerio = require('cheerio');
@@ -10,6 +10,7 @@ const path = require('path');
 const store = require('./db');
 const { PARSER_VERSION, parseThread } = require('./parse-coolaler');
 const { saveParsed, sha256 } = require('./store-listing');
+const { CrawlStop, createCrawlRequest, getForumCursor } = require('./crawl-request');
 
 const BASE = 'https://www.coolaler.com';
 const ROOT_FORUM = '/forums/forums/er-shou-wu-pin-fan-mai.105/';
@@ -22,9 +23,6 @@ const args = Object.fromEntries(process.argv.slice(2).map(arg => arg.replace(/^-
 const SINCE = args.since || '2025-01-01';
 const MAX_REQUESTS = Number(args['max-requests'] || 400);
 const DELAY = Math.max(5000, Number(args.delay || 5000));
-
-class StopRun extends Error {}
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 function hmacKey() {
   const file = path.join(CACHE, 'seller-hmac.key');
@@ -45,44 +43,32 @@ function robotsAllows(robots, pathname) {
 }
 
 async function main() {
-  const db = await store.init();
-  const key = hmacKey();
-  let requests = 0, robots = null, runId = null;
-
-  const fetchPage = async (pathname) => {
-    if (requests >= MAX_REQUESTS) throw new StopRun(`request budget ${MAX_REQUESTS} reached`);
-    if (robots !== null && !robotsAllows(robots, pathname)) throw new StopRun(`robots.txt disallows ${pathname}`);
-    if (requests > 0) await sleep(DELAY);
-    requests += 1;
-    if (runId) await db.run('UPDATE used_crawl_runs SET requests = ? WHERE id = ?', [requests, runId]);
-    let response;
-    try {
-      response = await axios.get(BASE + pathname, { headers: { 'User-Agent': USER_AGENT, 'Accept-Language': 'zh-TW' },
-        responseType: 'text', timeout: 20000, maxRedirects: 2, validateStatus: () => true });
-    } catch (error) {
-      throw new StopRun(`network error on ${pathname}: ${error.message}`);
-    }
-    if ([401, 403, 429].includes(response.status) || response.status >= 500) {
-      throw new StopRun(`HTTP ${response.status} on ${pathname}; stopping instead of retrying`);
-    }
-    const html = String(response.data);
-    if (/cf-challenge|challenge-platform|Just a moment|請先登入|You must be logged-in/i.test(html)) {
-      throw new StopRun(`challenge or login page on ${pathname}`);
-    }
-    if (response.status !== 200) return null;
-    return html;
-  };
-
-  await db.run(`INSERT OR IGNORE INTO used_sources (id, name, base_url) VALUES ('coolaler', '滄者極限 二手物品販賣', ?)`, [BASE]);
-  robots = await fetchPage('/robots.txt').catch(error => { throw error; }) || '';
-  await db.run('UPDATE used_sources SET robots_checked_at = ?, robots_sha256 = ? WHERE id = ?',
-    [new Date().toISOString(), sha256(robots), 'coolaler']);
-  const run = await db.run(`INSERT INTO used_crawl_runs (source_id, mode, started_at, parser_version, requests)
-    VALUES ('coolaler', ?, ?, ?, ?)`, [args.mode || 'trial', new Date().toISOString(), PARSER_VERSION, requests]);
-  runId = run.lastID;
-
+  const db = await store.init({ busyTimeout: 20_000 });
+  const mode = args.mode || 'trial';
+  const scope = `forum-v1:${SINCE}`;
+  let runId, requester, robots, cursor;
   let stopReason = null, threadsSeen = 0, threadsSaved = 0;
   try {
+    const key = hmacKey();
+    await db.run(`INSERT OR IGNORE INTO used_sources (id, name, base_url) VALUES ('coolaler', '滄者極限 二手物品販賣', ?)`, [BASE]);
+    cursor = await getForumCursor(db, 'coolaler', mode, scope);
+    runId = (await db.run(`INSERT INTO used_crawl_runs (source_id, mode, started_at, parser_version, cursor)
+      VALUES ('coolaler', ?, ?, ?, ?)`, [mode, new Date().toISOString(), PARSER_VERSION, JSON.stringify(cursor)])).lastID;
+    requester = await createCrawlRequest({ db, source: 'coolaler', maxRequests: MAX_REQUESTS, delay: DELAY,
+      request: pathname => axios.get(BASE + pathname, { headers: { 'User-Agent': USER_AGENT, 'Accept-Language': 'zh-TW' },
+        responseType: 'text', timeout: 20000, maxRedirects: 2, validateStatus: () => true }) });
+    const fetchPage = pathname => requester.fetch(pathname, {
+      allowed: name => robots === undefined || robotsAllows(robots, name), missing: [404, 410],
+      onRequest: requests => db.run('UPDATE used_crawl_runs SET requests=? WHERE id=?', [requests, runId])
+    });
+    const checkpoint = async value => {
+      cursor = { scope, ...value };
+      await db.run('UPDATE used_crawl_runs SET cursor=? WHERE id=?', [JSON.stringify(cursor), runId]);
+    };
+    robots = await fetchPage('/robots.txt') || '';
+    await db.run('UPDATE used_sources SET robots_checked_at = ?, robots_sha256 = ? WHERE id = ?',
+      [new Date().toISOString(), sha256(robots), 'coolaler']);
+
     // Walk the category forums down to leaf forums that carry thread lists.
     const leaves = [];
     const walk = async (pathname, category, depth) => {
@@ -98,8 +84,14 @@ async function main() {
     };
     await walk(ROOT_FORUM, null, 0);
 
-    for (const leaf of leaves) {
-      for (let page = 1, html = leaf.html; html; page += 1) {
+    const resumeAt = leaves.findIndex(leaf => leaf.pathname === cursor?.leaf);
+    const resumePage = resumeAt >= 0 ? cursor.page : 1;
+    for (const [index, leaf] of leaves.entries()) {
+      if (index < resumeAt) continue;
+      for (let page = index === resumeAt ? resumePage : 1; ; page += 1) {
+        await checkpoint({ leaf: leaf.pathname, page });
+        const html = page === 1 ? leaf.html : await fetchPage(`${leaf.pathname}page-${page}`);
+        if (!html) break;
         const $ = cheerio.load(html);
         const threads = $('.structItem--thread').map((_, node) => {
           const item = $(node);
@@ -115,30 +107,43 @@ async function main() {
           const known = await db.get(`SELECT id, sale_status, last_observed_at FROM used_listings WHERE source_id = 'coolaler' AND source_listing_id = ?`, [id]);
           if (known && ['sold', 'withdrawn'].includes(known.sale_status)) continue; // closed: no need to fetch again
           const threadPath = thread.href.replace(/\/post-\d+\/?$/, '/').replace(/(\.\d+)$/, '$1/');
-          const page = await fetchPage(threadPath);
-          if (!page) continue;
-          if (!await save(db, key, runId, id, BASE + threadPath, page, leaf.category)) continue;
-          fs.mkdirSync(RAW, { recursive: true });
-          fs.writeFileSync(path.join(RAW, `${id}.html`), page);
-          // Sidecar for reparse.js: the forum gives the category fallback for single-item posts.
-          fs.writeFileSync(path.join(RAW, `${id}.json`), JSON.stringify({ url: BASE + threadPath, forum: leaf.category, fetchedAt: new Date().toISOString() }));
-          threadsSaved += 1;
+          const detail = await fetchPage(threadPath);
+          if (!detail) continue;
+          if (await storeForumListing(db, RAW, { id, url: BASE + threadPath, forum: leaf.category, html: detail },
+            () => save(db, key, runId, id, BASE + threadPath, detail, leaf.category))) threadsSaved += 1;
         }
         // Lists are ordered by last post: once a whole page is older than the start date, later pages are too.
         if (threads.every(thread => (thread.last || '').slice(0, 10) < SINCE)) break;
-        html = await fetchPage(`${leaf.pathname}page-${page + 1}`);
-        await db.run('UPDATE used_crawl_runs SET cursor = ? WHERE id = ?', [JSON.stringify({ leaf: leaf.pathname, page: page + 1 }), runId]);
       }
     }
+    await checkpoint({ done: true });
   } catch (error) {
-    if (!(error instanceof StopRun)) throw error;
-    stopReason = error.message;
+    stopReason = error.message || error.code || error.name;
+    if (!(error instanceof CrawlStop)) throw error;
   } finally {
-    await db.run('UPDATE used_crawl_runs SET finished_at = ?, status = ?, stop_reason = ?, requests = ? WHERE id = ?',
-      [new Date().toISOString(), stopReason ? 'stopped' : 'finished', stopReason, requests, runId]);
+    try {
+      if (runId) await db.run('UPDATE used_crawl_runs SET finished_at = ?, status = ?, stop_reason = ?, requests = ? WHERE id = ?',
+        [new Date().toISOString(), stopReason ? 'stopped' : 'finished', stopReason, (requester?.requests ?? 0), runId]);
+    } finally { await db.close(); }
   }
-  console.log(JSON.stringify({ runId, requests, threadsSeen, threadsSaved, stopReason }));
-  await db.close();
+  console.log(JSON.stringify({ runId, requests: requester?.requests ?? 0, threadsSeen, threadsSaved, stopReason, cursor }));
+}
+
+async function storeForumListing(db, raw, { id, url, forum, html }, saveListing) {
+  await db.exec('BEGIN IMMEDIATE');
+  try {
+    const saved = await saveListing();
+    if (saved) {
+      fs.mkdirSync(raw, { recursive: true });
+      fs.writeFileSync(path.join(raw, `${id}.html`), html);
+      fs.writeFileSync(path.join(raw, `${id}.json`), JSON.stringify({ url, forum, fetchedAt: new Date().toISOString() }));
+    }
+    await db.exec('COMMIT');
+    return saved;
+  } catch (error) {
+    await db.exec('ROLLBACK');
+    throw error;
+  }
 }
 
 async function save(db, key, runId, sourceId, url, html, forumName) {
@@ -149,4 +154,4 @@ async function save(db, key, runId, sourceId, url, html, forumName) {
 
 if (require.main === module) main().catch(error => { console.error(error); process.exitCode = 1; });
 
-module.exports = { robotsAllows, save, hmacKey };
+module.exports = { robotsAllows, save, hmacKey, storeForumListing };

@@ -162,8 +162,9 @@ function open() {
   return { db, run, get, all, exec, close, path: DB_PATH };
 }
 
-async function init() {
+async function init({ busyTimeout } = {}) {
   const store = open();
+  if (busyTimeout !== undefined) store.db.configure('busyTimeout', busyTimeout);
   await store.exec('PRAGMA foreign_keys = ON; PRAGMA journal_mode = WAL;');
   await store.exec(SCHEMA);
   await store.exec(VIEWS);

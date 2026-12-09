@@ -2,6 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { spawn } = require('node:child_process');
+const { setTimeout: sleep } = require('node:timers/promises');
 const { classifyMarket } = require('./classify-market');
 const { exportSold } = require('./report');
 const store = require('./db');
@@ -10,8 +11,8 @@ const DIR = path.resolve(__dirname, '../../.cache/used-sales/updates');
 const limits = { ptt: 3200, yahoo: 450, coolaler: 180, pcdvd: 130 };
 const stamp = new Date().toISOString().replace(/[:.]/g, '-');
 
-function run(script, args) {
-  const logPath = path.join(DIR, stamp + '-' + script.replace(/\.js$/, '') + '.log');
+function run(script, args, suffix = '') {
+  const logPath = path.join(DIR, stamp + '-' + script.replace(/\.js$/, '') + suffix + '.log');
   const log = fs.openSync(logPath, 'wx');
   return new Promise((resolve, reject) => {
     let child;
@@ -23,6 +24,15 @@ function run(script, args) {
     child.on('error', reject);
     child.on('close', (code, signal) => resolve({ script, code, signal, logPath }));
   });
+}
+
+async function runRecoverable(script, args) {
+  const first = await run(script, args);
+  if (first.code === 0 || ['SIGINT', 'SIGTERM'].includes(first.signal)) return first;
+  console.warn(`${script} exited unexpectedly (code=${first.code}, signal=${first.signal}); restarting in 5 minutes`);
+  await sleep(5 * 60_000);
+  const restarted = await run(script, args, '-restart');
+  return { ...restarted, previousAttempt: first };
 }
 
 async function main() {
@@ -47,21 +57,14 @@ async function main() {
     const ptt = process.argv.includes('--skip-ptt') || !enabled.has('ptt-hardwaresale') ? null :
       run('collect-ptt.js', ['--mode=daily', '--max-requests=' + limits.ptt]);
     const yahoo = process.argv.includes('--skip-yahoo') || !enabled.has('yahoo') ? null :
-      run('collect-yahoo-market.js', ['--max-requests=' + limits.yahoo]);
-    // The forum collectors share the same SQLite file and run sequentially.
-    const forums = (async () => {
-      const result = [];
-      for (const [source, script, extra] of [
+      runRecoverable('collect-yahoo-market.js', ['--max-requests=' + limits.yahoo]);
+    // Each source can back off independently. Forum writes use short SQLite transactions.
+    const forums = [
         ['coolaler', 'collect-coolaler.js', ['--since=2025-01-01']],
         ['pcdvd', 'collect-pcdvd.js', ['--since=2025-01-01']]
-      ]) {
-        if (!enabled.has(source)) continue;
-        result.push(await run(script, ['--mode=incremental', '--max-requests=' + limits[source], ...extra]));
-        await classifyMarket();
-      }
-      return result;
-    })();
-    const jobs = await Promise.allSettled([ptt, yahoo, forums]);
+    ].filter(([source]) => enabled.has(source)).map(([source, script, extra]) =>
+      runRecoverable(script, ['--mode=incremental', '--max-requests=' + limits[source], ...extra]));
+    const jobs = await Promise.allSettled([ptt, yahoo, ...forums]);
     const after = await classifyMarket();
     const exportedSold = await exportSold(db);
     const sourceRuns = await db.all('SELECT id,source_id,mode,status,requests,stop_reason,cursor FROM used_crawl_runs WHERE started_at >= ? ORDER BY id', [start]);

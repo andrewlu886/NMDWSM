@@ -11,7 +11,8 @@
 .\scripts\start-shared-ai.ps1
 ```
 
-這會在背景啟動轉接服務與臨時通道，並產生 `.env.render-ai`。將該檔案的設定匯入 Render Environment；檔案含密鑰，不要貼到公開聊天或提交 GitHub。不要將它匯入前端。
+這會在背景啟動轉接服務與臨時通道，並產生 `.env.render-ai`。
+已建立 Cloudflare 具名通道的電腦，可在本機 `.env.ai-gateway` 加上 `AI_TUNNEL_NAME=通道名稱` 與 `AI_TUNNEL_URL=https://固定網址`，腳本就會改用固定網址；未設定時仍使用臨時通道。將該檔案的設定匯入 Render Environment；檔案含密鑰，不要貼到公開聊天或提交 GitHub。不要將它匯入前端。
 停止：
 
 ```powershell
