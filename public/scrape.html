@@ -686,7 +686,7 @@
     </style>
 <link rel="stylesheet" href="./site-theme.css?v=20261003-png">
     <link rel="stylesheet" href="./history.css">
-    <link rel="stylesheet" href="./market-page.css?v=20261209-shared-history">
+    <link rel="stylesheet" href="./market-page.css?v=20261210-condition-drag">
     <link rel="stylesheet" href="./market-history.css?v=20261209-shared">
 </head>
 <body>
@@ -714,6 +714,15 @@
         </section>
         
         <div class="search-box">
+            <div class="market-condition-row">
+                <div class="market-condition" id="market-condition" role="radiogroup" aria-label="商品狀況" data-condition="all">
+                    <span class="market-condition-thumb" aria-hidden="true"></span>
+                    <button type="button" role="radio" aria-checked="true" data-condition="all">全部</button>
+                    <button type="button" role="radio" aria-checked="false" data-condition="new" tabindex="-1">新品</button>
+                    <button type="button" role="radio" aria-checked="false" data-condition="used" tabindex="-1">二手</button>
+                </div>
+                <p class="market-condition-hint" id="market-condition-hint" aria-live="polite">同時查詢新品通路與二手刊登</p>
+            </div>
             <div class="platform-options" id="platform-checkboxes">
                 <label><input type="checkbox" value="sinya" checked> 欣亞數位</label>
                 <label><input type="checkbox" value="ruten" checked> 露天拍賣</label>
@@ -1336,6 +1345,7 @@
             document.querySelectorAll('#platform-checkboxes input[type="checkbox"]').forEach(checkbox => {
                 checkbox.checked = criteria.platforms.includes(checkbox.value);
             });
+            setMarketCondition(criteria.condition || 'all');
         }
 
         function renderMarketResults(items, historical = false) {
@@ -1439,6 +1449,95 @@ const precisionToggle = document.getElementById('precision-toggle');
         precisionToggle.addEventListener('change', updatePrecisionExcludeKeywords);
         document.getElementById('keyword-input').addEventListener('input', updatePrecisionExcludeKeywords);
         updatePrecisionExcludeKeywords();
+
+        // 新品／二手切換：只改變可勾選的通路與後端篩選，勾選狀態保留，切回來時恢復。
+        // 露天同時有新品與二手；其他購物通路只賣新品，PTT、旋轉拍賣、Yahoo 拍賣只收二手。
+        const marketCondition = document.getElementById('market-condition');
+        const marketConditionHint = document.getElementById('market-condition-hint');
+        const CONDITION_PLATFORMS = {
+            new: ['sinya', 'ruten', 'pchome', 'momo', 'newegg', 'yahoo'],
+            used: ['ruten', 'ptt', 'carousell', 'yahoo-auction']
+        };
+        const CONDITION_HINTS = {
+            all: '同時查詢新品通路與二手刊登',
+            new: '只查新品：購物通路與露天的新品',
+            used: '只查二手：露天、PTT、旋轉拍賣、Yahoo 拍賣的二手刊登'
+        };
+        function currentMarketCondition() {
+            return marketCondition.dataset.condition;
+        }
+        function setMarketCondition(condition, { focus = false } = {}) {
+            if (!CONDITION_HINTS[condition]) condition = 'all';
+            marketCondition.dataset.condition = condition;
+            marketCondition.querySelectorAll('button').forEach(button => {
+                const selected = button.dataset.condition === condition;
+                button.setAttribute('aria-checked', String(selected));
+                button.tabIndex = selected ? 0 : -1;
+                if (selected && focus) button.focus();
+            });
+            if (marketConditionHint.textContent !== CONDITION_HINTS[condition]) {
+                marketConditionHint.textContent = CONDITION_HINTS[condition];
+                marketConditionHint.animate?.([{ opacity: 0, transform: 'translateY(-4px)' }, { opacity: 1, transform: 'none' }],
+                    { duration: 280, easing: 'ease-out' });
+            }
+            document.querySelectorAll('#platform-checkboxes input[type="checkbox"]').forEach(checkbox => {
+                const available = condition === 'all' || CONDITION_PLATFORMS[condition].includes(checkbox.value);
+                checkbox.disabled = !available;
+                checkbox.closest('label').classList.toggle('is-unavailable', !available);
+            });
+        }
+        marketCondition.addEventListener('click', event => {
+            const button = event.target.closest('button[data-condition]');
+            if (button) setMarketCondition(button.dataset.condition);
+        });
+        marketCondition.addEventListener('keydown', event => {
+            const order = ['all', 'new', 'used'];
+            const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[event.key];
+            if (!step) return;
+            event.preventDefault();
+            const next = order[(order.indexOf(currentMarketCondition()) + step + order.length) % order.length];
+            setMarketCondition(next, { focus: true });
+        });
+
+        // 按住後可拖曳滑塊：滑塊跟著游標移動，中心落在哪一格就即時切換；放開後吸附到那一格。
+        // 移動不到 4px 視為一般點擊，交給上面的 click 處理。
+        const marketConditionThumb = marketCondition.querySelector('.market-condition-thumb');
+        const CONDITION_ORDER = ['all', 'new', 'used'];
+        let conditionDrag = null;
+        marketCondition.addEventListener('pointerdown', event => {
+            if (event.button !== 0) return;
+            const thumbBox = marketConditionThumb.getBoundingClientRect();
+            const onThumb = event.clientX >= thumbBox.left && event.clientX <= thumbBox.right;
+            conditionDrag = { id: event.pointerId, startX: event.clientX, moved: false, width: thumbBox.width,
+                grab: onThumb ? event.clientX - thumbBox.left : thumbBox.width / 2 };
+        });
+        marketCondition.addEventListener('pointermove', event => {
+            if (!conditionDrag || event.pointerId !== conditionDrag.id) return;
+            if (!conditionDrag.moved) {
+                if (Math.abs(event.clientX - conditionDrag.startX) < 4) return;
+                conditionDrag.moved = true;
+                try { marketCondition.setPointerCapture(event.pointerId); } catch (_) { /* 指標已放開時無法擷取，拖曳仍照常進行 */ }
+                marketCondition.classList.add('is-dragging');
+            }
+            const track = marketCondition.getBoundingClientRect();
+            const maxOffset = conditionDrag.width * (CONDITION_ORDER.length - 1);
+            const offset = Math.min(maxOffset, Math.max(0, event.clientX - track.left - 4 - conditionDrag.grab));
+            marketConditionThumb.style.transform = `translateX(${offset}px)`;
+            const condition = CONDITION_ORDER[Math.round(offset / conditionDrag.width)];
+            if (condition !== currentMarketCondition()) setMarketCondition(condition);
+        });
+        function endConditionDrag(event) {
+            if (!conditionDrag || event.pointerId !== conditionDrag.id) return;
+            const moved = conditionDrag.moved;
+            conditionDrag = null;
+            if (!moved) return;
+            marketCondition.classList.remove('is-dragging');
+            // Clearing the inline position lets the CSS transition glide the thumb into its slot.
+            marketConditionThumb.style.transform = '';
+            marketCondition.querySelector('button[aria-checked="true"]').focus({ preventScroll: true });
+        }
+        marketCondition.addEventListener('pointerup', endConditionDrag);
+        marketCondition.addEventListener('pointercancel', endConditionDrag);
         function handleKeyPressSearch(event) {
             if (event.key === 'Enter') fetchPrices();
         }
@@ -1450,7 +1549,8 @@ const precisionToggle = document.getElementById('precision-toggle');
             const container = document.getElementById('results-container');
             const loading = document.getElementById('loading');
             
-            const checkboxes = document.querySelectorAll('#platform-checkboxes input[type="checkbox"]:checked');
+            const condition = currentMarketCondition();
+            const checkboxes = document.querySelectorAll('#platform-checkboxes input[type="checkbox"]:checked:not(:disabled)');
             const platforms = Array.from(checkboxes).map(cb => cb.value);
             const selectedPlatforms = platforms.join(',');
 
@@ -1479,7 +1579,7 @@ const precisionToggle = document.getElementById('precision-toggle');
 
             try {
                 const precise = precisionToggle.checked ? '1' : '0';
-                const response = await fetch(`/api/scrape?keyword=${encodeURIComponent(keyword)}&platform=${encodeURIComponent(selectedPlatforms)}&exclude=${encodeURIComponent(exclude)}&precise=${precise}`);
+                const response = await fetch(`/api/scrape?keyword=${encodeURIComponent(keyword)}&platform=${encodeURIComponent(selectedPlatforms)}&exclude=${encodeURIComponent(exclude)}&precise=${precise}${condition === 'all' ? '' : `&condition=${condition}`}`);
                 const result = await response.json();
                 if (!response.ok) throw new Error(result.message || '市價查詢暫時無法連線，請稍後重試。');
                 if (requestId !== marketRequestId) return;
@@ -1554,8 +1654,10 @@ const precisionToggle = document.getElementById('precision-toggle');
                     });
                     try {
                         await window.NMDHistory.add('marketSearches', {
-                            criteria: { keyword, exclude, platforms, precise: precisionToggle.checked, autoExcludeWords: [...autoExcludeWords], mode: 'unified' },
-                            results: result.data.filter(item => item.condition !== 'used')
+                            // 二手查詢不保存商品快照，只能重新查詢。
+                            criteria: { keyword, exclude, platforms, precise: precisionToggle.checked, autoExcludeWords: [...autoExcludeWords],
+                                mode: condition === 'used' ? 'used' : 'unified', condition },
+                            results: condition === 'used' ? [] : result.data.filter(item => item.condition !== 'used')
                         });
                         await window.NMDMarketHistory.refresh();
                     } catch (_) {

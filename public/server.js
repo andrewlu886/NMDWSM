@@ -526,7 +526,8 @@ const server = http.createServer(async(req, res) => {
                 exclude: parsedUrl.searchParams.get('exclude') || '',
                 precise: parsedUrl.searchParams.get('precise') === '1',
                 include: parsedUrl.searchParams.get('include') || '',
-                categories: parsedUrl.searchParams.get('categories') || ''
+                categories: parsedUrl.searchParams.get('categories') || '',
+                condition: parsedUrl.searchParams.get('condition') || 'all'
             };
             const result = await searchProductsWithMeta(options);
             sendJson(res, 200, { success: true, ...result });

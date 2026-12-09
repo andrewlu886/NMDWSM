@@ -4,6 +4,17 @@ const { getDailyMarketData } = require('./market-cache');
 const { getUsdNtdRate } = require('./exchange-rate');
 const { searchUsedProducts, SOURCES: USED_SOURCES } = require('./used-search');
 const { matchesComputerSearch } = require('./computer-product');
+const { classifyProductCondition, matchesProductCondition } = require('./product-condition');
+
+// Ruten is the only retail source that also carries used listings; the other retailers sell new stock.
+const USED_RETAIL_PLATFORMS = Object.freeze(['ruten']);
+
+function matchesConditionFilter(item, condition) {
+  const usedSource = Object.prototype.hasOwnProperty.call(USED_SOURCES, item?.source);
+  if (condition === 'used') return usedSource || classifyProductCondition(item) === 'used';
+  if (condition === 'new') return !usedSource && matchesProductCondition(item, 'new');
+  return true;
+}
 
 const SYNONYM_GROUPS = Object.freeze([
   ['w11', 'win11', 'windows11', 'windows 11'],
@@ -135,11 +146,13 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   const requestedPlatforms = Array.isArray(normalizedOptions.platforms)
     ? normalizedOptions.platforms
     : String(normalizedOptions.platforms || 'all').split(',');
+  const condition = ['new', 'used'].includes(normalizedOptions.condition) ? normalizedOptions.condition : 'all';
   const platforms = PLATFORM_IDS
     .filter(platform => platform !== 'coolpc')
-    .filter(platform => requestedPlatforms.includes('all') || requestedPlatforms.includes(platform));
+    .filter(platform => requestedPlatforms.includes('all') || requestedPlatforms.includes(platform))
+    .filter(platform => condition !== 'used' || USED_RETAIL_PLATFORMS.includes(platform));
   normalizedOptions.platforms = platforms;
-  const usedPlatforms = Object.keys(USED_SOURCES).filter(id => requestedPlatforms.includes('all') || requestedPlatforms.includes(id));
+  const usedPlatforms = condition === 'new' ? [] : Object.keys(USED_SOURCES).filter(id => requestedPlatforms.includes('all') || requestedPlatforms.includes(id));
   const retail = async () => {
     if (!platforms.length && !dependencies.getMarketData && !dependencies.scrapePlatforms) return { products: [], meta: null };
     return dependencies.getMarketData
@@ -177,6 +190,7 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   if (usedResult.status === 'rejected') sourceStatus.used = { name: '二手刊登', status: 'unavailable', count: 0, message: '二手刊登暫時無法讀取' };
   const seen = new Set();
   const data = filterSearchResults(products, normalizedOptions).filter(item => {
+    if (!matchesConditionFilter(item, condition)) return false;
     const key = item.url || `${item.platform}:${item.name}:${item.price}`;
     if (seen.has(key)) return false;
     seen.add(key); return true;
@@ -192,7 +206,7 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   }
   return {
     data,
-    meta: { ...marketData.meta, mode: 'unified', sourceStatus,
+    meta: { ...marketData.meta, mode: 'unified', condition, sourceStatus,
       updatedAt: Math.max(Number(marketData.meta?.updatedAt) || 0, Number(usedData.meta?.updatedAt) || 0) || Date.now(),
       retailUpdatedAt: marketData.meta?.updatedAt || null, liveListings: usedPlatforms.length > 0 }
   };

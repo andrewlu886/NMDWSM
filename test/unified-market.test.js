@@ -46,3 +46,31 @@ test('original Ruten crawler rejects price ranges before picking the minimum', a
     assert.equal(results[0].url,'https://www.ruten.com.tw/item/show?2');
   } finally {axios.get=original;}
 });
+
+test('the new / used switch narrows sources and listing condition', async () => {
+  const item = (name, url, extra = {}) => ({ name, price: '9000', url, platform: '露天', ...extra });
+  const retail = [
+    item('RTX 4060 顯示卡', 'https://www.ruten.com.tw/item/show?1'),
+    item('二手 RTX 4060 顯示卡 拆機', 'https://www.ruten.com.tw/item/show?2'),
+    item('RTX 4060 顯示卡', 'https://24h.pchome.com.tw/prod/A', { platform: 'PChome' })
+  ];
+  const used = { data: [item('二手 RTX 4060 顯示卡', 'https://www.ptt.cc/bbs/HardwareSale/M.1.A.001.html', { platform: 'PTT', source: 'ptt', condition: 'used' })],
+    meta: { sourceStatus: { ptt: { name: 'PTT', status: 'ok', count: 1 } } } };
+  const run = async condition => {
+    const calls = { retail: [], used: [] };
+    const result = await searchProductsWithMeta({ keyword: 'RTX 4060', platforms: 'ruten,pchome,ptt', condition }, {
+      getMarketData: async (query, platforms) => { calls.retail.push(platforms); return { products: retail.filter(p => platforms.some(id => p.url.includes(id === 'pchome' ? 'pchome' : 'ruten'))), meta: {} }; },
+      searchUsedProducts: async options => { calls.used.push(options.platforms); return used; }
+    });
+    return { calls, urls: result.data.map(p => p.url).sort(), condition: result.meta.condition };
+  };
+  const all = await run();
+  assert.equal(all.urls.length, 4);
+  assert.equal(all.condition, 'all');
+  const fresh = await run('new');
+  assert.deepEqual(fresh.calls, { retail: [['ruten', 'pchome']], used: [] });
+  assert.deepEqual(fresh.urls, ['https://24h.pchome.com.tw/prod/A', 'https://www.ruten.com.tw/item/show?1']);
+  const second = await run('used');
+  assert.deepEqual(second.calls, { retail: [['ruten']], used: [['ptt']] });
+  assert.deepEqual(second.urls, ['https://www.ptt.cc/bbs/HardwareSale/M.1.A.001.html', 'https://www.ruten.com.tw/item/show?2']);
+});

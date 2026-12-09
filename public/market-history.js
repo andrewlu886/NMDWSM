@@ -83,7 +83,7 @@
         title.textContent = record.criteria.keyword;
         const meta = document.createElement('span');
         meta.className = 'market-history-meta';
-        meta.textContent = `${shortDate(record.createdAt)} · ${record.criteria.mode === 'used' ? '二手查詢' : `${record.results.length} 筆商品`} · ${record.criteria.platforms.length} 個通路`;
+        meta.textContent = `${shortDate(record.createdAt)} · ${record.criteria.mode === 'used' ? '二手查詢' : `${record.results.length} 筆${record.criteria.condition === 'new' ? '新品' : '商品'}`} · ${record.criteria.platforms.length} 個通路`;
         meta.title = record.criteria.platforms.join('、');
         summary.append(title, meta);
         if (record.criteria.exclude) {

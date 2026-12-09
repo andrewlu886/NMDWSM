@@ -84,6 +84,37 @@ test('market page button, Enter, URL keyword, results, history and failures work
     await page.waitForSelector('.history-search-error');
     assert.match(await page.$eval('.history-search-error', node => node.textContent), /查詢過於頻繁/);
     assert.equal(await page.$eval('#loading', node => getComputedStyle(node).display), 'none');
+    // The new / used switch limits the requested sources and passes the condition; switching back restores them.
+    status = 200;
+    result = { success: true, data: [] };
+    await page.$eval('#market-condition button[data-condition="used"]', button => button.click());
+    assert.deepEqual(await page.$$eval('#platform-checkboxes input:disabled', nodes => nodes.map(node => node.value)), ['sinya', 'pchome', 'momo', 'newegg', 'yahoo']);
+    await page.click('.btn-search');
+    await page.waitForSelector('.history-no-results');
+    assert.equal(requests.at(-1).searchParams.get('condition'), 'used');
+    assert.deepEqual(requests.at(-1).searchParams.get('platform').split(','), ['ruten', 'ptt', 'carousell', 'yahoo-auction']);
+    await page.$eval('#market-condition button[data-condition="all"]', button => button.click());
+    await page.click('.btn-search');
+    await page.waitForFunction(() => document.querySelector('#loading').style.display === 'none');
+    assert.equal(requests.at(-1).searchParams.has('condition'), false);
+    assert.equal(requests.at(-1).searchParams.get('platform').split(',').length, 9);
+    // Pressing and dragging the thumb selects whichever option it is released over.
+    const centers = await page.$eval('#market-condition', group => {
+      group.scrollIntoView({ block: 'center' });
+      return [...group.querySelectorAll('button')].map(button => {
+        const box = button.getBoundingClientRect();
+        return { x: box.left + box.width / 2, y: box.top + box.height / 2 };
+      });
+    });
+    const condition = () => page.$eval('#market-condition', group => group.dataset.condition);
+    await page.mouse.move(centers[0].x, centers[0].y);
+    await page.mouse.down();
+    await page.mouse.move(centers[2].x, centers[2].y, { steps: 8 });
+    assert.equal(await condition(), 'used', 'the option changes while dragging');
+    await page.mouse.move(centers[1].x, centers[1].y, { steps: 4 });
+    await page.mouse.up();
+    assert.equal(await condition(), 'new');
+    assert.equal(await page.$eval('.market-condition-thumb', thumb => thumb.style.transform), '', 'released thumb returns to its slot');
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();

@@ -90,3 +90,80 @@ body > main.market-page {
 
 
 .market-page #platform-checkboxes input[type="checkbox"] { accent-color: #2f9fe0; }
+
+/* New / used switch: a thumb slides under the chosen option; platforms that do not apply fade out. */
+.market-page .market-condition-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    margin-bottom: 18px;
+}
+
+.market-page .market-condition {
+    --thumb-color: #4f46e5;
+    position: relative;
+    display: inline-grid;
+    grid-template-columns: repeat(3, minmax(76px, 1fr));
+    padding: 4px;
+    border-radius: 999px;
+    background: #eef2f7;
+    box-shadow: inset 0 1px 3px rgba(15, 23, 42, 0.1);
+    touch-action: pan-y;
+    user-select: none;
+}
+.market-page .market-condition[data-condition="new"] { --thumb-color: #2563eb; }
+.market-page .market-condition[data-condition="used"] { --thumb-color: #ea580c; }
+
+.market-page .market-condition-thumb {
+    position: absolute;
+    top: 4px;
+    bottom: 4px;
+    left: 4px;
+    width: calc((100% - 8px) / 3);
+    border-radius: 999px;
+    background-color: var(--thumb-color);
+    background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0));
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--thumb-color) 40%, transparent);
+    transition: transform .45s cubic-bezier(.22, 1, .36, 1), background-color .45s ease, box-shadow .45s ease;
+}
+.market-page .market-condition[data-condition="new"] .market-condition-thumb { transform: translateX(100%); }
+.market-page .market-condition[data-condition="used"] .market-condition-thumb { transform: translateX(200%); }
+
+.market-page .market-condition button {
+    position: relative;
+    z-index: 1;
+    padding: 8px 18px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #64748b;
+    font: inherit;
+    font-weight: 700;
+    letter-spacing: .04em;
+    cursor: pointer;
+    transition: color .3s ease;
+}
+.market-page .market-condition button:hover { color: #1e293b; }
+.market-page .market-condition button[aria-checked="true"] { cursor: grab; }
+
+/* While dragging, the thumb follows the pointer directly; only its colour still eases. */
+.market-page .market-condition.is-dragging,
+.market-page .market-condition.is-dragging button { cursor: grabbing; }
+.market-page .market-condition.is-dragging .market-condition-thumb {
+    box-shadow: 0 8px 20px color-mix(in srgb, var(--thumb-color) 50%, transparent);
+    transition: background-color .3s ease, box-shadow .2s ease;
+}
+.market-page .market-condition button[aria-checked="true"] { color: #fff; }
+.market-page .market-condition button:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+
+.market-page .market-condition-hint { margin: 0; color: #64748b; font-size: .88rem; }
+
+.market-page .platform-options label { transition: opacity .35s ease, filter .35s ease; }
+.market-page .platform-options label.is-unavailable { opacity: .35; filter: grayscale(1); cursor: not-allowed; }
+
+@media (prefers-reduced-motion: reduce) {
+    .market-page .market-condition-thumb,
+    .market-page .market-condition button,
+    .market-page .platform-options label { transition: none; }
+}
