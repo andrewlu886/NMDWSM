@@ -10,7 +10,7 @@ const path = require('path');
 const store = require('./db');
 const { PARSER_VERSION, parseThread } = require('./parse-coolaler');
 const { saveParsed, sha256 } = require('./store-listing');
-const { CrawlStop, createCrawlRequest, getForumCursor } = require('./crawl-request');
+const { CrawlStop, createCrawlRequest, getForumCursor, keepAliveAgent } = require('./crawl-request');
 
 const BASE = 'https://www.coolaler.com';
 const ROOT_FORUM = '/forums/forums/er-shou-wu-pin-fan-mai.105/';
@@ -54,9 +54,11 @@ async function main() {
     cursor = await getForumCursor(db, 'coolaler', mode, scope);
     runId = (await db.run(`INSERT INTO used_crawl_runs (source_id, mode, started_at, parser_version, cursor)
       VALUES ('coolaler', ?, ?, ?, ?)`, [mode, new Date().toISOString(), PARSER_VERSION, JSON.stringify(cursor)])).lastID;
+    // Slow replies get 40 s before they count as a failure; one connection is reused across pages.
+    const agent = keepAliveAgent();
     requester = await createCrawlRequest({ db, source: 'coolaler', maxRequests: MAX_REQUESTS, delay: DELAY,
       request: pathname => axios.get(BASE + pathname, { headers: { 'User-Agent': USER_AGENT, 'Accept-Language': 'zh-TW' },
-        responseType: 'text', timeout: 20000, maxRedirects: 2, validateStatus: () => true }) });
+        responseType: 'text', timeout: 40000, httpsAgent: agent, maxRedirects: 2, validateStatus: () => true }) });
     const fetchPage = pathname => requester.fetch(pathname, {
       allowed: name => robots === undefined || robotsAllows(robots, name), missing: [404, 410],
       onRequest: requests => db.run('UPDATE used_crawl_runs SET requests=? WHERE id=?', [requests, runId])

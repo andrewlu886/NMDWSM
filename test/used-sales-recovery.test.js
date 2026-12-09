@@ -15,8 +15,9 @@ function fixture(responses) {
   };
   return {
     calls,
+    get recovery() { return recovery; },
     create: overrides => createCrawlRequest({
-      db, source: 'test', maxRequests: 10, delay: 5000, now: () => clock,
+      db, source: 'test', maxRequests: 10, delay: 5000, now: () => clock, random: () => 0,
       wait: async ms => { clock += ms; },
       request: async pathname => {
         calls.push({ pathname, clock });
@@ -29,18 +30,35 @@ function fixture(responses) {
   };
 }
 
-test('timeout and HTTP 525 retry the same page and count every attempt', async () => {
-  const { calls, create } = fixture([
-    Object.assign(new Error('reset'), { code: 'ECONNRESET' }),
-    { status: 525 },
-    { status: 200, data: 'public page' }
-  ]);
-  const client = await create();
+const reset = () => Object.assign(new Error('reset'), { code: 'ECONNRESET' });
+
+test('a brief reset or HTTP 525 is retried after a few seconds without recording a failure', async () => {
+  const fake = fixture([reset(), { status: 525 }, { status: 200, data: 'public page' }]);
+  const client = await fake.create();
   assert.equal(await client.fetch('/thread'), 'public page');
   assert.equal(client.requests, 3);
-  assert.deepEqual(calls.map(call => call.pathname), ['/thread', '/thread', '/thread']);
-  assert.equal(calls[1].clock - calls[0].clock, 60_000);
-  assert.equal(calls[2].clock - calls[1].clock, 120_000);
+  assert.deepEqual(fake.calls.map(call => call.pathname), ['/thread', '/thread', '/thread']);
+  assert.equal(fake.calls[1].clock - fake.calls[0].clock, 5000);
+  assert.equal(fake.calls[2].clock - fake.calls[1].clock, 5000);
+  assert.equal(fake.recovery, undefined);
+});
+
+test('after the site has answered, a page that keeps failing backs off and counts every attempt', async () => {
+  const fake = fixture([{ status: 200, data: 'index' }, reset(), reset(), { status: 502 }, { status: 200, data: 'public page' }]);
+  const client = await fake.create();
+  await client.fetch('/index');
+  assert.equal(await client.fetch('/thread'), 'public page');
+  assert.equal(client.requests, 5);
+  assert.deepEqual(fake.calls.slice(2).map((call, index) => call.clock - fake.calls[index + 1].clock), [5000, 5000, 60_000]);
+  assert.equal(fake.recovery, undefined, 'the successful retry clears the saved failure');
+});
+
+test('a site that is down on the first page stops the run without counting a failure', async () => {
+  const fake = fixture([{ status: 502 }, { status: 502 }, { status: 502 }]);
+  const client = await fake.create();
+  await assert.rejects(client.fetch('/index'), /site unavailable.*without counting a failure/);
+  assert.equal(fake.calls.length, 3);
+  assert.equal(fake.recovery, undefined);
 });
 
 test('an exhausted worker saves Retry-After for its successor', async () => {

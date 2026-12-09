@@ -10,7 +10,7 @@ const { robotsAllows, hmacKey, storeForumListing } = require('./collect-coolaler
 const { saveParsed, sha256 } = require('./store-listing');
 const { PARSER_VERSION, parseThread, decode } = require('./parse-pcdvd');
 
-const { CrawlStop, createCrawlRequest, getForumCursor } = require('./crawl-request');
+const { CrawlStop, createCrawlRequest, getForumCursor, keepAliveAgent } = require('./crawl-request');
 
 const BASE = 'https://www.pcdvd.com.tw/';
 const FORUMS = [{ id: 35, name: '電腦核心零組件' }, { id: 37, name: '電腦顯示設備' }];
@@ -42,9 +42,11 @@ async function main() {
     cursor = await getForumCursor(db, 'pcdvd', mode, scope);
     runId = (await db.run(`INSERT INTO used_crawl_runs (source_id, mode, started_at, parser_version, cursor)
       VALUES ('pcdvd', ?, ?, ?, ?)`, [mode, new Date().toISOString(), PARSER_VERSION, JSON.stringify(cursor)])).lastID;
+    // Slow replies get 40 s before they count as a failure; one connection is reused across pages.
+    const agent = keepAliveAgent();
     requester = await createCrawlRequest({ db, source: 'pcdvd', maxRequests: MAX_REQUESTS, delay: DELAY,
       request: pathname => axios.get(BASE + pathname, { headers: { 'User-Agent': USER_AGENT, 'Accept-Language': 'zh-TW' },
-        responseType: 'arraybuffer', timeout: 25000, maxRedirects: 2, validateStatus: () => true }),
+        responseType: 'arraybuffer', timeout: 40000, httpsAgent: agent, maxRedirects: 2, validateStatus: () => true }),
       decode: (response, pathname) => pathname === 'robots.txt' ? Buffer.from(response.data).toString('utf8') : decode(response.data) });
     const fetchPage = pathname => requester.fetch(pathname, {
       allowed: name => robots === undefined || robotsAllows(robots, `/${name}`), missing: [404, 410],

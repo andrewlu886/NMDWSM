@@ -9,7 +9,7 @@ const { parseHit, applyItemPage } = require('./parse-yahoo');
 const { stripContacts } = require('./parse-coolaler');
 const { saveParsed, sha256 } = require('./store-listing');
 const { robotsPolicy } = require('./collect-ptt');
-const { createCrawlRequest } = require('./crawl-request');
+const { createCrawlRequest, keepAliveAgent } = require('./crawl-request');
 
 const BASE = 'https://tw.bid.yahoo.com';
 const UA = 'NMDWSM-used-parts-collection/1.0 (user-directed reference collection; OpenAI Codex)';
@@ -59,9 +59,11 @@ async function main() {
     }
     runId = (await db.run('INSERT INTO used_crawl_runs (source_id,mode,started_at,parser_version) VALUES (?,?,?,?)',
       [SOURCE, 'catalog_incremental', startedAt, VERSION])).lastID;
+    // Slow replies get 40 s before they count as a failure; one connection is reused across pages.
+    const agent = keepAliveAgent();
     requester = await createCrawlRequest({ db, source: SOURCE, maxRequests, delay: 3500,
       request: pathname => axios.get(BASE + pathname, { headers: { 'User-Agent': UA, 'Accept-Language': 'zh-TW' },
-        responseType: 'text', maxRedirects: 0, maxContentLength: 6 * 1024 * 1024, timeout: 20000, validateStatus: () => true }) });
+        responseType: 'text', maxRedirects: 0, maxContentLength: 6 * 1024 * 1024, timeout: 40000, httpsAgent: agent, validateStatus: () => true }) });
     const fetchPublic = pathname => requester.fetch(pathname, {
       allowed: policy?.allowed, minDelay: policy?.delay || 3500,
       missing: /^\/item\/\d+$/.test(pathname) ? [404, 410] : [],

@@ -1,6 +1,11 @@
+const https = require('node:https');
 const { setTimeout: sleep } = require('node:timers/promises');
 
 const MINUTE = 60_000;
+// A brief network or gateway hiccup is retried after a few seconds before it counts as a failure.
+const QUICK_RETRIES = 2;
+const QUICK_RETRY_MIN = 5000;
+const QUICK_RETRY_SPREAD = 10_000;
 const TEMPORARY_NETWORK = new Set([
   'ECONNABORTED', 'ECONNRESET', 'ECONNREFUSED', 'ETIMEDOUT', 'EAI_AGAIN',
   'ENOTFOUND', 'EPIPE', 'ENETDOWN', 'ENETUNREACH', 'EHOSTUNREACH'
@@ -19,7 +24,7 @@ function retryDelay(status, retryAfter, failures, now) {
 
 async function createCrawlRequest({
   db, source, maxRequests, delay, request, decode = response => String(response.data),
-  now = Date.now, wait = sleep, maxRunTime = 2 * 60 * MINUTE
+  now = Date.now, wait = sleep, random = Math.random, maxRunTime = 2 * 60 * MINUTE
 }) {
   await db.exec(`CREATE TABLE IF NOT EXISTS used_crawl_recovery (
     source_id TEXT PRIMARY KEY REFERENCES used_sources(id),
@@ -29,15 +34,19 @@ async function createCrawlRequest({
   const deadline = now() + maxRunTime;
   let requests = 0;
   let lastRequest = -Infinity;
+  // Until one page has loaded, a failure means the site itself is down; that run stops without counting it.
+  let reachable = false;
   let recovery = await db.get('SELECT retry_at, consecutive_failures FROM used_crawl_recovery WHERE source_id=?', [source]);
 
   return {
     get requests() { return requests; },
     async fetch(pathname, { allowed, minDelay = delay, missing = [], onRequest } = {}) {
       if (allowed && !allowed(pathname)) throw new CrawlStop(`robots.txt disallows ${pathname}`);
+      let quickRetries = 0;
+      let quickRetryAt = 0;
       while (true) {
         if (requests >= maxRequests) throw new CrawlStop(`request budget ${maxRequests} reached`);
-        const next = Math.max(lastRequest + minDelay, recovery?.retry_at || 0, now());
+        const next = Math.max(lastRequest + minDelay, recovery?.retry_at || 0, quickRetryAt, now());
         if (next >= deadline) {
           const resume = recovery ? `; resume after ${new Date(recovery.retry_at).toISOString()}` : '';
           throw new CrawlStop(`run time budget reached on ${pathname}${resume}`);
@@ -59,6 +68,7 @@ async function createCrawlRequest({
           if (status === 200 || missing.includes(status)) {
             if (recovery) await db.run('DELETE FROM used_crawl_recovery WHERE source_id=?', [source]);
             recovery = null;
+            reachable = true;
             return status === 200 ? html : null;
           }
           if (status !== 408 && status !== 429 && status < 500) throw new CrawlStop(`HTTP ${status} on ${pathname}`);
@@ -68,6 +78,15 @@ async function createCrawlRequest({
           if (['EACCES', 'EPERM'].includes(error.code)) throw new CrawlStop(`Network access denied on ${pathname} (${error.code})`);
           if (!TEMPORARY_NETWORK.has(error.code)) throw error;
           errorText = error.code;
+        }
+        if (status !== 429 && quickRetries < QUICK_RETRIES) {
+          quickRetries += 1;
+          quickRetryAt = now() + QUICK_RETRY_MIN + Math.round(random() * QUICK_RETRY_SPREAD);
+          console.warn(`${source}: ${errorText} on ${pathname}; quick retry ${quickRetries}/${QUICK_RETRIES}`);
+          continue;
+        }
+        if (!reachable && status !== 429) {
+          throw new CrawlStop(`site unavailable on ${pathname} (${errorText}); this run is skipped without counting a failure`);
         }
         const failures = (recovery?.consecutive_failures || 0) + 1;
         const retryAt = now() + retryDelay(status, retryAfter, failures, now());
@@ -89,4 +108,10 @@ async function getForumCursor(db, source, mode, scope) {
   return cursor?.scope === scope && !cursor.done ? cursor : null;
 }
 
-module.exports = { CrawlStop, createCrawlRequest, getForumCursor };
+// One reused connection per site saves a TLS handshake per page. If the site closed it while idle,
+// the resulting ECONNRESET is a quick retry.
+function keepAliveAgent() {
+  return new https.Agent({ keepAlive: true, maxSockets: 1 });
+}
+
+module.exports = { CrawlStop, createCrawlRequest, getForumCursor, keepAliveAgent };
