@@ -190,9 +190,7 @@ test('recommendation page places the condition selector after product type and c
     await page.waitForFunction(() => document.querySelector('.recommend-tag')?.textContent === '商品狀況：二手');
     assert.deepEqual(requests[1], { ...baseOptions, condition: 'used' });
     assert.match(await page.$eval('.recommend-data-freshness', node => node.textContent), /二手刊登即時查詢/);
-    await page.evaluate(() => window.addEventListener('nmdwsm:agent-prompt', event => { window.lastRecommendationPrompt = event.detail.prompt; }));
-    await page.click('.recommend-agent-button');
-    assert.match(await page.evaluate(() => window.lastRecommendationPrompt), /查詢二手套裝主機/);
+    assert.equal(await page.$('.recommend-agent-button'), null);
     assert.equal(await page.$('.recommend-calculator-link'), null);
     assert.deepEqual(errors, []);
   } finally { await browser.close(); }

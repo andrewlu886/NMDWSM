@@ -547,6 +547,8 @@ const server = http.createServer(async(req, res) => {
         else if (pathname === '/recommend') filePath = path.join(__dirname, 'recommend.html');
         else if (pathname === '/tools') filePath = path.join(__dirname, 'tools.html');
         else if (pathname === '/valuation') filePath = path.join(__dirname, 'valuation.html');
+        // 本機測試（localhost、區網手機）用紅色分頁圖示，好和 Render 上的正式網站（紫色）分辨；Render 會設定 RENDER 環境變數。
+        else if (pathname === '/assets/laptop-favicon.png' && !process.env.RENDER) filePath = path.join(__dirname, 'assets', 'laptop-favicon-local.png');
         const safeFilePath = path.resolve(filePath);
         if (!safeFilePath.startsWith(PUBLIC_DIR + path.sep) && safeFilePath !== PUBLIC_DIR) {
             res.writeHead(403);

@@ -72,8 +72,28 @@
     border-bottom: 1px solid var(--site-border);
     background: linear-gradient(180deg, #eff6ff, var(--site-card));
 }
-.market-history-head h2 { display: flex; align-items: center; min-height: 56px; margin: 0 0 6px; line-height: 1.3; color: var(--site-navy); font-size: 1.3rem; letter-spacing: .02em; }
+.market-history-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 12px;
+    min-height: 56px;
+    margin-bottom: 8px;
+}
+.market-history-head h2 { margin: 0; line-height: 1.3; color: var(--site-navy); font-size: 1.3rem; letter-spacing: .02em; }
 .market-history-head p { margin: 0; color: var(--site-muted); font-size: .8rem; line-height: 1.5; }
+
+/* Category tabs: the selected one turns solid blue with white text. */
+.market-history-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.market-history-drawer .market-history-tab { padding: 5px 14px; font-weight: 600; white-space: nowrap; }
+.market-history-drawer .market-history-tab.is-active,
+.market-history-drawer .market-history-tab.is-active:hover {
+    border-color: var(--site-primary);
+    background: var(--site-primary);
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
 
 .market-history-status:empty { display: none; }
 .market-history-status { margin: 0; padding: 40px 24px; color: var(--site-muted); text-align: center; }
@@ -139,9 +159,10 @@
 
 /* When the logo reaches the left edge, the bubble floats at the bottom-left instead of covering it. */
 .market-bubble-floating .market-history-bubble { top: auto; bottom: 24px; left: 20px; }
-.market-bubble-floating .market-history-drawer { top: var(--market-header-bottom, 128px); }
+/* On phones the drawer covers the header too, from the top-left corner down. */
+.market-bubble-floating .market-history-drawer { top: 0; }
 .market-bubble-floating .market-history-head { padding: 18px 22px 16px; }
-.market-bubble-floating .market-history-head h2 { min-height: 0; margin: 6px 0 4px; }
+.market-bubble-floating .market-history-title-row { min-height: 0; }
 .market-bubble-floating .market-history-list { padding-bottom: 92px; }
 .market-bubble-floating .market-history-foot { display: flex; align-items: center; justify-content: flex-end; min-height: 104px; box-sizing: border-box; }
 .market-bubble-floating .market-history-drawer:has(.market-history-foot button:not([hidden])) .market-history-list { padding-bottom: 0; }

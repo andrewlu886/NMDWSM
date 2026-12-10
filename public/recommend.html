@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <link rel="icon" type="image/png" href="/assets/laptop-favicon.png?v=20261003">
+    <link rel="icon" type="image/png" href="/assets/laptop-favicon.png?v=20261210">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>智慧推薦 ｜ 一次估夠</title>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css?v=20261001-docked-launcher">
     <link rel="stylesheet" href="./site-theme.css?v=20261003-png">
-    <link rel="stylesheet" href="./market-history.css?v=20261209-shared">
+    <link rel="stylesheet" href="./market-history.css?v=20261210-tabs">
     <style>
         /* --- 全站統一變數 --- */
         :root {
@@ -39,6 +39,12 @@
             font-family: 'Noto Sans TC', system-ui, -apple-system, sans-serif;
             line-height: 1.6;
             overflow-x: hidden;
+        }
+
+        /* 桌機版改用 clip：hidden 會讓 body 變成捲動容器，頂部導覽列的 sticky 失效、隨頁面捲走，
+           只剩歷史紀錄泡泡留在左上。手機版維持原樣。 */
+        @media (min-width: 769px) {
+            body { overflow-x: clip; }
         }
 
         /* --- 頂部 Header --- */
@@ -454,22 +460,6 @@
             font-size: 0.85rem;
         }
 
-        .recommend-agent-button {
-            padding: 9px 13px;
-            border: 1px solid #bfdbfe;
-            border-radius: 8px;
-            background: #eff6ff;
-            color: #1d4ed8;
-            font: inherit;
-            font-size: 0.9rem;
-            font-weight: 700;
-            cursor: pointer;
-        }
-
-        .recommend-agent-button:hover {
-            background: #dbeafe;
-        }
-
         .recommend-warning,
         .recommend-error {
             margin-bottom: 16px;
@@ -607,9 +597,9 @@
         </div>
     </main>
 
-<script src="./recommend.js?v=20261005-desktop-psu-only"></script>
-    <script src="./history-store.js"></script>
-    <script src="./market-history.js?v=20261209-shared"></script>
+<script src="./history-store.js?v=20261210-tabs"></script>
+    <script src="./market-history.js?v=20261210-tabs"></script>
+    <script src="./recommend.js?v=20261210-history"></script>
     <script src="./chat-widget.js?v=20261004-recommend-chat-condition"></script>
 </body>
 </html>

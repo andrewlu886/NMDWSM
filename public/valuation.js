@@ -26,9 +26,6 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
     const originalPriceInput = document.getElementById('original-price');
     const originalPriceLabel = document.getElementById('original-price-label');
     const originalPriceHint = document.getElementById('original-price-hint');
-    const historyList = document.getElementById('valuation-history-list');
-    const historyStatus = document.getElementById('valuation-history-status');
-    const historyClear = document.getElementById('valuation-history-clear');
     const snapshotLabel = document.getElementById('valuation-snapshot');
     let searchTimer;
     let searchController;
@@ -277,73 +274,21 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
         formMessage.textContent = '';
     }
 
-    async function refreshHistory() {
-        try {
-            const records = await window.NMDHistory.list('valuations');
-            historyList.replaceChildren();
-            historyClear.hidden = records.length === 0;
-            if (!records.length) {
-                historyStatus.textContent = '目前沒有估價紀錄。';
-                return;
-            }
-            historyStatus.textContent = '';
-            records.forEach(record => {
-                const entry = document.createElement('article');
-                entry.className = 'history-entry';
-                const summary = document.createElement('div');
-                const title = document.createElement('strong');
-                title.textContent = `${categoryNames[record.input.category] || record.input.category} · ${record.input.model}`;
-                const meta = document.createElement('span');
-                meta.className = 'history-meta';
-                meta.textContent = `${formatDate(record.createdAt)} · ${formatMoney(record.result.price)}`;
-                summary.append(title, meta);
-                const actions = document.createElement('div');
-                actions.className = 'history-actions';
-                for (const [label, action] of [
-                    ['查看結果', () => {
-                        resultRequestId += 1;
-                        submitButton.disabled = false;
-                        submitButton.textContent = '開始估價';
-                        formMessage.textContent = '';
-                        renderValuationResult(record.result, record.input, record.createdAt);
-                    }],
-                    ['重新估價', () => {
-                        restoreInput(record.input);
-                        form.requestSubmit();
-                    }],
-                    ['刪除', async () => {
-                        try {
-                            await window.NMDHistory.remove('valuations', record.id);
-                            await refreshHistory();
-                        } catch (_) {
-                            historyStatus.textContent = '刪除紀錄失敗，請稍後再試。';
-                        }
-                    }]
-                ]) {
-                    const button = document.createElement('button');
-                    button.type = 'button';
-                    button.textContent = label;
-                    button.addEventListener('click', action);
-                    actions.appendChild(button);
-                }
-                entry.append(summary, actions);
-                historyList.appendChild(entry);
-            });
-        } catch (_) {
-            historyStatus.textContent = '此瀏覽器目前無法使用歷史紀錄，估價功能仍可正常使用。';
+    // 估價紀錄在共用的歷史紀錄抽屜（market-history.js）；這頁直接在頁面內查看或重新估價。
+    const historyHandlers = {
+        view(record) {
+            resultRequestId += 1;
+            submitButton.disabled = false;
+            submitButton.textContent = '開始估價';
+            formMessage.textContent = '';
+            renderValuationResult(record.result, record.input, record.createdAt);
+        },
+        requery(record) {
+            restoreInput(record.input);
+            form.requestSubmit();
         }
-    }
-
-    historyClear.addEventListener('click', async () => {
-        if (!window.confirm('確定要清除所有估價歷史紀錄嗎？')) return;
-        try {
-            await window.NMDHistory.clear('valuations');
-            await refreshHistory();
-        } catch (_) {
-            historyStatus.textContent = '清除紀錄失敗，請稍後再試。';
-        }
-    });
-    refreshHistory();
+    };
+    window.NMDHistoryDrawer.setHandlers('valuation', historyHandlers);
 
     function showDetected(item) {
         selectedModel = item;
@@ -567,9 +512,9 @@ condition: 'good',
             extensionField.hidden = !result.warranty.extensionAvailable;
             try {
                 await window.NMDHistory.add('valuations', { input: payload, result: savedResult(result) });
-                await refreshHistory();
+                await window.NMDHistoryDrawer.refresh('valuation');
             } catch (_) {
-                historyStatus.textContent = '此次估價未能儲存；估價結果仍可正常查看。';
+                formMessage.textContent = '此次估價未能儲存；估價結果仍可正常查看。';
             }
         } catch (error) {
             if (requestId === resultRequestId) {
@@ -628,5 +573,10 @@ condition: 'good',
             form.requestSubmit();
         }, 0);
     }
+
+    // 從其他頁面的歷史紀錄抽屜過來時，依紀錄編號查看或重新估價。
+    window.NMDHistoryDrawer.pending('valuation').then(found => {
+        if (found) historyHandlers[found.action](found.record);
+    });
 
 });

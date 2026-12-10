@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <link rel="icon" type="image/png" href="/assets/laptop-favicon.png?v=20261003">
+    <link rel="icon" type="image/png" href="/assets/laptop-favicon.png?v=20261210">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>實用工具：瓦數計算 & 官網查詢</title>
@@ -372,7 +372,7 @@
         }
     </style>
     <link rel="stylesheet" href="./site-theme.css?v=20261003-png">
-    <link rel="stylesheet" href="./market-history.css?v=20261209-shared">
+    <link rel="stylesheet" href="./market-history.css?v=20261210-tabs">
 </head>
 <body>
 
@@ -462,9 +462,10 @@
                 </div>
             </div>
             
-            <button onclick="calculatePower()">計算建議瓦數</button>
+            <button onclick="calculatePower(true)">計算建議瓦數</button>
             
             <div id="power-result" class="result-box">
+                <p id="power-snapshot" hidden style="margin-top: 0; color: #92400e; font-weight: 600;"></p>
                 系統滿載預估功耗：<span id="total-watt" style="font-weight:bold; color:var(--primary-blue);">0</span> W <br>
                 電源供應器 (PSU) 建議選購：<strong><span id="recommend-watt">0</span> W 以上</strong>
                 <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 12px; line-height: 1.6;">* 建議瓦數已加入安全冗餘 (預估功耗 x 1.3 倍)。<strong>若顯示卡原廠建議瓦數較高，系統將優先採納原廠建議</strong>，確保高負載下系統穩定並保留升級空間。</p>
@@ -557,7 +558,13 @@
 
         // 推薦頁會透過網址帶入 CPU/GPU；等兩份型號資料就緒後再自動配對。
         Promise.allSettled([gpuDataRequest, cpuDataRequest])
-            .then(autoSelectModelFromURL);
+            .then(autoSelectModelFromURL)
+            .then(async () => {
+                // 從其他頁面的歷史紀錄抽屜過來時，等型號資料就緒後查看或重新計算。
+                window.NMDHistoryDrawer.setHandlers('power', powerHistoryHandlers);
+                const found = await window.NMDHistoryDrawer.pending('power');
+                if (found) powerHistoryHandlers[found.action](found.record);
+            });
 
         // 3. 取得驅動程式連結
         fetch('/api/driver-links')
@@ -961,7 +968,8 @@
     // ==========================================
     // 瓦數計算邏輯
     // ==========================================
-    function calculatePower() {
+    // save：按下「計算建議瓦數」時存進歷史紀錄；選單變動後的自動重算不存。
+    function calculatePower(save = false) {
         showPowerModelWarning();
         if (!canCalculatePower()) {
             document.getElementById('power-result').style.display = 'none';
@@ -993,8 +1001,79 @@
 
         document.getElementById('total-watt').innerText = totalW;
         document.getElementById('recommend-watt').innerText = recommendW;
+        document.getElementById('power-snapshot').hidden = true;
         document.getElementById('power-result').style.display = 'block';
+        if (save) savePowerHistory({ totalWatt: totalW, recommendWatt: recommendW });
     }
+
+    // ==========================================
+    // 瓦數計算歷史紀錄（共用的歷史紀錄抽屜在 market-history.js）
+    // ==========================================
+    function powerInput() {
+        const cpu = document.getElementById('cpu-power').value;
+        const gpu = document.getElementById('gpu-power').value;
+        const cpuCustomWatt = cpu === '__custom_cpu_wattage__' ? Number(document.getElementById('cpu-custom-power').value) || 0 : null;
+        return {
+            cpu, gpu, cpuCustomWatt,
+            motherboard: document.getElementById('mb-power').value,
+            cooling: document.getElementById('fan-power').value,
+            drives: parseInt(document.getElementById('hdd-count').value) || 0,
+            cpuLabel: cpuCustomWatt === null ? cpu : `自訂 CPU ${cpuCustomWatt}W`,
+            gpuLabel: gpu === '無獨立顯卡 (內顯) - 0W' ? '內顯' : gpu
+        };
+    }
+
+    // 依序存檔，連按同一組設定只留一筆。
+    let powerSaving = Promise.resolve();
+    function savePowerHistory(result) {
+        const input = powerInput();
+        powerSaving = powerSaving.then(async () => {
+            try {
+                const [latest] = await window.NMDHistory.list('powerCalcs');
+                if (latest && JSON.stringify(latest.input) === JSON.stringify(input)) return;
+                await window.NMDHistory.add('powerCalcs', { input, result });
+                await window.NMDHistoryDrawer.refresh('power');
+            } catch (_) {
+                // 歷史紀錄存不了時，計算結果照常顯示。
+            }
+        });
+    }
+
+    function restorePowerInput(input) {
+        const setValue = (id, value) => {
+            const element = document.getElementById(id);
+            element.value = value;
+            element.dispatchEvent(new Event('change', { bubbles: true }));
+        };
+        setValue('gpu-power', input.gpu);
+        setValue('cpu-power', input.cpu);
+        if (input.cpuCustomWatt !== null) {
+            const custom = document.getElementById('cpu-custom-power');
+            custom.value = input.cpuCustomWatt;
+            custom.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+        setValue('mb-power', input.motherboard);
+        setValue('fan-power', input.cooling);
+        document.getElementById('hdd-count').value = input.drives;
+    }
+
+    const powerHistoryHandlers = {
+        view(record) {
+            restorePowerInput(record.input);
+            document.getElementById('total-watt').innerText = record.result.totalWatt;
+            document.getElementById('recommend-watt').innerText = record.result.recommendWatt;
+            const snapshot = document.getElementById('power-snapshot');
+            snapshot.textContent = `計算當時的結果（${new Date(record.createdAt).toLocaleString('zh-TW')}）。按「計算建議瓦數」會以目前資料重新計算。`;
+            snapshot.hidden = false;
+            document.getElementById('power-result').style.display = 'block';
+            document.querySelector('.power-calculator-card').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        },
+        requery(record) {
+            restorePowerInput(record.input);
+            calculatePower(true);
+            document.querySelector('.power-calculator-card').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    };
     
     function autoCalculate() {
         showPowerModelWarning();
@@ -1134,8 +1213,8 @@
         }
     }
 </script>
-<script src="./history-store.js"></script>
-<script src="./market-history.js?v=20261209-shared"></script>
+<script src="./history-store.js?v=20261210-tabs"></script>
+<script src="./market-history.js?v=20261210-tabs"></script>
 <script src="./chat-widget.js?v=20261004-recommend-chat-condition"></script>
 </body>
 </html>

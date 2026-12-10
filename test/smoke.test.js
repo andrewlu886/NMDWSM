@@ -460,11 +460,9 @@ test('市價查詢忽略未知平台並保留回應格式', async () => {
   assert.match(page, /每日更新一次/);
 });
 
-test('智慧推薦結果提供 AI 解讀與條件調整入口', () => {
+test('智慧推薦結果不放 AI 解讀與條件調整按鈕', () => {
   const recommendScript = fs.readFileSync(path.join(projectRoot, 'public', 'recommend.js'), 'utf8');
-  assert.match(recommendScript, /請 AI 解讀推薦/);
-  assert.match(recommendScript, /和 AI 一起調整條件/);
-  assert.match(recommendScript, /nmdwsm:agent-prompt/);
+  assert.doesNotMatch(recommendScript, /請 AI 解讀推薦|和 AI 一起調整條件|nmdwsm:agent-prompt/);
 });
 
 test('型號查詢涵蓋指定 CPU 與顯示卡世代', async () => {

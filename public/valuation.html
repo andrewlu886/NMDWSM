@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <link rel="icon" type="image/png" href="/assets/laptop-favicon.png?v=20261003">
+    <link rel="icon" type="image/png" href="/assets/laptop-favicon.png?v=20261210">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>二手硬體估價 | 一次估夠</title>
@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="./style.css?v=20261001-docked-launcher">
     <link rel="stylesheet" href="./valuation.css">
     <link rel="stylesheet" href="./site-theme.css?v=20261003-png">
-    <link rel="stylesheet" href="./market-history.css?v=20261209-shared">
+    <link rel="stylesheet" href="./market-history.css?v=20261210-tabs">
     <link rel="stylesheet" href="./history.css">
     <style>
         /* =========================================
@@ -160,20 +160,11 @@
                 </aside>
             </div>
         </section>
-        <section class="history-panel" aria-labelledby="valuation-history-title">
-            <div class="history-heading">
-                <h2 id="valuation-history-title">估價歷史紀錄</h2>
-                <button type="button" id="valuation-history-clear" hidden>清除全部</button>
-            </div>
-            <p class="history-explanation">只保存在此網站的目前瀏覽器，最多 20 筆。舊估價僅供參考。</p>
-            <p class="history-status" id="valuation-history-status" role="status" aria-live="polite"></p>
-            <div class="history-list" id="valuation-history-list"></div>
-        </section>
     </main>
 
-<script src="./history-store.js"></script>
-    <script src="./valuation.js?v=20260918-4"></script>
-    <script src="./market-history.js?v=20261209-shared"></script>
+<script src="./history-store.js?v=20261210-tabs"></script>
+    <script src="./valuation.js?v=20261210-history"></script>
+    <script src="./market-history.js?v=20261210-tabs"></script>
     <script src="./chat-widget.js?v=20261004-recommend-chat-condition"></script>
 </body>
 </html>

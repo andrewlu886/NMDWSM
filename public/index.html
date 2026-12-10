@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <link rel="icon" type="image/png" href="/assets/laptop-favicon.png?v=20261003">
+    <link rel="icon" type="image/png" href="/assets/laptop-favicon.png?v=20261210">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>一次估夠 | 電腦硬體選購助手</title>
@@ -38,6 +38,12 @@
             padding: 0;
             line-height: 1.6;
             overflow-x: hidden;
+        }
+
+        /* 桌機版改用 clip：hidden 會讓 body 變成捲動容器，頂部導覽列的 sticky 失效、隨頁面捲走，
+           只剩歷史紀錄泡泡留在左上。手機版維持原樣。 */
+        @media (min-width: 769px) {
+            body { overflow-x: clip; }
         }
 
         /* 頂部 Header 設定為 100% 滿版無縫貼合頂部與左右兩側 */
@@ -568,7 +574,7 @@
         }
     </style>
     <link rel="stylesheet" href="./site-theme.css?v=20261003-png">
-    <link rel="stylesheet" href="./market-history.css?v=20261209-shared">
+    <link rel="stylesheet" href="./market-history.css?v=20261210-tabs">
 </head>
 <body>
 
@@ -1509,8 +1515,8 @@
     })();
     </script>
 
-<script src="./history-store.js"></script>
-<script src="./market-history.js?v=20261209-shared"></script>
+<script src="./history-store.js?v=20261210-tabs"></script>
+<script src="./market-history.js?v=20261210-tabs"></script>
 <script src="./chat-widget.js?v=20261004-recommend-chat-condition"></script>
 </body>
 </html>

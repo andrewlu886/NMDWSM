@@ -43,24 +43,6 @@
             addTextElement(resultDisplay, 'div', 'recommend-warning', '部分商品來源暫時無法讀取，以下顯示其餘來源的推薦結果。');
         }
 
-        const agentPrompt = (mode) => {
-            const kind = `${productType === 'laptop' ? '筆電' : '套裝主機'}，用途為${usage === 'gaming' ? '遊戲' : '文書／影音'}`;
-            return mode === 'review'
-                ? `我剛在智慧推薦頁以預算 NT$${budget.toLocaleString()} 查詢${conditionLabel}${kind}。請依最新市場資料解讀推薦結果、說明挑選時的取捨，並提醒我購買前應確認的規格。`
-                : `我剛在智慧推薦頁以預算 NT$${budget.toLocaleString()} 查詢${conditionLabel}${kind}。請先詢問我最在意的條件，再協助調整條件並重新推薦；若市場資料不足也請明確說明。`;
-        };
-
-        [['請 AI 解讀推薦', 'review'], ['和 AI 一起調整條件', 'adjust']].forEach(([label, mode]) => {
-            const button = document.createElement('button');
-            button.type = 'button';
-            button.className = 'recommend-agent-button';
-            button.textContent = label;
-            button.addEventListener('click', () => {
-                window.dispatchEvent(new CustomEvent('nmdwsm:agent-prompt', { detail: { prompt: agentPrompt(mode) } }));
-            });
-            actions.appendChild(button);
-        });
-
         if (usage === 'gaming' && productType !== 'component' && budget < 30000) {
             addTextElement(
                 resultDisplay,
@@ -132,6 +114,39 @@
         resultDisplay.appendChild(actions);
     }
 
+    // 推薦紀錄在共用的歷史紀錄抽屜（market-history.js）；只保存畫面用得到的欄位。
+    function savedResult(result) {
+        const marketMeta = result.marketMeta || {};
+        return {
+            marketMeta: { updatedAt: marketMeta.updatedAt || null, liveListings: Boolean(marketMeta.liveListings), partial: Boolean(marketMeta.partial) },
+            recommendations: (result.recommendations || []).map(({ title, url, platform, price, cpu, gpu, ram, os }) => ({ title, url, platform, price, cpu, gpu, ram, os }))
+        };
+    }
+
+    function restoreCriteria(criteria) {
+        document.getElementById('budget').value = criteria.budget;
+        productTypeSelect.value = criteria.productType;
+        usageSelect.value = criteria.usage;
+        conditionSelect.value = criteria.condition;
+    }
+
+    const historyHandlers = {
+        view(record) {
+            restoreCriteria(record.criteria);
+            const { budget, usage, productType, condition } = record.criteria;
+            renderResults(record.result, budget, usage, productType, condition);
+            const note = document.createElement('div');
+            note.className = 'recommend-warning';
+            note.textContent = `查詢當時的推薦（${new Date(record.createdAt).toLocaleString('zh-TW')}），商品價格與庫存可能已變動，請按「立即生成推薦清單」取得最新結果。`;
+            resultDisplay.prepend(note);
+        },
+        requery(record) {
+            restoreCriteria(record.criteria);
+            form.requestSubmit();
+        }
+    };
+    window.NMDHistoryDrawer?.setHandlers('recommend', historyHandlers);
+
     form.addEventListener('submit', async (event) => {
         event.preventDefault();
 
@@ -159,6 +174,12 @@
             const result = await response.json();
             if (!response.ok) throw new Error(result.message || `HTTP ${response.status}`);
             renderResults(result, budget, usage, productType, condition);
+            try {
+                await window.NMDHistory.add('recommendations', { criteria: { budget, usage, productType, condition }, result: savedResult(result) });
+                await window.NMDHistoryDrawer?.refresh('recommend');
+            } catch (_) {
+                // 歷史紀錄存不了時，推薦結果照常顯示。
+            }
         } catch (error) {
             console.error('推薦服務錯誤：', error);
             resultDisplay.innerHTML = '<div class="recommend-error">目前無法取得推薦資料，請確認網站伺服器正在運作，稍後再試一次。</div>';
@@ -166,5 +187,10 @@
             submitButton.disabled = false;
             submitButton.textContent = '立即生成推薦清單';
         }
+    });
+
+    // 從其他頁面的歷史紀錄抽屜過來時，依紀錄編號查看或重新推薦。
+    window.NMDHistoryDrawer?.pending('recommend').then(found => {
+        if (found) historyHandlers[found.action](found.record);
     });
 })();
