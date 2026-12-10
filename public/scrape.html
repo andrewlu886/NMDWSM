@@ -744,7 +744,6 @@
                 <label><input type="checkbox" value="ruten" checked> 露天拍賣</label>
                 <label><input type="checkbox" value="pchome" checked> PChome 24h</label>
                 <label><input type="checkbox" value="momo" checked> Momo 購物網</label>
-                <label><input type="checkbox" value="newegg" checked> Newegg</label>
                 <label><input type="checkbox" value="yahoo" checked> Yahoo 購物中心</label>
                 <label><input type="checkbox" value="ptt" checked> PTT 硬體版</label>
                 <label><input type="checkbox" value="carousell" checked> 旋轉拍賣</label>
@@ -1495,8 +1494,8 @@ const precisionToggle = document.getElementById('precision-toggle');
         const marketConditionHint = document.getElementById('market-condition-hint');
         // 新品＋二手一定等於全部：二手也會看購物通路的福利品、拆機品，所以只有新品會停用純二手來源。
         const CONDITION_PLATFORMS = {
-            new: ['sinya', 'ruten', 'pchome', 'momo', 'newegg', 'yahoo'],
-            used: ['sinya', 'ruten', 'pchome', 'momo', 'newegg', 'yahoo', 'ptt', 'carousell', 'yahoo-auction']
+            new: ['sinya', 'ruten', 'pchome', 'momo', 'yahoo'],
+            used: ['sinya', 'ruten', 'pchome', 'momo', 'yahoo', 'ptt', 'carousell', 'yahoo-auction']
         };
         const CONDITION_HINTS = {
             all: '同時查詢新品通路與二手刊登',

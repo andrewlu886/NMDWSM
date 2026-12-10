@@ -12,7 +12,7 @@ const PLATFORM_IDS = Object.freeze([
   'ruten',
   'pchome',
   'momo',
-  'newegg',
+  // 'newegg'：暫時不搜尋也不顯示；要恢復時把這行加回來，並還原 public/scrape.html 的 Newegg 勾選框。
   'yahoo'
 ]);
 

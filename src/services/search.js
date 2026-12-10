@@ -200,7 +200,9 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   const lifecycle = dependencies.lifecycle || require('./market-lifecycle').getMarketLifecycle();
   const lifecycleOptions = { ...options, keyword: normalizedOptions.keyword };
   lifecycle.observeUsed?.(lifecycleOptions, usedData.data, usedData.meta?.sourceStatus || {});
-  const candidates = [...new Map([...lifecycle.retained(lifecycleOptions), ...marketData.products, ...usedData.data].map(item => [item.url, item])).values()];
+  // Newegg 暫時不顯示：之前保留或快取的 Newegg 商品也一併略過。
+  const candidates = [...new Map([...lifecycle.retained(lifecycleOptions), ...marketData.products, ...usedData.data]
+    .filter(item => !/newegg/i.test(item?.platform || '')).map(item => [item.url, item])).values()];
   const relevant = filterSearchResults(candidates, normalizedOptions);
   lifecycle.trackQuery(lifecycleOptions, relevant);
   const checked = await lifecycle.filter(relevant, { touch: !options.maintenance });
