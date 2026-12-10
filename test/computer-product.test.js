@@ -365,6 +365,21 @@ test('Core Ultra computer searches find desktops or laptops with that exact chip
   ]) assert.equal(precise(keyword, name), false, name);
 });
 
+test('CPU and card computer searches drop sleeves, boxes and multi-card listings, and read laptop chip suffixes', () => {
+  const precise = (keyword, name) => filterSearchResults([product(name, 40000)], { keyword, precise: true }).length === 1;
+  for (const [keyword, name] of [
+    ['R77840HS筆電', '【ASUS 華碩】15.6吋Ryzen 7輕薄筆電(VivoBook M1502XA/Ryzen7-7840HS/8G/512G SSD/W11)'],
+    ['RTX5050筆電', 'GAMING A16 3THK3TW893SH 黑(R7 260/16G/512G SSD/RTX5050 8G/W11/16)筆電'],
+    ['i7-1360P筆電', 'ASUS Vivobook S14 14吋輕薄筆電(i7-1360P/16G/512G SSD/W11)']
+  ]) assert.equal(precise(keyword, name), true, name);
+  for (const [keyword, name] of [
+    ['RTX5050筆電', '【 ANCASE 】 MSI Cyborg 15 Core7 RTX5050 15.6 吋 輕薄雙層皮套電腦筆電保護包'],
+    ['i7-13620H筆電', '【德勝百貨】雷神筆電箱子911X i7-13620H 16G 5資訊客服報價'],
+    ['R57500F電腦', '【原廠品質驗證】CZZAMD銳龍R57500F/RTX4060TI/RTX/RTX3060顯卡遊戲主機微電腦'],
+    ['R57500F電腦', '【原廠驗證】R5 7500F RTX 4060 Ti RTX 3060 顯卡 遊戲顯卡 電腦顯卡 桌上型顯卡']
+  ]) assert.equal(precise(keyword, name), false, name);
+});
+
 test('a CPU series before a computer word finds every computer of that series; Core i takes Core Ultra, not the reverse', () => {
   const policy = require('../public/market-search-policy');
   const shown = (keyword, name, precise = true) => filterSearchResults([product(name, 40000)], { keyword, precise }).length === 1;

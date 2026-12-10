@@ -15,10 +15,11 @@
       result.push({ category: 'part_gpu', family, suffix, raw: match[0], model: family + suffix });
     }
     // A brand glued to the model ('Inteli5', or 'intel i5' once a search strips spaces) still names the model.
-    for (const match of text.matchAll(/(?:\b|(?<=intel|core|酷睿))i([3579])\s*-?\s*(\d{4,5})(KF|KS|HX|F|K|T|U|H)?(?![a-z0-9])/gi)) {
+    for (const match of text.matchAll(/(?:\b|(?<=intel|core|酷睿))i([3579])\s*-?\s*(\d{4,5})(KF|KS|HX|F|K|T|U|H|P|G[1-7])?(?![a-z0-9])/gi)) {
       result.push({ category: 'part_cpu', family: `i${match[1]}${match[2]}`, suffix: compact(match[3]), raw: match[0], model: compact(match[0]) });
     }
-    for (const match of text.matchAll(/(?:Ryzen\s*|\bR|(?<=amd)R)([3579])\s*-?\s*(\d{4})(X3D|XT|X|G|F)?(?![a-z0-9])/gi)) {
+    // Laptop chips too: 'R7 7840HS', 'Ryzen 5 7535U', 'R9 8945HX'.
+    for (const match of text.matchAll(/(?:Ryzen\s*|\bR|(?<=amd)R)([3579])\s*-?\s*(\d{4})(HX3D|HX|HS|H|U|GE|GT|X3D|XT|X|G|F)?(?![a-z0-9])/gi)) {
       const family = `ryzen${match[1]}${match[2]}`, suffix = compact(match[3]);
       result.push({ category: 'part_cpu', family, suffix, raw: match[0], model: family + suffix });
     }

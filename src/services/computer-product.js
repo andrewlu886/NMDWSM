@@ -66,8 +66,8 @@ const SERVER_OR_ADAPTER =/伺服器|服務器|務器|Interconnect|Midplane|記�
 // Parts that do not work. Flawed but working parts ('缺陷處理器', '記憶體單通道') stay in results.
 const DEFECTIVE = /壞件|壞的|壞顯卡|真U壞|故障|不良品|零件機|點不亮|嚸不亮|不開機|無法開機/;
 // The listed price is not the asking price: '可議價', '詢價', '私聊', '留言', '聯系掌櫃'. '不議價' is a fixed price.
-const NEGOTIABLE = /(?<![不免拒])議價|詢價|面議|私聊|私訊|聊一聊|留言|聯[系繫]|掌櫃|洽詢|[咨諮]詢|來電/;
-const LAPTOP_BAGS = /筆電包|電腦包|後背包|旅行背包|旅行袋|行李箱|(?:筆電|筆記型電腦).*(?:保護套|內膽包|收納包)|\b(?:laptop\s*(?:bag|sleeve)|backpack)\b/i;
+const NEGOTIABLE = /(?<![不免拒])議價|詢價|報價|面議|私聊|私訊|聊一聊|留言|聯[系繫]|掌櫃|洽詢|[咨諮]詢|來電/;
+const LAPTOP_BAGS = /筆電包|電腦包|後背包|旅行背包|旅行袋|行李箱|(?:筆電|筆記型電腦).*(?:保護套|保護包|皮套|內膽包|收納包)|\b(?:laptop\s*(?:bag|sleeve)|backpack)\b/i;
 
 // Part searches by spec. The listing must be that one part: not a bundle, several units, a whole computer,
 // an external drive or an accessory, and every spec in the keyword must be the listing's only value
@@ -227,7 +227,7 @@ const PC_ADDON = /[+＋]\s*[^+＋/()（）]{0,16}(?:螢幕|顯示器|Office|M365
 // Also accessories and services sold for computers ('適用13-14吋筆記型電腦', '筆電架', '延伸保固卡'), boards and
 // cases, memory sticks ('16GDDR42400') and English part titles ('Desktop Processor'). '電池健康96%' and
 // '鍵盤全好' describe a used laptop.
-const PC_PART = /(?:筆電|筆記型(?:電腦)?|筆記本|桌機|桌上型電腦|電腦)\s*(?:專用|適用|用|升級)?\s*(?:記憶體|內存|DDR[345]|硬碟|硬盤|SSD|固態硬碟|電源|鍵盤(?!全好|正常|完好|功能)|風扇|主機?板|散熱|電池(?!健康|續航|狀況|狀態|約?\d)|充電器|變壓器|處理器|CPU|配件|(?:螢幕)?支架|外殼|[A-D]殼)|(?:筆電|筆記型電腦|桌機|桌上型電腦|電腦)\s*(?:專用|適用)|^\s*適用|(?:適用|相容|支援)(?:於)?[^，,。/]{0,16}(?:筆電|筆記型電腦|筆記本|桌機|桌上型電腦)|保固卡|延伸保固|保固服務|Premium\s*Care|筆電架|(?:散熱|增高|摺疊|折疊|升降)\s*支?架|托架|主機架|收納(?:袋|包|架)|掃描槍|機箱|主機板|主機版|主板|記憶體?條|\d{1,3}\s*G(?:B)?\s*DDR[345]\s*-?\s*\d{4}|(?:desktop|laptop|notebook)\s*(?:processor|cpu)/i;
+const PC_PART = /(?:筆電|筆記型(?:電腦)?|筆記本|桌機|桌上型電腦|電腦)\s*(?:專用|適用|用|升級)?\s*(?:記憶體|內存|DDR[345]|硬碟|硬盤|SSD|固態硬碟|電源|鍵盤(?!全好|正常|完好|功能)|風扇|主機?板|散熱|電池(?!健康|續航|狀況|狀態|約?\d)|充電器|變壓器|處理器|CPU|顯(?:示)?卡|配件|(?:螢幕)?支架|外殼|[A-D]殼|箱子|空盒|包裝盒)|(?:筆電|筆記型電腦|桌機|桌上型電腦|電腦)\s*(?:專用|適用)|^\s*適用|(?:適用|相容|支援)(?:於)?[^，,。/]{0,16}(?:筆電|筆記型電腦|筆記本|桌機|桌上型電腦)|保固卡|延伸保固|保固服務|Premium\s*Care|筆電架|(?:散熱|增高|摺疊|折疊|升降)\s*支?架|托架|主機架|收納(?:袋|包|架)|掃描槍|機箱|主機板|主機版|主板|記憶體?條|\d{1,3}\s*G(?:B)?\s*DDR[345]\s*-?\s*\d{4}|(?:desktop|laptop|notebook)\s*(?:processor|cpu)/i;
 // Several configurations: 'i3i5i7', 'i5/i7', '七代/六代', '7代8代可選'.
 const PC_NOT_READY = /i([3579])\s*[/／、]?\s*i(?!\1)[3579]|[一二三四五六七八九十\d]+代\s*[/／、]?\s*[一二三四五六七八九十\d]+代|代[^,，]{0,3}可選|[二兩三四五六七八九十2-9]\s*[台臺]\s*組|[+＋]\s*【?\s*\d{2}(?:\.\d)?\s*(?:型|吋)|送[^,，】]{0,6}螢幕|(?:附|含|[+＋])\s*(?:微軟\s*)?(?:office|M365)|(?:office|M365)\s*\d{0,4}\s*組/i;
 
@@ -237,6 +237,8 @@ const PC_NOT_READY = /i([3579])\s*[/／、]?\s*i(?!\1)[3579]|[一二三四五六
 function notOneComputer(name) {
   const addons = name.replace(/含(?![^/,，【】()（）]{0,16}螢幕)[^/,，【】()（）]{0,16}/g, ' ').replace(/(?:加贈|附贈|搭送|贈送|[送贈])[^★,，|｜【】]{0,12}★/g, ' ');
   if (PC_ADDON.test(addons) || PC_NOT_READY.test(name)) return true;
+  // Several graphics cards ('R5 7500F/RTX4060TI/RTX3060顯卡') are several configurations, or a card listing.
+  if (new Set(policy.models(name).filter(m => m.category === 'part_gpu').map(m => m.model)).size > 1) return true;
   const text = name.replace(/(?:固態硬碟|固態|SSD|硬碟)(?=\s*(?:筆電|筆記|電腦|機|本))/gi, ' ');
   const sized = SPEC_SLASH.test(text) || (SYSTEM_RAM.test(text) && SYSTEM_STORAGE.test(text));
   return (/準系統|barebone/i.test(text) && !sized) || (PC_PART.test(text) && !sized);
@@ -275,7 +277,7 @@ function classifyComputerProduct(name, predict = classifyProduct) {
   const found = policy.models(text);
   // Explicit product/compatibility language wins over model names mentioned in the title.
   if (PC_CONTROLLER.test(text)) return rule('accessory_controller');
-  if (LAPTOP_BAGS.test(text.replace(/(?:附贈|贈送|加贈|含|附)[^/,，【】()（）]{0,12}?(?:筆電包|電腦包|後背包|旅行背包|保護套|內膽包|收納包)/g, ''))) return rule('accessory');
+  if (LAPTOP_BAGS.test(text.replace(/(?:附贈|贈送|加贈|含|附)[^/,，【】()（）]{0,12}?(?:筆電包|電腦包|後背包|旅行背包|保護套|保護包|皮套|內膽包|收納包)/g, ''))) return rule('accessory');
   if (GPU_FAN_ACCESSORY.test(text) || GPU_HARDWARE_ACCESSORY.test(text) || /不含\s*(?:CPU|處理器|顯卡|顯示卡)|(?:處理器|CPU|顯卡|顯示卡)空盒|顯卡支架|主機(?:托架|支架)|(?:顯卡|RTX|GTX|RX).*?(?:延長線|轉接線|替換風扇)/i.test(text)) return rule('accessory');
   // '橵惹器'/'櫥惹器' are garbled 散熱器 on cross-border listings.
   if (/散熱器|[橵櫥]惹器|塔式散熱|CPU\s*塔散|水冷頭|誰稜頭|替換散熱風扇|CPU\s*散熱風扇/i.test(text)
