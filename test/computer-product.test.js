@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { isComputerProduct } = require('../src/services/computer-product');
+const { isComputerProduct, rutenCondition } = require('../src/services/computer-product');
 const { filterSearchResults, searchProductsWithMeta } = require('./helpers/market-search');
 const { rankRecommendations } = require('../src/services/recommendation');
 const { searchUsedProducts } = require('../src/services/used-search');
@@ -450,4 +450,36 @@ test('bare 筆電, 桌上型電腦 and 電腦 open precise search, which keeps w
     ['桌上型電腦', '桌上型電腦,顯示卡GT620-SL-2GD3-DI-DP,良品-保固一個月']
   ]) assert.equal(shown(keyword, name), false, name);
   assert.equal(shown('電腦', 'darkFlash DLH21 粉 電腦機殼', false), true, 'a normal 電腦 search still keeps every computer product');
+});
+
+test('露天 listings are sorted into new and used by their titles', async () => {
+  const ruten = name => ({ ...product(name, 6000), platform: '露天' });
+  for (const [name, expected] of [
+    ['二手 華碩 ASUS 筆電 i7-12700H', 'used'],
+    ['全新拆機 RTX 4060 顯示卡', 'used'],
+    ['全新 零件機 ASUS E510M 故障筆電', 'used'],
+    ['奇機通訊【ASUS華碩】 E510M｜故障筆電｜零件機｜液晶正常', 'used'],
+    ['全新 i7-8700 文書主機 8G/256G SSD', 'new'],
+    ['【戰66高性能輕薄筆電】筆記型電腦 惠普戰66七代/六代酷睿版 高性能Ultra5辦公輕薄便攜設計 大學生設計剪輯官方正', 'excluded'],
+    ['戴爾 OptiPlex 3967 迷你電腦 i3 i5 i7 7100 6500 7500 高效能商務機 文書辦公', 'excluded'],
+    ['Lenovo T480s / i5-8250U / 8G / 256G SSD/ 14吋 文書筆電', 'used'],
+    ['【 大胖電腦 】華碩 K413F 十代i7筆電/14吋/8G/M.2 SSD/獨顯/保固60天', 'used'],
+    ['N95筆電 15.6吋超薄輕量 GTX1060獨顯 4GB 學生辦公本 遊戲商務筆記型電腦', 'used'],
+    ['宏碁 Acer Veriton M4660G VM5E1 桌機 i3-8100 /RAM8G/SSD240GB', 'used'],
+    ['ASUS Vivobook 15 i5-1235U/16G/512G 文書筆電', 'new'],
+    ['華碩 電競筆電 i7-13650HX/RTX4060/16G/1TB', 'new'],
+    ['現貨適用 吾空K5S i5 10300H GTX1650 15.6寸筆記本電腦顯示屏', 'new'],
+    ['Intel Core i7-8700 6C12T 1151 處理器 現貨', 'new'],
+    ['【原廠規格】YAMAHA機車零件FORCE155S傳動零件煞車零件該裝零件機車零組件', 'new']
+  ]) assert.equal(rutenCondition(ruten(name)), expected, name);
+
+  const used = ruten('Lenovo T480s / i5-8250U / 8G / 256G SSD/ 14吋 文書筆電');
+  const fresh = ruten('ASUS Vivobook 15 i5-1235U/16G/512G 文書筆電');
+  const mixed = ruten('【戰66高性能輕薄筆電】筆記型電腦 惠普戰66七代/六代酷睿版 高性能Ultra5辦公輕薄便攜設計');
+  const search = condition => searchProductsWithMeta({ keyword: '筆電', platforms: 'ruten', condition }, {
+    getMarketData: async () => ({ products: [used, fresh, mixed], meta: null }) });
+  const all = await search('all');
+  assert.deepEqual(all.data.map(item => [item.name, item.usedListing]), [[used.name, true], [fresh.name, false]]);
+  assert.deepEqual((await search('used')).data.map(item => item.name), [used.name]);
+  assert.deepEqual((await search('new')).data.map(item => item.name), [fresh.name]);
 });

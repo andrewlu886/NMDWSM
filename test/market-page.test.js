@@ -1,4 +1,4 @@
-/* global document, getComputedStyle */
+/* global document, getComputedStyle, window */
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -87,7 +87,7 @@ test('market page button, Enter, URL keyword, results, history and failures work
     // The new / used switch limits the requested sources and passes the condition; switching back restores them.
     status = 200;
     result = { success: true, data: [] };
-    // 新品 greys out the used-only sources; 二手 keeps every store, whose 福利品 and 拆機品 are used listings.
+    // 新品 greys out the used-only sources; 二手 greys out the new-only stores and keeps 露天 and the used sources.
     await page.$eval('#market-condition button[data-condition="new"]', button => button.click());
     assert.deepEqual(await page.$$eval('#platform-checkboxes input:disabled', nodes => nodes.map(node => node.value)), ['ptt', 'carousell', 'yahoo-auction']);
     await page.click('.btn-search');
@@ -95,11 +95,11 @@ test('market page button, Enter, URL keyword, results, history and failures work
     assert.equal(requests.at(-1).searchParams.get('condition'), 'new');
     assert.equal(requests.at(-1).searchParams.get('platform').split(',').length, 5);
     await page.$eval('#market-condition button[data-condition="used"]', button => button.click());
-    assert.deepEqual(await page.$$eval('#platform-checkboxes input:disabled', nodes => nodes.map(node => node.value)), []);
+    assert.deepEqual(await page.$$eval('#platform-checkboxes input:disabled', nodes => nodes.map(node => node.value)), ['sinya', 'pchome', 'momo', 'yahoo']);
     await page.click('.btn-search');
     await page.waitForSelector('.history-no-results');
     assert.equal(requests.at(-1).searchParams.get('condition'), 'used');
-    assert.equal(requests.at(-1).searchParams.get('platform').split(',').length, 8);
+    assert.equal(requests.at(-1).searchParams.get('platform'), 'ruten,ptt,carousell,yahoo-auction');
     await page.$eval('#market-condition button[data-condition="all"]', button => button.click());
     await page.click('.btn-search');
     await page.waitForFunction(() => document.querySelector('#loading').style.display === 'none');
@@ -145,6 +145,52 @@ test('market page button, Enter, URL keyword, results, history and failures work
     assert.equal(await page.$eval('#precision-toggle', toggle => toggle.disabled), false);
     await page.$eval('#precision-toggle', toggle => toggle.click());
     assert.equal(await page.$eval('#exclude-input', input => input.value), '伺服器 ECC 組合');
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+  }
+});
+
+test('market history snapshots re-judge 露天 listings with the current rules', async () => {
+  const { rutenCondition } = require('../src/services/computer-product');
+  const browser = await puppeteer.launch({ headless: true, pipe: true, timeout: 15000 });
+  try {
+    const page = await browser.newPage();
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.setRequestInterception(true);
+    page.on('request', request => {
+      const url = new URL(request.url());
+      let contentType = 'text/plain';
+      let body = '';
+      if (url.pathname === '/api/ruten-condition') {
+        contentType = 'application/json';
+        body = JSON.stringify({ success: true, conditions: JSON.parse(request.postData()).names.map(name => rutenCondition({ name })) });
+      } else if (url.pathname === '/scrape') {
+        contentType = 'text/html';
+        body = html;
+      } else if (url.hostname === 'localhost' && /^\/(?:history-store\.js|market-search-policy\.js|style\.css|site-theme\.css|history\.css|market-page\.css|market-history\.(?:js|css))$/.test(url.pathname)) {
+        contentType = url.pathname.endsWith('.js') ? 'application/javascript' : 'text/css';
+        body = fs.readFileSync(path.join(publicDir, url.pathname.slice(1)), 'utf8');
+      }
+      request.respond({ status: 200, contentType, body }).catch(() => {});
+    });
+    await page.goto('http://localhost:3999/scrape');
+    const old = { name: 'Lenovo T480s / i5-8250U / 8G / 256G SSD/ 14吋 文書筆電', platform: '露天', price: '3,200', url: 'https://www.ruten.com.tw/item/show?1' };
+    const fresh = { name: 'ASUS Vivobook 15 i5-1235U/16G/512G 文書筆電', platform: '露天', price: '18,000', url: 'https://www.ruten.com.tw/item/show?2' };
+    const mixed = { name: '【戰66高性能輕薄筆電】筆記型電腦 惠普戰66七代/六代酷睿版 高性能Ultra5辦公輕薄便攜設計', platform: '露天', price: '40,474', url: 'https://www.ruten.com.tw/item/show?3' };
+    const store = { name: 'ASUS Vivobook 15 文書筆電', platform: 'PChome', price: '20,000', url: 'https://24h.pchome.com.tw/prod/A' };
+    // Old snapshots were judged by the rules of their day; viewing one asks the server to judge 露天 again.
+    const view = async condition => {
+      const id = await page.evaluate((condition, results) => window.NMDHistory.add('marketSearches', {
+        criteria: { keyword: '文書筆電', exclude: '', platforms: ['ruten', 'pchome'], precise: false, autoExcludeWords: [], mode: 'unified', condition },
+        results }), condition, [old, fresh, mixed, store]);
+      await page.goto(`http://localhost:3999/scrape?history=${id}&historyAction=view`);
+      await page.waitForSelector('.result-card h4');
+      return page.$$eval('.result-card h4', nodes => nodes.map(node => node.textContent));
+    };
+    assert.deepEqual(await view('all'), [old.name, fresh.name, store.name]);
+    assert.deepEqual(await view('new'), [fresh.name, store.name]);
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();

@@ -460,6 +460,17 @@ test('市價查詢忽略未知平台並保留回應格式', async () => {
   assert.match(page, /每日更新一次/);
 });
 
+test('市價歷史快照可用現在的規則重新判斷露天商品', async () => {
+  const response = await jsonRequest('POST', '/api/ruten-condition', { names: [
+    'Lenovo T480s / i5-8250U / 8G / 256G SSD/ 14吋 文書筆電',
+    'ASUS Vivobook 15 i5-1235U/16G/512G 文書筆電',
+    '【戰66高性能輕薄筆電】筆記型電腦 惠普戰66七代/六代酷睿版 高性能Ultra5辦公輕薄便攜設計'
+  ] });
+  assert.equal(response.status, 200);
+  assert.deepEqual((await response.json()).conditions, ['used', 'new', 'excluded']);
+  assert.equal((await jsonRequest('POST', '/api/ruten-condition', { names: 'x' })).status, 200);
+});
+
 test('智慧推薦結果不放 AI 解讀與條件調整按鈕', () => {
   const recommendScript = fs.readFileSync(path.join(projectRoot, 'public', 'recommend.js'), 'utf8');
   assert.doesNotMatch(recommendScript, /請 AI 解讀推薦|和 AI 一起調整條件|nmdwsm:agent-prompt/);

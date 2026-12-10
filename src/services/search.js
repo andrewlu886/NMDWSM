@@ -3,7 +3,7 @@ const { PLATFORM_IDS } = require('../scrapers');
 const { getDailyMarketData } = require('./market-cache');
 const { getUsdNtdRate } = require('./exchange-rate');
 const { searchUsedProducts, SOURCES: USED_SOURCES } = require('./used-search');
-const { matchesComputerSearch } = require('./computer-product');
+const { matchesComputerSearch, rutenCondition } = require('./computer-product');
 const { classifyProductCondition } = require('./product-condition');
 const policy = require('../../public/market-search-policy');
 const { checkPrices } = require('./price-reference');
@@ -18,6 +18,7 @@ function withoutBrandPrefix(keyword) {
 // Every listing is either new or used, so the 新品 and 二手 views always add up to 全部. A listing marked both
 // ('全新拆機') is not retail-new and counts as used; retailers' 福利品 count as used too.
 function isUsedListing(item) {
+  if (item?.platform === '露天') return rutenCondition(item) === 'used';
   return Object.prototype.hasOwnProperty.call(USED_SOURCES, item?.source)
     || ['used', 'conflict'].includes(classifyProductCondition(item));
 }
@@ -200,9 +201,10 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   const lifecycle = dependencies.lifecycle || require('./market-lifecycle').getMarketLifecycle();
   const lifecycleOptions = { ...options, keyword: normalizedOptions.keyword };
   lifecycle.observeUsed?.(lifecycleOptions, usedData.data, usedData.meta?.sourceStatus || {});
-  // Newegg 暫時不顯示：之前保留或快取的 Newegg 商品也一併略過。
+  // Newegg 暫時不顯示：之前保留或快取的 Newegg 商品也一併略過。露天一次列出好幾種配置的電腦（'七代/六代'）也略過。
   const candidates = [...new Map([...lifecycle.retained(lifecycleOptions), ...marketData.products, ...usedData.data]
-    .filter(item => !/newegg/i.test(item?.platform || '')).map(item => [item.url, item])).values()];
+    .filter(item => !/newegg/i.test(item?.platform || '') && !(item?.platform === '露天' && rutenCondition(item) === 'excluded'))
+    .map(item => [item.url, item])).values()];
   const relevant = filterSearchResults(candidates, normalizedOptions);
   lifecycle.trackQuery(lifecycleOptions, relevant);
   const checked = await lifecycle.filter(relevant, { touch: !options.maintenance });
@@ -242,7 +244,8 @@ async function searchProductsWithMeta(options, dependencies = {}) {
       message: status.status === 'ok' && !count ? '沒有符合共同搜尋條件的商品' : status.message };
   }
   return {
-    data,
+    // 頁面圖表用這個旗標分新品／二手，露天才不會整個被當成二手。
+    data: data.map(item => item.platform === '露天' ? { ...item, usedListing: isUsedListing(item) } : item),
     meta: { ...marketData.meta, mode: 'unified', condition, sourceStatus, priceOutliers, priceReference: priced.reference,
       updatedAt: Math.max(Number(marketData.meta?.updatedAt) || 0, Number(usedData.meta?.updatedAt) || 0) || Date.now(),
       retailUpdatedAt: marketData.meta?.updatedAt || null, liveListings: usedPlatforms.length > 0 }

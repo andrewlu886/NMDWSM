@@ -814,7 +814,7 @@
             </div>
 
             <div id="scrape-chart-canvas" class="scrape-chart-canvas" role="img" aria-label="搜尋結果價格分佈互動圖表"></div>
-            <p class="scrape-chart-footnote" id="scrape-chart-footnote">提示：藍點代表一般購物通路、橘點代表二手／拍賣來源；點擊任意商品散點可直接開啟該商品頁面。</p>
+            <p class="scrape-chart-footnote" id="scrape-chart-footnote">提示：藍點代表全新商品、橘點代表二手商品（露天依商品標題分開標示）；點擊任意商品散點可直接開啟該商品頁面。</p>
         </section>
 
         <div class="results-list" id="results-container"></div>
@@ -890,6 +890,8 @@
 
             function isUsedListing(item) {
                 if (item.condition === 'used') return true;
+                // 露天新舊混賣，依後端逐筆判斷；舊紀錄沒有這個旗標時才沿用平台名稱。
+                if (typeof item.usedListing === 'boolean') return item.usedListing;
                 const plat = String(item.platform || '');
                 return /PTT|旋轉|拍賣|露天|二手/i.test(plat);
             }
@@ -988,8 +990,8 @@
                 // 依通路分組並按中位數排序
                 const platMap = new Map();
                 for (const item of items) {
-                    if (!platMap.has(item.platform)) platMap.set(item.platform, []);
-                    platMap.get(item.platform).push(item);
+                    if (!platMap.has(item.group)) platMap.set(item.group, []);
+                    platMap.get(item.group).push(item);
                 }
 
                 const platStats = Array.from(platMap.entries()).map(([platform, list]) => {
@@ -1019,7 +1021,7 @@
                     const usedPoints = [];
 
                     items.forEach((it, idx) => {
-                        const yIdx = yIdxMap.get(it.platform);
+                        const yIdx = yIdxMap.get(it.group);
                         const pt = {
                             value: [it.priceNtd, yIdx + deterministicJitter(idx * 29 + yIdx * 7, 0.22)],
                             meta: it
@@ -1046,7 +1048,7 @@
                                 }
                                 const m = params.data?.meta;
                                 if (!m) return '';
-                                const tag = m.isUsed ? '二手／拍賣' : '購物通路';
+                                const tag = m.isUsed ? '二手／拍賣' : m.platform === '露天' ? '全新' : '購物通路';
                                 const clickHint = (!isHistoricalView && m.url) ? '<br><span style="color:#94a3b8;font-size:11px;">點擊散點可開啟商品頁</span>' : '';
                                 return [
                                     `<strong>[${escapeHtml(m.platform)} · ${tag}]</strong>`,
@@ -1073,9 +1075,10 @@
                         },
                         yAxis: {
                             type: 'value',
-                            min: -0.6,
-                            max: Math.max(0.6, yLabels.length - 0.4),
-                            interval: 1,
+                            // 每半格一個刻度，整數刻度剛好落在每一列，通路名稱才標得出來。
+                            min: -0.5,
+                            max: Math.max(0.5, yLabels.length - 0.5),
+                            interval: 0.5,
                             axisTick: { show: false },
                             axisLine: { lineStyle: { color: '#cbd5e1' } },
                             splitLine: { show: false },
@@ -1303,7 +1306,7 @@
 
                 footnoteEl.textContent = isHistoricalView
                     ? '目前檢視歷史快照：圖表僅反映當時儲存的購物通路價格，點擊散點不會外連商品頁。'
-                    : '提示：藍點代表一般購物通路、橘點代表二手／拍賣來源；點擊任意商品散點可直接開啟該商品頁面。';
+                    : '提示：藍點代表全新商品、橘點代表二手商品（露天依商品標題分開標示）；點擊任意商品散點可直接開啟該商品頁面。';
             }
 
             modeButtons.forEach(btn => {
@@ -1325,7 +1328,7 @@
             });
 
             return {
-                update(items, keyword, historical = false, { precise = false } = {}) {
+                update(items, keyword, historical = false, { precise = false, condition = 'all' } = {}) {
                     currentKeyword = keyword || '';
                     isHistoricalView = Boolean(historical);
                     const target = MarketSearchPolicy.intent(currentKeyword);
@@ -1335,14 +1338,19 @@
                         .map(item => {
                             const priceNtd = parseItemPriceNtd(item);
                             if (priceNtd === null) return null;
+                            // 新品、二手模式的結果都已篩過，點的顏色跟著模式；全部模式才逐筆判斷。
+                            const isUsed = condition === 'used' ? true : condition === 'new' ? false : isUsedListing(item);
+                            const platform = item.platform || '其他通路';
                             return {
-                                platform: item.platform || '其他通路',
+                                platform,
+                                // 露天新舊混賣，圖表拆成「露天全新」與「露天二手」兩組統計。
+                                group: platform === '露天' ? (isUsed ? '露天二手' : '露天全新') : platform,
                                 name: item.name || '未命名商品',
                                 priceNtd,
                                 currency: item.currency || 'TWD',
                                 originalPrice: item.originalPrice || item.price,
                                 url: item.url || '',
-                                isUsed: isUsedListing(item)
+                                isUsed
                             };
                         })
                         .filter(Boolean);
@@ -1378,7 +1386,7 @@
             setMarketCondition(criteria.condition || 'all');
         }
 
-        function renderMarketResults(items, historical = false) {
+        function renderMarketResults(items, historical = false, condition = 'all') {
             const container = document.getElementById('results-container');
             container.replaceChildren();
             if (!items.length) {
@@ -1389,7 +1397,7 @@
                 container.appendChild(empty);
                 return;
             }
-            ScrapeChartManager.update(items, document.getElementById('keyword-input').value.trim(), historical, { precise: precisionToggle.checked });
+            ScrapeChartManager.update(items, document.getElementById('keyword-input').value.trim(), historical, { precise: precisionToggle.checked, condition });
             items.forEach(item => {
                 const card = document.createElement('div');
                 card.className = 'result-card';
@@ -1426,15 +1434,43 @@
             });
         }
 
+        // 快照存的是當時的判斷：露天商品改用現在的規則重新判斷，該排除的拿掉，新品快照也拿掉現在算二手的。
+        async function rejudgeRutenSnapshot(items, condition) {
+            const ruten = items.filter(item => item.platform === '露天');
+            const verdicts = new Map();
+            for (let start = 0; start < ruten.length; start += 80) {
+                const batch = ruten.slice(start, start + 80);
+                const response = await fetch('/api/ruten-condition', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ names: batch.map(item => item.name || '') }) });
+                const result = await response.json();
+                if (!response.ok || !result.success) throw new Error(result.message || '露天商品判斷失敗');
+                batch.forEach((item, index) => verdicts.set(item, result.conditions[index]));
+            }
+            return items.flatMap(item => {
+                if (!verdicts.has(item)) return [item];
+                const verdict = verdicts.get(item);
+                if (verdict === 'excluded' || (condition === 'new' && verdict === 'used')) return [];
+                return [{ ...item, usedListing: verdict === 'used' }];
+            });
+        }
+
         // 歷史紀錄抽屜在 market-history.js；這頁直接在頁面內查看或重新查詢。
         const marketHistoryHandlers = {
-            view(record) {
-                marketRequestId += 1;
+            async view(record) {
+                const requestId = ++marketRequestId;
                 restoreMarketCriteria(record.criteria);
                 document.getElementById('loading').style.display = 'none';
                 marketSnapshot.textContent = `查詢當時的市價（${marketDate(record.createdAt)}）。請按「重新查詢」核對目前販售狀態並取得商品連結。`;
                 marketSnapshot.hidden = false;
-                renderMarketResults(record.results, true);
+                const condition = record.criteria.condition || 'all';
+                let results = record.results;
+                try {
+                    results = await rejudgeRutenSnapshot(results, condition);
+                } catch (_) {
+                    // 伺服器判斷不了時沿用快照當時的判斷。
+                }
+                if (requestId !== marketRequestId) return;
+                renderMarketResults(results, true, condition);
             },
             requery(record) {
                 restoreMarketCriteria(record.criteria);
@@ -1492,15 +1528,15 @@ const precisionToggle = document.getElementById('precision-toggle');
         // 露天同時有新品與二手；其他購物通路只賣新品，PTT、旋轉拍賣、Yahoo 拍賣只收二手。
         const marketCondition = document.getElementById('market-condition');
         const marketConditionHint = document.getElementById('market-condition-hint');
-        // 新品＋二手一定等於全部：二手也會看購物通路的福利品、拆機品，所以只有新品會停用純二手來源。
+        // 新品停用純二手來源；二手只留露天與二手平台，欣亞、PChome、Momo、Yahoo 購物這類新品通路停用。
         const CONDITION_PLATFORMS = {
             new: ['sinya', 'ruten', 'pchome', 'momo', 'yahoo'],
-            used: ['sinya', 'ruten', 'pchome', 'momo', 'yahoo', 'ptt', 'carousell', 'yahoo-auction']
+            used: ['ruten', 'ptt', 'carousell', 'yahoo-auction']
         };
         const CONDITION_HINTS = {
             all: '同時查詢新品通路與二手刊登',
             new: '只看新品：購物通路與露天的全新商品',
-            used: '只看二手：PTT、旋轉拍賣、Yahoo 拍賣，以及各通路的二手、福利品、拆機品'
+            used: '只看二手：露天的二手商品，以及 PTT、旋轉拍賣、Yahoo 拍賣'
         };
         function currentMarketCondition() {
             return marketCondition.dataset.condition;
@@ -1690,7 +1726,7 @@ const precisionToggle = document.getElementById('precision-toggle');
                 };
                 if (result.data.length > 0) {
                     // 讀取本次搜尋結果動態繪製市價圖表
-                    ScrapeChartManager.update(result.data, keyword, false, { precise: precisionToggle.checked });
+                    ScrapeChartManager.update(result.data, keyword, false, { precise: precisionToggle.checked, condition });
                     result.data.forEach(item => container.appendChild(buildResultCard(item)));
                     try {
                         await window.NMDHistory.add('marketSearches', {

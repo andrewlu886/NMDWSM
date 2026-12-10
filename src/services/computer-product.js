@@ -1,5 +1,6 @@
 const { extractCPU, extractGPU } = require('./hardware');
 const { classifyProduct } = require('./product-classifier');
+const { classifyProductCondition } = require('./product-condition');
 const policy = require('../../public/market-search-policy');
 
 function productTitle(value) {
@@ -256,6 +257,43 @@ function namesComputer(name) {
     || /迷你(?:電腦|主機|桌機)|醚擬電腦|mini\s*pc|套裝電腦|MacBook|iMac|Mac\s*mini|Chromebook|Surface/i.test(name);
 }
 
+// 露天 sells new and used goods side by side, so each listing is judged by its title: '零件機' is always used,
+// then the used words, then '全新'. A computer listing offering several configurations ('七代/六代', 'i5/i7') is
+// keyword stuffing and is dropped; one built on parts older than Intel 12th gen (Ryzen 4000), DDR3 or a card below
+// the RTX 3050 is used. Replacement screens and other parts naming a laptop's spec are not computers.
+const MIXED_CONFIGS = /i([3579])\s*[/／、]?\s*i(?!\1)[3579]|[一二三四五六七八九十\d]+代\s*[/／、]?\s*[一二三四五六七八九十\d]+代|代[^,，]{0,3}可選/i;
+const LAPTOP_SCREEN = /屏幕|顯示屏|螢幕更換|[(（]LCD[)）]|面板更換/i;
+const CHINESE_GENERATIONS = { 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 十: 10, 十一: 11 };
+function olderIntel(text) {
+  for (const [, digits] of text.matchAll(/i[3579]\s*[-－ ]?\s*(\d{4,5})(?!\d)/gi)) {
+    // 'i7-8750H' is 8th gen, 'i5-1135G7' and 'i5-10400' are 11th and 10th.
+    const generation = digits.length === 5 || digits[0] === '1' ? Number(digits.slice(0, 2)) : Number(digits[0]);
+    if (generation >= 2 && generation < 12) return true;
+  }
+  for (const match of text.matchAll(/(?:i[3579]|intel|英特爾|酷睿|core)[^,，/／]{0,6}?(\d{1,2}|十一|[二三四五六七八九十])\s*代|(\d{1,2}|十一|[二三四五六七八九十])\s*代\s*(?:i[3579]|intel|英特爾|酷睿|core)/gi)) {
+    const word = match[1] || match[2];
+    const generation = CHINESE_GENERATIONS[word] || Number(word);
+    if (generation >= 2 && generation < 12) return true;
+  }
+  return false;
+}
+function olderSpec(text) {
+  return olderIntel(text)
+    || /(?:ryzen|銳龍|\bR)\s*[3579]\s*[-－ ]?\s*[1-4]\d{3}(?!\d)/i.test(text)
+    || /(?:LP)?DDR\s*[123](?!\d)|\bD3L?\b/i.test(text)
+    || /\bGTX?\s*-?\s*\d{3,4}|\bRTX\s*-?\s*20[5-8]0|\bRX\s*-?\s*(?:[4-5]\d{2}|5[5-7]00)(?!\d)|\bMX\s*-?\s*[1-4][1-5]0\b|\bR[79]\s*\d{3}\b/i.test(text);
+}
+function rutenCondition(item) {
+  const name = productTitle(item?.name || item?.title);
+  if (/零件機(?![械車油])/.test(name) || /二手|拆機|中古/.test(name)) return 'used';
+  if (['used', 'conflict'].includes(classifyProductCondition(item))) return 'used';
+  if (/全新/.test(name.replace(/非全新|幾乎全新/g, ''))) return 'new';
+  const label = classifyComputerProduct(name).label;
+  const computer = /^whole_(?:laptop|desktop)$/.test(label) && !PC_PART.test(name) && !LAPTOP_SCREEN.test(name);
+  if (computer && MIXED_CONFIGS.test(name)) return 'excluded';
+  return computer && olderSpec(name) ? 'used' : 'new';
+}
+
 function isUnrelatedProduct(name) {
   const text = productTitle(name)
     .replace(/(?:支援|適用|相容|連接)\s*(?:Apple\s*)?(?:iPhone|Galaxy)[a-z0-9]*/gi, '')
@@ -378,4 +416,4 @@ function matchesComputerSearch(item, keyword, { precise = false, predict = class
   return policy.compact(name).includes(policy.compact(keyword));
 }
 
-module.exports = { productTitle, isUnrelatedProduct, classifyComputerProduct, isComputerListing, isComputerProduct, matchesComputerSearch };
+module.exports = { productTitle, isUnrelatedProduct, classifyComputerProduct, isComputerListing, isComputerProduct, matchesComputerSearch, rutenCondition };
