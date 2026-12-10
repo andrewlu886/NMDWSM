@@ -47,9 +47,9 @@
       <div class="market-history-head">
         <div class="market-history-title-row">
           <h2 id="market-history-title">查詢歷史紀錄</h2>
-          <div class="market-history-tabs" role="tablist" aria-label="紀錄分類">
-            ${CATEGORIES.map(category => `<button type="button" role="tab" class="market-history-tab" data-category="${category.key}" aria-controls="market-history-list">${category.label}</button>`).join('')}
-          </div>
+        </div>
+        <div class="market-history-tabs" role="tablist" aria-label="紀錄分類">
+          ${CATEGORIES.map(category => `<button type="button" role="tab" class="market-history-tab" data-category="${category.key}" aria-controls="market-history-list">${category.label}</button>`).join('')}
         </div>
         <p id="market-history-note"></p>
       </div>
