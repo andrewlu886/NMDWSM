@@ -52,7 +52,9 @@ test('the new / used switch narrows sources and listing condition', async () => 
   const retail = [
     item('RTX 4060 顯示卡', 'https://www.ruten.com.tw/item/show?1'),
     item('二手 RTX 4060 顯示卡 拆機', 'https://www.ruten.com.tw/item/show?2'),
-    item('RTX 4060 顯示卡', 'https://24h.pchome.com.tw/prod/A', { platform: 'PChome' })
+    item('全新拆機 RTX 4060 顯示卡', 'https://www.ruten.com.tw/item/show?3'),
+    item('RTX 4060 顯示卡', 'https://24h.pchome.com.tw/prod/A', { platform: 'PChome' }),
+    item('福利品 RTX 4060 顯示卡', 'https://24h.pchome.com.tw/prod/B', { platform: 'PChome' })
   ];
   const used = { data: [item('二手 RTX 4060 顯示卡', 'https://www.ptt.cc/bbs/HardwareSale/M.1.A.001.html', { platform: 'PTT', source: 'ptt', condition: 'used' })],
     meta: { sourceStatus: { ptt: { name: 'PTT', status: 'ok', count: 1 } } } };
@@ -65,12 +67,41 @@ test('the new / used switch narrows sources and listing condition', async () => 
     return { calls, urls: result.data.map(p => p.url).sort(), condition: result.meta.condition };
   };
   const all = await run();
-  assert.equal(all.urls.length, 4);
+  assert.equal(all.urls.length, 6);
   assert.equal(all.condition, 'all');
   const fresh = await run('new');
   assert.deepEqual(fresh.calls, { retail: [['ruten', 'pchome']], used: [] });
   assert.deepEqual(fresh.urls, ['https://24h.pchome.com.tw/prod/A', 'https://www.ruten.com.tw/item/show?1']);
+  // 二手 also reads every store: retailers' 福利品 and '全新拆機' (both new and used words) are used listings.
   const second = await run('used');
-  assert.deepEqual(second.calls, { retail: [['ruten']], used: [['ptt']] });
-  assert.deepEqual(second.urls, ['https://www.ptt.cc/bbs/HardwareSale/M.1.A.001.html', 'https://www.ruten.com.tw/item/show?2']);
+  assert.deepEqual(second.calls, { retail: [['ruten', 'pchome']], used: [['ptt']] });
+  assert.deepEqual(second.urls, ['https://24h.pchome.com.tw/prod/B', 'https://www.ptt.cc/bbs/HardwareSale/M.1.A.001.html',
+    'https://www.ruten.com.tw/item/show?2', 'https://www.ruten.com.tw/item/show?3']);
+  // Every listing lands in exactly one of 新品 and 二手.
+  assert.deepEqual([...fresh.urls, ...second.urls].sort(), all.urls);
+});
+
+test('a precise model search queries both spellings and shows the same listings for either', async () => {
+  const listing = (name, url) => ({ name, price: '5000', url, platform: '露天' });
+  const byQuery = {
+    'i5-12400': [listing('Intel Core i5-12400 盒裝處理器', 'https://www.ruten.com.tw/item/show?1')],
+    i512400: [listing('i5-12400 CPU 二手 散片處理器', 'https://www.ruten.com.tw/item/show?2')]
+  };
+  const run = async (keyword, precise) => {
+    const retailCalls = [], usedCalls = [];
+    const result = await searchProductsWithMeta({ keyword, platforms: 'ruten,ptt,carousell', precise }, {
+      getMarketData: async query => { retailCalls.push(query); return { products: byQuery[query] || [], meta: {} }; },
+      searchUsedProducts: async options => { usedCalls.push([options.keyword, options.platforms]); return { data: [], meta: { sourceStatus: {} } }; }
+    });
+    return { retailCalls, usedCalls, urls: result.data.map(item => item.url).sort() };
+  };
+  const hyphen = await run('i5-12400', true), joined = await run('i5 12400', true);
+  assert.deepEqual(hyphen.retailCalls, ['i5-12400', 'i512400']);
+  assert.deepEqual(joined.retailCalls, ['i512400', 'i5-12400']);
+  assert.deepEqual(hyphen.urls, joined.urls);
+  assert.equal(hyphen.urls.length, 2);
+  // Carousell opens a browser per search, so only the typed spelling goes there.
+  assert.deepEqual(hyphen.usedCalls, [['i5-12400', ['ptt', 'carousell']], ['i512400', ['ptt']]]);
+  // Without precise search, one query as before.
+  assert.deepEqual((await run('i5-12400', false)).retailCalls, ['i5-12400']);
 });

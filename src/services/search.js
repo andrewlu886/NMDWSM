@@ -4,15 +4,27 @@ const { getDailyMarketData } = require('./market-cache');
 const { getUsdNtdRate } = require('./exchange-rate');
 const { searchUsedProducts, SOURCES: USED_SOURCES } = require('./used-search');
 const { matchesComputerSearch } = require('./computer-product');
-const { classifyProductCondition, matchesProductCondition } = require('./product-condition');
+const { classifyProductCondition } = require('./product-condition');
+const policy = require('../../public/market-search-policy');
+const { checkPrices } = require('./price-reference');
 
-// Ruten is the only retail source that also carries used listings; the other retailers sell new stock.
-const USED_RETAIL_PLATFORMS = Object.freeze(['ruten']);
+// 'intel i5-12400' arrives as 'inteli5-12400'; stores and forums search better for the model alone,
+// and the three spellings then share one cache entry and one result list.
+function withoutBrandPrefix(keyword) {
+  const stripped = keyword.replace(/^(?:intel(?:core)?|英特爾|amd|超微|nvidia|輝達|geforce)/i, '');
+  return stripped && stripped !== keyword && ['model', 'computer'].includes(policy.intent(stripped).kind) ? stripped : keyword;
+}
+
+// Every listing is either new or used, so the 新品 and 二手 views always add up to 全部. A listing marked both
+// ('全新拆機') is not retail-new and counts as used; retailers' 福利品 count as used too.
+function isUsedListing(item) {
+  return Object.prototype.hasOwnProperty.call(USED_SOURCES, item?.source)
+    || ['used', 'conflict'].includes(classifyProductCondition(item));
+}
 
 function matchesConditionFilter(item, condition) {
-  const usedSource = Object.prototype.hasOwnProperty.call(USED_SOURCES, item?.source);
-  if (condition === 'used') return usedSource || classifyProductCondition(item) === 'used';
-  if (condition === 'new') return !usedSource && matchesProductCondition(item, 'new');
+  if (condition === 'used') return isUsedListing(item);
+  if (condition === 'new') return !isUsedListing(item);
   return true;
 }
 
@@ -82,7 +94,7 @@ function filterSearchResults(products, options) {
     const amount = String(item.price ?? '').normalize('NFKC');
     if (/\d[\d,]*\s*(?:元)?\s*[-~～至/]\s*(?:NT\$?|\$)?\s*\d/.test(amount)
       || /面議|議價|起標|價格浮動/.test(amount) || !Number.isFinite(parsePrice(item.price))) return false;
-    if (/已售出|售完|已成交|已下架/.test(name)) return false;
+    if (/已售出|售完|已成交|已下架|停賣/.test(name)) return false;
     const includeMatch = includeWords.length === 0
       || includeWords.every((word) => name.includes(word.toLowerCase()));
     const excludeMatch = excludeWords.length === 0
@@ -141,7 +153,7 @@ async function convertUsdProducts(products, getRate = getUsdNtdRate) {
 async function searchProductsWithMeta(options, dependencies = {}) {
   const normalizedOptions = {
     ...options,
-    keyword: normalizeSearchKeyword(options.keyword)
+    keyword: withoutBrandPrefix(normalizeSearchKeyword(options.keyword))
   };
   const requestedPlatforms = Array.isArray(normalizedOptions.platforms)
     ? normalizedOptions.platforms
@@ -149,21 +161,37 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   const condition = ['new', 'used'].includes(normalizedOptions.condition) ? normalizedOptions.condition : 'all';
   const platforms = PLATFORM_IDS
     .filter(platform => platform !== 'coolpc')
-    .filter(platform => requestedPlatforms.includes('all') || requestedPlatforms.includes(platform))
-    .filter(platform => condition !== 'used' || USED_RETAIL_PLATFORMS.includes(platform));
+    .filter(platform => requestedPlatforms.includes('all') || requestedPlatforms.includes(platform));
   normalizedOptions.platforms = platforms;
   const usedPlatforms = condition === 'new' ? [] : Object.keys(USED_SOURCES).filter(id => requestedPlatforms.includes('all') || requestedPlatforms.includes(id));
-  const retail = async () => {
+  // A precise model search asks the stores for both spellings ('i5-12400' and 'i512400') and merges the
+  // listings; the user's own spelling stays first, and a failed extra spelling only loses its own listings.
+  // A series computer search ('i7桌電') always does, so Core Ultra 7 desktops come back in a normal search too.
+  const queries = normalizedOptions.precise || policy.intent(normalizedOptions.keyword).target?.kind === 'series'
+    ? policy.storeQueries(normalizedOptions.keyword) : [normalizedOptions.keyword];
+  const retailFor = async keyword => {
     if (!platforms.length && !dependencies.getMarketData && !dependencies.scrapePlatforms) return { products: [], meta: null };
     return dependencies.getMarketData
-      ? dependencies.getMarketData(normalizedOptions.keyword, platforms, { forceRefresh: normalizedOptions.forceRefresh === true })
+      ? dependencies.getMarketData(keyword, platforms, { forceRefresh: normalizedOptions.forceRefresh === true })
       : dependencies.scrapePlatforms
-        ? { products: await dependencies.scrapePlatforms(normalizedOptions.keyword, platforms), meta: null }
-        : getDailyMarketData(normalizedOptions.keyword, platforms, { forceRefresh: normalizedOptions.forceRefresh === true });
+        ? { products: await dependencies.scrapePlatforms(keyword, platforms), meta: null }
+        : getDailyMarketData(keyword, platforms, { forceRefresh: normalizedOptions.forceRefresh === true });
   };
-  const used = async () => usedPlatforms.length
-    ? (dependencies.searchUsedProducts || searchUsedProducts)({ ...normalizedOptions, platforms: usedPlatforms })
-    : { data: [], meta: { sourceStatus: {} } };
+  const usedFor = (keyword, ids) => (dependencies.searchUsedProducts || searchUsedProducts)({ ...normalizedOptions, keyword, platforms: ids });
+  const retail = async () => {
+    const [first, ...extra] = await Promise.allSettled(queries.map(retailFor));
+    if (first.status === 'rejected') throw first.reason;
+    return { ...first.value, products: [...first.value.products, ...extra.flatMap(result => result.status === 'fulfilled' ? result.value.products : [])] };
+  };
+  const used = async () => {
+    if (!usedPlatforms.length) return { data: [], meta: { sourceStatus: {} } };
+    // Carousell opens a browser for every search, so it only receives the user's own spelling.
+    const extraPlatforms = usedPlatforms.filter(id => id !== 'carousell');
+    const [first, ...extra] = await Promise.allSettled([usedFor(queries[0], usedPlatforms),
+      ...(extraPlatforms.length ? queries.slice(1).map(keyword => usedFor(keyword, extraPlatforms)) : [])]);
+    if (first.status === 'rejected') throw first.reason;
+    return { ...first.value, data: [...first.value.data, ...extra.flatMap(result => result.status === 'fulfilled' ? result.value.data : [])] };
+  };
   const [retailResult, usedResult] = await Promise.allSettled([retail(), used()]);
   if (retailResult.status === 'rejected' && !usedPlatforms.length) throw retailResult.reason;
   if (usedResult.status === 'rejected' && !platforms.length) throw usedResult.reason;
@@ -189,12 +217,19 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   if (retailResult.status === 'rejected') sourceStatus.retail = { name: '購物通路', status: 'unavailable', count: 0, message: '購物通路暫時無法讀取' };
   if (usedResult.status === 'rejected') sourceStatus.used = { name: '二手刊登', status: 'unavailable', count: 0, message: '二手刊登暫時無法讀取' };
   const seen = new Set();
-  const data = filterSearchResults(products, normalizedOptions).filter(item => {
-    if (!matchesConditionFilter(item, condition)) return false;
+  const matched = filterSearchResults(products, normalizedOptions).filter(item => {
     const key = item.url || `${item.platform}:${item.name}:${item.price}`;
     if (seen.has(key)) return false;
     seen.add(key); return true;
   });
+  // The price check sees every matched listing before the 新品/二手 split, so all three views judge alike.
+  const priced = normalizedOptions.precise
+    ? checkPrices(matched, normalizedOptions.keyword, {
+      priceOf: item => parsePrice(item.priceNtd ?? item.price), isUsed: isUsedListing,
+      fromUsedSource: item => Object.prototype.hasOwnProperty.call(USED_SOURCES, item?.source), ...dependencies.priceReferences })
+    : { kept: matched, outliers: [], reference: null };
+  const data = priced.kept.filter(item => matchesConditionFilter(item, condition));
+  const priceOutliers = priced.outliers.filter(item => matchesConditionFilter(item, condition));
   for (const id of usedPlatforms) {
     if (!sourceStatus[id]) continue;
     const status = sourceStatus[id];
@@ -206,7 +241,7 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   }
   return {
     data,
-    meta: { ...marketData.meta, mode: 'unified', condition, sourceStatus,
+    meta: { ...marketData.meta, mode: 'unified', condition, sourceStatus, priceOutliers, priceReference: priced.reference,
       updatedAt: Math.max(Number(marketData.meta?.updatedAt) || 0, Number(usedData.meta?.updatedAt) || 0) || Date.now(),
       retailUpdatedAt: marketData.meta?.updatedAt || null, liveListings: usedPlatforms.length > 0 }
   };

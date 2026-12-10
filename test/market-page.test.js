@@ -87,17 +87,33 @@ test('market page button, Enter, URL keyword, results, history and failures work
     // The new / used switch limits the requested sources and passes the condition; switching back restores them.
     status = 200;
     result = { success: true, data: [] };
+    // 新品 greys out the used-only sources; 二手 keeps every store, whose 福利品 and 拆機品 are used listings.
+    await page.$eval('#market-condition button[data-condition="new"]', button => button.click());
+    assert.deepEqual(await page.$$eval('#platform-checkboxes input:disabled', nodes => nodes.map(node => node.value)), ['ptt', 'carousell', 'yahoo-auction']);
+    await page.click('.btn-search');
+    await page.waitForSelector('.history-no-results');
+    assert.equal(requests.at(-1).searchParams.get('condition'), 'new');
+    assert.equal(requests.at(-1).searchParams.get('platform').split(',').length, 6);
     await page.$eval('#market-condition button[data-condition="used"]', button => button.click());
-    assert.deepEqual(await page.$$eval('#platform-checkboxes input:disabled', nodes => nodes.map(node => node.value)), ['sinya', 'pchome', 'momo', 'newegg', 'yahoo']);
+    assert.deepEqual(await page.$$eval('#platform-checkboxes input:disabled', nodes => nodes.map(node => node.value)), []);
     await page.click('.btn-search');
     await page.waitForSelector('.history-no-results');
     assert.equal(requests.at(-1).searchParams.get('condition'), 'used');
-    assert.deepEqual(requests.at(-1).searchParams.get('platform').split(','), ['ruten', 'ptt', 'carousell', 'yahoo-auction']);
+    assert.equal(requests.at(-1).searchParams.get('platform').split(',').length, 9);
     await page.$eval('#market-condition button[data-condition="all"]', button => button.click());
     await page.click('.btn-search');
     await page.waitForFunction(() => document.querySelector('#loading').style.display === 'none');
     assert.equal(requests.at(-1).searchParams.has('condition'), false);
     assert.equal(requests.at(-1).searchParams.get('platform').split(',').length, 9);
+    // Listings hidden by the price check sit in a collapsed section that names the reference price.
+    result = { success: true, data: [{ name: 'RTX 5090 32G 顯示卡', platform: 'PChome', price: '99990', url: 'https://24h.pchome.com.tw/prod/A' }],
+      meta: { priceReference: { newPrice: 99990, usedPrice: null }, priceOutliers: [
+        { name: 'RTX 5090 32G 三風扇顯卡', platform: '露天', price: '870', url: 'https://www.ruten.com.tw/item/show?1', priceCheck: 'low' }] } };
+    await page.click('.btn-search');
+    await page.waitForSelector('details.price-outliers');
+    assert.match(await page.$eval('details.price-outliers summary', node => node.textContent), /已隱藏 1 筆價格遠低於行情的商品（參考價：新品 NT\$ 99,990）/);
+    assert.match(await page.$eval('details.price-outliers .result-card', node => node.textContent), /遠低於參考價/);
+    assert.equal(await page.$$eval('#results-container > .result-card', nodes => nodes.length), 1);
     // Pressing and dragging the thumb selects whichever option it is released over.
     const centers = await page.$eval('#market-condition', group => {
       group.scrollIntoView({ block: 'center' });
@@ -115,6 +131,20 @@ test('market page button, Enter, URL keyword, results, history and failures work
     await page.mouse.up();
     assert.equal(await condition(), 'new');
     assert.equal(await page.$eval('.market-condition-thumb', thumb => thumb.style.transform), '', 'released thumb returns to its slot');
+    // Precise search only opens for keywords it has rules for; other keywords freeze the switch off.
+    const typeKeyword = value => page.$eval('#keyword-input', (input, text) => {
+      input.value = text;
+      input.dispatchEvent(new Event('input'));
+    }, value);
+    await page.$eval('#precision-toggle', toggle => { if (!toggle.checked) toggle.click(); });
+    await typeKeyword('電競椅');
+    assert.deepEqual(await page.$eval('#precision-toggle', toggle => [toggle.disabled, toggle.checked]), [true, false]);
+    assert.equal(await page.$eval('#precision-hint', hint => hint.hidden), false);
+    assert.equal(await page.$eval('#exclude-input', input => input.value), '');
+    await typeKeyword('DDR5 32G');
+    assert.equal(await page.$eval('#precision-toggle', toggle => toggle.disabled), false);
+    await page.$eval('#precision-toggle', toggle => toggle.click());
+    assert.equal(await page.$eval('#exclude-input', input => input.value), '伺服器 ECC 組合');
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();

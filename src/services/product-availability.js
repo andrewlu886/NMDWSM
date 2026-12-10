@@ -93,7 +93,7 @@ async function checkProduct(item, { signal, request = axios.get } = {}) {
       const p = r.data.find(p => String(p?.ProdId) === id);
       // Ruten answers [] or [null] for deleted listings.
       if (!p) return r.data.every(p => p === null) ? outcome('unavailable', 'removed') : outcome('unknown', 'product_missing');
-      if (/已售出|售完|已成交|已下架/.test(p.ProdName || '')) return outcome('unavailable', 'sold');
+      if (/已售出|售完|已成交|已下架|停賣/.test(p.ProdName || '')) return outcome('unavailable', 'sold');
       if (normalize(p.ProdName) !== normalize(item.name)) return outcome('unknown', 'product_changed');
       const close = p.CloseTime ? Date.parse(p.CloseTime) : null;
       if (p.StockQty !== undefined && p.StockQty !== null && Number(p.StockQty) <= 0 || close !== null && close <= Date.now()) return outcome('unavailable', 'out_of_stock');

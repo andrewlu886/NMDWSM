@@ -41,7 +41,7 @@ const {
   parseFallbackUsdNtdRate,
   createExchangeRateProvider
 } = require('../src/services/exchange-rate');
-const { convertUsdPrice } = require('../src/scrapers/newegg');
+const { convertUsdPrice, parseSearchHtml } = require('../src/scrapers/newegg');
 const {
   extractYahooPrice,
   isUnavailableYahooProductPage,
@@ -696,4 +696,17 @@ test('舊版 Newegg 快取仍能辨識並同時提供美元原價與新台幣換
   assert.equal(product.originalPrice, 'USD $1,555.74');
   assert.equal(product.priceNtd, 49628);
   assert.equal(product.currency, 'USD');
+});
+
+test('Newegg search results are read from both the old and the 2026-12 page layouts', () => {
+  const current = `<div class="goods-container"><div class="goods-info">
+    <a href="https://www.newegg.com/gigabyte-rtx-5060/p/N82E16814932804" class="goods-title"><span class="item-open-box-italic"></span> GIGABYTE WINDFORCE GeForce RTX 5060 8GB</a>
+    <div class="goods-price-current"><span class="goods-price-symbol">$</span><span class="goods-price-value"><strong>499</strong><sup>.99</sup></span></div>
+  </div></div>`;
+  const previous = `<div class="item-cell"><a class="item-title" href="https://www.newegg.com/p/OLD">MSI RTX 4060 VENTUS</a>
+    <ul><li class="price-current">$<strong>299</strong><sup>.99</sup></li></ul></div>`;
+  assert.deepEqual(parseSearchHtml(current + previous).map(item => [item.name, item.priceWhole, item.priceFraction, item.url]), [
+    ['GIGABYTE WINDFORCE GeForce RTX 5060 8GB', '499', '.99', 'https://www.newegg.com/gigabyte-rtx-5060/p/N82E16814932804'],
+    ['MSI RTX 4060 VENTUS', '299', '.99', 'https://www.newegg.com/p/OLD']
+  ]);
 });

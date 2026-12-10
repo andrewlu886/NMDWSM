@@ -321,6 +321,22 @@
             outline-offset: 2px;
         }
 
+        /* 關鍵字沒有精確規則時，開關凍結在關閉。 */
+        .precision-control.is-frozen .precision-toggle {
+            color: var(--text-muted, #8a96a3);
+            cursor: not-allowed;
+        }
+
+        .precision-control.is-frozen .precision-switch {
+            opacity: 0.45;
+        }
+
+        .precision-hint {
+            margin-right: 10px;
+            color: var(--text-muted, #8a96a3);
+            font-size: 0.82rem;
+        }
+
         /* 特效按鈕 */
         .btn-search {
             background: var(--primary-gradient);
@@ -686,7 +702,7 @@
     </style>
 <link rel="stylesheet" href="./site-theme.css?v=20261003-png">
     <link rel="stylesheet" href="./history.css">
-    <link rel="stylesheet" href="./market-page.css?v=20261210-condition-drag">
+    <link rel="stylesheet" href="./market-page.css?v=20261210-price-check">
     <link rel="stylesheet" href="./market-history.css?v=20261209-shared">
 </head>
 <body>
@@ -740,6 +756,7 @@
                 <button class="btn-search" onclick="fetchPrices()">搜尋</button>
             </div>
             <div class="precision-control" id="precision-control">
+                <span class="precision-hint" id="precision-hint" hidden>此關鍵字不支援精確搜尋</span>
                 <label class="precision-toggle" for="precision-toggle">
                     <span>精確搜尋</span>
                     <input id="precision-toggle" type="checkbox" aria-label="開啟精確搜尋">
@@ -824,6 +841,7 @@
             let rawNormalizedItems = [];
             let currentKeyword = '';
             let isHistoricalView = false;
+            let guardPartPrices = false;
             let currentMode = 'range'; // 'range' | 'boxplot' | 'bar'
 
             function fmtNtd(val) {
@@ -877,18 +895,29 @@
                 return /PTT|旋轉|拍賣|露天|二手/i.test(plat);
             }
 
+            // 精確查詢單一零件時，低於中位數 35% 的價格多半是配件或詢價占位，不畫進圖表（列表仍保留）；高價如跨境轉售照常畫出。
+            function withoutPartPriceOutliers(items) {
+                if (!guardPartPrices || items.length < 3) return items;
+                const sorted = items.map(i => i.priceNtd).sort((a, b) => a - b);
+                const median = calcQuantiles(sorted)[2];
+                const kept = items.filter(i => i.priceNtd >= median * 0.35);
+                return kept.length ? kept : items;
+            }
+
             function getActiveItems() {
-                if (!iqrCheckbox.checked || rawNormalizedItems.length < 4) {
-                    return { items: rawNormalizedItems, removedCount: 0 };
+                const guarded = withoutPartPriceOutliers(rawNormalizedItems);
+                const guardRemoved = rawNormalizedItems.length - guarded.length;
+                if (!iqrCheckbox.checked || guarded.length < 4) {
+                    return { items: guarded, removedCount: guardRemoved };
                 }
-                const sorted = rawNormalizedItems.map(i => i.priceNtd).sort((a, b) => a - b);
+                const sorted = guarded.map(i => i.priceNtd).sort((a, b) => a - b);
                 const [, q1, , q3] = calcQuantiles(sorted);
                 const iqr = q3 - q1;
-                if (iqr <= 0) return { items: rawNormalizedItems, removedCount: 0 };
+                if (iqr <= 0) return { items: guarded, removedCount: guardRemoved };
                 const low = q1 - 1.5 * iqr;
                 const high = q3 + 1.5 * iqr;
-                const filtered = rawNormalizedItems.filter(i => i.priceNtd >= low && i.priceNtd <= high);
-                if (!filtered.length) return { items: rawNormalizedItems, removedCount: 0 };
+                const filtered = guarded.filter(i => i.priceNtd >= low && i.priceNtd <= high);
+                if (!filtered.length) return { items: guarded, removedCount: guardRemoved };
                 return { items: filtered, removedCount: rawNormalizedItems.length - filtered.length };
             }
 
@@ -1297,9 +1326,11 @@
             });
 
             return {
-                update(items, keyword, historical = false) {
+                update(items, keyword, historical = false, { precise = false } = {}) {
                     currentKeyword = keyword || '';
                     isHistoricalView = Boolean(historical);
+                    const target = MarketSearchPolicy.intent(currentKeyword);
+                    guardPartPrices = Boolean(precise) && target.kind === 'model' && /^part_/.test(target.category || '');
                     keywordBadgeEl.textContent = currentKeyword ? `關鍵字：${currentKeyword}` : '市價統計';
                     rawNormalizedItems = (Array.isArray(items) ? items : [])
                         .map(item => {
@@ -1359,7 +1390,7 @@
                 container.appendChild(empty);
                 return;
             }
-            ScrapeChartManager.update(items, document.getElementById('keyword-input').value.trim(), historical);
+            ScrapeChartManager.update(items, document.getElementById('keyword-input').value.trim(), historical, { precise: precisionToggle.checked });
             items.forEach(item => {
                 const card = document.createElement('div');
                 card.className = 'result-card';
@@ -1440,9 +1471,17 @@
 const precisionToggle = document.getElementById('precision-toggle');
         const excludeInput = document.getElementById('exclude-input');
         let autoExcludeWords = [];
+        // 精確搜尋只開放給有規則的關鍵字（CPU、顯卡、零件規格、型號＋電腦），也就是會自動填入排除字的那些；
+        // 其他關鍵字時開關凍結在關閉，並提示原因。
         function updatePrecisionExcludeKeywords() {
+            const keyword = document.getElementById('keyword-input').value;
+            const supported = MarketSearchPolicy.suggestedExcludes(keyword).length > 0;
+            precisionToggle.disabled = !supported;
+            if (!supported) precisionToggle.checked = false;
+            document.getElementById('precision-control').classList.toggle('is-frozen', !supported);
+            document.getElementById('precision-hint').hidden = supported || !keyword.trim();
             const updated = MarketSearchPolicy.updateExcludes(excludeInput.value, autoExcludeWords,
-                document.getElementById('keyword-input').value, precisionToggle.checked);
+                keyword, precisionToggle.checked);
             excludeInput.value = updated.value;
             autoExcludeWords = updated.autoWords;
         }
@@ -1454,14 +1493,15 @@ const precisionToggle = document.getElementById('precision-toggle');
         // 露天同時有新品與二手；其他購物通路只賣新品，PTT、旋轉拍賣、Yahoo 拍賣只收二手。
         const marketCondition = document.getElementById('market-condition');
         const marketConditionHint = document.getElementById('market-condition-hint');
+        // 新品＋二手一定等於全部：二手也會看購物通路的福利品、拆機品，所以只有新品會停用純二手來源。
         const CONDITION_PLATFORMS = {
             new: ['sinya', 'ruten', 'pchome', 'momo', 'newegg', 'yahoo'],
-            used: ['ruten', 'ptt', 'carousell', 'yahoo-auction']
+            used: ['sinya', 'ruten', 'pchome', 'momo', 'newegg', 'yahoo', 'ptt', 'carousell', 'yahoo-auction']
         };
         const CONDITION_HINTS = {
             all: '同時查詢新品通路與二手刊登',
-            new: '只查新品：購物通路與露天的新品',
-            used: '只查二手：露天、PTT、旋轉拍賣、Yahoo 拍賣的二手刊登'
+            new: '只看新品：購物通路與露天的全新商品',
+            used: '只看二手：PTT、旋轉拍賣、Yahoo 拍賣，以及各通路的二手、福利品、拆機品'
         };
         function currentMarketCondition() {
             return marketCondition.dataset.condition;
@@ -1585,10 +1625,7 @@ const precisionToggle = document.getElementById('precision-toggle');
                 if (requestId !== marketRequestId) return;
                 if (!result.success || !Array.isArray(result.data)) throw new Error('查詢失敗');
                 loading.style.display = 'none';
-                if (result.data.length > 0) {
-                    // 讀取本次搜尋結果動態繪製市價圖表
-                    ScrapeChartManager.update(result.data, keyword, false);
-                    result.data.forEach(item => {
+                const buildResultCard = item => {
                         const card = document.createElement('div');
                         card.className = 'result-card';
 
@@ -1650,8 +1687,12 @@ const precisionToggle = document.getElementById('precision-toggle');
                         link.rel = 'noopener noreferrer';
                         link.textContent = '前往商場確認';
                         card.append(info, link);
-                        container.appendChild(card);
-                    });
+                        return card;
+                };
+                if (result.data.length > 0) {
+                    // 讀取本次搜尋結果動態繪製市價圖表
+                    ScrapeChartManager.update(result.data, keyword, false, { precise: precisionToggle.checked });
+                    result.data.forEach(item => container.appendChild(buildResultCard(item)));
                     try {
                         await window.NMDHistory.add('marketSearches', {
                             // 二手查詢不保存商品快照，只能重新查詢。
@@ -1678,6 +1719,29 @@ const precisionToggle = document.getElementById('precision-toggle');
                                 : '目前沒有取得符合條件且有固定價格的商品。';
                         }
                     }
+                }
+
+                // 精確搜尋時，價格遠低於參考價的商品（詢價占位價、配件）收在這裡，可展開查看；高價如跨境轉售照常顯示。
+                const outliers = result.meta?.priceOutliers || [];
+                if (outliers.length) {
+                    const reference = result.meta.priceReference;
+                    const details = document.createElement('details');
+                    details.className = 'price-outliers';
+                    const summary = document.createElement('summary');
+                    const parts = [];
+                    if (reference?.newPrice) parts.push(`新品 ${formatNtd(reference.newPrice)}`);
+                    if (reference?.usedPrice) parts.push(`二手 ${formatNtd(reference.usedPrice)}`);
+                    summary.textContent = `已隱藏 ${outliers.length} 筆價格遠低於行情的商品${parts.length ? `（參考價：${parts.join('、')}）` : '（遠低於其他商品的價格）'}`;
+                    details.appendChild(summary);
+                    outliers.forEach(item => {
+                        const card = buildResultCard(item);
+                        const tag = document.createElement('small');
+                        tag.className = 'price-outlier-tag';
+                        tag.textContent = '遠低於參考價';
+                        card.querySelector('.price-summary')?.appendChild(tag);
+                        details.appendChild(card);
+                    });
+                    container.appendChild(details);
                 }
 
                 const sourceWarnings = Object.values(result.meta?.sourceStatus || {})

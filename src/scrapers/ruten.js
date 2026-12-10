@@ -35,7 +35,7 @@ async function scrape(keyword) {
       const range = Array.isArray(item.PriceRange) ? item.PriceRange : [];
       if (range.some(value => !Number.isFinite(Number(value)) || Number(value) <= 0)
         || new Set(range.map(Number)).size > 1) return;
-      if (/已售出|售完|已成交|已下架/.test(item.ProdName || '')) return;
+      if (/已售出|售完|已成交|已下架|停賣/.test(item.ProdName || '')) return;
       const itemPrice = item.PriceRange && item.PriceRange.length > 0
         ? item.PriceRange[0]
         : item.Price || item.DirectPrice;

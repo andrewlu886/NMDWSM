@@ -167,3 +167,29 @@ body > main.market-page {
     .market-page .market-condition button,
     .market-page .platform-options label { transition: none; }
 }
+
+/* Listings hidden by the precise-search price check stay one click away. */
+.market-page .price-outliers {
+    margin-top: 18px;
+    padding: 12px 16px;
+    border: 1px dashed #f1d9a9;
+    border-radius: 12px;
+    background: #fffbf2;
+}
+.market-page .price-outliers summary {
+    color: #80601c;
+    font-size: .92rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.market-page .price-outliers[open] summary { margin-bottom: 12px; }
+.market-page .price-outliers .result-card { opacity: .82; }
+.market-page .price-outlier-tag {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: #fde7d2;
+    color: #b45309;
+    font-size: .78rem;
+}

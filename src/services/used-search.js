@@ -1,6 +1,7 @@
 const axios = require('axios');
 const cheerio = require('cheerio');
-const { isComputerProduct } = require('./computer-product');
+const { isComputerProduct, matchesComputerSearch } = require('./computer-product');
+const policy = require('../../public/market-search-policy');
 
 const SOURCES = Object.freeze({
   ptt: 'PTT 硬體版',
@@ -10,7 +11,7 @@ const SOURCE_HOSTS = Object.freeze({
   ptt: 'www.ptt.cc',
   carousell: 'tw.carousell.com', 'yahoo-auction': 'tw.bid.yahoo.com'
 });
-const SOLD = /已售出|已售|售出|售完|售罄|售畢|已賣出|已成交|暫售|已預訂|已保留|交易中|已下架|停售|撤售|\bsold(?:\s*out)?\b|\breserved\b|\bpending\b/i;
+const SOLD = /已售出|已售|售出|售完|售罄|售畢|已賣出|已成交|暫售|已預訂|已保留|交易中|已下架|停售|停賣|撤售|\bsold(?:\s*out)?\b|\breserved\b|\bpending\b/i;
 const NEW = /全新|新品|未拆封|未使用|新貨|全新品|\bbrand\s*new\b/i;
 const USED = /二手|中古|拆機|自用|使用過|使用中|正常使用|過保|非全新|良品|有使用痕跡|換下|拆下|拆封使用|已拆封|狀況良好|\bused\b|\bpre.?owned\b/i;
 const VARIABLE_PRICE = /議價|面議|可優惠|可小議|價格另議|價格可議|價格浮動|私訊報價|私訊詢價|一元起標|競標|出價|依規格|選規格|多款價格|價格區間|\bstarting\s+at\b/i;
@@ -54,7 +55,11 @@ function safeUrl(source, value) {
   } catch (_) { return null; }
 }
 function eligible(item, keyword, exclude = '', precise = false) {
-  if (!item || !matchesKeyword(item.name, keyword, precise)) return false;
+  if (!item) return false;
+  // Model, computer and part searches, and precise searches, use the same matcher as the shopping platforms,
+  // so a used listing passes exactly when the same title would pass from a retailer ('intel i5-12400' = 'i5-12400').
+  const sameAsRetail = precise || ['model', 'computer', 'part'].includes(policy.intent(keyword).kind);
+  if (!(sameAsRetail ? matchesComputerSearch(item, keyword, { precise }) : matchesKeyword(item.name, keyword, precise))) return false;
   const title = plain(item.name), context = `${title} ${plain(item.evidence)}`;
   if (!isComputerProduct(item) || sold(context) || VARIABLE_PRICE.test(context) || NOT_A_SALE.test(title)) return false;
   if (!/筆電|筆記型|主機|電腦|laptop|desktop|notebook/i.test(title) && /rtx|gtx|rx/i.test(title)) {

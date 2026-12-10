@@ -28,12 +28,38 @@ function convertUsdPrice(priceWhole, priceFraction, exchange) {
   };
 }
 
+// Newegg's search page moved from .item-cell/.item-title/.price-current to .goods-container/.goods-title/
+// .goods-price-value (2026-12); both layouts are read.
+const PRODUCT_TITLE = '.item-cell .item-title, .goods-container .goods-title';
+
+function parseSearchHtml(content) {
+  const $ = cheerio.load(content);
+  const results = [];
+  $('.item-cell, .goods-container').each((_index, element) => {
+    const title = $(element).find('.item-title, .goods-title').first();
+    const price = $(element).find('.price-current, .goods-price-current .goods-price-value').first();
+    const name = title.text().replace(/\s+/g, ' ').trim();
+    const priceWhole = price.find('strong').first().text().trim();
+    if (name && priceWhole) {
+      results.push({
+        platform: 'Newegg (US)',
+        name,
+        priceWhole,
+        priceFraction: price.find('sup').first().text().trim(),
+        url: title.attr('href'),
+        sales: 0
+      });
+    }
+  });
+  return results;
+}
+
 async function scrape(keyword) {
   console.log(`[Newegg] 搜尋美國硬體: ${keyword}`);
   let browser;
   try {
     const searchUrl = `https://www.newegg.com/p/pl?d=${encodeURIComponent(keyword)}`;
-    let content = await fetchSearchHtml(searchUrl, '.item-cell .item-title', 'newegg');
+    let content = await fetchSearchHtml(searchUrl, PRODUCT_TITLE, 'newegg');
     if (!content) {
       browser = await puppeteer.launch({
         headless: 'new',
@@ -42,28 +68,11 @@ async function scrape(keyword) {
       const page = await browser.newPage();
       await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36');
 
-      await loadProductPage(page, searchUrl, '.item-cell .item-title', 'Newegg');
+      await loadProductPage(page, searchUrl, PRODUCT_TITLE, 'Newegg');
 
       content = await page.content();
     }
-    const $ = cheerio.load(content);
-    const results = [];
-    $('.item-cell').each((_index, element) => {
-      const name = $(element).find('.item-title').text().trim();
-      const priceWhole = $(element).find('.price-current strong').text().trim();
-      const priceFraction = $(element).find('.price-current sup').text().trim();
-      const link = $(element).find('.item-title').attr('href');
-      if (name && priceWhole) {
-        results.push({
-          platform: 'Newegg (US)',
-          name,
-          priceWhole,
-          priceFraction,
-          url: link,
-          sales: 0
-        });
-      }
-    });
+    const results = parseSearchHtml(content);
 
     let exchange = null;
     if (results.length) {
@@ -88,4 +97,4 @@ async function scrape(keyword) {
   }
 }
 
-module.exports = { scrape, convertUsdPrice };
+module.exports = { scrape, convertUsdPrice, parseSearchHtml };

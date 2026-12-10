@@ -5,6 +5,7 @@ const { spawn } = require('node:child_process');
 const { setTimeout: sleep } = require('node:timers/promises');
 const { classifyMarket } = require('./classify-market');
 const { exportSold } = require('./report');
+const { exportPriceSummary } = require('./export-price-summary');
 const store = require('./db');
 
 const DIR = path.resolve(__dirname, '../../.cache/used-sales/updates');
@@ -67,8 +68,10 @@ async function main() {
     const jobs = await Promise.allSettled([ptt, yahoo, ...forums]);
     const after = await classifyMarket();
     const exportedSold = await exportSold(db);
+    // The website's precise-search price check reads this summary; the sold database stays local.
+    const priceSummary = await exportPriceSummary(db);
     const sourceRuns = await db.all('SELECT id,source_id,mode,status,requests,stop_reason,cursor FROM used_crawl_runs WHERE started_at >= ? ORDER BY id', [start]);
-    const summary = { startedAt: start, finishedAt: new Date().toISOString(), before: before.report, after: after.report, exportedSold, jobs, sourceRuns,
+    const summary = { startedAt: start, finishedAt: new Date().toISOString(), before: before.report, after: after.report, exportedSold, priceSummary, jobs, sourceRuns,
       sourceAccess: { mobile01: 'Current collector only reads live listings', carousell: 'robots.txt disallows /search/', ruten: 'robots.txt on rtapi.ruten.com.tw returned HTTP 503 in the access check' } };
     const summaryPath = path.join(DIR, stamp + '-summary.json');
     fs.writeFileSync(summaryPath, JSON.stringify(summary, null, 2), { flag: 'wx' });
