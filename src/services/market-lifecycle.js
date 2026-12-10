@@ -33,7 +33,13 @@ function createMarketLifecycle({ file = process.env.MARKET_STATE_PATH || path.jo
     fs.writeFileSync(file + '.tmp', JSON.stringify(state));
     fs.renameSync(file + '.tmp', file);
   }
-  const queryKey = options => JSON.stringify([options.keyword.toLowerCase().trim(), [...new Set(Array.isArray(options.platforms) ? options.platforms : String(options.platforms || 'all').split(','))].sort()]);
+  // The precise switch changes which listings a search shows, so each mode keeps its own query record; rows from before
+  // the mode was part of the key ('[keyword, platforms]') cannot be told apart and are left to expire unused. The
+  // product rows (availability checks) stay shared by both modes.
+  const platformsOf = options => [...new Set(Array.isArray(options.platforms) ? options.platforms : String(options.platforms || 'all').split(','))].sort();
+  const modeOf = options => options.precise === true || options.precise === 'true' || options.precise === '1' ? 'precise' : 'normal';
+  const queryKey = options => JSON.stringify([options.keyword.toLowerCase().trim(), platformsOf(options), modeOf(options)]);
+  const isLegacyQuery = query => !['precise', 'normal'].includes(query.options?.mode);
   function retained(options) {
     return (state.queries[queryKey(options)]?.urls || []).map(url => state.products[url])
       .filter(row => row && now() - row.lastSeen < RETENTION && row.item.condition !== 'used').map(row => row.item);
@@ -50,12 +56,13 @@ function createMarketLifecycle({ file = process.env.MARKET_STATE_PATH || path.jo
     }
   }
   function trackQuery(options, items = []) {
-    const platforms = [...new Set(Array.isArray(options.platforms) ? options.platforms : String(options.platforms || 'all').split(','))].sort();
-    const key = JSON.stringify([options.keyword.toLowerCase().trim(), platforms]);
+    const platforms = platformsOf(options), mode = modeOf(options);
+    const key = queryKey(options);
     const previous = state.queries[key];
     // Maintenance keeps references to these rows while a search updates its URLs.
-    // Preserve the row so the next scheduled time is saved on the current record.
-    state.queries[key] = Object.assign(previous || {}, { options: { keyword: options.keyword, platforms }, count: (previous?.count || 0) + (options.maintenance ? 0 : 1), lastSeen: options.maintenance ? previous?.lastSeen || now() : now(), nextCheckAt: previous?.nextCheckAt || 0,
+    // Preserve the row so the next scheduled time is saved on the current record. The saved options carry the mode,
+    // so a scheduled re-run searches the way the user did.
+    state.queries[key] = Object.assign(previous || {}, { options: { keyword: options.keyword, platforms, mode, precise: mode === 'precise' }, count: (previous?.count || 0) + (options.maintenance ? 0 : 1), lastSeen: options.maintenance ? previous?.lastSeen || now() : now(), nextCheckAt: previous?.nextCheckAt || 0,
       urls: [...new Set([...(previous?.urls || []), ...items.map(i => i.url)])].slice(-500) });
   }
   async function verify(item, signal, touch = true) {
@@ -134,7 +141,7 @@ function createMarketLifecycle({ file = process.env.MARKET_STATE_PATH || path.jo
         require('./market-cache').removeMarketProducts(checked.hidden);
         // Used sources must be checked through their gateway rather than direct requests on Render.
         const sources = new Set(due.filter(r => r.item.condition === 'used').map(r => r.item.source));
-        const recent = Object.values(state.queries).filter(q => now() - q.lastSeen < RETENTION)
+        const recent = Object.values(state.queries).filter(q => now() - q.lastSeen < RETENTION && !isLegacyQuery(q))
           .sort((a, b) => a.nextCheckAt - b.nextCheckAt);
         for (const q of recent.filter(q => q.nextCheckAt <= now() && (q.options.platforms.includes('all') || q.options.platforms.some(s => sources.has(s)))).slice(0, 10)) {
           try { await search({ ...q.options, forceRefresh: true, maintenance: true }); } catch {}
@@ -143,7 +150,7 @@ function createMarketLifecycle({ file = process.env.MARKET_STATE_PATH || path.jo
         state.cleanupAt = now();
       }
       if (now() - state.discoveryAt >= 6 * 60 * MINUTE) {
-        const queries = Object.values(state.queries).filter(q => now() - q.lastSeen < RETENTION)
+        const queries = Object.values(state.queries).filter(q => now() - q.lastSeen < RETENTION && !isLegacyQuery(q))
           .sort((a, b) => b.count - a.count || b.lastSeen - a.lastSeen).slice(0, 50);
         for (const q of queries) {
           try { await search({ ...q.options, forceRefresh: true, maintenance: true }); }

@@ -17,8 +17,9 @@ test('merged search routes Ruten once and combines, deduplicates and filters fix
       return {data:[item('二手 RTX 4060 顯示卡',7200,'https://www.ptt.cc/bbs/HardwareSale/M.1.A.001.html',{source:'ptt',condition:'used'}),item('二手 RTX 4060 顯示卡',7200,'https://www.ptt.cc/bbs/HardwareSale/M.1.A.001.html',{source:'ptt',condition:'used'})],meta:{updatedAt:2,sourceStatus:{ptt:{name:'PTT',status:'ok',count:2}}}};
     }
   });
-  assert.deepEqual(retailCalls,[['ruten']]);
-  assert.deepEqual(usedCalls,[['ptt']]);
+  // Ruten is asked once per spelling (the second, 'RTX-4060', only feeds the price chart) and never as a used source.
+  assert.deepEqual(retailCalls,[['ruten'],['ruten']]);
+  assert.deepEqual(usedCalls,[['ptt'],['ptt']]);
   assert.deepEqual(result.data.map(item=>Number(item.price)),[7200,9000]);
   assert.equal(result.meta.mode,'unified');
   assert.equal(result.meta.sourceStatus.ptt.count,1);
@@ -70,11 +71,12 @@ test('the new / used switch narrows sources and listing condition', async () => 
   assert.equal(all.urls.length, 6);
   assert.equal(all.condition, 'all');
   const fresh = await run('new');
-  assert.deepEqual(fresh.calls, { retail: [['ruten', 'pchome']], used: [] });
+  // Each spelling ('RTX4060', 'RTX-4060' for the price chart) asks the same sources.
+  assert.deepEqual(fresh.calls, { retail: [['ruten', 'pchome'], ['ruten', 'pchome']], used: [] });
   assert.deepEqual(fresh.urls, ['https://24h.pchome.com.tw/prod/A', 'https://www.ruten.com.tw/item/show?1']);
   // 二手 also reads every store: retailers' 福利品 and '全新拆機' (both new and used words) are used listings.
   const second = await run('used');
-  assert.deepEqual(second.calls, { retail: [['ruten', 'pchome']], used: [['ptt']] });
+  assert.deepEqual(second.calls, { retail: [['ruten', 'pchome'], ['ruten', 'pchome']], used: [['ptt'], ['ptt']] });
   assert.deepEqual(second.urls, ['https://24h.pchome.com.tw/prod/B', 'https://www.ptt.cc/bbs/HardwareSale/M.1.A.001.html',
     'https://www.ruten.com.tw/item/show?2', 'https://www.ruten.com.tw/item/show?3']);
   // Every listing lands in exactly one of 新品 and 二手.
@@ -102,6 +104,8 @@ test('a precise model search queries both spellings and shows the same listings 
   assert.equal(hyphen.urls.length, 2);
   // Carousell opens a browser per search, so only the typed spelling goes there.
   assert.deepEqual(hyphen.usedCalls, [['i5-12400', ['ptt', 'carousell']], ['i512400', ['ptt']]]);
-  // Without precise search, one query as before.
-  assert.deepEqual((await run('i5-12400', false)).retailCalls, ['i5-12400']);
+  // Without precise search the other spelling is still asked, but only for the price chart: the cards are the typed spelling's.
+  const normal = await run('i5-12400', false);
+  assert.deepEqual(normal.retailCalls, ['i5-12400', 'i512400']);
+  assert.deepEqual(normal.urls, ['https://www.ruten.com.tw/item/show?1']);
 });

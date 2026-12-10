@@ -197,3 +197,111 @@ test('market history snapshots re-judge 露天 listings with the current rules',
     await browser.close();
   }
 });
+
+test('the price chart draws only precise single-part listings, live and from history, with a spaced legend', async () => {
+  const { marketChartFlags } = require('../src/services/search');
+  const browser = await puppeteer.launch({ headless: true, pipe: true, timeout: 15000 });
+  try {
+    const page = await browser.newPage();
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    const shop = (name, price, platform = 'PChome') => ({ name, price: String(price), platform, url: `https://24h.pchome.com.tw/prod/${encodeURIComponent(name)}` });
+    const box = shop('Intel Core i5-14400 盒裝', 6290), tray = shop('Intel i5-14400 盒裝處理器', 6390, 'Yahoo購物');
+    const neighbour = shop('Intel i5-14400F 盒裝', 5290), pc = shop('i5-14400 桌機 16G/512G', 18900, 'Momo');
+    let result = { success: true, data: [], meta: {} };
+    let chartApi = 'ok';
+    await page.setRequestInterception(true);
+    page.on('request', request => {
+      const url = new URL(request.url());
+      let contentType = 'text/plain', body = '', status = 200;
+      if (url.hostname === 'cdn.jsdelivr.net' && url.pathname.includes('echarts')) {
+        // A stand-in for ECharts that records every option the page draws.
+        contentType = 'application/javascript';
+        body = 'window.__charts=[];window.echarts={init:()=>({setOption(o){window.__charts.push(o)},clear(){},resize(){},on(){}})};';
+      } else if (url.pathname === '/api/scrape') {
+        contentType = 'application/json'; body = JSON.stringify(result);
+      } else if (url.pathname === '/api/market-chart') {
+        contentType = 'application/json';
+        const payload = JSON.parse(request.postData());
+        if (chartApi === 'down') status = 500;
+        body = JSON.stringify({ success: chartApi !== 'down', ...marketChartFlags(payload.items, payload) });
+      } else if (url.pathname === '/api/ruten-condition') {
+        contentType = 'application/json'; body = JSON.stringify({ success: true, conditions: [] });
+      } else if (url.pathname === '/scrape') {
+        contentType = 'text/html'; body = html;
+      } else if (url.hostname === 'localhost' && /^\/(?:history-store\.js|market-search-policy\.js|style\.css|site-theme\.css|history\.css|market-page\.css|market-history\.(?:js|css))$/.test(url.pathname)) {
+        contentType = url.pathname.endsWith('.js') ? 'application/javascript' : 'text/css';
+        body = fs.readFileSync(path.join(publicDir, url.pathname.slice(1)), 'utf8');
+      }
+      request.respond({ status, contentType, body }).catch(() => {});
+    });
+    await page.goto('http://localhost:3999/scrape');
+    const plotted = () => page.evaluate(() => {
+      const option = window.__charts.at(-1);
+      return option.series.filter(series => series.type === 'scatter').flatMap(series => series.data.map(point => point.meta.name)).sort();
+    });
+    const panelHidden = () => page.$eval('#scrape-chart-panel', node => node.hidden);
+    const searchFor = async (keyword, data, chartTarget, listings = []) => {
+      result = { success: true, data, meta: { chart: { target: chartTarget, listings } } };
+      await page.$eval('#keyword-input', (node, value) => { node.value = value; }, keyword);
+      await page.click('.btn-search');
+      await page.waitForFunction(() => document.querySelector('#loading').style.display === 'none');
+    };
+
+    // Live: the cards keep every result; the chart takes only the listings the server marked.
+    await searchFor('i5-14400', [{ ...box, chartEligible: true }, { ...tray, chartEligible: true }, neighbour, pc], 'part_cpu');
+    assert.equal(await page.$$eval('.result-card', nodes => nodes.length), 4);
+    assert.equal(await panelHidden(), false);
+    assert.deepEqual(await plotted(), [box.name, tray.name].sort());
+    const legend = await page.evaluate(() => { const option = window.__charts.at(-1); return { gap: option.legend.itemGap, bottom: option.grid.bottom, nameGap: option.xAxis.nameGap }; });
+    assert.ok(legend.gap >= 24 && legend.bottom - legend.nameGap >= 40, JSON.stringify(legend));
+
+    // A normal search's other spelling ('i514400') joins the chart only; it is kept with the history snapshot too.
+    const spelled = { ...shop('Intel i514400 盒裝 處理器', 6490, 'Momo'), chartEligible: true };
+    await searchFor('i5-14400', [{ ...box, chartEligible: true }, neighbour], 'part_cpu', [spelled]);
+    assert.deepEqual(await page.$$eval('.result-card h4, .result-card .result-title', nodes => nodes.length), 2);
+    assert.deepEqual(await plotted(), [box.name, spelled.name].sort());
+    const saved = await page.evaluate(async () => (await window.NMDHistory.list('marketSearches'))[0]);
+    assert.deepEqual(saved.chartListings.map(item => item.name), [spelled.name]);
+    const judged = page.waitForResponse(response => response.url().includes('/api/market-chart'));
+    await page.goto(`http://localhost:3999/scrape?history=${saved.id}&historyAction=view`);
+    await page.waitForSelector('.result-card');
+    await judged;
+    await page.evaluate(() => new Promise(resolve => setTimeout(resolve, 50)));
+    assert.equal(await page.$$eval('.result-card', nodes => nodes.length), 2);
+    assert.deepEqual(await plotted(), [box.name, spelled.name].sort());
+    // No cards but chart listings: the chart still matches the precise one.
+    await searchFor('i5-14400', [], 'part_cpu', [spelled]);
+    assert.equal(await panelHidden(), false);
+    assert.deepEqual(await plotted(), [spelled.name]);
+
+    // A category word marks nothing: no chart, and the previous one is not kept.
+    await searchFor('CPU', [box, neighbour], null);
+    assert.equal(await page.$$eval('.result-card', nodes => nodes.length), 2);
+    assert.equal(await panelHidden(), true);
+
+    // History asks the server to judge the saved listings again; without an answer it draws nothing.
+    const save = keyword => page.evaluate((keyword, results) => window.NMDHistory.add('marketSearches', {
+      criteria: { keyword, exclude: '', platforms: ['pchome', 'momo', 'yahoo'], precise: false, autoExcludeWords: [], mode: 'unified', condition: 'all' },
+      results }), keyword, [{ ...box, chartEligible: true }, { ...neighbour, chartEligible: true }, { ...pc, chartEligible: true }, tray]);
+    const view = async id => {
+      // Cards show at once; the chart waits for the server's judgement of the saved listings.
+      const judged = page.waitForResponse(response => response.url().includes('/api/market-chart'));
+      await page.goto(`http://localhost:3999/scrape?history=${id}&historyAction=view`);
+      await page.waitForSelector('.result-card');
+      await judged;
+      await page.evaluate(() => new Promise(resolve => setTimeout(resolve, 50)));
+    };
+    await view(await save('i5-14400'));
+    assert.equal(await page.$$eval('.result-card', nodes => nodes.length), 4);
+    assert.deepEqual(await plotted(), [box.name, tray.name].sort());
+    await view(await save('CPU'));
+    assert.equal(await panelHidden(), true);
+    chartApi = 'down';
+    await view(await save('i5-14400'));
+    assert.equal(await panelHidden(), true);
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+  }
+});

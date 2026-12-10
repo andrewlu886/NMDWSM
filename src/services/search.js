@@ -168,8 +168,11 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   // A precise model search asks the stores for both spellings ('i5-12400' and 'i512400') and merges the
   // listings; the user's own spelling stays first, and a failed extra spelling only loses its own listings.
   // A series computer search ('i7桌電') always does, so Core Ultra 7 desktops come back in a normal search too.
-  const queries = normalizedOptions.precise || policy.intent(normalizedOptions.keyword).target?.kind === 'series'
-    ? policy.storeQueries(normalizedOptions.keyword) : [normalizedOptions.keyword];
+  const allSpellings = normalizedOptions.precise || policy.intent(normalizedOptions.keyword).target?.kind === 'series';
+  // A normal search for a part the price chart can draw also asks for the other spelling ('R5-5600X'), but only the
+  // chart uses those listings: the chart is the precise one while the listing cards stay those of the user's spelling.
+  const chartOnlySpellings = !allSpellings && Boolean(marketChartTarget(normalizedOptions.keyword));
+  const queries = allSpellings || chartOnlySpellings ? policy.storeQueries(normalizedOptions.keyword) : [normalizedOptions.keyword];
   const retailFor = async keyword => {
     if (!platforms.length && !dependencies.getMarketData && !dependencies.scrapePlatforms) return { products: [], meta: null };
     return dependencies.getMarketData
@@ -182,7 +185,8 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   const retail = async () => {
     const [first, ...extra] = await Promise.allSettled(queries.map(retailFor));
     if (first.status === 'rejected') throw first.reason;
-    return { ...first.value, products: [...first.value.products, ...extra.flatMap(result => result.status === 'fulfilled' ? result.value.products : [])] };
+    return { ...first.value, primary: first.value.products,
+      products: [...first.value.products, ...extra.flatMap(result => result.status === 'fulfilled' ? result.value.products : [])] };
   };
   const used = async () => {
     if (!usedPlatforms.length) return { data: [], meta: { sourceStatus: {} } };
@@ -191,7 +195,8 @@ async function searchProductsWithMeta(options, dependencies = {}) {
     const [first, ...extra] = await Promise.allSettled([usedFor(queries[0], usedPlatforms),
       ...(extraPlatforms.length ? queries.slice(1).map(keyword => usedFor(keyword, extraPlatforms)) : [])]);
     if (first.status === 'rejected') throw first.reason;
-    return { ...first.value, data: [...first.value.data, ...extra.flatMap(result => result.status === 'fulfilled' ? result.value.data : [])] };
+    return { ...first.value, primary: first.value.data,
+      data: [...first.value.data, ...extra.flatMap(result => result.status === 'fulfilled' ? result.value.data : [])] };
   };
   const [retailResult, usedResult] = await Promise.allSettled([retail(), used()]);
   if (retailResult.status === 'rejected' && !usedPlatforms.length) throw retailResult.reason;
@@ -201,12 +206,22 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   const lifecycle = dependencies.lifecycle || require('./market-lifecycle').getMarketLifecycle();
   const lifecycleOptions = { ...options, keyword: normalizedOptions.keyword };
   lifecycle.observeUsed?.(lifecycleOptions, usedData.data, usedData.meta?.sourceStatus || {});
+  // The cards keep what this mode (precise on or off) found before; the chart reads what either mode kept, so its
+  // precise single-part samples are the same set whichever way the switch is.
+  const retained = lifecycle.retained(lifecycleOptions);
+  const chartRetained = marketChartTarget(normalizedOptions.keyword)
+    ? [true, false].flatMap(precise => lifecycle.retained({ ...lifecycleOptions, precise })) : [];
+  // Listings the cards may show: this mode's kept rows and what the search found (only the user's own spelling when
+  // the other spelling was asked for the chart alone).
+  const cardKeys = new Set([...retained, ...(chartOnlySpellings ? [...(marketData.primary || []), ...(usedData.primary || [])]
+    : [...marketData.products, ...usedData.data])].map(listingKey));
+  const forCards = item => cardKeys.has(listingKey(item));
   // Newegg 暫時不顯示：之前保留或快取的 Newegg 商品也一併略過。露天一次列出好幾種配置的電腦（'七代/六代'）也略過。
-  const candidates = [...new Map([...lifecycle.retained(lifecycleOptions), ...marketData.products, ...usedData.data]
+  const candidates = [...new Map([...retained, ...chartRetained, ...marketData.products, ...usedData.data]
     .filter(item => !/newegg/i.test(item?.platform || '') && !(item?.platform === '露天' && rutenCondition(item) === 'excluded'))
     .map(item => [item.url, item])).values()];
   const relevant = filterSearchResults(candidates, normalizedOptions);
-  lifecycle.trackQuery(lifecycleOptions, relevant);
+  lifecycle.trackQuery(lifecycleOptions, relevant.filter(forCards));
   const checked = await lifecycle.filter(relevant, { touch: !options.maintenance });
   if (!dependencies.lifecycle) require('./market-cache').removeMarketProducts(checked.hidden);
   // An unconfirmed row is only shown while a source still lists it; retained-only rows need a confirmed check.
@@ -227,12 +242,15 @@ async function searchProductsWithMeta(options, dependencies = {}) {
     seen.add(key); return true;
   });
   // The price check sees every matched listing before the 新品/二手 split, so all three views judge alike.
+  const cardMatched = matched.filter(forCards);
   const priced = normalizedOptions.precise
-    ? checkPrices(matched, normalizedOptions.keyword, {
-      priceOf: item => parsePrice(item.priceNtd ?? item.price), isUsed: isUsedListing,
-      fromUsedSource: item => Object.prototype.hasOwnProperty.call(USED_SOURCES, item?.source), ...dependencies.priceReferences })
-    : { kept: matched, outliers: [], reference: null };
+    ? checkPrices(cardMatched, normalizedOptions.keyword, priceCheckOptions(dependencies))
+    : { kept: cardMatched, outliers: [], reference: null };
+  const chart = chartListingKeys(matched, normalizedOptions, dependencies);
   const data = priced.kept.filter(item => matchesConditionFilter(item, condition));
+  const chartListings = matched.filter(item => !forCards(item) && chart?.has(listingKey(item)) && matchesConditionFilter(item, condition));
+  const forPage = item => ({ ...item, ...(item.platform === '露天' ? { usedListing: isUsedListing(item) } : {}),
+    chartEligible: Boolean(chart?.has(listingKey(item))) });
   const priceOutliers = priced.outliers.filter(item => matchesConditionFilter(item, condition));
   for (const id of usedPlatforms) {
     if (!sourceStatus[id]) continue;
@@ -244,9 +262,11 @@ async function searchProductsWithMeta(options, dependencies = {}) {
       message: status.status === 'ok' && !count ? '沒有符合共同搜尋條件的商品' : status.message };
   }
   return {
-    // 頁面圖表用這個旗標分新品／二手，露天才不會整個被當成二手。
-    data: data.map(item => item.platform === '露天' ? { ...item, usedListing: isUsedListing(item) } : item),
+    // 頁面圖表用這個旗標分新品／二手，露天才不會整個被當成二手；chartEligible 標出可以畫進圖表的單一零件。
+    // chart.listings 是只給圖表用、不顯示成卡片的商品（一般搜尋另一種寫法找到的）。
+    data: data.map(forPage),
     meta: { ...marketData.meta, mode: 'unified', condition, sourceStatus, priceOutliers, priceReference: priced.reference,
+      chart: { target: chart ? marketChartTarget(normalizedOptions.keyword) : null, listings: chartListings.map(forPage) },
       updatedAt: Math.max(Number(marketData.meta?.updatedAt) || 0, Number(usedData.meta?.updatedAt) || 0) || Date.now(),
       retailUpdatedAt: marketData.meta?.updatedAt || null, liveListings: usedPlatforms.length > 0 }
   };
@@ -254,6 +274,43 @@ async function searchProductsWithMeta(options, dependencies = {}) {
 
 async function searchProducts(options, dependencies = {}) {
   return (await searchProductsWithMeta(options, dependencies)).data;
+}
+
+function listingKey(item) {
+  return item.url || `${item.platform}:${item.name}:${item.price}`;
+}
+
+function priceCheckOptions(dependencies = {}) {
+  return { priceOf: item => parsePrice(item.priceNtd ?? item.price), isUsed: isUsedListing,
+    fromUsedSource: item => Object.prototype.hasOwnProperty.call(USED_SOURCES, item?.source), ...dependencies.priceReferences };
+}
+
+// The price chart draws one part only: a CPU or GPU model ('i5-14400', 'R5 5600X', 'RTX 5090'), a DDR generation with a
+// capacity ('DDR5 32G') or a motherboard chipset ('B760M'). A category word alone ('CPU', 'DDR5') names no part.
+function marketChartTarget(keyword) {
+  const target = policy.intent(keyword);
+  if (target.kind === 'model' && ['part_cpu', 'part_gpu'].includes(target.category)) return target.category;
+  if (target.kind === 'part' && target.category === 'part_ram' && target.spec?.ddr && target.spec?.ramGb) return 'part_ram';
+  if (target.kind === 'part' && target.category === 'part_motherboard' && target.spec?.chipset) return 'part_motherboard';
+  return null;
+}
+
+// The chart always uses the precise single-part rules and price check, whatever the precise switch says, so it never
+// mixes in neighbouring models ('i5-14400F'), computers, bundles or accessories. It only picks from listings already found.
+// The precise switch also adds the suggested exclude words to the request, so the chart always applies them itself.
+function chartListingKeys(items, options, dependencies = {}) {
+  if (!marketChartTarget(options.keyword)) return null;
+  const exclude = [options.exclude || '', ...policy.suggestedExcludes(options.keyword)].join(' ').trim();
+  const precise = filterSearchResults(items, { ...options, exclude, precise: true });
+  return new Set(checkPrices(precise, options.keyword, priceCheckOptions(dependencies)).kept.map(listingKey));
+}
+
+// A saved search is judged again by the current rules before its chart is drawn.
+function marketChartFlags(items, { keyword, exclude = '' } = {}, dependencies = {}) {
+  const options = { keyword: withoutBrandPrefix(normalizeSearchKeyword(keyword)), exclude };
+  const listings = (Array.isArray(items) ? items : []).filter(item => item && typeof item === 'object');
+  const chart = chartListingKeys(listings, options, dependencies);
+  return { target: chart ? marketChartTarget(options.keyword) : null, eligible: listings.map(item => Boolean(chart?.has(listingKey(item)))) };
 }
 
 module.exports = {
@@ -266,5 +323,7 @@ module.exports = {
   matchesGpuFamily,
   convertUsdProducts,
   searchProducts,
-  searchProductsWithMeta
+  searchProductsWithMeta,
+  marketChartTarget,
+  marketChartFlags
 };

@@ -19,7 +19,7 @@ for (const envFile of envCandidates) {
 // SQLite 資料庫
 const db = require('./db.js');
 const { isBodyTooLarge, parseJsonBody } = require('./json-body');
-const { searchProductsWithMeta, searchProducts } = require('../src/services/search');
+const { searchProductsWithMeta, searchProducts, marketChartFlags } = require('../src/services/search');
 const { rutenCondition } = require('../src/services/computer-product');
 const { getRecommendationsWithMeta, getRecommendations } = require('../src/services/recommendation');
 const { DAY_MS: EXCHANGE_RATE_DAY_MS, getUsdNtdRate } = require('../src/services/exchange-rate');
@@ -545,6 +545,21 @@ const server = http.createServer(async(req, res) => {
             const payload = await parseJsonBody(req);
             const names = Array.isArray(payload.names) ? payload.names.slice(0, 100) : [];
             return sendJson(res, 200, { success: true, conditions: names.map(name => rutenCondition({ name: String(name || '') })) });
+        } catch (error) {
+            if (isBodyTooLarge(error)) return sendJson(res, 413, { success: false, message: error.message });
+            return sendJson(res, 400, { success: false, message: '請求格式錯誤' });
+        }
+    }
+    // 市價歷史快照查看時，用現在的精準單件規則重新判斷哪些商品能畫進圖表；整組一起判斷，價格檢查才和查詢時一致。
+    else if (pathname === '/api/market-chart' && req.method === 'POST') {
+        setCorsHeaders(res);
+        try {
+            const payload = await parseJsonBody(req, { maxBytes: 1024 * 1024 });
+            const keyword = String(payload.keyword || '').trim();
+            if (!keyword || keyword.length > 80 || !Array.isArray(payload.items) || payload.items.length > 1000) {
+                return sendJson(res, 400, { success: false, message: '請求格式錯誤' });
+            }
+            return sendJson(res, 200, { success: true, ...marketChartFlags(payload.items, { keyword, exclude: String(payload.exclude || '') }) });
         } catch (error) {
             if (isBodyTooLarge(error)) return sendJson(res, 413, { success: false, message: error.message });
             return sendJson(res, 400, { success: false, message: '請求格式錯誤' });

@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { isComputerProduct, rutenCondition } = require('../src/services/computer-product');
-const { filterSearchResults, searchProductsWithMeta } = require('./helpers/market-search');
+const { filterSearchResults, searchProductsWithMeta, marketChartFlags } = require('./helpers/market-search');
 const { rankRecommendations } = require('../src/services/recommendation');
 const { searchUsedProducts } = require('../src/services/used-search');
 
@@ -482,4 +482,65 @@ test('露天 listings are sorted into new and used by their titles', async () =>
   assert.deepEqual(all.data.map(item => [item.name, item.usedListing]), [[used.name, true], [fresh.name, false]]);
   assert.deepEqual((await search('used')).data.map(item => item.name), [used.name]);
   assert.deepEqual((await search('new')).data.map(item => item.name), [fresh.name]);
+});
+
+test('the price chart only uses precise single-part listings for one named part, whatever the precise switch says', async () => {
+  const shop = (name, price, platform = 'PChome') => ({ name, price: String(price), platform, url: `https://example.com/${encodeURIComponent(name)}` });
+  const products = [shop('Intel Core i5-14400 盒裝 10核16緒', 6290), shop('Intel i5-14400F 盒裝', 5290), shop('華碩 TUF B760M + i5-14400 主機板CPU組', 9990),
+    shop('i5-14400 桌機 16G/512G', 18900, 'Momo'), shop('Intel i5-14400 盒裝處理器', 6390, 'Yahoo購物')];
+  const search = (keyword, precise) => searchProductsWithMeta({ keyword, platforms: 'pchome,momo,yahoo', precise },
+    { getMarketData: async () => ({ products, meta: null }), priceReferences: { newPrices: new Map(), usedPrices: new Map() } });
+  const charted = result => result.data.filter(item => item.chartEligible).map(item => item.name).sort();
+  const single = ['Intel Core i5-14400 盒裝 10核16緒', 'Intel i5-14400 盒裝處理器'];
+  const normal = await search('i5-14400', false), precise = await search('i5-14400', true);
+  assert.deepEqual(charted(normal), single);
+  assert.deepEqual(charted(precise), single);
+  assert.equal(normal.meta.chart.target, 'part_cpu');
+  assert.ok(normal.data.length > precise.data.length, 'the switch still changes the listing cards');
+  for (const keyword of ['CPU', 'i5']) {
+    const result = await search(keyword, false);
+    assert.equal(result.meta.chart.target, null, keyword);
+    assert.deepEqual(charted(result), [], keyword);
+  }
+
+  const flags = (keyword, names) => marketChartFlags(names.map((name, i) => shop(name, 3000 + i)), { keyword });
+  for (const [keyword, target, names, expected] of [
+    ['R5 5600X', 'part_cpu', ['AMD Ryzen 5 5600X 盒裝', 'AMD Ryzen 5 5600 盒裝', 'R5 5600X + B550 主機板組'], [true, false, false]],
+    ['RTX 5090', 'part_gpu', ['華碩 ROG RTX 5090 32G 顯示卡', '技嘉 RTX 5080 16G 顯示卡', 'RTX 5090 電競主機 i9-14900K'], [true, false, false]],
+    ['DDR5 32G', 'part_ram', ['金士頓 FURY Beast DDR5 6000 32GB(16GBx2) 桌上型記憶體', '威剛 DDR5 4800 16GB 桌上型記憶體', '美光 DDR4 3200 32GB 桌上型記憶體'], [true, false, false]],
+    ['DDR5 64GB', 'part_ram', ['芝奇 Trident Z5 DDR5 6400 64GB(32Gx2) 記憶體', '芝奇 Trident Z5 DDR5 6400 32GB(16Gx2) 記憶體'], [true, false]],
+    ['B760M', 'part_motherboard', ['微星 PRO B760M-A WIFI DDR4 主機板', '華碩 PRIME B760-PLUS 主機板', '【C+M超值組】 華碩 TUF GAMING B760M-PLUS WIFI D4 主機板 + Intel Core i7-14700 盒裝處理器'], [true, false, false]]
+  ]) {
+    const result = flags(keyword, names);
+    assert.equal(result.target, target, keyword);
+    assert.deepEqual(result.eligible, expected, keyword);
+  }
+  for (const keyword of ['CPU', '顯卡', 'DDR5', '主機板', 'i5', 'DDR5-6000 CL30']) assert.equal(flags(keyword, ['DDR5 32G 記憶體']).target, null, keyword);
+});
+
+test('a normal search draws the precise chart: the other spelling feeds the chart only, and the cards stay the same', async () => {
+  const shop = (name, price, platform = '露天') => ({ name, price: String(price), platform, url: `https://example.com/${encodeURIComponent(name)}` });
+  const bySpelling = {
+    R55600X: [shop('AMD Ryzen 5 5600X 盒裝', 4290, 'PChome'), shop('R5 5600X 電競主機 RTX4060', 25900)],
+    'R5-5600X': [shop('AMD R5-5600X 散裝 處理器', 3990), shop('R5-5600X 六核心 處理器 電競主機 升級', 4100)]
+  };
+  const asked = [];
+  const search = (precise, exclude = '') => searchProductsWithMeta({ keyword: 'R5 5600X', platforms: 'pchome,ruten', precise, exclude },
+    { getMarketData: async keyword => { asked.push(keyword); return { products: bySpelling[keyword] || [], meta: null }; },
+      priceReferences: { newPrices: new Map(), usedPrices: new Map() } });
+  const charted = result => [...result.data, ...result.meta.chart.listings].filter(item => item.chartEligible).map(item => item.name).sort();
+  const normal = await search(false);
+  assert.deepEqual(asked, ['R55600X', 'R5-5600X']);
+  // The cards are what the user's own spelling found, as before; the other spelling's listing only joins the chart.
+  assert.deepEqual(normal.data.map(item => item.name).sort(), ['AMD Ryzen 5 5600X 盒裝', 'R5 5600X 電競主機 RTX4060']);
+  assert.deepEqual(normal.meta.chart.listings.map(item => item.name), ['AMD R5-5600X 散裝 處理器']);
+  // With the switch on, the page also sends the suggested exclude words.
+  const precise = await search(true, '電競主機 筆記型電腦 主機板套餐 升級套餐 不含CPU 處理器空盒');
+  assert.deepEqual(precise.meta.chart.listings, []);
+  assert.deepEqual(charted(normal), ['AMD R5-5600X 散裝 處理器', 'AMD Ryzen 5 5600X 盒裝']);
+  assert.deepEqual(charted(precise), charted(normal));
+  asked.length = 0;
+  await searchProductsWithMeta({ keyword: 'CPU', platforms: 'pchome', precise: false },
+    { getMarketData: async keyword => { asked.push(keyword); return { products: [], meta: null }; } });
+  assert.deepEqual(asked, ['CPU'], 'a keyword without a chart keeps its single store query');
 });

@@ -1008,7 +1008,7 @@
                 const maxAll = overallPrices[overallPrices.length - 1];
 
                 // 動態微調圖表高度（通路多時自動增高）
-                const dynamicHeight = Math.max(360, Math.min(540, platStats.length * 52 + 130));
+                const dynamicHeight = Math.max(386, Math.min(566, platStats.length * 52 + 156));
                 canvasEl.style.height = (currentMode === 'range' ? dynamicHeight : 390) + 'px';
                 chartInstance.resize();
 
@@ -1058,12 +1058,14 @@
                                 ].join('<br>') + clickHint;
                             }
                         },
+                        // 圖例獨立一列放在最底下，和上方的 X 軸名稱錯開，兩個圖例之間也留足間距。
                         legend: {
-                            bottom: 2,
+                            bottom: 4,
+                            itemGap: 28,
                             data: ['購物通路商品', '二手／拍賣商品'],
                             textStyle: { color: '#334155', fontSize: 12 }
                         },
-                        grid: { left: 118, right: 64, top: 28, bottom: 52 },
+                        grid: { left: 118, right: 64, top: 28, bottom: 78 },
                         xAxis: {
                             type: 'value',
                             name: '價格（NTD）',
@@ -1333,9 +1335,11 @@
                     currentKeyword = keyword || '';
                     isHistoricalView = Boolean(historical);
                     const target = MarketSearchPolicy.intent(currentKeyword);
-                    guardPartPrices = Boolean(precise) && target.kind === 'model' && /^part_/.test(target.category || '');
+                    // 圖表一律用精準單件規則（後端標出的 chartEligible），不受精準搜尋開關影響。
+                    guardPartPrices = target.kind === 'model' && /^part_/.test(target.category || '');
                     keywordBadgeEl.textContent = currentKeyword ? `關鍵字：${currentKeyword}` : '市價統計';
                     rawNormalizedItems = (Array.isArray(items) ? items : [])
+                        .filter(item => item?.chartEligible === true)
                         .map(item => {
                             const priceNtd = parseItemPriceNtd(item);
                             if (priceNtd === null) return null;
@@ -1387,18 +1391,23 @@
             setMarketCondition(criteria.condition || 'all');
         }
 
-        function renderMarketResults(items, historical = false, condition = 'all') {
+        function renderMarketResults(items, historical = false, condition = 'all', chartListings = []) {
             const container = document.getElementById('results-container');
             container.replaceChildren();
             if (!items.length) {
-                ScrapeChartManager.clear();
+                // 沒有卡片時，圖表仍畫只給圖表用的商品，和精準搜尋的圖一致；連這些都沒有才清空。
+                if (chartListings.length) {
+                    ScrapeChartManager.update(chartListings, document.getElementById('keyword-input').value.trim(), historical, { precise: precisionToggle.checked, condition });
+                } else {
+                    ScrapeChartManager.clear();
+                }
                 const empty = document.createElement('p');
                 empty.className = 'history-no-results';
                 empty.textContent = '目前沒有找到相關結果，請更換關鍵字或減少排除條件再試一次。';
                 container.appendChild(empty);
                 return;
             }
-            ScrapeChartManager.update(items, document.getElementById('keyword-input').value.trim(), historical, { precise: precisionToggle.checked, condition });
+            ScrapeChartManager.update([...items, ...chartListings], document.getElementById('keyword-input').value.trim(), historical, { precise: precisionToggle.checked, condition });
             items.forEach(item => {
                 const card = document.createElement('div');
                 card.className = 'result-card';
@@ -1435,6 +1444,23 @@
             });
         }
 
+        // 快照的圖表也照現在的精準單件規則：整組送回伺服器判斷，判斷不了就不畫圖，不沿用快照當時的標記。
+        async function markSnapshotChartListings(items, criteria) {
+            const cleared = items.map(item => ({ ...item, chartEligible: false }));
+            if (!items.length || !criteria?.keyword) return cleared;
+            try {
+                const response = await fetch('/api/market-chart', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ keyword: criteria.keyword, exclude: criteria.exclude || '',
+                        items: items.map(({ name, price, priceNtd, currency, platform, url, source, condition }) =>
+                            ({ name, price, priceNtd, currency, platform, url, source, condition })) }) });
+                const result = await response.json();
+                if (!response.ok || !result.success || !Array.isArray(result.eligible)) return cleared;
+                return items.map((item, index) => ({ ...item, chartEligible: result.eligible[index] === true }));
+            } catch (_) {
+                return cleared;
+            }
+        }
+
         // 快照存的是當時的判斷：露天商品改用現在的規則重新判斷，該排除的拿掉，新品快照也拿掉現在算二手的。
         async function rejudgeRutenSnapshot(items, condition) {
             const ruten = items.filter(item => item.platform === '露天');
@@ -1464,7 +1490,8 @@
                 marketSnapshot.textContent = `查詢當時的市價（${marketDate(record.createdAt)}）。請按「重新查詢」核對目前販售狀態並取得商品連結。`;
                 marketSnapshot.hidden = false;
                 const condition = record.criteria.condition || 'all';
-                let results = record.results.filter(item => {
+                // 只給圖表用的商品（一般搜尋另一種寫法找到的）和卡片一起重新判斷，之後再分開：卡片不顯示它們。
+                let results = [...record.results, ...(record.chartListings || []).map(item => ({ ...item, chartOnly: true }))].filter(item => {
                     const ptt = item.source === 'ptt' || /\bPTT\b/i.test(item.platform || '') ||
                         /^https:\/\/www\.ptt\.cc\/bbs\/HardwareSale\//i.test(item.url || '');
                     return !ptt || MarketSearchPolicy.isRecentPttArticle(item.url);
@@ -1475,7 +1502,11 @@
                     // 伺服器判斷不了時沿用快照當時的判斷。
                 }
                 if (requestId !== marketRequestId) return;
-                renderMarketResults(results, true, condition);
+                // 卡片先顯示；圖表等伺服器用現在的規則判斷完才畫，判斷前不沿用快照當時的標記。
+                renderMarketResults(results.filter(item => !item.chartOnly).map(item => ({ ...item, chartEligible: false })), true, condition);
+                const judged = await markSnapshotChartListings(results, record.criteria);
+                if (requestId !== marketRequestId) return;
+                ScrapeChartManager.update(judged, record.criteria.keyword, true, { condition });
             },
             requery(record) {
                 restoreMarketCriteria(record.criteria);
@@ -1729,23 +1760,25 @@ const precisionToggle = document.getElementById('precision-toggle');
                         card.append(info, link);
                         return card;
                 };
+                const chartListings = result.meta?.chart?.listings || [];
                 if (result.data.length > 0) {
-                    // 讀取本次搜尋結果動態繪製市價圖表
-                    ScrapeChartManager.update(result.data, keyword, false, { precise: precisionToggle.checked, condition });
+                    // 讀取本次搜尋結果動態繪製市價圖表；一般搜尋另一種寫法找到的商品只進圖表，不顯示成卡片。
+                    ScrapeChartManager.update([...result.data, ...chartListings], keyword, false, { precise: precisionToggle.checked, condition });
                     result.data.forEach(item => container.appendChild(buildResultCard(item)));
                     try {
                         await window.NMDHistory.add('marketSearches', {
                             // 二手查詢不保存商品快照，只能重新查詢。
                             criteria: { keyword, exclude, platforms, precise: precisionToggle.checked, autoExcludeWords: [...autoExcludeWords],
                                 mode: condition === 'used' ? 'used' : 'unified', condition },
-                            results: condition === 'used' ? [] : result.data.filter(item => item.condition !== 'used')
+                            results: condition === 'used' ? [] : result.data.filter(item => item.condition !== 'used'),
+                            chartListings: condition === 'used' ? [] : chartListings.filter(item => item.condition !== 'used')
                         });
                         await window.NMDMarketHistory.refresh();
                     } catch (_) {
                     }
                 }
                 else {
-                    renderMarketResults([]);
+                    renderMarketResults([], false, condition, chartListings);
                     if (Object.keys(result.meta?.sourceStatus || {}).length) {
                         const sources = Object.values(result.meta?.sourceStatus || {});
                         const unavailable = sources.filter(source => source.status === 'unavailable');

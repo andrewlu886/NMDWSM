@@ -130,7 +130,7 @@ test('cleanup rotates beyond ten used queries and persists scheduling through se
     await lifecycle.runDue(search);
     const scheduled = Object.values(lifecycle.state.queries).filter(q => q.nextCheckAt > time);
     assert.equal(scheduled.length, 10);
-    assert.equal(createMarketLifecycle({ file }).state.queries[JSON.stringify(['rtx 0', ['carousell']])].nextCheckAt, time + 30 * 60000);
+    assert.equal(createMarketLifecycle({ file }).state.queries[JSON.stringify(['rtx 0', ['carousell'], 'normal'])].nextCheckAt, time + 30 * 60000);
     time += 31 * 60000;
     await lifecycle.runDue(search);
     assert.deepEqual(seen.slice(10, 12), ['RTX 10', 'RTX 11']);
@@ -236,4 +236,72 @@ test('verification budgets mark unchecked rows and retries recover; rate limitin
   assert.equal(result.products.length, 8);
   assert.ok(result.products.every(row => row.availability === 'unknown'));
   assert.equal(result.hidden.length, 0);
+});
+
+test('precise on → off → on keeps each mode\'s cards apart while the chart stays one set of precise single parts', async () => {
+  let time = Date.parse('2026-12-11T01:00:00Z');
+  const lifecycle = createMarketLifecycle({ file: null, now: () => time, check: async () => ({ availability: 'available' }) });
+  const listing = (name, price, url, platform = '露天') => ({ name, price: String(price), url, platform });
+  const box = listing('AMD Ryzen 5 5600X 盒裝', 4290, 'https://24h.pchome.com.tw/prod/R5BOX', 'PChome');
+  const otherSpelling = listing('AMD R5-5600X 散裝 處理器', 3990, 'https://www.ruten.com.tw/item/show?3');
+  const desktop = listing('R5 5600X 電競主機 RTX4060 16G', 25900, 'https://www.ruten.com.tw/item/show?1');
+  const bundle = listing('R5 5600X + B550M 主機板 組合', 7900, 'https://www.ruten.com.tw/item/show?2');
+  let bySpelling = { R55600X: [box, desktop, bundle], 'R5-5600X': [box, otherSpelling] };
+  const search = precise => searchProductsWithMeta({ keyword: 'R5 5600X', platforms: 'pchome,ruten', precise,
+    // With the switch on, the page also sends the suggested exclude words.
+    exclude: precise ? '電競主機 筆記型電腦 主機板套餐 升級套餐 不含CPU 處理器空盒' : '' }, {
+    lifecycle, getMarketData: async query => ({ products: bySpelling[query] || [], meta: null }),
+    priceReferences: { newPrices: new Map(), usedPrices: new Map() }
+  }).then(result => ({
+    cards: result.data.map(item => item.url).sort(),
+    chart: [...result.data, ...result.meta.chart.listings].filter(item => item.chartEligible)
+      .map(item => `${item.url}|${item.name}|${item.price}`).sort()
+  }));
+  const chart = [box, otherSpelling].map(item => `${item.url}|${item.name}|${item.price}`).sort();
+
+  const first = await search(true);
+  assert.deepEqual(first.cards, [box.url, otherSpelling.url].sort());
+  assert.deepEqual(first.chart, chart);
+  time += 60_000;
+  // Off: the cards are the typed spelling's results; the precise-only listing kept by the first search stays out.
+  const second = await search(false);
+  assert.deepEqual(second.cards, [box.url, desktop.url, bundle.url].sort());
+  assert.deepEqual(second.chart, chart);
+  time += 60_000;
+  // On again: nothing the normal search kept (the desktop, the bundle) joins the precise cards.
+  const third = await search(true);
+  assert.deepEqual(third.cards, [box.url, otherSpelling.url].sort());
+  assert.deepEqual(third.chart, chart);
+  // A precise sample the stores stop listing for a moment stays in the chart through what either mode kept.
+  time += 60_000;
+  bySpelling = { R55600X: [box, desktop, bundle], 'R5-5600X': [box] };
+  const gap = await search(false);
+  assert.deepEqual(gap.cards, [box.url, desktop.url, bundle.url].sort());
+  assert.deepEqual(gap.chart, chart);
+
+  // Each mode has its own record, and a scheduled re-run searches the way the user did.
+  const keys = Object.keys(lifecycle.state.queries).sort();
+  assert.deepEqual(keys, [JSON.stringify(['r55600x', ['pchome', 'ruten'], 'normal']), JSON.stringify(['r55600x', ['pchome', 'ruten'], 'precise'])]);
+  lifecycle.state.queries[JSON.stringify(['r55600x', ['pchome', 'ruten']])] = { options: { keyword: 'R55600X', platforms: ['pchome', 'ruten'] },
+    count: 9, lastSeen: time, nextCheckAt: 0, urls: [desktop.url, otherSpelling.url] };
+  lifecycle.state.cleanupAt = time;
+  lifecycle.state.discoveryAt = 0;
+  const reruns = [];
+  await lifecycle.runDue(async options => { reruns.push([options.keyword, options.precise, options.maintenance]); });
+  assert.deepEqual(reruns.sort(), [['R55600X', false, true], ['R55600X', true, true]]);
+});
+
+test('query records from before the mode was kept are read by neither mode, while product checks stay shared', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lifecycle-legacy-'));
+  const file = path.join(dir, 'state.json');
+  const time = Date.parse('2026-12-11T01:00:00Z');
+  const url = 'https://www.ruten.com.tw/item/show?1';
+  try {
+    fs.writeFileSync(file, JSON.stringify({ version: 1, cleanupAt: time, discoveryAt: time,
+      products: { [url]: { item: { name: 'R5 5600X 電競主機', price: '25900', url, platform: '露天' }, availability: 'available', availabilityCheckedAt: time, lastSeen: time, nextCheckAt: time + 1800000 } },
+      queries: { [JSON.stringify(['r55600x', ['pchome', 'ruten']])]: { options: { keyword: 'R55600X', platforms: ['pchome', 'ruten'] }, count: 3, lastSeen: time, nextCheckAt: 0, urls: [url] } } }));
+    const lifecycle = createMarketLifecycle({ file, now: () => time, check: async () => ({ availability: 'available' }) });
+    for (const precise of [true, false]) assert.deepEqual(lifecycle.retained({ keyword: 'R55600X', platforms: 'pchome,ruten', precise }), []);
+    assert.equal(lifecycle.state.products[url].availability, 'available');
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });

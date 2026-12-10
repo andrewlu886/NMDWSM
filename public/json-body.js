@@ -4,18 +4,19 @@ function isBodyTooLarge(error) {
   return error && error.code === 'BODY_TOO_LARGE';
 }
 
-function bodyTooLargeError() {
-  const error = new Error('JSON 請求內容不得超過 64 KiB');
+function bodyTooLargeError(maxBytes = MAX_JSON_BODY_BYTES) {
+  const error = new Error(`JSON 請求內容不得超過 ${Math.round(maxBytes / 1024)} KiB`);
   error.code = 'BODY_TOO_LARGE';
   return error;
 }
 
-function parseJsonBody(req) {
+// maxBytes lets one endpoint accept a larger body (a whole search snapshot); every other caller keeps 64 KiB.
+function parseJsonBody(req, { maxBytes = MAX_JSON_BODY_BYTES } = {}) {
   return new Promise((resolve, reject) => {
     const declaredLength = Number(req.headers['content-length']);
-    if (Number.isFinite(declaredLength) && declaredLength > MAX_JSON_BODY_BYTES) {
+    if (Number.isFinite(declaredLength) && declaredLength > maxBytes) {
       req.resume();
-      reject(bodyTooLargeError());
+      reject(bodyTooLargeError(maxBytes));
       return;
     }
 
@@ -35,8 +36,8 @@ function parseJsonBody(req) {
 
     function onData(chunk) {
       byteLength += chunk.length;
-      if (byteLength > MAX_JSON_BODY_BYTES) {
-        finish(bodyTooLargeError());
+      if (byteLength > maxBytes) {
+        finish(bodyTooLargeError(maxBytes));
         req.resume();
         return;
       }

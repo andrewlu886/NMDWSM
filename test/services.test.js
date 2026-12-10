@@ -299,11 +299,12 @@ test('市價查詢不再使用原價屋爬蟲，包括直接指定原價屋或�
   };
 
   await searchProducts({ keyword: 'RTX 4060', platforms: 'coolpc' }, dependencies);
+  const coolpcCalls = calls.splice(0);
   await searchProducts({ keyword: 'RTX 4060', platforms: 'all' }, dependencies);
 
-  assert.deepEqual(calls[0], []);
-  assert.ok(calls[1].length > 0);
-  assert.ok(!calls[1].includes('coolpc'));
+  // A chartable model is also asked with its other spelling, so each search makes two store calls.
+  assert.ok(coolpcCalls.every(platforms => platforms.length === 0));
+  assert.ok(calls.length > 0 && calls.every(platforms => platforms.length > 0 && !platforms.includes('coolpc')));
 });
 
 test('市價查詢會統一全形字元並移除所有空白', () => {
@@ -329,7 +330,8 @@ test('有空格與無空格的搜尋會送出相同關鍵字並產生相同結�
   const compactResults = await searchProducts({ ...baseOptions, keyword: 'RTX4060' }, dependencies);
   const spacedResults = await searchProducts({ ...baseOptions, keyword: 'RTX 4060' }, dependencies);
 
-  assert.deepEqual(receivedKeywords, ['RTX4060', 'RTX4060']);
+  // Both searches send the same keyword, plus the other spelling the price chart asks for.
+  assert.deepEqual(receivedKeywords, ['RTX4060', 'RTX-4060', 'RTX4060', 'RTX-4060']);
   assert.deepEqual(spacedResults, compactResults);
 });
 
