@@ -1,4 +1,4 @@
-/* global document, getComputedStyle, window */
+/* global document, getComputedStyle, window, DOMMatrix */
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -275,10 +275,19 @@ test('the price chart draws only precise single-part listings, live and from his
     assert.equal(await panelHidden(), false);
     assert.deepEqual(await plotted(), [spelled.name]);
 
-    // A category word marks nothing: no chart, and the previous one is not kept.
+    // A named part with nothing to count says so where the chart would be.
+    const emptyNotice = () => page.$eval('#scrape-chart-empty', node => node.hidden ? '' : node.textContent);
+    const f = shop('Intel i9-12900F ES 正顯版 拆機', 11340, '露天'), laptop = shop('ASUS ROG Strix 15.6吋筆電 (i9-12900H/RTX 3060)', 27500);
+    await searchFor('i9-12900', [f, laptop], 'part_cpu');
+    assert.equal(await page.$$eval('.result-card', nodes => nodes.length), 2);
+    assert.equal(await panelHidden(), true);
+    assert.equal(await emptyNotice(), '當前無「i9-12900」單品可供統計，暫不顯示價格圖表。');
+
+    // A category word marks nothing: no chart, no notice, and the previous one is not kept.
     await searchFor('CPU', [box, neighbour], null);
     assert.equal(await page.$$eval('.result-card', nodes => nodes.length), 2);
     assert.equal(await panelHidden(), true);
+    assert.equal(await emptyNotice(), '');
 
     // History asks the server to judge the saved listings again; without an answer it draws nothing.
     const save = keyword => page.evaluate((keyword, results) => window.NMDHistory.add('marketSearches', {
@@ -297,9 +306,101 @@ test('the price chart draws only precise single-part listings, live and from his
     assert.deepEqual(await plotted(), [box.name, tray.name].sort());
     await view(await save('CPU'));
     assert.equal(await panelHidden(), true);
+    assert.equal(await emptyNotice(), '');
+    // A saved 二手 search of a named part with nothing to count shows the same notice, naming the view.
+    await view(await page.evaluate(results => window.NMDHistory.add('marketSearches', {
+      criteria: { keyword: 'i9-12900', exclude: '', platforms: ['ruten', 'yahoo-auction'], precise: false, autoExcludeWords: [], mode: 'unified', condition: 'used' },
+      results }), [f, laptop]));
+    assert.equal(await panelHidden(), true);
+    assert.equal(await emptyNotice(), '當前無「i9-12900」二手單品可供統計，暫不顯示價格圖表。');
     chartApi = 'down';
     await view(await save('i5-14400'));
     assert.equal(await panelHidden(), true);
+    assert.deepEqual(errors, []);
+  } finally {
+    await browser.close();
+  }
+});
+
+test('the 全部／新品／二手 switch searches again where it settles, and drags with some resistance', async () => {
+  const browser = await puppeteer.launch({ headless: true, pipe: true, timeout: 15000 });
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1280, height: 900 });
+    const errors = [], requests = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.setRequestInterception(true);
+    page.on('request', request => {
+      const url = new URL(request.url());
+      let contentType = 'text/plain', body = '';
+      if (url.pathname === '/api/scrape') {
+        requests.push(url.searchParams.get('condition') || 'all');
+        contentType = 'application/json';
+        body = JSON.stringify({ success: true, data: [{ name: 'RTX 4060 顯示卡', platform: 'PChome', price: '9000', url: 'https://24h.pchome.com.tw/prod/A' }], meta: {} });
+      } else if (url.pathname === '/scrape') {
+        contentType = 'text/html'; body = html;
+      } else if (url.hostname === 'localhost' && /^\/(?:history-store\.js|market-search-policy\.js|style\.css|site-theme\.css|history\.css|market-page\.css|market-history\.(?:js|css))$/.test(url.pathname)) {
+        contentType = url.pathname.endsWith('.js') ? 'application/javascript' : 'text/css';
+        body = fs.readFileSync(path.join(publicDir, url.pathname.slice(1)), 'utf8');
+      }
+      request.respond({ status: 200, contentType, body }).catch(() => {});
+    });
+    await page.goto('http://localhost:3999/scrape');
+    const settle = () => page.evaluate(() => new Promise(resolve => setTimeout(resolve, 500)));
+    const condition = () => page.$eval('#market-condition', node => node.dataset.condition);
+
+    // Without a keyword the switch only changes the sources, as before.
+    await page.click('#market-condition button[data-condition="new"]');
+    await settle();
+    assert.deepEqual(requests, []);
+    await page.click('#market-condition button[data-condition="all"]');
+    await page.type('#keyword-input', 'rtx 4060');
+    await page.click('.btn-search');
+    await page.waitForSelector('.result-card');
+    assert.deepEqual(requests, ['all']);
+
+    // A click searches the chosen view; clicking the view already shown does not search again.
+    await page.click('#market-condition button[data-condition="new"]');
+    await settle();
+    assert.deepEqual(requests, ['all', 'new']);
+    await page.click('#market-condition button[data-condition="new"]');
+    await settle();
+    assert.deepEqual(requests, ['all', 'new']);
+
+    // Arrow keys pressed in a row search once, where they stop.
+    await page.focus('#market-condition button[aria-checked="true"]');
+    await page.keyboard.press('ArrowRight');
+    await page.keyboard.press('ArrowRight');
+    await settle();
+    assert.equal(await condition(), 'all');
+    assert.deepEqual(requests, ['all', 'new', 'all']);
+
+    // Dragging: the thumb lags behind the pointer near a slot, nothing is searched mid-drag, and the release searches once.
+    const thumb = await page.$eval('.market-condition-thumb', node => { const box = node.getBoundingClientRect(); return { x: box.left + box.width / 2, y: box.top + box.height / 2, width: box.width }; });
+    await page.mouse.move(thumb.x, thumb.y);
+    await page.mouse.down();
+    await page.mouse.move(thumb.x + 10, thumb.y);
+    await page.mouse.move(thumb.x + thumb.width * 0.25, thumb.y);
+    const lag = await page.$eval('.market-condition-thumb', node => new DOMMatrix(getComputedStyle(node).transform).m41);
+    assert.ok(lag < thumb.width * 0.25 * 0.5, `thumb moved ${lag}px for a ${thumb.width * 0.25}px drag`);
+    assert.equal(await condition(), 'all');
+    await page.mouse.move(thumb.x + thumb.width * 2, thumb.y, { steps: 8 });
+    assert.equal(await condition(), 'used');
+    await settle();
+    assert.deepEqual(requests, ['all', 'new', 'all'], 'no search while the pointer is still down');
+    await page.mouse.up();
+    await settle();
+    assert.deepEqual(requests, ['all', 'new', 'all', 'used']);
+
+    // Opening a saved search restores its view without searching.
+    const id = await page.evaluate(() => window.NMDHistory.add('marketSearches', {
+      criteria: { keyword: 'rtx 4060', exclude: '', platforms: ['pchome'], precise: false, autoExcludeWords: [], mode: 'unified', condition: 'new' },
+      results: [{ name: 'RTX 4060 顯示卡', platform: 'PChome', price: '9000', url: 'https://24h.pchome.com.tw/prod/A' }] }));
+    await page.goto(`http://localhost:3999/scrape?history=${id}&historyAction=view`);
+    await page.waitForSelector('.result-card');
+    await settle();
+    assert.equal(await condition(), 'new');
+    assert.deepEqual(requests, ['all', 'new', 'all', 'used']);
     assert.deepEqual(errors, []);
   } finally {
     await browser.close();

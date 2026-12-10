@@ -702,7 +702,7 @@
     </style>
 <link rel="stylesheet" href="./site-theme.css?v=20261003-png">
     <link rel="stylesheet" href="./history.css">
-    <link rel="stylesheet" href="./market-page.css?v=20261210-price-check">
+    <link rel="stylesheet" href="./market-page.css?v=20261211-chart-empty">
     <link rel="stylesheet" href="./market-history.css?v=20261210-tabs">
 </head>
 <body>
@@ -767,6 +767,8 @@
 
         <div id="loading">正在查詢各通路商品與價格，請稍候…</div>
         <p class="history-snapshot" id="market-snapshot" hidden></p>
+        <!-- 可畫圖的型號卻沒有能統計的單品時，在圖表的位置說明原因。 -->
+        <p class="scrape-chart-empty" id="scrape-chart-empty" role="status" hidden></p>
 
         <!-- 新增：讀取即時搜尋結果動態製圖區塊 -->
         <section id="scrape-chart-panel" class="scrape-chart-panel" hidden aria-label="搜尋結果價格視覺化分析">
@@ -830,6 +832,7 @@
         // ======================================================================
         const ScrapeChartManager = (function () {
             const panelEl = document.getElementById('scrape-chart-panel');
+            const emptyEl = document.getElementById('scrape-chart-empty');
             const canvasEl = document.getElementById('scrape-chart-canvas');
             const keywordBadgeEl = document.getElementById('scrape-chart-keyword');
             const subtitleEl = document.getElementById('scrape-chart-subtitle');
@@ -1332,6 +1335,7 @@
 
             return {
                 update(items, keyword, historical = false, { precise = false, condition = 'all' } = {}) {
+                    emptyEl.hidden = true;
                     currentKeyword = keyword || '';
                     isHistoricalView = Boolean(historical);
                     const target = MarketSearchPolicy.intent(currentKeyword);
@@ -1369,6 +1373,15 @@
                 clear() {
                     rawNormalizedItems = [];
                     panelEl.hidden = true;
+                    emptyEl.hidden = true;
+                },
+                // 型號可以畫圖，但這次（全部／新品／二手）沒有任何能統計的單品：不畫圖，改顯示說明。
+                showEmpty(keyword, condition = 'all') {
+                    rawNormalizedItems = [];
+                    panelEl.hidden = true;
+                    const label = { new: '全新', used: '二手' }[condition] || '';
+                    emptyEl.textContent = `當前無「${keyword}」${label}單品可供統計，暫不顯示價格圖表。`;
+                    emptyEl.hidden = false;
                 }
             };
         })();
@@ -1446,7 +1459,7 @@
 
         // 快照的圖表也照現在的精準單件規則：整組送回伺服器判斷，判斷不了就不畫圖，不沿用快照當時的標記。
         async function markSnapshotChartListings(items, criteria) {
-            const cleared = items.map(item => ({ ...item, chartEligible: false }));
+            const cleared = { items: items.map(item => ({ ...item, chartEligible: false })), target: null };
             if (!items.length || !criteria?.keyword) return cleared;
             try {
                 const response = await fetch('/api/market-chart', { method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -1455,7 +1468,7 @@
                             ({ name, price, priceNtd, currency, platform, url, source, condition })) }) });
                 const result = await response.json();
                 if (!response.ok || !result.success || !Array.isArray(result.eligible)) return cleared;
-                return items.map((item, index) => ({ ...item, chartEligible: result.eligible[index] === true }));
+                return { items: items.map((item, index) => ({ ...item, chartEligible: result.eligible[index] === true })), target: result.target || null };
             } catch (_) {
                 return cleared;
             }
@@ -1486,6 +1499,9 @@
             async view(record) {
                 const requestId = ++marketRequestId;
                 restoreMarketCriteria(record.criteria);
+                // 畫面上是這筆紀錄的結果：之後切到別的模式才重新搜尋。
+                clearTimeout(conditionSearchTimer);
+                lastSearchedQuery = { keyword: record.criteria.keyword, condition: record.criteria.condition || 'all' };
                 document.getElementById('loading').style.display = 'none';
                 marketSnapshot.textContent = `查詢當時的市價（${marketDate(record.createdAt)}）。請按「重新查詢」核對目前販售狀態並取得商品連結。`;
                 marketSnapshot.hidden = false;
@@ -1506,7 +1522,8 @@
                 renderMarketResults(results.filter(item => !item.chartOnly).map(item => ({ ...item, chartEligible: false })), true, condition);
                 const judged = await markSnapshotChartListings(results, record.criteria);
                 if (requestId !== marketRequestId) return;
-                ScrapeChartManager.update(judged, record.criteria.keyword, true, { condition });
+                if (judged.target && !judged.items.some(item => item.chartEligible)) ScrapeChartManager.showEmpty(record.criteria.keyword, condition);
+                else ScrapeChartManager.update(judged.items, record.criteria.keyword, true, { condition });
             },
             requery(record) {
                 restoreMarketCriteria(record.criteria);
@@ -1599,7 +1616,9 @@ const precisionToggle = document.getElementById('precision-toggle');
         }
         marketCondition.addEventListener('click', event => {
             const button = event.target.closest('button[data-condition]');
-            if (button) setMarketCondition(button.dataset.condition);
+            if (!button) return;
+            setMarketCondition(button.dataset.condition);
+            searchSettledCondition();
         });
         marketCondition.addEventListener('keydown', event => {
             const order = ['all', 'new', 'used'];
@@ -1608,6 +1627,7 @@ const precisionToggle = document.getElementById('precision-toggle');
             event.preventDefault();
             const next = order[(order.indexOf(currentMarketCondition()) + step + order.length) % order.length];
             setMarketCondition(next, { focus: true });
+            searchSettledCondition();
         });
 
         // 按住後可拖曳滑塊：滑塊跟著游標移動，中心落在哪一格就即時切換；放開後吸附到那一格。
@@ -1632,9 +1652,14 @@ const precisionToggle = document.getElementById('precision-toggle');
             }
             const track = marketCondition.getBoundingClientRect();
             const maxOffset = conditionDrag.width * (CONDITION_ORDER.length - 1);
-            const offset = Math.min(maxOffset, Math.max(0, event.clientX - track.left - 4 - conditionDrag.grab));
+            const raw = Math.min(maxOffset, Math.max(0, event.clientX - track.left - 4 - conditionDrag.grab));
+            // 阻力感：離開一格時滑塊只跟上一小段，越過兩格中線後才加速吸進下一格；中線兩側位置連續，不會跳動。
+            const slot = Math.round(raw / conditionDrag.width);
+            const half = conditionDrag.width / 2;
+            const pull = (raw - slot * conditionDrag.width) / half;
+            const offset = slot * conditionDrag.width + Math.sign(pull) * half * Math.abs(pull) ** 2.2;
             marketConditionThumb.style.transform = `translateX(${offset}px)`;
-            const condition = CONDITION_ORDER[Math.round(offset / conditionDrag.width)];
+            const condition = CONDITION_ORDER[slot];
             if (condition !== currentMarketCondition()) setMarketCondition(condition);
         });
         function endConditionDrag(event) {
@@ -1646,9 +1671,26 @@ const precisionToggle = document.getElementById('precision-toggle');
             // Clearing the inline position lets the CSS transition glide the thumb into its slot.
             marketConditionThumb.style.transform = '';
             marketCondition.querySelector('button[aria-checked="true"]').focus({ preventScroll: true });
+            searchSettledCondition();
         }
         marketCondition.addEventListener('pointerup', endConditionDrag);
         marketCondition.addEventListener('pointercancel', endConditionDrag);
+
+        // 全部／新品／二手停住後，依停住的那一格重新搜尋，結果與圖表跟著換。拖曳途中、方向鍵連按都等停下來才搜一次；
+        // 沒有關鍵字，或停住的就是目前結果的模式時不搜尋。查看歷史紀錄時還原切換狀態不經過這裡，不會觸發搜尋。
+        let conditionSearchTimer = null;
+        let lastSearchedQuery = null;
+        function searchSettledCondition() {
+            clearTimeout(conditionSearchTimer);
+            conditionSearchTimer = setTimeout(() => {
+                conditionSearchTimer = null;
+                if (conditionDrag?.moved) return;
+                const keyword = document.getElementById('keyword-input').value.trim();
+                if (!keyword) return;
+                if (lastSearchedQuery && lastSearchedQuery.keyword === keyword && lastSearchedQuery.condition === currentMarketCondition()) return;
+                fetchPrices();
+            }, 300);
+        }
         function handleKeyPressSearch(event) {
             if (event.key === 'Enter') fetchPrices();
         }
@@ -1676,6 +1718,8 @@ const precisionToggle = document.getElementById('precision-toggle');
             }
 
             const requestId = ++marketRequestId;
+            clearTimeout(conditionSearchTimer);
+            lastSearchedQuery = { keyword, condition };
             container.replaceChildren();
             ScrapeChartManager.clear();
             marketSnapshot.hidden = true;
@@ -1792,6 +1836,9 @@ const precisionToggle = document.getElementById('precision-toggle');
                                 : '目前沒有取得符合條件且有固定價格的商品。';
                         }
                     }
+                }
+                if (result.meta?.chart?.target && ![...result.data, ...chartListings].some(item => item.chartEligible)) {
+                    ScrapeChartManager.showEmpty(keyword, condition);
                 }
 
                 // 精確搜尋時，價格遠低於參考價的商品（詢價占位價、配件）收在這裡，可展開查看；高價如跨境轉售照常顯示。
