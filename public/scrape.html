@@ -748,6 +748,7 @@
                 <label><input type="checkbox" value="ptt" checked> PTT 硬體版</label>
                 <label><input type="checkbox" value="carousell" checked> 旋轉拍賣</label>
                 <label><input type="checkbox" value="yahoo-auction" checked> Yahoo 拍賣</label>
+                <label><input type="checkbox" value="mobile01" checked> Mobile01 小惡魔市集</label>
             </div>
             <div class="input-group">
                 <input type="text" id="keyword-input" placeholder="請輸入硬體關鍵字 (例如: RTX 4060)" onkeypress="handleKeyPressSearch(event)">
@@ -1463,7 +1464,11 @@
                 marketSnapshot.textContent = `查詢當時的市價（${marketDate(record.createdAt)}）。請按「重新查詢」核對目前販售狀態並取得商品連結。`;
                 marketSnapshot.hidden = false;
                 const condition = record.criteria.condition || 'all';
-                let results = record.results;
+                let results = record.results.filter(item => {
+                    const ptt = item.source === 'ptt' || /\bPTT\b/i.test(item.platform || '') ||
+                        /^https:\/\/www\.ptt\.cc\/bbs\/HardwareSale\//i.test(item.url || '');
+                    return !ptt || MarketSearchPolicy.isRecentPttArticle(item.url);
+                });
                 try {
                     results = await rejudgeRutenSnapshot(results, condition);
                 } catch (_) {
@@ -1531,7 +1536,7 @@ const precisionToggle = document.getElementById('precision-toggle');
         // 新品停用純二手來源；二手只留露天與二手平台，欣亞、PChome、Momo、Yahoo 購物這類新品通路停用。
         const CONDITION_PLATFORMS = {
             new: ['sinya', 'ruten', 'pchome', 'momo', 'yahoo'],
-            used: ['ruten', 'ptt', 'carousell', 'yahoo-auction']
+            used: ['ruten', 'ptt', 'carousell', 'yahoo-auction', 'mobile01']
         };
         const CONDITION_HINTS = {
             all: '同時查詢新品通路與二手刊登',
@@ -1797,7 +1802,9 @@ const precisionToggle = document.getElementById('precision-toggle');
                 const updatedAt = result.meta?.updatedAt
                     ? new Date(result.meta.updatedAt).toLocaleString('zh-TW')
                     : '剛更新';
-                freshness.textContent = `資料更新時間：${updatedAt}（購物通路沿用每日快取；二手來源即時查詢，請於原頁確認仍在售）`;
+                const pttCheckedAt = result.meta?.sourceStatus?.ptt?.checkedAt;
+                const pttFreshness = pttCheckedAt ? `；PTT 上次查詢 ${new Date(pttCheckedAt).toLocaleString('zh-TW')}` : '';
+                freshness.textContent = `資料更新時間：${updatedAt}${pttFreshness}（PTT 同一關鍵字每日更新一次，僅顯示 90 天內刊登；購物通路沿用每日快取。請於原頁確認仍在售。）`;
                 container.appendChild(freshness);
 
             } catch (error) {

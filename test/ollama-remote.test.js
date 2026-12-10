@@ -33,6 +33,24 @@ test('gateway rejects unauthenticated calls and model-management endpoints',asyn
    assert.equal((await fetch(base+'/api/tags',{headers:{authorization:'Bearer '+token}})).status,200);
  });assert.equal(calls,1);
 });
+test('gateway accepts authenticated Mobile01 requests using the same keyword contract', async () => {
+  const calls = [];
+  const mobile01Search = async keyword => {
+    calls.push(keyword);
+    return { items: [], scanned: 0 };
+  };
+  await withGateway(async () => { throw new Error('unexpected Ollama request'); }, async base => {
+    const url = base + '/api/mobile01/search';
+    const body = JSON.stringify({ keyword: 'DDR4 32G' });
+    assert.equal((await fetch(url, { method: 'POST', body })).status, 401);
+    const headers = { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' };
+    assert.equal((await fetch(url, { method: 'POST', headers, body: '{"url":"https://example.com/"}' })).status, 400);
+    const result = await fetch(url, { method: 'POST', headers, body });
+    assert.equal(result.status, 200);
+    assert.deepEqual(await result.json(), { items: [], scanned: 0 });
+  }, { mobile01Search });
+  assert.deepEqual(calls, ['DDR4 32G']);
+});
 test('gateway forwards text and image chat, but keeps its secret out of Ollama',async()=>{
  const calls=[];
  await withGateway(async(url,options)=>{calls.push({url,options});return {ok:true,json:async()=>({message:{content:'回答'}})};},async base=>{

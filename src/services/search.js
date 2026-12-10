@@ -186,8 +186,8 @@ async function searchProductsWithMeta(options, dependencies = {}) {
   };
   const used = async () => {
     if (!usedPlatforms.length) return { data: [], meta: { sourceStatus: {} } };
-    // Carousell opens a browser for every search, so it only receives the user's own spelling.
-    const extraPlatforms = usedPlatforms.filter(id => id !== 'carousell');
+    // Send only the original keyword to sources with more expensive discovery.
+    const extraPlatforms = usedPlatforms.filter(id => !['carousell', 'mobile01'].includes(id));
     const [first, ...extra] = await Promise.allSettled([usedFor(queries[0], usedPlatforms),
       ...(extraPlatforms.length ? queries.slice(1).map(keyword => usedFor(keyword, extraPlatforms)) : [])]);
     if (first.status === 'rejected') throw first.reason;

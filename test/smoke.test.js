@@ -452,8 +452,8 @@ test('市價查詢忽略未知平台並保留回應格式', async () => {
   assert.deepEqual(result.data, []);
   assert.equal(result.success, true);
   assert.equal(typeof result.meta.updatedAt, 'number');
-  assert.equal(typeof result.meta.nextUpdateAt, 'number');
-  assert.equal(typeof result.meta.cached, 'boolean');
+  assert.equal(result.meta.retailUpdatedAt, null);
+  assert.deepEqual(result.meta.sourceStatus, {});
   const page = fs.readFileSync(path.join(projectRoot, 'public', 'scrape.html'), 'utf8');
   assert.doesNotMatch(page, /請 AI 解讀查價結果/);
   assert.match(page, /market-data-freshness/);
@@ -539,8 +539,8 @@ test('型號查詢涵蓋指定 CPU 與顯示卡世代', async () => {
   assert.equal(response.status, 200);
   result = await response.json();
   const i7_14700f = result.data.find(item => item.canonicalModel === 'Core i7-14700F');
-  assert.equal(i7_14700f.cpuPricing.referencePriceNtd, 11490);
-  assert.equal(i7_14700f.cpuPricing.sourceName, 'PChome 24h');
+  assert.equal(i7_14700f.cpuPricing.referencePriceNtd, 12300);
+  assert.equal(i7_14700f.cpuPricing.sourceName, '使用者提供的價格表');
 
   response = await request('/api/valuation/models?category=cpu&q=Core%20i5-10400&brand=Intel');
   assert.equal(response.status, 200);
@@ -579,7 +579,7 @@ test('估價助手依分類提供資料庫型號清單', async () => {
   let result = await response.json();
   assert.ok(result.data.some(item => item.canonicalModel === 'Core i5-12400'));
   const pricedCpu = result.data.find(item => item.canonicalModel === 'Core i5-14400');
-  assert.equal(pricedCpu.cpuPricing.referencePriceNtd, 7750);
+  assert.equal(pricedCpu.cpuPricing.referencePriceNtd, 7250);
   response = await jsonRequest('POST', '/api/valuation', {
     category: 'cpu',
     model: pricedCpu.canonicalModel,
@@ -591,7 +591,7 @@ test('估價助手依分類提供資料庫型號清單', async () => {
   });
   assert.equal(response.status, 200);
   result = await response.json();
-  assert.equal(result.formulaInput.originalPrice, 7750);
+  assert.equal(result.formulaInput.originalPrice, 7250);
 
   response = await request('/api/valuation/model-options?category=gpu');
   assert.equal(response.status, 200);
@@ -606,7 +606,8 @@ test('估價助手依分類提供資料庫型號清單', async () => {
   response = await request('/api/valuation/model-options?category=ram');
   assert.equal(response.status, 200);
   result = await response.json();
-  assert.deepEqual(result.data, []);
+  assert.ok(result.data.some(item => /DDR[45]/i.test(item.canonicalModel) && item.referencePrice));
+  assert.ok(result.data.every(item => item.category === 'ram'));
 
   response = await request('/api/valuation/model-options?category=unknown');
   assert.equal(response.status, 400);
@@ -684,7 +685,8 @@ test('同學的 CPU 與 RAM 公式可由 API 使用', async () => {
   result = await response.json();
   assert.equal(response.status, 200);
   assert.equal(result.pricingFormula, 'ram_sigma_decay');
-  assert.equal(result.calculation.damageFactor, 0.8);
+  const ramDecay = Array.from({ length: 6 }, (_, index) => -0.11 / (index + 1)).reduce((sum, value) => sum + value, 0);
+  assert.equal(result.price, Math.round(3000 * Math.exp(ramDecay)));
 });
 
 test('已收錄的 Intel CPU 會由後端採用新品參考價', async () => {

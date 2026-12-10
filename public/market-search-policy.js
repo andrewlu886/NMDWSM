@@ -352,5 +352,11 @@
 
   function chipsetPattern() { return new RegExp(CHIPSET.source, 'gi'); }
 
-  return { compact, models, series, intent, partText, partBrands, chipsetPattern, matchesModel, matchesSeries, storeQueries, suggestedExcludes, updateExcludes };
+  function isRecentPttArticle(url, now = Date.now()) {
+    const epoch = String(url || '').match(/^https:\/\/www\.ptt\.cc\/bbs\/HardwareSale\/M\.(\d{10})\.A\.[a-f0-9]+\.html$/i);
+    const postedAt = epoch ? Number(epoch[1]) * 1000 : NaN;
+    return postedAt >= now - 90 * 86_400_000 && postedAt <= now;
+  }
+
+  return { compact, models, series, intent, partText, partBrands, chipsetPattern, matchesModel, matchesSeries, storeQueries, suggestedExcludes, updateExcludes, isRecentPttArticle };
 });

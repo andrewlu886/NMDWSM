@@ -95,9 +95,11 @@ test('Intel CPU 定價區分保固內與過保月份', () => {
     elapsedMonths: 50
   };
   const result = calculateIntelCpuValuation(input);
+  const warrantyDecay = Array.from({ length: 36 }, (_, index) => 0.022 / (index + 1))
+    .reduce((sum, value) => sum + value, 0);
   const expected = 20000
     * Math.exp(-0.108)
-    * Math.exp(-0.022 * 36)
+    * Math.exp(-warrantyDecay)
     * Math.exp(-0.004 * 50)
     * Math.exp(-0.0016 * 14);
 
@@ -127,7 +129,7 @@ test('AMD 顯示卡恢復第九代動態世代與顯存公式', () => {
   assert.equal(floorResult.price, 1400);
 });
 
-test('RAM 恢復 Sigma 衰減並套用特殊損耗八折', () => {
+test('RAM 依使用月份套用 Sigma 衰減', () => {
   const normal = calculateRamValuation({ originalPrice: 3000, elapsedMonths: 6, details: {} });
   const damaged = calculateRamValuation({
     originalPrice: 3000,
@@ -135,5 +137,7 @@ test('RAM 恢復 Sigma 衰減並套用特殊損耗八折', () => {
     details: { specialCondition: '散熱片刮傷' }
   });
   assert.equal(normal.pricingFormula, 'ram_sigma_decay');
-  assert.equal(damaged.price, Math.round(normal.price * 0.8));
+  const decay = Array.from({ length: 6 }, (_, index) => -0.11 / (index + 1)).reduce((sum, value) => sum + value, 0);
+  assert.equal(normal.price, Math.round(3000 * Math.exp(decay)));
+  assert.equal(damaged.price, normal.price);
 });

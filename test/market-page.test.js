@@ -56,7 +56,8 @@ test('market page button, Enter, URL keyword, results, history and failures work
     await page.waitForSelector('.result-card');
     assert.equal(requests[0].searchParams.get('keyword'), 'rtx 5080');
     assert.equal(requests[0].searchParams.has('mode'), false);
-    assert.equal(requests[0].searchParams.get('platform').split(',').length, 8);
+    assert.equal(requests[0].searchParams.get('platform').split(',').length, 9);
+    assert.ok(requests[0].searchParams.get('platform').split(',').includes('mobile01'));
     assert.match(await page.$eval('.result-card', node => node.textContent), /RTX 5080.*NT\$ 40,000/);
     await page.waitForSelector('.history-entry');
     await page.$$eval('.history-actions button', buttons => buttons.find(button => button.textContent === '查看結果').click());
@@ -89,7 +90,7 @@ test('market page button, Enter, URL keyword, results, history and failures work
     result = { success: true, data: [] };
     // 新品 greys out the used-only sources; 二手 greys out the new-only stores and keeps 露天 and the used sources.
     await page.$eval('#market-condition button[data-condition="new"]', button => button.click());
-    assert.deepEqual(await page.$$eval('#platform-checkboxes input:disabled', nodes => nodes.map(node => node.value)), ['ptt', 'carousell', 'yahoo-auction']);
+    assert.deepEqual(await page.$$eval('#platform-checkboxes input:disabled', nodes => nodes.map(node => node.value)), ['ptt', 'carousell', 'yahoo-auction', 'mobile01']);
     await page.click('.btn-search');
     await page.waitForSelector('.history-no-results');
     assert.equal(requests.at(-1).searchParams.get('condition'), 'new');
@@ -99,12 +100,12 @@ test('market page button, Enter, URL keyword, results, history and failures work
     await page.click('.btn-search');
     await page.waitForSelector('.history-no-results');
     assert.equal(requests.at(-1).searchParams.get('condition'), 'used');
-    assert.equal(requests.at(-1).searchParams.get('platform'), 'ruten,ptt,carousell,yahoo-auction');
+    assert.equal(requests.at(-1).searchParams.get('platform'), 'ruten,ptt,carousell,yahoo-auction,mobile01');
     await page.$eval('#market-condition button[data-condition="all"]', button => button.click());
     await page.click('.btn-search');
     await page.waitForFunction(() => document.querySelector('#loading').style.display === 'none');
     assert.equal(requests.at(-1).searchParams.has('condition'), false);
-    assert.equal(requests.at(-1).searchParams.get('platform').split(',').length, 8);
+    assert.equal(requests.at(-1).searchParams.get('platform').split(',').length, 9);
     // Listings hidden by the price check sit in a collapsed section that names the reference price.
     result = { success: true, data: [{ name: 'RTX 5090 32G 顯示卡', platform: 'PChome', price: '99990', url: 'https://24h.pchome.com.tw/prod/A' }],
       meta: { priceReference: { newPrice: 99990, usedPrice: null }, priceOutliers: [

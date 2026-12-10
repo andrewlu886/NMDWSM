@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { checkProduct } = require('./product-availability');
+const { DAY_MS, isRecentPttArticle } = require('./ptt-market-cache');
 const MINUTE = 60000, RETENTION = 7 * 86400000;
 
 function createMarketLifecycle({ file = process.env.MARKET_STATE_PATH || path.join(__dirname, '../../.cache/market-lifecycle-v1.json'), now = Date.now, check = checkProduct, budgetMs = 20000 } = {}) {
@@ -58,15 +59,21 @@ function createMarketLifecycle({ file = process.env.MARKET_STATE_PATH || path.jo
       urls: [...new Set([...(previous?.urls || []), ...items.map(i => i.url)])].slice(-500) });
   }
   async function verify(item, signal, touch = true) {
+    const ptt = item.condition === 'used' && item.source === 'ptt';
+    const evidenceValid = ptt
+      ? isRecentPttArticle(item.url, now()) && item.verifiedAt <= now() && item.verifiedAt > now() - DAY_MS
+      : item.verifiedAt > now() - MINUTE;
     const key = keyOf(item);
     const old = state.products[key];
     if (old && touch) old.lastSeen = now();
-    if (old && old.availabilityCheckedAt > now() - MINUTE && old.item.name === item.name) return old;
+    // A used listing is judged from this request's own detail check without any request, so a state saved a moment ago
+    // (such as a failed source in the previous search) never replaces fresh evidence; the shortcut is for store checks.
+    if (item.condition !== 'used' && old && old.availabilityCheckedAt > now() - MINUTE && old.item.name === item.name) return old;
     if (pending.has(key)) return pending.get(key);
     const task = (async () => {
       let verdict;
       // Used listings have already passed a source-specific detail check in this request.
-      if (item.condition === 'used' && item.verifiedAt > now() - MINUTE) verdict = { availability: 'available', reason: 'source_detail' };
+      if (item.condition === 'used' && evidenceValid) verdict = { availability: 'available', reason: 'source_detail' };
       else if (item.condition === 'used') verdict = { availability: 'unknown', reason: 'requires_source_refresh' };
       else verdict = await limitedCheck(item, signal);
       const time = now();

@@ -117,8 +117,8 @@ test('cleanup rotates beyond ten used queries and persists scheduling through se
     const file = path.join(dir, 'state.json');
     const lifecycle = createMarketLifecycle({ file, now: () => time });
     for (let i = 0; i < 12; i++) {
-      const options = { keyword: `RTX ${i}`, platforms: 'ptt' };
-      const used = { ...item, condition: 'used', source: 'ptt', verifiedAt: time, url: `https://www.ptt.cc/bbs/HardwareSale/M.${i}.A.001.html` };
+      const options = { keyword: `RTX ${i}`, platforms: 'carousell' };
+      const used = { ...item, condition: 'used', source: 'carousell', verifiedAt: time, url: `https://tw.carousell.com/p/${i}` };
       lifecycle.trackQuery(options, [used]);
       await lifecycle.filter([used]);
     }
@@ -130,7 +130,7 @@ test('cleanup rotates beyond ten used queries and persists scheduling through se
     await lifecycle.runDue(search);
     const scheduled = Object.values(lifecycle.state.queries).filter(q => q.nextCheckAt > time);
     assert.equal(scheduled.length, 10);
-    assert.equal(createMarketLifecycle({ file }).state.queries[JSON.stringify(['rtx 0', ['ptt']])].nextCheckAt, time + 30 * 60000);
+    assert.equal(createMarketLifecycle({ file }).state.queries[JSON.stringify(['rtx 0', ['carousell']])].nextCheckAt, time + 30 * 60000);
     time += 31 * 60000;
     await lifecycle.runDue(search);
     assert.deepEqual(seen.slice(10, 12), ['RTX 10', 'RTX 11']);
@@ -167,9 +167,9 @@ test('search removes stale rows, marks unconfirmed listings, and recovers retain
 });
 
 test('new listings join a query and an absent used listing loses its verified state', async () => {
-  let time = 100000;
+  let time = Date.parse('2026-12-10T00:00:00Z');
   const lifecycle = createMarketLifecycle({ file: null, now: () => time, check: async () => ({ availability: 'available' }) });
-  const used = { ...item, url: 'https://www.ptt.cc/bbs/HardwareSale/M.1.A.001.html', condition: 'used', source: 'ptt', verifiedAt: time };
+  const used = { ...item, url: `https://www.ptt.cc/bbs/HardwareSale/M.${time / 1000}.A.001.html`, condition: 'used', source: 'ptt', verifiedAt: time };
   const options = { keyword: 'RTX 4060', platforms: 'ptt' };
   lifecycle.trackQuery(options, [used]); await lifecycle.filter([used]);
   lifecycle.observeUsed(options, [], { ptt: { status: 'empty' } });
@@ -179,14 +179,48 @@ test('new listings join a query and an absent used listing loses its verified st
   assert.equal((await lifecycle.filter([used, { ...item, url: item.url + '2' }])).products.length, 2);
 });
 
+test('a source failure moments ago never hides a used listing that this search verified again', async () => {
+  let time = Date.parse('2026-12-10T14:21:55Z');
+  const lifecycle = createMarketLifecycle({ file: null, now: () => time, check: async () => { throw new Error('used listings make no request'); } });
+  for (const source of ['mobile01', 'carousell', 'yahoo-auction']) {
+    const used = { ...item, url: `${item.url}-${source}`, condition: 'used', source, verifiedAt: time };
+    const options = { keyword: 'i5', platforms: source };
+    lifecycle.trackQuery(options, [used]);
+    assert.equal((await lifecycle.filter([used])).products.length, 1);
+    time += 50_000;
+    lifecycle.observeUsed(options, [], { [source]: { status: 'unavailable' } });
+    time += 44_000;
+    const again = await lifecycle.filter([{ ...used, verifiedAt: time }]);
+    assert.equal(again.products.length, 1, source);
+    assert.deepEqual(again.failures, {});
+    time += 3_600_000;
+  }
+});
+
 test('gateway cache hits do not extend the original sixty-second evidence lifetime', async () => {
   let time = 150000;
   const lifecycle = createMarketLifecycle({ file: null, now: () => time });
-  const used = { ...item, condition: 'used', source: 'ptt', verifiedAt: 100001 };
+  const used = { ...item, condition: 'used', source: 'carousell', verifiedAt: 100001 };
   assert.equal((await lifecycle.filter([used])).products.length, 1);
   assert.equal(lifecycle.state.products[item.url].availabilityCheckedAt, 100001);
   time = 160002;
   assert.equal((await lifecycle.filter([used])).products.length, 0);
+});
+
+test('PTT takes the saved evidence for one day but never shows an article past 90 days', async () => {
+  const day = 86_400_000;
+  const start = Date.parse('2026-12-10T00:00:00Z');
+  let time = start;
+  const lifecycle = createMarketLifecycle({ file: null, now: () => time });
+  const link = postedAt => `https://www.ptt.cc/bbs/HardwareSale/M.${postedAt / 1000}.A.001.html`;
+  const used = { ...item, condition: 'used', source: 'ptt', verifiedAt: start };
+  const older = { ...used, url: link(start - 90 * day) };
+  const recent = { ...used, url: link(start - day) };
+  assert.equal((await lifecycle.filter([older, recent])).products.length, 2);
+  time += 1000;
+  assert.deepEqual((await lifecycle.filter([older, recent])).products.map(row => row.url), [recent.url]);
+  time = start + day;
+  assert.equal((await lifecycle.filter([recent])).products.length, 0);
 });
 
 test('verification budgets mark unchecked rows and retries recover; rate limiting backs off', async () => {

@@ -1,11 +1,14 @@
 const axios = require('axios');
 const cheerio = require('cheerio');
+const path = require('node:path');
 const { isComputerProduct, matchesComputerSearch } = require('./computer-product');
 const policy = require('../../public/market-search-policy');
+const { createDailyPttSearch, isRecentPttArticle } = require('./ptt-market-cache');
+const { mobile01Url, searchMobile01Catalog, withoutBaitModels } = require('./mobile01-market');
 
 const SOURCES = Object.freeze({
   ptt: 'PTT 硬體版',
-  carousell: '旋轉拍賣', 'yahoo-auction': 'Yahoo 拍賣'
+  carousell: '旋轉拍賣', 'yahoo-auction': 'Yahoo 拍賣', mobile01: 'Mobile01 小惡魔市集'
 });
 const SOURCE_HOSTS = Object.freeze({
   ptt: 'www.ptt.cc',
@@ -16,6 +19,11 @@ const NEW = /全新|新品|未拆封|未使用|新貨|全新品|\bbrand\s*new\b/
 const USED = /二手|中古|拆機|自用|使用過|使用中|正常使用|過保|非全新|良品|有使用痕跡|換下|拆下|拆封使用|已拆封|狀況良好|\bused\b|\bpre.?owned\b/i;
 const VARIABLE_PRICE = /議價|面議|可優惠|可小議|價格另議|價格可議|價格浮動|私訊報價|私訊詢價|一元起標|競標|出價|依規格|選規格|多款價格|價格區間|\bstarting\s+at\b/i;
 const NOT_A_SALE = /回收|囘收|收購|置換|換購|求購|徵求|徵收/;
+// Mobile01 descriptions refuse bargaining ('恕不議價', '議價不回') or send fussy buyers elsewhere ('在意外觀請購買新品');
+// those phrases state a fixed price and a used item, so they are removed before the price and new-item checks.
+const MOBILE01_NEGATIONS = /(?:恕|謝絕|婉拒)?不(?:接受)?(?:議價|二價|殺價|講價|小議)|議價(?:不回|勿擾|免問|勿來)|謝絕議價|請(?:改)?(?:購買|買)新品|非新品/g;
+// A used part may come with a brand-new accessory ('盒裝含全新風扇'); that describes the extra, not the part itself.
+const MOBILE01_NEW_EXTRAS = /(?:含|附|送|贈|加送|附贈|搭配|配|[+＋])[^，,。；;\s]{0,4}全新(?:的)?(?:原廠)?(?:風扇|塔扇|散熱器|散熱膏|散熱片|塔散|水冷|擋板|檔板|背板|螺絲|配件|線材|電源線|排線|包裝|外盒|盒子|紙盒|說明書|貼紙|支架)/g;
 const HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/125.0 Safari/537.36',
   'Accept-Language': 'zh-TW,zh;q=0.9'
@@ -43,6 +51,7 @@ function fixedPrice(value) {
   return numbers.length === 1 && Number.isSafeInteger(numbers[0]) && numbers[0] > 0 ? numbers[0] : null;
 }
 function safeUrl(source, value) {
+  if (source === 'mobile01') return mobile01Url(value);
   try {
     const url = new URL(value, `https://${SOURCE_HOSTS[source]}`);
     if (url.protocol !== 'https:' || url.hostname !== SOURCE_HOSTS[source] || url.username || url.password) return null;
@@ -61,12 +70,17 @@ function eligible(item, keyword, exclude = '', precise = false) {
   const sameAsRetail = precise || ['model', 'computer', 'part'].includes(policy.intent(keyword).kind);
   if (!(sameAsRetail ? matchesComputerSearch(item, keyword, { precise }) : matchesKeyword(item.name, keyword, precise))) return false;
   const title = plain(item.name), context = `${title} ${plain(item.evidence)}`;
-  if (!isComputerProduct(item) || sold(context) || VARIABLE_PRICE.test(context) || NOT_A_SALE.test(title)) return false;
+  if (item.source === 'mobile01' && !matchesMobile01(item, keyword)) return false;
+  // Mobile01 stock comes from the listing's own 庫存 field and sold-out banner, so a description that says
+  // '已售出一組，目前剩一組' or '售出後恕不退貨' does not mean the listing is gone; only its title is checked.
+  const soldText = item.source === 'mobile01' ? title : context;
+  const terms = item.source === 'mobile01' ? context.replace(MOBILE01_NEGATIONS, ' ').replace(MOBILE01_NEW_EXTRAS, ' ') : context;
+  if (!isComputerProduct(item) || sold(soldText) || VARIABLE_PRICE.test(terms) || NOT_A_SALE.test(title)) return false;
   if (!/筆電|筆記型|主機|電腦|laptop|desktop|notebook/i.test(title) && /rtx|gtx|rx/i.test(title)) {
     const models = [...title.matchAll(/(?<!\d)([3-9]\d{3})(?!\d)/g)].map(match => match[1]);
     if (new Set(models).size > 1) return false;
   }
-  if (NEW.test(context.replace(/幾乎全新|非全新/g, ''))) return false;
+  if (NEW.test(terms.replace(/幾乎全新|非全新/g, ''))) return false;
   if (!item.usedCondition && !USED.test(context)) return false;
   if (plain(exclude).split(/[\s,，]+/).filter(Boolean).some(word => compact(title).includes(compact(word)))) return false;
   return Boolean(safeUrl(item.source, item.url)) && Number.isSafeInteger(item.price) && item.price > 0;
@@ -97,7 +111,11 @@ function parsePttArticle(html, title, url) {
   const $ = cheerio.load(html), content = $('#main-content').clone();
   if (!content.length) throw new Error('文章內容無法讀取');
   const currentTitle = $('.article-metaline').filter((_, node) => $(node).find('.article-meta-tag').text() === '標題').find('.article-meta-value').text();
-  if (currentTitle && sold(currentTitle)) return null;
+  const seller = content.find('.article-metaline').filter((_, node) => $(node).find('.article-meta-tag').text() === '作者')
+    .find('.article-meta-value').text().trim().split(/\s+/)[0];
+  if (!/^\[賣(?:\/|\])/.test(plain(title)) || (currentTitle && (!/^\[賣(?:\/|\])/.test(plain(currentTitle)) || sold(currentTitle)))) return null;
+  if (seller && content.find('.push').toArray().some(node => $(node).find('.push-userid').text().trim() === seller &&
+      sold($(node).find('.push-content').text()))) return null;
   content.find('.push, .article-metaline, .article-metaline-right, .f2').remove();
   // Board template warnings mention sold prices, new goods and penalty numbers.
   // They are instructions, not the seller's product or transaction status.
@@ -109,7 +127,7 @@ function parsePttArticle(html, title, url) {
     return body.match(pattern)?.[1].trim() || '';
   };
   const priceText = section('欲售價格|售價|價格');
-  if (!priceText || VARIABLE_PRICE.test(priceText) || /沒了|已無|已賣|已收訂|暫訂|暫定/.test(priceText)) return null;
+  if (!priceText || VARIABLE_PRICE.test(priceText) || /沒了|已無|已賣|已收訂|暫訂|暫定|(?:\d|元)\s*起/.test(priceText)) return null;
   const numbers = [...priceText.matchAll(/(?:\d{1,3}(?:,\d{3})+|\d{1,6})(?:\.\d+)?/g)]
     .map(match => Number(match[0].replace(/,/g, '')));
   if (numbers.length !== 1 || !Number.isSafeInteger(numbers[0]) || numbers[0] <= 0) return null;
@@ -119,7 +137,7 @@ function parsePttArticle(html, title, url) {
     specificationText: `${section('硬體型號|商品名稱|產品名稱')} ${condition}`
   });
 }
-async function searchPttDirect(keyword, { timeoutMs = 25000 } = {}) {
+async function searchPttDirect(keyword, { timeoutMs = 25000, now = Date.now } = {}) {
   const signal = AbortSignal.timeout(timeoutMs);
   const posts = new Map();
   let url = `https://www.ptt.cc/bbs/HardwareSale/search?q=${encodeURIComponent(keyword)}`;
@@ -128,7 +146,7 @@ async function searchPttDirect(keyword, { timeoutMs = 25000 } = {}) {
     if (!$('.r-ent').length && !$('.btn-group-paging').length) throw new Error('PTT 公開搜尋頁無法讀取');
     $('.r-ent .title a').each((_, node) => {
       const title = plain($(node).text()), href = safeUrl('ptt', $(node).attr('href'));
-      if (href && /^\[賣(?:\/|\])/.test(title) && matchesKeyword(title, keyword) && !sold(title)) posts.set(href, { title, url: href });
+      if (href && isRecentPttArticle(href, now()) && /^\[賣(?:\/|\])/.test(title) && matchesKeyword(title, keyword) && !sold(title)) posts.set(href, { title, url: href });
     });
     const next = $('.btn-group-paging a').filter((_, node) => $(node).text().includes('上頁')).attr('href');
     const nextUrl = next ? new URL(next, 'https://www.ptt.cc') : null;
@@ -139,13 +157,11 @@ async function searchPttDirect(keyword, { timeoutMs = 25000 } = {}) {
   if (signal.aborted) result.failureMessage = 'PTT 文章核對逾時，未確認的刊登已略過，請稍後再試';
   return result;
 }
-async function searchPtt(keyword) {
-  return searchViaGateway('ptt', keyword, searchPttDirect);
-}
 async function searchViaGateway(source, keyword, directSearch) {
   const envPrefix = source.toUpperCase();
   const label = SOURCES[source];
-  const base = process.env[`${envPrefix}_GATEWAY_URL`] || (process.env.RENDER === 'true' ? process.env.OLLAMA_BASE_URL : '');
+  const base = process.env[`${envPrefix}_GATEWAY_URL`] ||
+    (source !== 'mobile01' && process.env.RENDER === 'true' ? process.env.OLLAMA_BASE_URL : '');
   if (!base) return directSearch(keyword);
   const endpoint = new URL(base);
   if (endpoint.protocol !== 'https:' || endpoint.username || endpoint.password || endpoint.search || endpoint.hash) throw new Error(`${label} gateway 必須使用 HTTPS 網址`);
@@ -259,8 +275,28 @@ async function searchCarousellDirect(keyword) {
 async function searchCarousell(keyword) {
   return searchViaGateway('carousell', keyword, searchCarousellDirect);
 }
+function matchesMobile01(item, keyword) {
+  const target = policy.intent(keyword);
+  const listing = { ...item, name: withoutBaitModels(item.name) };
+  return target.kind === 'model' ? policy.matchesModel(listing.name, target, true) : matchesComputerSearch(listing, keyword);
+}
+// The listing keeps the title without the appended model list, so the shared filters after this see the same title.
+async function searchMobile01Direct(keyword) {
+  const result = await searchMobile01Catalog(keyword, { matches: matchesMobile01, fixedPrice });
+  return { ...result, items: result.items.map(item => {
+    const name = withoutBaitModels(item.name);
+    return verified('mobile01', name, item.price, item.url, { ...item, name });
+  }) };
+}
+async function searchMobile01(keyword) {
+  return searchViaGateway('mobile01', keyword, searchMobile01Direct);
+}
 
-const SEARCHERS = { ptt: searchPtt, carousell: searchCarousell, 'yahoo-auction': searchYahoo };
+const searchPtt = createDailyPttSearch(keyword => searchViaGateway('ptt', keyword, searchPttDirect), {
+  file: process.env.PTT_MARKET_CACHE_PATH || path.join(__dirname, '../../.cache/ptt-market-search-v1.json'),
+  errorMessage: error => sourceError(error, 'ptt')
+});
+const SEARCHERS = { ptt: searchPtt, carousell: searchCarousell, 'yahoo-auction': searchYahoo, mobile01: searchMobile01 };
 function sourceError(error, source) {
   const status = error?.response?.status;
   if (error?.searchStage === 'gateway') {
@@ -295,12 +331,17 @@ async function searchUsedProducts({ keyword, platforms = 'all', exclude = '', pr
       return;
     }
     const collection = Array.isArray(result.value) ? { items: result.value } : result.value;
+    if (collection.refreshError) {
+      sourceStatus[id] = { name: SOURCES[id], status: 'unavailable', count: 0, message: collection.refreshError, checkedAt: collection.checkedAt };
+      return;
+    }
     const items = collection.items || [];
     const verificationFailed = collection.verificationFailed || 0, discoveryFailed = collection.discoveryFailed || 0;
     const failures = verificationFailed + discoveryFailed;
     let count = 0;
     for (const item of items) {
-      if (!item.verified || item.source !== id || !eligible(item, query, exclude, precise) || seen.has(item.url)) continue;
+      if (!item.verified || item.source !== id || (id === 'ptt' && !isRecentPttArticle(item.url)) ||
+          !eligible(item, query, exclude, precise) || seen.has(item.url)) continue;
       seen.add(item.url); count += 1;
       data.push({ source: item.source, platform: item.platform, name: item.name, price: item.price, url: item.url,
         verifiedAt: item.verifiedAt || Date.now(), condition: 'used', specificationText: plain(item.specificationText).slice(0, 8000) });
@@ -308,10 +349,11 @@ async function searchUsedProducts({ keyword, platforms = 'all', exclude = '', pr
     const scanned = collection.scanned ?? items.length;
     sourceStatus[id] = { name: SOURCES[id], status: failures ? 'partial' : count ? 'ok' : 'empty', count,
       scanned, filtered: Math.max(0, scanned - count - verificationFailed), verificationFailed, discoveryFailed,
+      ...(collection.checkedAt ? { checkedAt: collection.checkedAt } : {}),
       message: failures ? (collection.failureMessage || `${failures} 筆刊登或來源無法驗證，已略過`) : count ? '' : (collection.emptyMessage || '沒有符合二手、未標示售出及固定價格條件的商品') };
   });
   data.sort((left, right) => left.price - right.price);
   return { data, meta: { updatedAt: Date.now(), sourceStatus, mode: 'used' } };
 }
-module.exports = { SOURCES, eligible, fixedPrice, parsePttArticle, searchPttDirect, searchCarousellDirect,
+module.exports = { SOURCES, eligible, fixedPrice, parsePttArticle, searchPttDirect, searchCarousellDirect, searchMobile01Direct,
   parseYahoo, parseYahooDetail, parseCarousell, parseCarousellDetail, searchUsedProducts };

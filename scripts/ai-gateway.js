@@ -1,7 +1,13 @@
 const http = require('node:http');
 const crypto = require('node:crypto');
 const path = require('node:path');
-function createAiGateway({ token, ollamaUrl = 'http://127.0.0.1:11434', maxConcurrent = 2, timeoutMs = 120000, fetchImpl = fetch, cpuRecognize = (image, options) => require('../src/services/cpu-vision').recognizeLocalCpu(image, options), pttSearch = keyword => require('../src/services/used-search').searchPttDirect(keyword), carousellSearch = keyword => require('../src/services/used-search').searchCarousellDirect(keyword) } = {}) {
+function createAiGateway({
+  token, ollamaUrl = 'http://127.0.0.1:11434', maxConcurrent = 2, timeoutMs = 120000, fetchImpl = fetch,
+  cpuRecognize = (image, options) => require('../src/services/cpu-vision').recognizeLocalCpu(image, options),
+  pttSearch = keyword => require('../src/services/used-search').searchPttDirect(keyword),
+  carousellSearch = keyword => require('../src/services/used-search').searchCarousellDirect(keyword),
+  mobile01Search = keyword => require('../src/services/used-search').searchMobile01Direct(keyword)
+} = {}) {
   if (!token || token.length < 32) throw new Error('AI_GATEWAY_TOKEN 必須至少 32 字元；請先執行 npm run ai:setup。');
   const upstream = new URL(ollamaUrl);
   if (!['http:', 'https:'].includes(upstream.protocol) || !['localhost', '127.0.0.1', '[::1]'].includes(upstream.hostname) || upstream.username || upstream.password || upstream.search || upstream.hash) throw new Error('轉接服務只能連線到本機 Ollama。');
@@ -12,7 +18,11 @@ function createAiGateway({ token, ollamaUrl = 'http://127.0.0.1:11434', maxConcu
   let cpuActive = 0;
   const marketCache = new Map();
   const marketPending = new Map();
-  const marketRoutes = { '/api/ptt/search': { search: pttSearch, label: 'PTT' }, '/api/carousell/search': { search: carousellSearch, label: '旋轉拍賣' } };
+  const marketRoutes = {
+    '/api/ptt/search': { search: pttSearch, label: 'PTT' },
+    '/api/carousell/search': { search: carousellSearch, label: '旋轉拍賣' },
+    '/api/mobile01/search': { search: mobile01Search, label: 'Mobile01 小惡魔市集' }
+  };
   const send = (res, status, message) => { res.writeHead(status, {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}); res.end(JSON.stringify({error:message})); };
   return http.createServer(async (req, res) => {
     const received = crypto.createHash('sha256').update(String(req.headers.authorization || '')).digest();
