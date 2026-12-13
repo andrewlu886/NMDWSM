@@ -51,6 +51,210 @@ const LEGACY_API_PREFIXES = [
 function isLegacyApiPath(pathname) {
     return LEGACY_API_PREFIXES.some(prefix => pathname === prefix || pathname.startsWith(prefix + '/'));
 }
+function fetchTextWithTimeout(targetUrl, headers = {}, timeoutMs = 8000) {
+    return new Promise((resolve, reject) => {
+        const mod = targetUrl.startsWith('https:') ? require('https') : require('http');
+        const req = mod.get(targetUrl, { headers }, (res) => {
+            if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
+                const nextUrl = new URL(res.headers.location, targetUrl).href;
+                res.resume();
+                return fetchTextWithTimeout(nextUrl, headers, timeoutMs).then(resolve, reject);
+            }
+            if (res.statusCode < 200 || res.statusCode >= 300) {
+                res.resume();
+                return reject(new Error(`HTTP ${res.statusCode}`));
+            }
+            let raw = '';
+            res.setEncoding('utf8');
+            res.on('data', chunk => { raw += chunk; });
+            res.on('end', () => resolve(raw));
+        });
+        req.on('error', reject);
+        req.setTimeout(timeoutMs, () => {
+            req.destroy(new Error('Request timeout'));
+        });
+    });
+}
+
+function normalizeScrapedItemForHistory(item, keyword, category = 'general') {
+    if (!item) return null;
+    const priceNtd = item.currency === 'USD'
+        ? Number(item.priceNtd)
+        : Number(String(item.price ?? '').replace(/[^\d.]/g, ''));
+    if (!Number.isFinite(priceNtd) || priceNtd <= 0) return null;
+    const isSold = Boolean(
+        item.isSold || /已成交|已售出|成交/.test(`${item.platform || ''}${item.name || ''}`)
+    );
+    return {
+        keyword: String(keyword || '').trim(),
+        category: String(category || 'general').trim(),
+        platform: String(item.platform || '未知通路').trim(),
+        productName: String(item.name || '未命名商品').trim(),
+        priceNtd: Math.round(priceNtd),
+        isSold,
+        salesCount: Number(item.sales || 0) || 0,
+        url: String(item.url || '').trim()
+    };
+}
+
+async function fetchSoldListingsSupplement(keyword, requestedPlatforms = []) {
+    const q = String(keyword || '').trim();
+    if (!q) return [];
+    const wantAll = requestedPlatforms.includes('all') || requestedPlatforms.length === 0;
+    const wantPtt = wantAll || requestedPlatforms.includes('ptt');
+    const wantEbay = wantAll || requestedPlatforms.includes('ebay_sold');
+    const wantCoolaler = wantAll || requestedPlatforms.includes('coolaler');
+    if (!wantPtt && !wantEbay && !wantCoolaler) return [];
+
+    const results = [];
+    const baseHeaders = {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+        'Accept-Language': 'zh-TW,zh;q=0.9,en;q=0.8'
+    };
+
+    if (wantPtt) {
+        try {
+            const pttUrl = `https://www.ptt.cc/bbs/HardwareSale/search?q=${encodeURIComponent(q)}`;
+            const html = await fetchTextWithTimeout(pttUrl, { ...baseHeaders, Cookie: 'over18=1' }, 8000);
+            const entryRegex = /<div class="r-ent">([\s\S]*?)<\/div>\s*<\/div>/g;
+            let match;
+            while ((match = entryRegex.exec(html)) !== null) {
+                const block = match[1];
+                const linkMatch = block.match(/<a href="([^"]+)">([^<]+)<\/a>/);
+                if (!linkMatch) continue;
+                const href = linkMatch[1];
+                const title = linkMatch[2].trim();
+                if (!/已售|售出/.test(title)) continue;
+                const priceMatch = title.match(/(?:\$|NT\$?|價格[:：]?\s*)(\d{3,6})/i) || title.match(/\b(\d{4,6})\b/);
+                if (!priceMatch) continue;
+                const price = Number(priceMatch[1]);
+                if (price >= 300 && price <= 250000) {
+                    results.push({
+                        platform: 'PTT 硬體版 (已成交)',
+                        name: title,
+                        price: `NT$ ${price.toLocaleString('en-US')}`,
+                        currency: 'TWD',
+                        condition: 'used',
+                        isSold: true,
+                        url: `https://www.ptt.cc${href}`
+                    });
+                }
+            }
+        } catch (_) {}
+    }
+
+    if (wantEbay) {
+        try {
+            const rateInfo = await getUsdNtdRate().catch(() => null);
+            const usdRate = Number(rateInfo?.rate) || 32.0;
+            const ebayUrl = `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(q)}&LH_Sold=1&LH_Complete=1`;
+            const html = await fetchTextWithTimeout(ebayUrl, baseHeaders, 8000);
+            const itemBlocks = html.split('class="s-item ').slice(1, 10);
+            for (const block of itemBlocks) {
+                const titleMatch = block.match(/s-item__title[^>]*>(?:<span[^>]*>)?([^<]+)/i);
+                const priceMatch = block.match(/s-item__price[^>]*>\s*\$([\d,]+(?:\.\d+)?)/i);
+                const hrefMatch = block.match(/s-item__link[^>]*href="([^"]+)"/i);
+                if (!titleMatch || !priceMatch) continue;
+                const title = titleMatch[1].replace(/^New Listing/i, '').trim();
+                if (!title || /Shop on eBay/i.test(title)) continue;
+                const usdVal = Number(priceMatch[1].replace(/,/g, ''));
+                if (!Number.isFinite(usdVal) || usdVal <= 5) continue;
+                results.push({
+                    platform: 'eBay (已成交)',
+                    name: title,
+                    price: `$${usdVal.toFixed(2)}`,
+                    originalPrice: `$${usdVal.toFixed(2)}`,
+                    currency: 'USD',
+                    priceNtd: Math.round(usdVal * usdRate),
+                    exchangeRate: usdRate,
+                    exchangeRateSource: rateInfo?.source || '參考匯率',
+                    exchangeRateQuoteDate: rateInfo?.quoteDate || '',
+                    condition: 'used',
+                    isSold: true,
+                    url: hrefMatch ? hrefMatch[1].split('?')[0] : ''
+                });
+            }
+        } catch (_) {}
+    }
+
+    if (wantCoolaler) {
+        try {
+            const coolalerUrl = `https://www.coolaler.com/forums/search/1/?q=${encodeURIComponent(q)}&o=date`;
+            const html = await fetchTextWithTimeout(coolalerUrl, baseHeaders, 8000);
+            const topicRegex = /contentRow-title[\s\S]*?<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g;
+            let match;
+            let count = 0;
+            while ((match = topicRegex.exec(html)) !== null && count < 10) {
+                count++;
+                const href = match[1];
+                const title = match[2].replace(/<[^>]+>/g, '').trim();
+                if (!title || !/已售出|已成交|售出/.test(title)) continue;
+                const priceMatch = title.match(/(?:\$|NT\$?)\s*(\d{3,6})/i) || title.match(/\b(\d{4,6})\b/);
+                if (!priceMatch) continue;
+                const price = Number(priceMatch[1]);
+                if (price >= 300 && price <= 250000) {
+                    results.push({
+                        platform: '滄者極限 (已成交)',
+                        name: title,
+                        price: `NT$ ${price.toLocaleString('en-US')}`,
+                        currency: 'TWD',
+                        condition: 'used',
+                        isSold: true,
+                        url: href.startsWith('http') ? href : `https://www.coolaler.com${href}`
+                    });
+                }
+            }
+        } catch (_) {}
+    }
+
+    return results;
+}
+
+const WATCHED_USED_TARGETS = [
+    { keyword: 'RTX 4060', category: 'gpu' },
+    { keyword: 'RTX 4070', category: 'gpu' },
+    { keyword: 'RTX 5070', category: 'gpu' },
+    { keyword: 'RTX 3080', category: 'gpu' },
+    { keyword: 'RX 9070 XT', category: 'gpu' },
+    { keyword: 'i5-13600K', category: 'cpu' },
+    { keyword: 'Ryzen 7 7800X3D', category: 'cpu' },
+    { keyword: 'DDR5 32GB', category: 'ram' }
+];
+
+let isScheduledCrawlRunning = false;
+async function runUsedPriceBackgroundCrawl() {
+    if (isScheduledCrawlRunning) return;
+    isScheduledCrawlRunning = true;
+    try {
+        await databaseReady;
+        for (const target of WATCHED_USED_TARGETS) {
+            try {
+                const searchOut = await searchProductsWithMeta({
+                    keyword: target.keyword,
+                    platforms: 'ruten,yahoo-auction,carousell'
+                });
+                const baseItems = Array.isArray(searchOut?.data)
+                    ? searchOut.data
+                    : (Array.isArray(searchOut?.items) ? searchOut.items : []);
+                const soldItems = await fetchSoldListingsSupplement(target.keyword, ['ptt', 'ebay_sold', 'coolaler']);
+                const combined = [...baseItems, ...soldItems]
+                    .map(it => normalizeScrapedItemForHistory(it, target.keyword, target.category))
+                    .filter(Boolean);
+                if (combined.length > 0) {
+                    await db.saveUsedPriceHistoryBatch(combined);
+                }
+            } catch (itemErr) {
+                console.warn(`[定時爬蟲] ${target.keyword} 略過: ${itemErr.message}`);
+            }
+            await new Promise(r => setTimeout(r, 4000));
+        }
+    } catch (err) {
+        console.error('[定時爬蟲] 執行失敗:', err.message);
+    } finally {
+        isScheduledCrawlRunning = false;
+    }
+}
+
 // --- SQLite 資料庫初始化 ---
 const databaseReady = db.initDatabase().then(() => {
     console.log('✅ 資料庫已連接');
@@ -202,10 +406,24 @@ const server = http.createServer(async(req, res) => {
                     }
                 }
 
+                const { usedSummary, soldSummary, latestRecordedAt } = await db.getUsedAndSoldMarketSummary();
+                const latestDataVersion = [
+                    latestRecordedAt || '',
+                    referencePrices.length,
+                    usedSummary.length,
+                    soldSummary.length
+                ].join('|');
+
                 sendJson(res, 200, {
                     success: true,
+                    latestDataVersion,
+                    updatedAt: latestRecordedAt || new Date().toISOString(),
                     referencePrices,
                     valuationRules,
+                    usedMarket: {
+                        summary: usedSummary,
+                        soldSummary
+                    },
                     data: { referencePrices, formulas }
                 });
             } catch (err) {
@@ -521,16 +739,42 @@ const server = http.createServer(async(req, res) => {
 
         try {
             console.log(`[系統] 收到搜尋請求: ${keyword}`);
+            const rawPlatformParam = parsedUrl.searchParams.get('platform') || 'all';
+            const requestedPlatforms = String(rawPlatformParam).split(',').map(s => s.trim()).filter(Boolean);
+            const soldOnlyKeys = new Set(['ebay_sold', 'coolaler']);
+            const corePlatformsList = requestedPlatforms.filter(p => !soldOnlyKeys.has(p));
+            const corePlatformParam = rawPlatformParam === 'all'
+                ? 'all'
+                : corePlatformsList.join(',');
+
             const options = {
                 keyword,
-                platforms: parsedUrl.searchParams.get('platform') || 'all',
+                platforms: corePlatformParam,
                 exclude: parsedUrl.searchParams.get('exclude') || '',
                 precise: parsedUrl.searchParams.get('precise') === '1',
                 include: parsedUrl.searchParams.get('include') || '',
                 categories: parsedUrl.searchParams.get('categories') || '',
                 condition: parsedUrl.searchParams.get('condition') || 'all'
             };
-            const result = await searchProductsWithMeta(options);
+            const result = (rawPlatformParam === 'all' || corePlatformsList.length > 0)
+                ? await searchProductsWithMeta(options)
+                : { items: [], data: [], meta: { updatedAt: new Date().toISOString() } };
+            const itemsList = Array.isArray(result.data) ? result.data : (Array.isArray(result.items) ? result.items : []);
+            const supplementPlatforms = requestedPlatforms.filter(p => p !== 'ptt');
+            const soldItems = await fetchSoldListingsSupplement(keyword, supplementPlatforms);
+            const mergedItems = [...itemsList, ...soldItems];
+            if (Array.isArray(result.data)) result.data = mergedItems;
+            else if (Array.isArray(result.items)) result.items = mergedItems;
+            else result.items = mergedItems;
+
+            const archiveRows = mergedItems
+                .filter(it => it && (it.condition === 'used' || it.isSold || /露天|拍賣|旋轉|PTT|eBay.*成交|滄者/i.test(String(it.platform || ''))))
+                .map(it => normalizeScrapedItemForHistory(it, keyword, 'general'))
+                .filter(Boolean);
+            if (archiveRows.length > 0) {
+                db.saveUsedPriceHistoryBatch(archiveRows).catch(() => {});
+            }
+
             sendJson(res, 200, { success: true, ...result });
             return;
         } catch (error) {
@@ -638,6 +882,11 @@ server.listen(PORT, () => {
         void updateExchangeRate();
         const exchangeRateTimer = setInterval(updateExchangeRate, EXCHANGE_RATE_DAY_MS);
         exchangeRateTimer.unref();
+
+        const firstUsedCrawlTimer = setTimeout(runUsedPriceBackgroundCrawl, 15000);
+        firstUsedCrawlTimer.unref();
+        const repeatUsedCrawlTimer = setInterval(runUsedPriceBackgroundCrawl, 24 * 60 * 60 * 1000);
+        repeatUsedCrawlTimer.unref();
     });
     console.log(`
     ==========================================

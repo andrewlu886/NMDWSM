@@ -114,8 +114,25 @@ function initDatabase() {
           ON hardware_models(category, normalized_model);
         CREATE INDEX IF NOT EXISTS idx_hardware_aliases_normalized
           ON hardware_model_aliases(normalized_alias);
+        CREATE TABLE IF NOT EXISTS used_price_history (
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          keyword TEXT NOT NULL,
+          category TEXT NOT NULL DEFAULT 'general',
+          platform TEXT NOT NULL,
+          product_name TEXT NOT NULL,
+          price_ntd INTEGER NOT NULL,
+          is_sold INTEGER NOT NULL DEFAULT 0,
+          sales_count INTEGER NOT NULL DEFAULT 0,
+          url TEXT NOT NULL DEFAULT '',
+          recorded_at TEXT NOT NULL
+        );
+
         CREATE INDEX IF NOT EXISTS idx_warranty_rules_category_priority
           ON hardware_warranty_rules(category, priority DESC);
+        CREATE INDEX IF NOT EXISTS idx_used_price_keyword_time
+          ON used_price_history(keyword, recorded_at);
+        CREATE INDEX IF NOT EXISTS idx_used_price_sold
+          ON used_price_history(is_sold, recorded_at);
       `, (initErr) => {
         if (initErr) return reject(initErr);
 
@@ -690,6 +707,87 @@ const HardwareCatalog = {
   }
 };
 
+function saveUsedPriceHistoryBatch(rows = []) {
+  return new Promise((resolve) => {
+    if (!db || !Array.isArray(rows) || rows.length === 0) return resolve(0);
+    const nowIso = new Date().toISOString();
+    const stmt = db.prepare(`
+      INSERT INTO used_price_history
+        (keyword, category, platform, product_name, price_ntd, is_sold, sales_count, url, recorded_at)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `);
+    let inserted = 0;
+    db.serialize(() => {
+      for (const r of rows) {
+        const price = Math.round(Number(r.priceNtd ?? r.price_ntd ?? 0));
+        if (!Number.isFinite(price) || price <= 0) continue;
+        stmt.run(
+          String(r.keyword || '').trim(),
+          String(r.category || 'general').trim(),
+          String(r.platform || '未知通路').trim(),
+          String(r.productName || r.name || '').trim(),
+          price,
+          r.isSold ? 1 : 0,
+          Number(r.sales || r.salesCount || 0) || 0,
+          String(r.url || '').trim(),
+          nowIso
+        );
+        inserted++;
+      }
+      stmt.finalize(() => resolve(inserted));
+    });
+  });
+}
+
+function getUsedPriceHistoryByKeyword(keyword, limit = 120) {
+  return new Promise((resolve) => {
+    if (!db) return resolve([]);
+    db.all(
+      `SELECT keyword, category, platform, product_name, price_ntd, is_sold, sales_count, url, recorded_at
+       FROM used_price_history
+       WHERE LOWER(keyword) LIKE ?
+       ORDER BY recorded_at DESC
+       LIMIT ?`,
+      [`%${String(keyword || '').trim().toLowerCase()}%`, limit],
+      (err, rows) => resolve(err ? [] : (rows || []))
+    );
+  });
+}
+
+function getUsedAndSoldMarketSummary() {
+  return new Promise((resolve) => {
+    if (!db) return resolve({ usedSummary: [], soldSummary: [], latestRecordedAt: null });
+    db.all(
+      `SELECT
+         keyword,
+         category,
+         is_sold,
+         COUNT(*) AS sample_count,
+         MIN(price_ntd) AS min_ntd,
+         ROUND(AVG(price_ntd)) AS avg_ntd,
+         MAX(price_ntd) AS max_ntd,
+         MAX(recorded_at) AS latest_recorded_at
+       FROM used_price_history
+       WHERE price_ntd > 0
+       GROUP BY LOWER(keyword), is_sold`,
+      [],
+      (err, rows) => {
+        if (err || !Array.isArray(rows)) {
+          return resolve({ usedSummary: [], soldSummary: [], latestRecordedAt: null });
+        }
+        const usedSummary = rows.filter((r) => Number(r.is_sold) === 0);
+        const soldSummary = rows.filter((r) => Number(r.is_sold) === 1);
+        const timestamps = rows.map((r) => r.latest_recorded_at).filter(Boolean).sort();
+        resolve({
+          usedSummary,
+          soldSummary,
+          latestRecordedAt: timestamps.length ? timestamps[timestamps.length - 1] : null
+        });
+      }
+    );
+  });
+}
+
 module.exports = {
   initDatabase,
   runQuery,
@@ -699,5 +797,8 @@ module.exports = {
   saveExchangeRate: HardwareCatalog.saveExchangeRate,
   HardwareCatalog,
   getValuationFormulaConfig,
-  normalizeHardwareText
+  normalizeHardwareText,
+  saveUsedPriceHistoryBatch,
+  getUsedPriceHistoryByKeyword,
+  getUsedAndSoldMarketSummary
 };
