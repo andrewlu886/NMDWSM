@@ -76,20 +76,78 @@ function fetchTextWithTimeout(targetUrl, headers = {}, timeoutMs = 8000) {
     });
 }
 
-function normalizeScrapedItemForHistory(item, keyword, category = 'general') {
+const NON_COMPONENT_TITLE_REGEX = /筆電|筆記型電腦|laptop|notebook|套裝|主機|整機|桌機|準系統|desktop|pc\b|workstation|空機殼|機殼|水冷|散熱器|風扇支架|顯卡支架|支架|延長線|轉接線|電源線|排線|保護貼|貼膜|貼紙|防塵塞|外接盒|模型|鑰匙圈|抱枕|公仔|玩具|盲盒|空盒|彩盒|外盒|故障|零件機|報廢|僅供參考|補差價|一元起標|1元起標/i;
+
+const VARIANT_GUARD_RULES = [
+    { match: /\brtx\s*4060\b/i, forbid: /\b4060\s*ti\b|\bsuper\b/i },
+    { match: /\brtx\s*4070\b/i, forbid: /\b4070\s*(?:ti|super)\b/i },
+    { match: /\brtx\s*5070\b/i, forbid: /\b5070\s*(?:ti|super)\b/i },
+    { match: /\brtx\s*3080\b/i, forbid: /\b3080\s*ti\b/i },
+    { match: /\brx\s*9070\s*xt\b/i, forbid: null },
+    { match: /\bi5-13600k\b/i, forbid: /13600kf|13600t|13600h/i },
+    { match: /\bryzen\s*7\s*7800x3d\b/i, forbid: /7800x\b(?!3d)|7800h/i }
+];
+
+function isRelevantHardwareListing(title, keyword, priceNtd, minPrice = 0, maxPrice = Infinity) {
+    const cleanTitle = String(title || '').trim();
+    if (!cleanTitle) return false;
+    if (!Number.isFinite(priceNtd) || priceNtd < minPrice || priceNtd > maxPrice) return false;
+    if (NON_COMPONENT_TITLE_REGEX.test(cleanTitle)) return false;
+
+    const normalizedTitle = cleanTitle.toLowerCase().replace(/[-_]/g, ' ');
+    const tokens = String(keyword || '')
+        .toLowerCase()
+        .replace(/[-_]/g, ' ')
+        .split(/\s+/)
+        .filter(Boolean);
+    if (tokens.length > 0 && !tokens.every(tok => normalizedTitle.includes(tok))) {
+        return false;
+    }
+
+    for (const rule of VARIANT_GUARD_RULES) {
+        if (rule.match.test(keyword) && rule.forbid && rule.forbid.test(cleanTitle)) {
+            return false;
+        }
+    }
+    return true;
+}
+
+function extractRealisticSoldPrice(title, minPrice = 1000, maxPrice = 150000) {
+    // 優先抓取明確標註貨幣符號或「售/價格」後的數字，避免誤抓型號（如 4060、3080、13600）
+    const explicitMatches = [
+        ...title.matchAll(/(?:NT\$|NTD|\$|售價|價格|已售|售出)\s*[:：]?\s*([\d,]{3,7})/gi)
+    ];
+    for (const m of explicitMatches) {
+        const val = Number(m[1].replace(/,/g, ''));
+        if (Number.isFinite(val) && val >= minPrice && val <= maxPrice) {
+            return val;
+        }
+    }
+    return null;
+}
+
+function normalizeScrapedItemForHistory(item, keyword, category = 'general', priceBounds = {}) {
     if (!item) return null;
     const priceNtd = item.currency === 'USD'
         ? Number(item.priceNtd)
         : Number(String(item.price ?? '').replace(/[^\d.]/g, ''));
     if (!Number.isFinite(priceNtd) || priceNtd <= 0) return null;
+
+    const minPrice = Number(priceBounds.minPrice) || 800;
+    const maxPrice = Number(priceBounds.maxPrice) || 150000;
+    const productName = String(item.name || '').trim();
+    if (!isRelevantHardwareListing(productName, keyword, priceNtd, minPrice, maxPrice)) {
+        return null;
+    }
+
     const isSold = Boolean(
-        item.isSold || /已成交|已售出|成交/.test(`${item.platform || ''}${item.name || ''}`)
+        item.isSold || /已成交|已售出|成交/.test(`${item.platform || ''}${productName}`)
     );
     return {
         keyword: String(keyword || '').trim(),
         category: String(category || 'general').trim(),
         platform: String(item.platform || '未知通路').trim(),
-        productName: String(item.name || '未命名商品').trim(),
+        productName,
         priceNtd: Math.round(priceNtd),
         isSold,
         salesCount: Number(item.sales || 0) || 0,
@@ -97,7 +155,7 @@ function normalizeScrapedItemForHistory(item, keyword, category = 'general') {
     };
 }
 
-async function fetchSoldListingsSupplement(keyword, requestedPlatforms = []) {
+async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], priceBounds = {}) {
     const q = String(keyword || '').trim();
     if (!q) return [];
     const wantAll = requestedPlatforms.includes('all') || requestedPlatforms.length === 0;
@@ -105,6 +163,9 @@ async function fetchSoldListingsSupplement(keyword, requestedPlatforms = []) {
     const wantEbay = wantAll || requestedPlatforms.includes('ebay_sold');
     const wantCoolaler = wantAll || requestedPlatforms.includes('coolaler');
     if (!wantPtt && !wantEbay && !wantCoolaler) return [];
+
+    const minPrice = Number(priceBounds.minPrice) || 1000;
+    const maxPrice = Number(priceBounds.maxPrice) || 150000;
 
     const results = [];
     const baseHeaders = {
@@ -124,21 +185,18 @@ async function fetchSoldListingsSupplement(keyword, requestedPlatforms = []) {
                 if (!linkMatch) continue;
                 const href = linkMatch[1];
                 const title = linkMatch[2].trim();
-                if (!/已售|售出/.test(title)) continue;
-                const priceMatch = title.match(/(?:\$|NT\$?|價格[:：]?\s*)(\d{3,6})/i) || title.match(/\b(\d{4,6})\b/);
-                if (!priceMatch) continue;
-                const price = Number(priceMatch[1]);
-                if (price >= 300 && price <= 250000) {
-                    results.push({
-                        platform: 'PTT 硬體版 (已成交)',
-                        name: title,
-                        price: `NT$ ${price.toLocaleString('en-US')}`,
-                        currency: 'TWD',
-                        condition: 'used',
-                        isSold: true,
-                        url: `https://www.ptt.cc${href}`
-                    });
-                }
+                if (!/^\[賣\//.test(title) || !/已售|售出/.test(title)) continue;
+                const price = extractRealisticSoldPrice(title, minPrice, maxPrice);
+                if (!price || !isRelevantHardwareListing(title, q, price, minPrice, maxPrice)) continue;
+                results.push({
+                    platform: 'PTT 硬體版 (已成交)',
+                    name: title,
+                    price: `NT$ ${price.toLocaleString('en-US')}`,
+                    currency: 'TWD',
+                    condition: 'used',
+                    isSold: true,
+                    url: `https://www.ptt.cc${href}`
+                });
             }
         } catch (_) {}
     }
@@ -147,25 +205,27 @@ async function fetchSoldListingsSupplement(keyword, requestedPlatforms = []) {
         try {
             const rateInfo = await getUsdNtdRate().catch(() => null);
             const usdRate = Number(rateInfo?.rate) || 32.0;
-            const ebayUrl = `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(q)}&LH_Sold=1&LH_Complete=1`;
+            const ebayUrl = `https://www.ebay.com/sch/i.html?_nkw=${encodeURIComponent(q)}&LH_Sold=1&LH_Complete=1&LH_ItemCondition=3000`;
             const html = await fetchTextWithTimeout(ebayUrl, baseHeaders, 8000);
-            const itemBlocks = html.split('class="s-item ').slice(1, 10);
+            const itemBlocks = html.split('class="s-item ').slice(1, 15);
             for (const block of itemBlocks) {
                 const titleMatch = block.match(/s-item__title[^>]*>(?:<span[^>]*>)?([^<]+)/i);
-                const priceMatch = block.match(/s-item__price[^>]*>\s*\$([\d,]+(?:\.\d+)?)/i);
+                const priceMatch = block.match(/s-item__price[^>]*>\s*(?:US\s*)?\$([\d,]+(?:\.\d+)?)/i);
                 const hrefMatch = block.match(/s-item__link[^>]*href="([^"]+)"/i);
                 if (!titleMatch || !priceMatch) continue;
                 const title = titleMatch[1].replace(/^New Listing/i, '').trim();
                 if (!title || /Shop on eBay/i.test(title)) continue;
                 const usdVal = Number(priceMatch[1].replace(/,/g, ''));
-                if (!Number.isFinite(usdVal) || usdVal <= 5) continue;
+                if (!Number.isFinite(usdVal) || usdVal <= 15) continue;
+                const priceNtd = Math.round(usdVal * usdRate);
+                if (!isRelevantHardwareListing(title, q, priceNtd, minPrice, maxPrice)) continue;
                 results.push({
                     platform: 'eBay (已成交)',
                     name: title,
                     price: `$${usdVal.toFixed(2)}`,
                     originalPrice: `$${usdVal.toFixed(2)}`,
                     currency: 'USD',
-                    priceNtd: Math.round(usdVal * usdRate),
+                    priceNtd,
                     exchangeRate: usdRate,
                     exchangeRateSource: rateInfo?.source || '參考匯率',
                     exchangeRateQuoteDate: rateInfo?.quoteDate || '',
@@ -184,25 +244,22 @@ async function fetchSoldListingsSupplement(keyword, requestedPlatforms = []) {
             const topicRegex = /contentRow-title[\s\S]*?<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g;
             let match;
             let count = 0;
-            while ((match = topicRegex.exec(html)) !== null && count < 10) {
+            while ((match = topicRegex.exec(html)) !== null && count < 12) {
                 count++;
                 const href = match[1];
                 const title = match[2].replace(/<[^>]+>/g, '').trim();
                 if (!title || !/已售出|已成交|售出/.test(title)) continue;
-                const priceMatch = title.match(/(?:\$|NT\$?)\s*(\d{3,6})/i) || title.match(/\b(\d{4,6})\b/);
-                if (!priceMatch) continue;
-                const price = Number(priceMatch[1]);
-                if (price >= 300 && price <= 250000) {
-                    results.push({
-                        platform: '滄者極限 (已成交)',
-                        name: title,
-                        price: `NT$ ${price.toLocaleString('en-US')}`,
-                        currency: 'TWD',
-                        condition: 'used',
-                        isSold: true,
-                        url: href.startsWith('http') ? href : `https://www.coolaler.com${href}`
-                    });
-                }
+                const price = extractRealisticSoldPrice(title, minPrice, maxPrice);
+                if (!price || !isRelevantHardwareListing(title, q, price, minPrice, maxPrice)) continue;
+                results.push({
+                    platform: '滄者極限 (已成交)',
+                    name: title,
+                    price: `NT$ ${price.toLocaleString('en-US')}`,
+                    currency: 'TWD',
+                    condition: 'used',
+                    isSold: true,
+                    url: href.startsWith('http') ? href : `https://www.coolaler.com${href}`
+                });
             }
         } catch (_) {}
     }
@@ -211,14 +268,14 @@ async function fetchSoldListingsSupplement(keyword, requestedPlatforms = []) {
 }
 
 const WATCHED_USED_TARGETS = [
-    { keyword: 'RTX 4060', category: 'gpu' },
-    { keyword: 'RTX 4070', category: 'gpu' },
-    { keyword: 'RTX 5070', category: 'gpu' },
-    { keyword: 'RTX 3080', category: 'gpu' },
-    { keyword: 'RX 9070 XT', category: 'gpu' },
-    { keyword: 'i5-13600K', category: 'cpu' },
-    { keyword: 'Ryzen 7 7800X3D', category: 'cpu' },
-    { keyword: 'DDR5 32GB', category: 'ram' }
+    { keyword: 'RTX 4060', category: 'gpu', minPrice: 5500, maxPrice: 13500, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'RTX 4070', category: 'gpu', minPrice: 10000, maxPrice: 22000, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'RTX 5070', category: 'gpu', minPrice: 14000, maxPrice: 28000, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'RTX 3080', category: 'gpu', minPrice: 7000, maxPrice: 17000, exclude: 'Ti 筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'RX 9070 XT', category: 'gpu', minPrice: 15000, maxPrice: 30000, exclude: '筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'i5-13600K', category: 'cpu', minPrice: 4000, maxPrice: 10500, exclude: '13600KF 套裝 主機 主機板 散熱器 風扇 空盒 故障' },
+    { keyword: 'Ryzen 7 7800X3D', category: 'cpu', minPrice: 8000, maxPrice: 16500, exclude: '套裝 主機 主機板 散熱器 風扇 空盒 故障' },
+    { keyword: 'DDR5 32GB', category: 'ram', minPrice: 1800, maxPrice: 6500, exclude: '筆電 SO-DIMM SODIMM ECC 伺服器 套裝 主機 散熱片 故障' }
 ];
 
 let isScheduledCrawlRunning = false;
@@ -229,16 +286,24 @@ async function runUsedPriceBackgroundCrawl() {
         await databaseReady;
         for (const target of WATCHED_USED_TARGETS) {
             try {
+                const priceBounds = { minPrice: target.minPrice, maxPrice: target.maxPrice };
                 const searchOut = await searchProductsWithMeta({
                     keyword: target.keyword,
-                    platforms: 'ruten,yahoo-auction,carousell'
+                    platforms: 'ruten,yahoo-auction,carousell',
+                    condition: 'used',
+                    precise: true,
+                    exclude: target.exclude
                 });
                 const baseItems = Array.isArray(searchOut?.data)
                     ? searchOut.data
                     : (Array.isArray(searchOut?.items) ? searchOut.items : []);
-                const soldItems = await fetchSoldListingsSupplement(target.keyword, ['ptt', 'ebay_sold', 'coolaler']);
+                const soldItems = await fetchSoldListingsSupplement(
+                    target.keyword,
+                    ['ptt', 'ebay_sold', 'coolaler'],
+                    priceBounds
+                );
                 const combined = [...baseItems, ...soldItems]
-                    .map(it => normalizeScrapedItemForHistory(it, target.keyword, target.category))
+                    .map(it => normalizeScrapedItemForHistory(it, target.keyword, target.category, priceBounds))
                     .filter(Boolean);
                 if (combined.length > 0) {
                     await db.saveUsedPriceHistoryBatch(combined);
