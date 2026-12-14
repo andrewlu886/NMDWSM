@@ -1531,7 +1531,6 @@
             }
         };
         window.NMDMarketHistory.setHandlers(marketHistoryHandlers);
-
         window.onload = async function() {
             const keyword = new URLSearchParams(window.location.search).get('keyword');
             const params = new URLSearchParams(window.location.search);
@@ -1576,7 +1575,6 @@ const precisionToggle = document.getElementById('precision-toggle');
         precisionToggle.addEventListener('change', updatePrecisionExcludeKeywords);
         document.getElementById('keyword-input').addEventListener('input', updatePrecisionExcludeKeywords);
         updatePrecisionExcludeKeywords();
-
         // 新品／二手切換：只改變可勾選的通路與後端篩選，勾選狀態保留，切回來時恢復。
         // 露天同時有新品與二手；其他購物通路只賣新品，PTT、旋轉拍賣、Yahoo 拍賣只收二手。
         const marketCondition = document.getElementById('market-condition');
