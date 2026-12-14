@@ -21,6 +21,7 @@ const db = require('./db.js');
 const { isBodyTooLarge, parseJsonBody } = require('./json-body');
 const { searchProductsWithMeta, searchProducts, marketChartFlags } = require('../src/services/search');
 const { rutenCondition } = require('../src/services/computer-product');
+const { HOMEPAGE_DISCOUNT_EXCLUSIONS } = require('../src/data/homepage-discount-exclusions');
 const { getRecommendationsWithMeta, getRecommendations } = require('../src/services/recommendation');
 const { DAY_MS: EXCHANGE_RATE_DAY_MS, getUsdNtdRate } = require('../src/services/exchange-rate');
 const {
@@ -206,6 +207,8 @@ const server = http.createServer(async(req, res) => {
                     success: true,
                     referencePrices,
                     valuationRules,
+                    // 折價幅度分析的型號選單不列這些型號（原價屋快照找不到完全相符的商品）；其他圖表與估價照常使用參考價。
+                    discountExclusions: HOMEPAGE_DISCOUNT_EXCLUSIONS.map(({ category, brand, model }) => ({ category, brand, model })),
                     data: { referencePrices, formulas }
                 });
             } catch (err) {

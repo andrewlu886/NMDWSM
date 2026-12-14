@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:46:32.107Z",
+ "generatedAt": "2026-12-14T06:27:06.962Z",
  "minimumSales": 3,
  "models": {
   "i512400": {
@@ -62,6 +62,18 @@
    "median": 6000,
    "count": 11
   },
+  "rtx3080": {
+   "median": 8950,
+   "count": 6
+  },
+  "rtx3080ti": {
+   "median": 13750,
+   "count": 6
+  },
+  "rtx3090": {
+   "median": 22000,
+   "count": 15
+  },
   "rtx4060": {
    "median": 7800,
    "count": 13
@@ -87,16 +99,16 @@
    "count": 6
   },
   "rtx5070": {
-   "median": 18750,
-   "count": 8
+   "median": 19000,
+   "count": 9
   },
   "rtx5070ti": {
    "median": 29500,
    "count": 5
   },
   "rtx5080": {
-   "median": 40000,
-   "count": 5
+   "median": 41500,
+   "count": 6
   },
   "ryzen33200g": {
    "median": 750,
@@ -109,6 +121,10 @@
   "ryzen53600": {
    "median": 1300,
    "count": 45
+  },
+  "ryzen55500gt": {
+   "median": 2500,
+   "count": 3
   },
   "ryzen55500x3d": {
    "median": 4500,

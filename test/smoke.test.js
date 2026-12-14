@@ -351,6 +351,41 @@ test('跑分教學只從首頁內容進入，不出現在導覽列', () => {
   assert.match(homepage, /href="\/benchmark-instructions\.html"[^>]*>[^<]*查看跑分教學/);
 });
 
+test('估價頁型號清單依型號、架構、記憶體由小到大分組排列', () => {
+  const { groupValuationModels } = require('../public/valuation-model-order');
+  const order = (category, names) => groupValuationModels(category, names.map(canonicalModel => ({ canonicalModel })))
+    .map(group => `${group.label}: ${group.items.map(item => item.canonicalModel).join(', ')}`);
+  assert.deepEqual(order('cpu', ['Ryzen 7 9800X3D', 'Core Ultra 7 265K', 'Core i5-14400F', 'Core i5-12400', 'Ryzen 5 7600X', 'Core i5-14400']), [
+    'Intel Core 第 12 代: Core i5-12400',
+    'Intel Core 第 14 代: Core i5-14400, Core i5-14400F',
+    'Intel Core Ultra 200S: Core Ultra 7 265K',
+    'AMD Ryzen 7000 系列: Ryzen 5 7600X',
+    'AMD Ryzen 9000 系列: Ryzen 7 9800X3D'
+  ]);
+  assert.deepEqual(order('gpu', ['RX 9060 XT', 'GIGABYTE RX9060XT GAMING OC 16G', 'Acer Nitro RX9060XT OC 8GB', 'MSI RTX3080TI GAMING X TRIO 12G', 'RTX 3080', 'RTX 4070 Ti Super', 'RTX 4070 Super']), [
+    'GeForce RTX 3080: RTX 3080',
+    'GeForce RTX 3080 Ti: MSI RTX3080TI GAMING X TRIO 12G',
+    'GeForce RTX 4070 SUPER: RTX 4070 Super',
+    'GeForce RTX 4070 Ti SUPER: RTX 4070 Ti Super',
+    'Radeon RX 9060 XT: RX 9060 XT, Acer Nitro RX9060XT OC 8GB, GIGABYTE RX9060XT GAMING OC 16G'
+  ]);
+  assert.deepEqual(order('motherboard', ['AMD AM5 B650', 'ASUS PRIME B550M-K WIFI', 'MSI PRO Z790-P WIFI', 'ASUS PRIME B760M-A D4-CSM', 'Intel LGA1700 B760', 'MSI PRO H810M-E']), [
+    'Intel LGA1700 · B760: Intel LGA1700 B760, ASUS PRIME B760M-A D4-CSM',
+    'Intel LGA1700 · Z790: MSI PRO Z790-P WIFI',
+    'Intel LGA1851 · H810: MSI PRO H810M-E',
+    'AMD AM4 · B550: ASUS PRIME B550M-K WIFI',
+    'AMD AM5 · B650: AMD AM5 B650'
+  ]);
+  assert.deepEqual(order('ram', ['Kingston FURY Beast 16GB DDR5-6000 CL30', 'ADATA 8GB DDR5-5600 CL46', 'ADATA 16GB DDR5-4800 CL40', 'Corsair 32GB (2x16GB) DDR5-6000 CL30']), [
+    'DDR5 · 8GB: ADATA 8GB DDR5-5600 CL46',
+    'DDR5 · 16GB: ADATA 16GB DDR5-4800 CL40, Kingston FURY Beast 16GB DDR5-6000 CL30',
+    'DDR5 · 32GB: Corsair 32GB (2x16GB) DDR5-6000 CL30'
+  ]);
+  const page = fs.readFileSync(path.join(projectRoot, 'public', 'valuation.html'), 'utf8');
+  assert.match(page, /id="model-list-toggle"[^>]*aria-controls="model-suggestions"/);
+  assert.ok(page.indexOf('valuation-model-order.js') < page.indexOf('valuation.js?'));
+});
+
 test('估價辨識區只顯示辨識到的型號', () => {
   const valuationPage = fs.readFileSync(path.join(projectRoot, 'public', 'valuation.html'), 'utf8');
   const detectedSection = valuationPage.match(
@@ -469,6 +504,25 @@ test('市價歷史快照可用現在的規則重新判斷露天商品', async ()
   assert.equal(response.status, 200);
   assert.deepEqual((await response.json()).conditions, ['used', 'new', 'excluded']);
   assert.equal((await jsonRequest('POST', '/api/ruten-condition', { names: 'x' })).status, 200);
+});
+
+test('首頁折價幅度分析不列原價屋快照查無的型號，參考價仍留給其他圖表與估價', async () => {
+  const response = await request('/api/charts/hardware-prices');
+  assert.equal(response.status, 200);
+  const body = await response.json();
+  const key = row => `${row.category}|${row.brand}|${row.model}`;
+  const excluded = new Set(body.discountExclusions.map(key));
+  assert.equal(excluded.size, 9);
+  for (const model of ['RTX3090 KINGPIN HYBRID GAMING', 'RTX3090 FTW3 ULTRA']) assert.ok(excluded.has(`gpu|EVGA|${model}`), model);
+  assert.ok(excluded.has('gpu|ZOTAC|RTX5080 SOLID CORE OC 20th Anniversary Edition'));
+  // Rows found in the snapshots stay in the menu.
+  for (const [brand, model] of [['ASUS', 'RTX3090-24G-EK'], ['GIGABYTE', 'AORUS RTX3090 MASTER 24G'], ['INNO3D', 'RTX3090 GAMING X3']]) {
+    assert.equal(excluded.has(`gpu|${brand}|${model}`), false, model);
+  }
+  // The reference prices themselves are kept for the price distribution chart and valuation.
+  assert.ok(body.referencePrices.some(row => key(row) === 'gpu|EVGA|RTX3090 KINGPIN HYBRID GAMING'));
+  const page = fs.readFileSync(path.join(projectRoot, 'public', 'index.html'), 'utf8');
+  assert.match(page, /discountExclusions\.has\(/);
 });
 
 test('智慧推薦結果不放 AI 解讀與條件調整按鈕', () => {

@@ -740,6 +740,8 @@
         const FALLBACK_PALETTE = ['#2563eb', '#e45756', '#f59e0b', '#10b981', '#8b5cf6', '#06b6d4', '#ec4899', '#64748b'];
 
         let dbReferencePrices = [];
+        // 伺服器指定不列在折價幅度分析選單的型號（「品類|品牌|型號」）。
+        let discountExclusions = new Set();
         let dbValuationRules = {};
         let currentDistMode = 'boxplot'; // 'boxplot' | 'range'
         let distChart = null;
@@ -1244,7 +1246,7 @@
         function populateDiscountModels() {
             const cat = discountCategorySelect.value;
             const candidates = dbReferencePrices
-                .filter(r => r.category === cat && r.offer_type === 'standalone')
+                .filter(r => r.category === cat && r.offer_type === 'standalone' && !discountExclusions.has(`${r.category}|${r.brand}|${r.model}`))
                 .sort((a, b) => Number(b.price_ntd) - Number(a.price_ntd));
 
             discountModelSelect.replaceChildren();
@@ -1480,6 +1482,7 @@
                 }
 
                 dbReferencePrices = payload.referencePrices;
+                discountExclusions = new Set((payload.discountExclusions || []).map(r => `${r.category}|${r.brand}|${r.model}`));
                 dbValuationRules = payload.valuationRules || {};
 
                 statusEl.style.display = 'none';

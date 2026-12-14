@@ -92,7 +92,10 @@
 
                     <div class="field full-width model-search-field">
                         <label for="model">完整型號</label>
-                        <input id="model" name="model" type="text" required maxlength="100" autocomplete="off" aria-autocomplete="list" aria-controls="model-suggestions" placeholder="例如：Intel Core Ultra 7 265K">
+                        <div class="model-input-wrap">
+                            <input id="model" name="model" type="text" required maxlength="100" autocomplete="off" aria-autocomplete="list" aria-controls="model-suggestions" placeholder="例如：Intel Core Ultra 7 265K">
+                            <button type="button" id="model-list-toggle" class="model-list-toggle" aria-label="展開已收錄型號清單" aria-expanded="false" aria-controls="model-suggestions">▼</button>
+                        </div>
                         <div id="model-suggestions" class="model-suggestions" role="listbox" hidden></div>
                         <span class="field-hint" id="model-hint">輸入至少 2 個字元即可搜尋型號，最多 100 字。</span>
                     </div>
@@ -163,7 +166,8 @@
     </main>
 
 <script src="./history-store.js?v=20261210-tabs"></script>
-    <script src="./valuation.js?v=20261210-history"></script>
+    <script src="./valuation-model-order.js?v=20261214-model-list"></script>
+    <script src="./valuation.js?v=20261214-model-list"></script>
     <script src="./market-history.js?v=20261210-tabs"></script>
     <script src="./chat-widget.js?v=20261004-recommend-chat-condition"></script>
 </body>

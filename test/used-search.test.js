@@ -194,8 +194,10 @@ test('a failed PTT refresh is never saved, and failures saved by older versions 
     assert.match((await failing('RTX 4060')).refreshError, /上游失敗/);
     assert.equal(fs.existsSync(file), false);
     fs.writeFileSync(file, JSON.stringify([['rtx 4060', { checkedAt: now - 1000, result: { items: [], refreshError: '舊版失敗' } }]]));
-    const lookup = createDailyPttSearch(async () => { calls++; return { items: [{ url: pttUrl }] }; }, { now: () => now, file });
-    assert.deepEqual((await lookup('RTX 4060')).items, [{ url: pttUrl }]);
+    // The article is dated by the same fixed clock, so the test does not age with the calendar.
+    const article = pttLink(now - DAY_MS);
+    const lookup = createDailyPttSearch(async () => { calls++; return { items: [{ url: article }] }; }, { now: () => now, file });
+    assert.deepEqual((await lookup('RTX 4060')).items, [{ url: article }]);
     assert.equal(calls, 2);
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });

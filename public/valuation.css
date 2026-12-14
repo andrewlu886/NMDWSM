@@ -225,6 +225,62 @@
     box-shadow: 0 16px 30px rgba(15, 23, 42, 0.16);
 }
 
+.model-input-wrap {
+    position: relative;
+}
+
+.field .model-input-wrap input {
+    padding-right: 48px;
+}
+
+.model-list-toggle {
+    position: absolute;
+    top: 50%;
+    right: 6px;
+    width: 36px;
+    height: 34px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--site-navy);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+
+.model-list-toggle:hover,
+.model-list-toggle:focus-visible {
+    outline: 0;
+    background: #eff6ff;
+}
+
+.model-list-toggle[aria-expanded="true"] {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.model-suggestions.is-full-list {
+    max-height: min(440px, 60vh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.model-suggestions.is-full-list .model-suggestion {
+    padding: 8px 13px;
+}
+
+.model-suggestion-group {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    margin: 0;
+    padding: 7px 13px;
+    border-bottom: 1px solid var(--site-border);
+    background: #f1f5f9;
+    color: var(--site-muted);
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
 .model-suggestion {
     display: flex;
     width: 100%;

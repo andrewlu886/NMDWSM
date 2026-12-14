@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const modelInput = document.getElementById('model');
     const modelIdInput = document.getElementById('model-id');
     const suggestions = document.getElementById('model-suggestions');
+    const modelListToggle = document.getElementById('model-list-toggle');
     const modelHint = document.getElementById('model-hint');
     const extensionField = document.getElementById('extension-field');
     const extensionSelect = document.getElementById('extension-registered');
@@ -29,6 +30,8 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
     const snapshotLabel = document.getElementById('valuation-snapshot');
     let searchTimer;
     let searchController;
+    let modelListController;
+    const modelListCache = {};
     let selectedModel = null;
     let resultRequestId = 0;
 
@@ -310,12 +313,105 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
     }
 
     function hideSuggestions() {
+        if (modelListController) modelListController.abort();
         suggestions.hidden = true;
+        suggestions.classList.remove('is-full-list');
+        modelListToggle.setAttribute('aria-expanded', 'false');
         suggestions.replaceChildren();
+    }
+
+    function chooseModel(item) {
+        modelInput.value = item.canonicalModel;
+        modelIdInput.value = item.id;
+        delete originalPriceInput.dataset.userEdited;
+        applyPrice(item);
+        showDetected(item);
+        hideSuggestions();
+    }
+
+    function suggestionButton(item, onSelect) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'model-suggestion';
+        button.setAttribute('role', 'option');
+        const title = document.createElement('strong');
+        title.textContent = item.canonicalModel.startsWith(item.manufacturer)
+            ? item.canonicalModel : `${item.manufacturer} ${item.canonicalModel}`;
+        const detail = document.createElement('span');
+        const price = item.referencePrice?.priceNtd ?? item.cpuPricing?.referencePriceNtd ?? item.gpuPricing?.launchPriceNtd;
+        detail.textContent = item.referencePrice?.basis === 'chipset_base' && item.referencePrice.productPriceNtd
+            ? `商品單買價 ${formatMoney(item.referencePrice.productPriceNtd)} · 估價基準價 ${formatMoney(price)}`
+            : `${item.series} · ${price == null ? '尚無參考價' : formatMoney(price)}${item.referencePrice?.basis === 'chipset_base' ? '（估價參考價）' : item.referencePrice?.basis === 'retail_fallback' ? '（使用商品價）' : ''}`;
+        button.append(title, detail);
+        button.addEventListener('click', () => onSelect(item));
+        return button;
+    }
+
+    // 從完整清單選取：清單資料不含保固，改用型號查詢取得同一筆的完整資料後再帶入。
+    async function chooseListedModel(item) {
+        const category = categoryInput.value;
+        hideSuggestions();
+        modelInput.value = item.canonicalModel;
+        try {
+            const params = new URLSearchParams({ category, q: item.canonicalModel, limit: '20' });
+            const response = await fetch(`/api/valuation/models?${params}`);
+            const result = await response.json();
+            if (category !== categoryInput.value || modelInput.value !== item.canonicalModel) return;
+            const detailed = response.ok && result.success && result.data.find(row => row.id === item.id);
+            if (detailed) {
+                clearAutoFilledPrice();
+                clearDetected();
+                updateCpuWarrantyControl(detailed.canonicalModel);
+                chooseModel(detailed);
+                return;
+            }
+        } catch {
+            // 查不到完整資料時，改走一般輸入流程。
+        }
+        modelInput.dispatchEvent(new Event('input', { bubbles: true }));
+    }
+
+    async function showModelList() {
+        const category = categoryInput.value;
+        if (searchController) searchController.abort();
+        window.clearTimeout(searchTimer);
+        if (modelListController) modelListController.abort();
+        modelListController = new AbortController();
+        const { signal } = modelListController;
+        suggestions.replaceChildren();
+        const loading = document.createElement('p');
+        loading.className = 'model-suggestion-empty';
+        loading.textContent = '正在載入已收錄型號…';
+        suggestions.appendChild(loading);
+        suggestions.classList.add('is-full-list');
+        suggestions.hidden = false;
+        modelListToggle.setAttribute('aria-expanded', 'true');
+        try {
+            if (!modelListCache[category]) {
+                const response = await fetch(`/api/valuation/model-options?category=${encodeURIComponent(category)}`, { signal });
+                const result = await response.json();
+                if (!response.ok || !result.success) throw new Error(result.message || '型號清單載入失敗');
+                modelListCache[category] = window.NMDValuationModelOrder.groupValuationModels(category, result.data);
+            }
+            if (signal.aborted || category !== categoryInput.value) return;
+            suggestions.replaceChildren();
+            modelListCache[category].forEach((group) => {
+                const heading = document.createElement('p');
+                heading.className = 'model-suggestion-group';
+                heading.textContent = group.label;
+                suggestions.appendChild(heading);
+                group.items.forEach(item => suggestions.appendChild(suggestionButton(item, chooseListedModel)));
+            });
+        } catch (error) {
+            if (error.name === 'AbortError') return;
+            loading.textContent = '型號清單暫時無法載入，仍可直接輸入型號搜尋。';
+        }
     }
 
     function renderSuggestions(items) {
         suggestions.replaceChildren();
+        suggestions.classList.remove('is-full-list');
+        modelListToggle.setAttribute('aria-expanded', 'false');
         if (!items.length) {
             const empty = document.createElement('p');
             empty.className = 'model-suggestion-empty';
@@ -324,30 +420,7 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
             suggestions.hidden = false;
             return;
         }
-        items.forEach((item) => {
-            const button = document.createElement('button');
-            button.type = 'button';
-            button.className = 'model-suggestion';
-            button.setAttribute('role', 'option');
-            const title = document.createElement('strong');
-            title.textContent = item.canonicalModel.startsWith(item.manufacturer)
-                ? item.canonicalModel : `${item.manufacturer} ${item.canonicalModel}`;
-            const detail = document.createElement('span');
-            const price = item.referencePrice?.priceNtd ?? item.cpuPricing?.referencePriceNtd ?? item.gpuPricing?.launchPriceNtd;
-            detail.textContent = item.referencePrice?.basis === 'chipset_base' && item.referencePrice.productPriceNtd
-                ? `商品單買價 ${formatMoney(item.referencePrice.productPriceNtd)} · 估價基準價 ${formatMoney(price)}`
-                : `${item.series} · ${price == null ? '尚無參考價' : formatMoney(price)}${item.referencePrice?.basis === 'chipset_base' ? '（估價參考價）' : item.referencePrice?.basis === 'retail_fallback' ? '（使用商品價）' : ''}`;
-            button.append(title, detail);
-            button.addEventListener('click', () => {
-                modelInput.value = item.canonicalModel;
-                modelIdInput.value = item.id;
-                delete originalPriceInput.dataset.userEdited;
-                applyPrice(item);
-                showDetected(item);
-                hideSuggestions();
-            });
-            suggestions.appendChild(button);
-        });
+        items.forEach(item => suggestions.appendChild(suggestionButton(item, chooseModel)));
         suggestions.hidden = false;
     }
 
@@ -414,6 +487,22 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
         scheduleSearch();
     });
     modelInput.addEventListener('focus', scheduleSearch);
+    modelListToggle.addEventListener('click', () => {
+        if (suggestions.classList.contains('is-full-list') && !suggestions.hidden) hideSuggestions();
+        else showModelList();
+    });
+    function closeSuggestionsByKey(event) {
+        if (event.key !== 'Escape') return;
+        window.clearTimeout(searchTimer);
+        if (searchController) searchController.abort();
+        hideSuggestions();
+    }
+    suggestions.addEventListener('keydown', (event) => {
+        // 先把焦點移回輸入框（會排定一次搜尋），再一併取消。
+        if (event.key === 'Escape') modelInput.focus();
+        closeSuggestionsByKey(event);
+    });
+    modelInput.addEventListener('keydown', closeSuggestionsByKey);
     originalPriceInput.addEventListener('input', () => {
         delete originalPriceInput.dataset.autoFilled;
         originalPriceInput.dataset.userEdited = 'true';
