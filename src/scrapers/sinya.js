@@ -10,7 +10,8 @@ async function scrape(keyword) {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
         'Referer': 'https://www.sinya.com.tw/'
       },
-      timeout: 5000
+      // The first search for a keyword can take Sinya 12–14 s; a repeat answers in under a second.
+      timeout: 15000
     });
 
     const results = [];

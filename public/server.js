@@ -22,6 +22,8 @@ const { isBodyTooLarge, parseJsonBody } = require('./json-body');
 const { searchProductsWithMeta, searchProducts, marketChartFlags } = require('../src/services/search');
 const { rutenCondition } = require('../src/services/computer-product');
 const { HOMEPAGE_DISCOUNT_EXCLUSIONS } = require('../src/data/homepage-discount-exclusions');
+const { judgeListing } = require('../src/services/used-price-archive');
+const { loadUsedPriceReferences } = require('../src/services/used-price-references');
 const { getRecommendationsWithMeta, getRecommendations } = require('../src/services/recommendation');
 const { DAY_MS: EXCHANGE_RATE_DAY_MS, getUsdNtdRate } = require('../src/services/exchange-rate');
 const {
@@ -127,33 +129,15 @@ function extractRealisticSoldPrice(title, minPrice = 1000, maxPrice = 150000) {
     return null;
 }
 
-function normalizeScrapedItemForHistory(item, keyword, category = 'general', priceBounds = {}) {
-    if (!item) return null;
-    const priceNtd = item.currency === 'USD'
-        ? Number(item.priceNtd)
-        : Number(String(item.price ?? '').replace(/[^\d.]/g, ''));
-    if (!Number.isFinite(priceNtd) || priceNtd <= 0) return null;
-
-    const minPrice = Number(priceBounds.minPrice) || 800;
-    const maxPrice = Number(priceBounds.maxPrice) || 150000;
-    const productName = String(item.name || '').trim();
-    if (!isRelevantHardwareListing(productName, keyword, priceNtd, minPrice, maxPrice)) {
-        return null;
-    }
-
-    const isSold = Boolean(
-        item.isSold || /已成交|已售出|成交/.test(`${item.platform || ''}${productName}`)
-    );
-    return {
-        keyword: String(keyword || '').trim(),
-        category: String(category || 'general').trim(),
-        platform: String(item.platform || '未知通路').trim(),
-        productName,
-        priceNtd: Math.round(priceNtd),
-        isSold,
-        salesCount: Number(item.sales || 0) || 0,
-        url: String(item.url || '').trim()
-    };
+// The used price history keeps only what the archive rules accept (src/services/used-price-archive.js): one item at
+// one explicit NT$ price, used by evidence in the item itself, of the searched model, its price judged only by
+// earlier sales of the same SKU. Listings found again refresh their record instead of adding rows.
+function archiveUsedListings(items, keyword, category) {
+    const { references, skuOf } = loadUsedPriceReferences();
+    const observedAt = new Date().toISOString();
+    const judged = (Array.isArray(items) ? items : [])
+        .map(item => judgeListing(item, keyword, { references, observedAt, skuOf }));
+    return db.recordUsedPriceObservations(judged, observedAt, { category });
 }
 
 async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], priceBounds = {}) {
@@ -303,12 +287,7 @@ async function runUsedPriceBackgroundCrawl() {
                     ['ptt', 'ebay_sold', 'coolaler'],
                     priceBounds
                 );
-                const combined = [...baseItems, ...soldItems]
-                    .map(it => normalizeScrapedItemForHistory(it, target.keyword, target.category, priceBounds))
-                    .filter(Boolean);
-                if (combined.length > 0) {
-                    await db.saveUsedPriceHistoryBatch(combined);
-                }
+                await archiveUsedListings([...baseItems, ...soldItems], target.keyword, target.category);
             } catch (itemErr) {
                 console.warn(`[定時爬蟲] ${target.keyword} 略過: ${itemErr.message}`);
             }
@@ -835,15 +814,9 @@ const server = http.createServer(async(req, res) => {
             else if (Array.isArray(result.items)) result.items = mergedItems;
             else result.items = mergedItems;
 
-            const archiveRows = mergedItems
-                .filter(it => it && (it.condition === 'used' || it.isSold || /露天|拍賣|旋轉|PTT|eBay.*成交|滄者/i.test(String(it.platform || ''))))
-                .map(it => normalizeScrapedItemForHistory(it, keyword, 'general'))
-                .filter(Boolean);
-            if (archiveRows.length > 0) {
-                db.saveUsedPriceHistoryBatch(archiveRows).catch(() => {});
-            }
-
             sendJson(res, 200, { success: true, ...result });
+            // Judged after the reply is sent, so archiving never delays the search.
+            setImmediate(() => archiveUsedListings(mergedItems, keyword).catch(() => {}));
             return;
         } catch (error) {
             console.error('❌ API 市價查詢發生錯誤:', error);

@@ -11,6 +11,7 @@ const {
   intelCpuPricingModels
 } = require('../src/data/hardware-catalog');
 const { valuationFormulaRules } = require('../src/data/valuation-formulas');
+const { recordObservation, groupEntities } = require('../src/services/used-price-archive');
 
 const DB_PATH = process.env.DB_PATH || path.join(__dirname, 'nmdwsm.db');
 let db = null;
@@ -133,13 +134,42 @@ function initDatabase() {
           ON used_price_history(keyword, recorded_at);
         CREATE INDEX IF NOT EXISTS idx_used_price_sold
           ON used_price_history(is_sold, recorded_at);
+
+        CREATE TABLE IF NOT EXISTS used_price_events (
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          identity TEXT NOT NULL,
+          observed_at TEXT NOT NULL,
+          status TEXT NOT NULL,
+          price_ntd INTEGER,
+          sale_state TEXT,
+          price_judged INTEGER,
+          reason TEXT
+        );
+        CREATE INDEX IF NOT EXISTS idx_used_price_events_identity
+          ON used_price_events(identity, observed_at);
       `, (initErr) => {
         if (initErr) return reject(initErr);
 
-        seedHardwareCatalog().then(() => resolve(db)).catch(reject);
+        migrateUsedPriceHistory().then(seedHardwareCatalog).then(() => resolve(db)).catch(reject);
       });
     });
   });
+}
+
+// One row per listing for the used price archive (src/services/used-price-archive.js): the listing's identity, the
+// model it was filed under, whether a same-SKU reference judged its price, and when it was first and last seen.
+// Rows written before these columns existed keep identity NULL and stay out of the statistics.
+const USED_PRICE_COLUMNS = [
+  ['identity', 'TEXT'], ['model_key', 'TEXT'], ['sku', 'TEXT'], ['keywords', 'TEXT'], ['sale_state', 'TEXT'],
+  ['price_judged', 'INTEGER NOT NULL DEFAULT 0'], ['status', 'TEXT'], ['first_seen', 'TEXT'], ['last_seen', 'TEXT']
+];
+
+async function migrateUsedPriceHistory() {
+  const existing = new Set((await runQuery('PRAGMA table_info(used_price_history)')).map(column => column.name));
+  for (const [name, type] of USED_PRICE_COLUMNS) {
+    if (!existing.has(name)) await runUpdate(`ALTER TABLE used_price_history ADD COLUMN ${name} ${type}`);
+  }
+  await runUpdate('CREATE UNIQUE INDEX IF NOT EXISTS idx_used_price_identity ON used_price_history(identity) WHERE identity IS NOT NULL');
 }
 
 function runQuery(sql, params = []) {
@@ -739,6 +769,69 @@ function saveUsedPriceHistoryBatch(rows = []) {
   });
 }
 
+const usedPriceRecord = row => ({
+  ...row,
+  identity: row.identity,
+  status: row.status,
+  listedPrice: row.price_ntd,
+  saleState: row.sale_state,
+  priceJudged: Boolean(row.price_judged),
+  productName: row.product_name,
+  keywords: (() => { try { return JSON.parse(row.keywords || '[]'); } catch { return []; } })(),
+  firstSeen: row.first_seen,
+  lastSeen: row.last_seen,
+  events: []
+});
+
+async function recordUsedPriceObservation(judged, observedAt, category) {
+  const existing = await runQueryOne('SELECT * FROM used_price_history WHERE identity = ?', [judged.identity]);
+  const records = new Map(existing ? [[judged.identity, usedPriceRecord(existing)]] : []);
+  const result = recordObservation(records, judged, observedAt);
+  const record = records.get(judged.identity);
+  if (result === 'inserted') {
+    const row = judged.row;
+    await runUpdate(`INSERT INTO used_price_history
+      (keyword, category, platform, product_name, price_ntd, is_sold, sales_count, url, recorded_at,
+       identity, model_key, sku, keywords, sale_state, price_judged, status, first_seen, last_seen)
+      VALUES (?, ?, ?, ?, ?, ?, 0, ?, ?, ?, ?, ?, ?, ?, ?, 'stored', ?, ?)`, [
+      row.keyword, row.category || category || 'general', row.platform || '未知通路', row.productName, row.listedPrice,
+      row.saleState === 'sold' ? 1 : 0, row.url, record.lastSeen, row.identity, row.modelKey, row.sku,
+      JSON.stringify(record.keywords), row.saleState, row.priceJudged ? 1 : 0, record.firstSeen, record.lastSeen
+    ]);
+  } else if (result === 'changed' || result === 'touched') {
+    await runUpdate(`UPDATE used_price_history SET product_name = ?, price_ntd = ?, is_sold = ?, sale_state = ?,
+      price_judged = ?, status = ?, keywords = ?, last_seen = ?, recorded_at = ? WHERE identity = ?`, [
+      record.productName, record.listedPrice, record.saleState === 'sold' ? 1 : 0, record.saleState,
+      record.priceJudged ? 1 : 0, record.status, JSON.stringify(record.keywords), record.lastSeen, record.lastSeen, record.identity
+    ]);
+  }
+  for (const event of record?.events || []) {
+    await runUpdate(`INSERT INTO used_price_events (identity, observed_at, status, price_ntd, sale_state, price_judged, reason)
+      VALUES (?, ?, ?, ?, ?, ?, ?)`, [
+      record.identity, event.at, event.status, event.listedPrice ?? null, event.saleState ?? null,
+      event.priceJudged == null ? null : (event.priceJudged ? 1 : 0), event.reason ?? null
+    ]);
+  }
+  return result;
+}
+
+// Records judgeListing results (stored or waiting for review; refusals are not observations of the listing) one
+// at a time, so two searches finding the same listing never race each other.
+let usedPriceQueue = Promise.resolve();
+function recordUsedPriceObservations(judgedList = [], observedAt = new Date().toISOString(), { category } = {}) {
+  const run = usedPriceQueue.then(async () => {
+    const counts = { inserted: 0, changed: 0, touched: 0, stale: 0, skipped: 0 };
+    if (!db) return counts;
+    for (const judged of judgedList) {
+      if (!judged?.identity || judged.decision === 'reject') continue;
+      counts[await recordUsedPriceObservation(judged, observedAt, category)]++;
+    }
+    return counts;
+  });
+  usedPriceQueue = run.catch(() => {});
+  return run;
+}
+
 function getUsedPriceHistoryByKeyword(keyword, limit = 120) {
   return new Promise((resolve) => {
     if (!db) return resolve([]);
@@ -754,33 +847,50 @@ function getUsedPriceHistoryByKeyword(keyword, limit = 120) {
   });
 }
 
+// Per model and sale state, only listings the archive stored with a price judged by same-SKU sales count; stored
+// but unjudged ones are reported apart as unjudged_count. A suspected duplicate (the same card at the same price on
+// another site) is counted once, and listings under review or written before the archive rules (identity NULL)
+// count nowhere. Each row keeps the fields the endpoint always returned, plus model_key and unjudged_count.
 function getUsedAndSoldMarketSummary() {
   return new Promise((resolve) => {
-    if (!db) return resolve({ usedSummary: [], soldSummary: [], latestRecordedAt: null });
+    const empty = { usedSummary: [], soldSummary: [], latestRecordedAt: null };
+    if (!db) return resolve(empty);
     db.all(
-      `SELECT
-         keyword,
-         category,
-         is_sold,
-         COUNT(*) AS sample_count,
-         MIN(price_ntd) AS min_ntd,
-         ROUND(AVG(price_ntd)) AS avg_ntd,
-         MAX(price_ntd) AS max_ntd,
-         MAX(recorded_at) AS latest_recorded_at
+      `SELECT identity, keyword, category, model_key, is_sold, price_ntd, price_judged, platform, product_name, url,
+         first_seen, last_seen, status
        FROM used_price_history
-       WHERE price_ntd > 0
-       GROUP BY LOWER(keyword), is_sold`,
+       WHERE identity IS NOT NULL AND status = 'stored' AND price_ntd > 0`,
       [],
       (err, rows) => {
-        if (err || !Array.isArray(rows)) {
-          return resolve({ usedSummary: [], soldSummary: [], latestRecordedAt: null });
+        if (err || !Array.isArray(rows)) return resolve(empty);
+        const records = new Map(rows.map(row => [row.identity, {
+          ...row, modelKey: row.model_key, listedPrice: row.price_ntd, productName: row.product_name, firstSeen: row.first_seen
+        }]));
+        const groups = new Map();
+        for (const row of groupEntities(records).entities) {
+          const key = `${row.model_key}|${row.is_sold}`;
+          if (!groups.has(key)) groups.set(key, []);
+          groups.get(key).push(row);
         }
-        const usedSummary = rows.filter((r) => Number(r.is_sold) === 0);
-        const soldSummary = rows.filter((r) => Number(r.is_sold) === 1);
-        const timestamps = rows.map((r) => r.latest_recorded_at).filter(Boolean).sort();
+        const summary = [...groups.values()].map(group => {
+          const judged = group.filter(row => row.price_judged).map(row => row.price_ntd);
+          return {
+            keyword: group.map(row => row.keyword).sort()[0],
+            category: group.map(row => row.category).sort()[0],
+            model_key: group[0].model_key,
+            is_sold: group[0].is_sold,
+            sample_count: judged.length,
+            min_ntd: judged.length ? Math.min(...judged) : null,
+            avg_ntd: judged.length ? Math.round(judged.reduce((sum, price) => sum + price, 0) / judged.length) : null,
+            max_ntd: judged.length ? Math.max(...judged) : null,
+            unjudged_count: group.length - judged.length,
+            latest_recorded_at: group.map(row => row.last_seen).sort().at(-1)
+          };
+        }).filter(row => row.sample_count > 0);
+        const timestamps = rows.map(row => row.last_seen).filter(Boolean).sort();
         resolve({
-          usedSummary,
-          soldSummary,
+          usedSummary: summary.filter(row => Number(row.is_sold) === 0),
+          soldSummary: summary.filter(row => Number(row.is_sold) === 1),
           latestRecordedAt: timestamps.length ? timestamps[timestamps.length - 1] : null
         });
       }
@@ -799,6 +909,7 @@ module.exports = {
   getValuationFormulaConfig,
   normalizeHardwareText,
   saveUsedPriceHistoryBatch,
+  recordUsedPriceObservations,
   getUsedPriceHistoryByKeyword,
   getUsedAndSoldMarketSummary
 };

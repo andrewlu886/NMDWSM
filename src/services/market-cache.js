@@ -4,15 +4,22 @@ const { scrapePlatforms, PLATFORM_IDS } = require('../scrapers');
 const { normalizeSearchKeyword } = require('../utils/search-keyword');
 
 const DAY_MS = 24 * 60 * 60 * 1000;
+// A store that failed (timeout, retired API) leaves a '錯誤: 取得失敗' item; that result is retried after
+// this much instead of keeping the store's listings out for a whole day.
+const RETRY_MS = 10 * 60 * 1000;
 const CACHE_SCHEMA_VERSION = 8;
 const DEFAULT_CACHE_PATH = path.join(__dirname, '../../.cache/market-search-cache.json');
+
+const hasFailedStore = products => products.some(item => /^錯誤[:：]/.test(String(item?.name || '')));
 
 function createMarketCache({
   scrape = scrapePlatforms,
   ttlMs = DAY_MS,
+  retryMs = RETRY_MS,
   cachePath = DEFAULT_CACHE_PATH,
   now = Date.now
 } = {}) {
+  const lifetime = entry => (hasFailedStore(entry.products) ? Math.min(retryMs, ttlMs) : ttlMs);
   const entries = new Map();
   const inFlight = new Map();
 
@@ -47,10 +54,10 @@ function createMarketCache({
     const cachedEntry = entries.get(key);
     const timestamp = now();
 
-    if (!options.forceRefresh && cachedEntry && timestamp - cachedEntry.updatedAt < ttlMs) {
+    if (!options.forceRefresh && cachedEntry && timestamp - cachedEntry.updatedAt < lifetime(cachedEntry)) {
       return {
         products: cachedEntry.products,
-        meta: { cached: true, updatedAt: cachedEntry.updatedAt, nextUpdateAt: cachedEntry.updatedAt + ttlMs }
+        meta: { cached: true, updatedAt: cachedEntry.updatedAt, nextUpdateAt: cachedEntry.updatedAt + lifetime(cachedEntry) }
       };
     }
 
@@ -68,7 +75,7 @@ function createMarketCache({
         persist();
         return {
           products: entry.products,
-          meta: { cached: false, updatedAt: entry.updatedAt, nextUpdateAt: entry.updatedAt + ttlMs }
+          meta: { cached: false, updatedAt: entry.updatedAt, nextUpdateAt: entry.updatedAt + lifetime(entry) }
         };
       } catch (error) {
         if (cachedEntry) {
@@ -78,7 +85,7 @@ function createMarketCache({
               cached: true,
               stale: true,
               updatedAt: cachedEntry.updatedAt,
-              nextUpdateAt: cachedEntry.updatedAt + ttlMs
+              nextUpdateAt: cachedEntry.updatedAt + lifetime(cachedEntry)
             }
           };
         }

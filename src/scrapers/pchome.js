@@ -1,9 +1,10 @@
 const axios = require('axios');
 
+// PChome retired search v3.3 (every query answers 404 since 2026-12); v4.3 lists products under `Prods`.
 async function scrape(keyword) {
   try {
     console.log(`[PChome] 正在透過 API 搜尋: ${keyword}`);
-    const apiUrl = `https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=${encodeURIComponent(keyword)}&page=1&sort=rnk/dc`;
+    const apiUrl = `https://ecshweb.pchome.com.tw/search/v4.3/all/results?q=${encodeURIComponent(keyword)}&page=1&pageCount=40`;
     const response = await axios.get(apiUrl, {
       headers: {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
@@ -14,10 +15,10 @@ async function scrape(keyword) {
     });
 
     const results = [];
-    const products = response.data.prods || [];
+    const products = response.data.Prods || response.data.prods || [];
     products.forEach((item) => {
-      const itemName = item.name || item.Name;
-      const itemPrice = item.price || item.Price;
+      const itemName = item.Name || item.name;
+      const itemPrice = item.Price || item.price;
       const itemId = item.Id || item.id;
       results.push({
         platform: 'PChome',
@@ -25,7 +26,7 @@ async function scrape(keyword) {
         price: itemPrice ? itemPrice.toLocaleString() : '請至官網確認',
         url: itemId
           ? `https://24h.pchome.com.tw/prod/${itemId}`
-          : `https://ecshweb.pchome.com.tw/search/v3.3/?q=${encodeURIComponent(keyword)}`
+          : `https://24h.pchome.com.tw/search/?q=${encodeURIComponent(keyword)}`
       });
     });
 
@@ -33,7 +34,8 @@ async function scrape(keyword) {
     return results.slice(0, 99);
   } catch (error) {
     console.error(`PChome 爬蟲失敗: ${error.message}`);
-    return [];
+    // Marked like the other stores' failures, so the market cache retries soon instead of keeping no PChome results.
+    return [{ platform: 'PChome', name: '錯誤: 取得失敗 (API 異常)', price: 'N/A', url: 'https://24h.pchome.com.tw/' }];
   }
 }
 

@@ -559,6 +559,54 @@ test('市價快取在 24 小時內重用資料，過期後更新並保存至磁�
   }
 });
 
+test('市價快取遇到通路取得失敗時 10 分鐘後重抓，不會整天缺少該通路', async () => {
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'nmdwsm-market-cache-retry-'));
+  const cachePath = path.join(directory, 'cache.json');
+  let timestamp = 1_800_000_000_000;
+  let scrapeCount = 0;
+  const scrape = async () => (++scrapeCount === 1
+    ? [{ platform: 'PChome', name: '商品 A', price: '1000' }, { platform: '欣亞', name: '錯誤: 取得失敗 (API 異常)', price: 'N/A' }]
+    : [{ platform: 'PChome', name: '商品 A', price: '1000' }, { platform: '欣亞', name: '商品 B', price: '1200' }]);
+
+  try {
+    const cache = createMarketCache({ cachePath, now: () => timestamp, scrape });
+    const failed = await cache.get('i5-12400F', ['sinya', 'pchome']);
+    assert.equal(failed.meta.nextUpdateAt, timestamp + 10 * 60 * 1000);
+    timestamp += 9 * 60 * 1000;
+    assert.equal((await cache.get('i5-12400F', ['sinya', 'pchome'])).meta.cached, true);
+    timestamp += 2 * 60 * 1000;
+    const retried = await cache.get('i5-12400F', ['sinya', 'pchome']);
+    assert.equal(retried.meta.cached, false);
+    assert.deepEqual(retried.products.map(item => item.name), ['商品 A', '商品 B']);
+    // A complete result is kept for the whole day again.
+    assert.equal(retried.meta.nextUpdateAt, timestamp + DAY_MS);
+    assert.equal(scrapeCount, 2);
+  } finally {
+    fs.rmSync(directory, { recursive: true, force: true });
+  }
+});
+
+test('PChome 改用搜尋 v4.3，失敗時標示取得失敗', async () => {
+  const axios = require('axios');
+  const original = axios.get;
+  const pchome = require('../src/scrapers/pchome');
+  try {
+    let requested;
+    axios.get = async url => {
+      requested = url;
+      return { data: { TotalRows: 1, Prods: [{ Id: 'DRAI7T-A900JVS3L', Name: 'Intel i5-12400F', Price: 4590 }] } };
+    };
+    assert.deepEqual(await pchome.scrape('i5-12400F'), [{ platform: 'PChome', name: 'Intel i5-12400F', price: '4,590', url: 'https://24h.pchome.com.tw/prod/DRAI7T-A900JVS3L' }]);
+    assert.match(requested, /\/search\/v4\.3\/all\/results\?q=i5-12400F&/);
+    axios.get = async () => ({ data: { TotalRows: 0, Prods: [] } });
+    assert.deepEqual(await pchome.scrape('不存在的商品'), []);
+    axios.get = async () => { throw new Error('Request failed with status code 404'); };
+    assert.match((await pchome.scrape('i5-12400F'))[0].name, /^錯誤: 取得失敗/);
+  } finally {
+    axios.get = original;
+  }
+});
+
 test('市價快取版本更新後不會沿用舊版錯誤價格', async () => {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'nmdwsm-market-cache-version-'));
   const cachePath = path.join(directory, 'cache.json');
