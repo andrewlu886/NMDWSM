@@ -20,6 +20,7 @@
     "ai:setup": "node scripts/setup-ai-gateway.js",
     "ai:gateway": "node scripts/ai-gateway.js",
     "valuation:sync-deals": "node scripts/used-sales/sync-to-valuation-deals.js",
+    "used-sales:import-fb": "node scripts/used-sales/import-fb-reviewed.js",
     "test:ai": "node --test test/ollama-remote.test.js test/stage-budget.test.js test/image-feature-api.test.js"
   },
   "dependencies": {
