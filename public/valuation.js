@@ -51,7 +51,7 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
     const fieldExamples = {
         cpu: { model: '例如：Intel Core i5 14400' },
         gpu: { model: '例如：GIGABYTE AORUS RTX5070 MASTER 12G' },
-        motherboard: { model: '例如：AMD AM5 B650' },
+        motherboard: { model: '例如：ASUS TUF GAMING B650-PLUS WIFI' },
         ram: { model: '例如：Kingston Fury Beast DDR5-6000 32GB' }
     };
 
@@ -156,6 +156,7 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
     function applyPrice(item) {
         if (item.referencePrice) {
             const price = item.referencePrice;
+            originalPriceInput.required = categoryInput.value !== 'gpu';
             originalPriceInput.value = price.priceNtd;
             originalPriceInput.dataset.autoFilled = 'reference';
             originalPriceLabel.textContent = price.basis === 'chipset_base'
@@ -176,7 +177,8 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
             return true;
         }
         clearAutoFilledPrice();
-        originalPriceHint.textContent = '此型號尚未收錄價格，請手動輸入。';
+        originalPriceInput.required = true;
+        originalPriceHint.textContent = '此型號尚未收錄新品參考價，請手動輸入。';
         return false;
     }
 
@@ -233,7 +235,7 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
                 : '已套用 NVIDIA RTX 50 公式。'}（k=${result.calculation.k}，g=${result.calculation.warrantyRate}${result.calculation.estimatedWarrantyRate ? '，此保固係數為推算值' : ''}）；過保後不再增加衰減。`
             : '';
         document.getElementById('result-note').textContent =
-            [result.fallbackReason, nvidiaNote,
+            [result.aiReview?.userSummary, result.fallbackReason, nvidiaNote,
                 payload.category === 'ram' ? '' : result.warranty.note]
                 .filter(Boolean).join(' ');
     }
@@ -247,6 +249,7 @@ const warrantyMonthsField = document.getElementById('warranty-months-field');
                 canonicalModel: result.hardware.canonicalModel
             },
             warranty: result.warranty,
+            aiReview: result.aiReview,
             fallbackReason: result.fallbackReason,
             calculation: result.calculation,
             estimatedModelProfile: result.estimatedModelProfile,

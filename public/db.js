@@ -3,6 +3,8 @@ const fs = require('fs');
 const path = require('path');
 const { seedImportedReferencePrices } = require('../src/data/imported-reference-prices');
 const { seedScreenshotReferencePrices } = require('../src/data/screenshot-reference-prices');
+const { seedUnifiedHardwareCatalog } = require('../src/data/unified-hardware-catalog');
+const { extractHardwareTaxonomy } = require('../src/services/hardware-taxonomy');
 const {
   hardwareModels,
   brandAliases,
@@ -34,6 +36,7 @@ function initDatabase() {
           normalized_model TEXT NOT NULL,
           series TEXT NOT NULL,
           release_year INTEGER,
+          is_selectable INTEGER NOT NULL DEFAULT 1,
           UNIQUE(category, normalized_model)
         );
 
@@ -101,6 +104,26 @@ function initDatabase() {
           updated_at TEXT NOT NULL
         );
 
+        CREATE TABLE IF NOT EXISTS valuation_market_deals (
+          id INTEGER PRIMARY KEY,
+          hardware_model_id INTEGER NOT NULL REFERENCES hardware_models(id) ON DELETE CASCADE,
+          elapsed_months REAL NOT NULL CHECK(elapsed_months >= 0),
+          price REAL NOT NULL CHECK(price > 0),
+          launch_price REAL CHECK(launch_price > 0),
+          sold_at TEXT,
+          source TEXT NOT NULL DEFAULT 'sale',
+          valid INTEGER NOT NULL DEFAULT 1,
+          external_key TEXT,
+          elapsed_source TEXT,
+          price_type TEXT,
+          sample_weight REAL NOT NULL DEFAULT 1.0
+        );
+        CREATE INDEX IF NOT EXISTS idx_valuation_deals ON valuation_market_deals(hardware_model_id, sold_at);
+        CREATE UNIQUE INDEX IF NOT EXISTS idx_valuation_benchmark
+          ON valuation_market_deals(hardware_model_id, elapsed_months) WHERE source = 'amd_workbook';
+        CREATE UNIQUE INDEX IF NOT EXISTS idx_valuation_deals_external_key
+          ON valuation_market_deals(external_key) WHERE external_key IS NOT NULL;
+
         CREATE TABLE IF NOT EXISTS exchange_rates (
           currency_pair TEXT PRIMARY KEY,
           rate REAL NOT NULL CHECK (rate > 0),
@@ -150,7 +173,11 @@ function initDatabase() {
       `, (initErr) => {
         if (initErr) return reject(initErr);
 
-        migrateUsedPriceHistory().then(seedHardwareCatalog).then(() => resolve(db)).catch(reject);
+        migrateUsedPriceHistory()
+          .then(migrateHardwareAndValuationTables)
+          .then(seedHardwareCatalog)
+          .then(() => resolve(db))
+          .catch(reject);
       });
     });
   });
@@ -170,6 +197,29 @@ async function migrateUsedPriceHistory() {
     if (!existing.has(name)) await runUpdate(`ALTER TABLE used_price_history ADD COLUMN ${name} ${type}`);
   }
   await runUpdate('CREATE UNIQUE INDEX IF NOT EXISTS idx_used_price_identity ON used_price_history(identity) WHERE identity IS NOT NULL');
+}
+
+const VALUATION_DEAL_EXTRA_COLUMNS = [
+  ['external_key', 'TEXT'],
+  ['elapsed_source', 'TEXT'],
+  ['price_type', 'TEXT'],
+  ['sample_weight', 'REAL NOT NULL DEFAULT 1.0']
+];
+
+async function migrateHardwareAndValuationTables() {
+  const hmCols = new Set((await runQuery('PRAGMA table_info(hardware_models)')).map(column => column.name));
+  if (!hmCols.has('is_selectable')) {
+    await runUpdate('ALTER TABLE hardware_models ADD COLUMN is_selectable INTEGER NOT NULL DEFAULT 1');
+  }
+  const dealCols = new Set((await runQuery('PRAGMA table_info(valuation_market_deals)')).map(column => column.name));
+  for (const [name, type] of VALUATION_DEAL_EXTRA_COLUMNS) {
+    if (!dealCols.has(name)) {
+      await runUpdate(`ALTER TABLE valuation_market_deals ADD COLUMN ${name} ${type}`);
+    }
+  }
+  await runUpdate(
+    'CREATE UNIQUE INDEX IF NOT EXISTS idx_valuation_deals_external_key ON valuation_market_deals(external_key) WHERE external_key IS NOT NULL'
+  );
 }
 
 function runQuery(sql, params = []) {
@@ -419,6 +469,16 @@ async function seedHardwareCatalog() {
 
     await seedImportedReferencePrices(runUpdate);
     await seedScreenshotReferencePrices(runUpdate, runQueryOne);
+    await seedUnifiedHardwareCatalog(runUpdate, runQueryOne);
+    for (const [model, ...prices] of require('../src/data/valuation-benchmarks')) {
+      for (const [index, price] of prices.entries()) {
+        await runUpdate(`INSERT OR IGNORE INTO valuation_market_deals
+          (hardware_model_id, elapsed_months, price, source)
+          SELECT id, ?, ?, 'amd_workbook' FROM hardware_models
+          WHERE category = 'gpu' AND normalized_model = ?`,
+        [(index + 1) * 12, price, normalizeHardwareText(model)]);
+      }
+    }
     await runUpdate('COMMIT');
   } catch (error) {
     await runUpdate('ROLLBACK');
@@ -444,7 +504,8 @@ function formatModel(row) {
     manufacturer: row.manufacturer,
     canonicalModel: row.canonical_model,
     series: row.series,
-    releaseYear: row.release_year
+    releaseYear: row.release_year,
+    isSelectable: row.is_selectable === undefined ? true : Boolean(row.is_selectable)
   };
 }
 
@@ -625,12 +686,13 @@ async function resolveWarranty({ category, brand, model, elapsedMonths = 0, exte
 }
 
 const HardwareCatalog = {
-  async listModels({ category }) {
+  async listModels({ category, includeUnselectable = false }) {
     if (!['cpu', 'gpu', 'motherboard', 'ram'].includes(category)) return [];
+    const selectableClause = includeUnselectable ? '' : 'AND is_selectable = 1';
     const rows = await runQuery(
-      `SELECT id, category, manufacturer, canonical_model, series, release_year
+      `SELECT id, category, manufacturer, canonical_model, series, release_year, is_selectable
        FROM hardware_models
-       WHERE category = ?
+       WHERE category = ? ${selectableClause}
        ORDER BY COALESCE(release_year, 0) DESC, manufacturer COLLATE NOCASE, canonical_model COLLATE NOCASE`,
       [category]
     );
@@ -643,14 +705,15 @@ const HardwareCatalog = {
     }));
   },
 
-  async searchModels({ category, brand, query, limit = 8 }) {
+  async searchModels({ category, brand, query, limit = 8, includeUnselectable = false }) {
     const normalizedQuery = normalizeHardwareText(query);
     if (!['cpu', 'gpu', 'motherboard', 'ram'].includes(category) || !normalizedQuery) return [];
     const safeLimit = Math.min(Math.max(Number(limit) || 8, 1), 20);
+    const selectableClause = includeUnselectable ? '' : 'AND hm.is_selectable = 1';
     const rows = await runQuery(
       `SELECT DISTINCT hm.* FROM hardware_models hm
        LEFT JOIN hardware_model_aliases hma ON hma.hardware_model_id = hm.id
-       WHERE hm.category = ?
+       WHERE hm.category = ? ${selectableClause}
          AND (hm.normalized_model LIKE ? OR hma.normalized_alias LIKE ?
               OR ? LIKE '%' || hm.normalized_model || '%'
               OR ? LIKE '%' || hma.normalized_alias || '%')
@@ -898,7 +961,91 @@ function getUsedAndSoldMarketSummary() {
   });
 }
 
+const VALUATION_MARKET_WINDOW_DAYS = 730;
+
+async function valuationSampleCatalog(category, options = {}) {
+  const windowDays = Number.isFinite(Number(options?.windowDays)) && Number(options.windowDays) > 0
+    ? Number(options.windowDays)
+    : VALUATION_MARKET_WINDOW_DAYS;
+  const rows = await runQuery(`
+    SELECT m.id, m.category, m.canonical_model AS model, m.manufacturer, m.series,
+      COALESCE(g.generation, gv_g.generation) AS rawGen,
+      COALESCE(gv.vram_gb, g.vram_gb, gv_g.vram_gb) AS vramGb,
+      COALESCE(d.launch_price, g.launch_price_ntd, gv_g.launch_price_ntd, c.reference_price_ntd) AS baseLaunchPrice,
+      d.elapsed_months AS elapsedMonths, d.price, d.sold_at AS soldAt,
+      d.source, COALESCE(d.sample_weight, 1.0) AS sampleWeight, d.elapsed_source AS elapsedSource
+    FROM valuation_market_deals d
+    JOIN hardware_models m ON m.id = d.hardware_model_id
+    LEFT JOIN hardware_gpu_pricing_models g ON g.hardware_model_id = m.id
+    LEFT JOIN hardware_gpu_variant_specs gv ON gv.hardware_model_id = m.id
+    LEFT JOIN hardware_models gv_base
+      ON gv.base_model IS NOT NULL AND gv_base.category = 'gpu' AND gv_base.manufacturer = 'AMD'
+      AND gv_base.normalized_model = REPLACE(REPLACE(UPPER(gv.base_model), ' ', ''), '-', '')
+    LEFT JOIN hardware_gpu_pricing_models gv_g ON gv_g.hardware_model_id = gv_base.id
+    LEFT JOIN hardware_cpu_pricing_models c ON c.hardware_model_id = m.id
+    WHERE m.category = ? AND d.valid = 1
+      AND (d.source = 'amd_workbook'
+           OR julianday(d.sold_at) BETWEEN julianday('now', ?) AND julianday('now', '+1 day'))
+    ORDER BY m.id, (d.source = 'amd_workbook'), d.sold_at DESC, d.id`,
+  [category, `-${windowDays} days`]);
+
+  const groups = new Map();
+  for (const row of rows) {
+    if (!groups.has(row.id)) {
+      const taxonomy = extractHardwareTaxonomy({
+        category: row.category,
+        model: row.model,
+        manufacturer: row.manufacturer,
+        series: row.series,
+        gen: row.rawGen,
+        vramGb: row.vramGb
+      });
+      groups.set(row.id, {
+        id: row.id,
+        category: row.category,
+        model: row.model,
+        manufacturer: row.manufacturer,
+        series: row.series,
+        chipVendor: taxonomy.chipVendor,
+        chipFamily: taxonomy.chipFamily,
+        gen: taxonomy.gen,
+        vramGb: taxonomy.vramGb,
+        launchPrice: row.baseLaunchPrice || null,
+        source: row.source,
+        samples: []
+      });
+    }
+    const group = groups.get(row.id);
+    if (row.source === 'amd_workbook' && group.source !== 'amd_workbook') continue;
+    group.samples.push({
+      elapsedMonths: row.elapsedMonths,
+      price: row.price,
+      soldAt: row.source === 'amd_workbook' ? null : row.soldAt,
+      weight: row.sampleWeight,
+      elapsedSource: row.elapsedSource || null
+    });
+  }
+
+  // 對尚未有 launchPrice 的具體型號，補查 hardware_reference_prices / 主機板基準價
+  const result = [...groups.values()];
+  for (const group of result) {
+    if (!group.launchPrice) {
+      const ref = await findReferencePrice({
+        id: group.id,
+        category: group.category,
+        manufacturer: group.manufacturer,
+        canonicalModel: group.model
+      });
+      const preferredPrice = ref?.productPriceNtd ?? ref?.priceNtd;
+      if (preferredPrice > 0) group.launchPrice = preferredPrice;
+    }
+  }
+  return result;
+}
+
 module.exports = {
+  VALUATION_MARKET_WINDOW_DAYS,
+  valuationSampleCatalog,
   initDatabase,
   runQuery,
   runQueryOne,

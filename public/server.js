@@ -30,6 +30,8 @@ const {
     TEST_WARNING, UNSUPPORTED_MODEL_MESSAGE, calculateValuation, calculateNvidiaGpuValuation,
     getNvidiaGpuPricingProfile, isNvidiaGpuModel, isLegacyIntelCoreCpuModel
 } = require('../src/services/valuation');
+const { estimateFromMarket, validMarketDeals } = require('../src/services/valuation-pipeline');
+const { extractHardwareTaxonomy } = require('../src/services/hardware-taxonomy');
 
 const PORT = process.env.PORT || 3000;
 const PUBLIC_DIR = path.resolve(__dirname);
@@ -628,11 +630,6 @@ const server = http.createServer(async(req, res) => {
             const hasNvidiaFormula = nvidiaCandidate && Boolean(getNvidiaGpuPricingProfile(
                 payload.model, warranty.totalMonths, formulaConfig.nvidiaGpu
             ));
-            if (category === 'gpu' && !resolved.gpuPricing && !hasNvidiaFormula) {
-                return sendJson(res, 400, {
-                    success: false, message: UNSUPPORTED_MODEL_MESSAGE
-                });
-            }
             if (!resolved.gpuPricing && !resolved.cpuPricing && !resolved.referencePrice && (!Number.isFinite(originalPrice) || originalPrice <= 0)) {
                 return sendJson(res, 400, { success: false, message: '新品參考價需大於 0。' });
             }
@@ -672,9 +669,53 @@ const server = http.createServer(async(req, res) => {
                     : resolved.referencePrice.priceNtd;
             }
 
+            if (payload.marketDeals !== undefined && !validMarketDeals(payload.marketDeals)) {
+                return sendJson(res, 400, { success: false, message: 'marketDeals 需要有效的 elapsedMonths 與正數 price。' });
+            }
+            const catalog = await db.valuationSampleCatalog(category);
+            const stored = catalog.find(item => item.id === formulaInput.modelId);
+            const samples = payload.marketDeals ?? stored?.samples ?? [];
+            const targetModel = resolved.model?.canonicalModel || formulaInput.model;
+            const targetTaxonomy = extractHardwareTaxonomy({
+                category,
+                model: targetModel,
+                manufacturer: resolved.model?.manufacturer || brand,
+                series: resolved.model?.series || '',
+                gen: resolved.gpuPricing?.generation ?? null,
+                vramGb: resolved.gpuPricing?.vramGb ?? null
+            });
+            const target = {
+                category,
+                model: targetModel,
+                manufacturer: resolved.model?.manufacturer || brand,
+                series: resolved.model?.series || '',
+                chipVendor: targetTaxonomy.chipVendor,
+                chipFamily: targetTaxonomy.chipFamily,
+                gen: targetTaxonomy.gen,
+                vramGb: targetTaxonomy.vramGb,
+                launchPrice: formulaInput.originalPrice,
+                elapsedMonths
+            };
             let pricingResult = null;
+            try {
+                pricingResult = await estimateFromMarket(
+                    target,
+                    samples,
+                    catalog,
+                    payload.marketDeals !== undefined ? 'request' : (stored?.source || 'none')
+                );
+            } catch (error) {
+                if (!(error instanceof RangeError)) throw error;
+                return sendJson(res, 400, { success: false, message: error.message });
+            }
+            if (!pricingResult && category === 'gpu' && !resolved.gpuPricing && !hasNvidiaFormula) {
+                return sendJson(res, 400, {
+                    success: false, message: UNSUPPORTED_MODEL_MESSAGE
+                });
+            }
+
             let fallbackReason = null;
-            if (nvidiaCandidate) {
+            if (!pricingResult && nvidiaCandidate) {
                 pricingResult = calculateNvidiaGpuValuation(formulaInput);
             }
             const valuationApiUrl = category === 'ram'
@@ -712,6 +753,17 @@ const server = http.createServer(async(req, res) => {
                 }
             }
             if (!pricingResult) pricingResult = calculateValuation(formulaInput);
+            if (!pricingResult.aiReview) {
+                const { reviewValuation } = require('../src/services/valuation-ai-reviewer');
+                const { price, range } = pricingResult;
+                const radius = price > 0 ? Math.max(price - range.min, range.max - price) / price : null;
+                pricingResult.blending = { z: 0, formulaWeight: 1, radius, sampleCount: 0 };
+                pricingResult.confidence = 0;
+                pricingResult.aiReview = await reviewValuation(
+                    { model: target.model, elapsedMonths, price, range },
+                    '無可用行情與代理曲線，採用既有估價流程。'
+                );
+            }
             sendJson(res, 200, {
                 ...pricingResult,
                 fallbackReason,
@@ -932,9 +984,9 @@ server.listen(PORT, () => {
     console.log(`
     ==========================================
     🌟 伺服器已啟動！
-    ▶️ 測試首頁: http://localhost:${PORT}
-    ▶️ 測試 API: http://localhost:${PORT}/api
-    ▶️ 工具頁面: http://localhost:${PORT}/tools
+    ▶️ 測試首頁: http://localhost:${server.address().port}
+    ▶️ 測試 API: http://localhost:${server.address().port}/api
+    ▶️ 工具頁面: http://localhost:${server.address().port}/tools
     ==========================================
     `);
 });

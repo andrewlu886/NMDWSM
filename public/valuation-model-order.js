@@ -73,7 +73,7 @@
 
     function motherboardOrder(name) {
         const text = name.toUpperCase();
-        const chipset = text.match(/(?<![A-Z0-9])([ABHQXZ])(\d)(\d)(\d)(E?)(?!\d)/);
+        const chipset = text.match(/(?<![A-Z0-9])([ABHQWXZ])(\d)(\d)(\d)(E?)(?!\d)/);
         if (!chipset) return null;
         const [, letter, generation, tens, , extreme] = chipset;
         const amd = letter === 'A' || letter === 'X' || (letter === 'B' && tens !== '6');
@@ -90,7 +90,7 @@
             keys: [
                 amd ? 1 : 0,
                 rank(['LGA1700', 'LGA1851', 'AM4', 'AM5'], socket),
-                rank(amd ? ['A', 'B', 'X'] : ['H', 'B', 'Q', 'Z'], letter),
+                rank(amd ? ['A', 'B', 'X'] : ['H', 'B', 'Q', 'W', 'Z'], letter),
                 Number(`${generation}${tens}${chipset[4]}`),
                 extreme ? 1 : 0,
                 base,

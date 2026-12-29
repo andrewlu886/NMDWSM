@@ -1,6 +1,7 @@
 const TEST_WARNING = '目前使用測試公式，結果僅供功能測試，不代表實際市場價格。';
 const UNSUPPORTED_MODEL_MESSAGE = '目前尚未支援此型號';
 const { valuationFormulaRules } = require('../data/valuation-formulas');
+const { extractHardwareTaxonomy } = require('./hardware-taxonomy');
 
 const conditionFactors = {
   like_new: 0.92,
@@ -424,7 +425,211 @@ function calculateValuation(input) {
   return calculateTestValuation(input);
 }
 
+const DEFAULT_K_CRED = 5;
+const DISCRETE_STEP_K = 0.015;
+const DISCRETE_STEP_D = 0.002;
+const DEFAULT_HALF_LIFE_DAYS = 180;
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+function clamp(value, min, max) {
+  return Math.max(min, Math.min(max, value));
+}
+
+/**
+ * 計算時間衰減權重 w = 0.5^(deltaDays / halfLifeDays)
+ * 預設半衰期 180 天；無日期時回傳 1（相容基準節點與手動輸入樣本）。
+ */
+function computeTimeDecayWeight(soldAt, referenceDate = new Date(), halfLifeDays = DEFAULT_HALF_LIFE_DAYS) {
+  if (!soldAt) return 1;
+  const soldMs = Date.parse(soldAt);
+  const refMs = referenceDate instanceof Date ? referenceDate.getTime() : Date.parse(referenceDate);
+  if (!Number.isFinite(soldMs) || !Number.isFinite(refMs) || !(halfLifeDays > 0)) return 1;
+  const deltaDays = Math.max(0, (refMs - soldMs) / DAY_MS);
+  return Math.pow(0.5, deltaDays / halfLifeDays);
+}
+
+/**
+ * 依據同型號已知成交樣本反推連續指數折舊參數 V(t) = P0 * exp(-k - d * t)
+ * 使用加權對數線性最小平方法 (WLS): ln(p_i / P0) = -k - d * t_i
+ * 當樣本未指定 weight 或全部 weight = 1 時，精確等價於標準 OLS。
+ */
+function fitExponentialDecay(launchPrice, samples) {
+  const n = samples.length;
+  if (n < 2 || !(Number(launchPrice) > 0) || !Number.isFinite(Number(launchPrice))) {
+    throw new RangeError('需要有效原價及至少兩筆成交樣本');
+  }
+  const xs = samples.map(s => Number(s.elapsedMonths));
+  const ys = samples.map(s => Math.log(Number(s.price) / Number(launchPrice)));
+  const ws = samples.map(s => (s.weight === undefined || s.weight === null ? 1 : Number(s.weight)));
+  if (!xs.every(month => Number.isFinite(month) && month >= 0) || !ys.every(Number.isFinite)) {
+    throw new RangeError('成交樣本需要非負使用月數及正成交價');
+  }
+  if (!ws.every(w => Number.isFinite(w) && w > 0)) {
+    throw new RangeError('成交樣本權重需為正數');
+  }
+  const totalWeight = ws.reduce((a, b) => a + b, 0);
+  const meanX = xs.reduce((acc, x, i) => acc + ws[i] * x, 0) / totalWeight;
+  const meanY = ys.reduce((acc, y, i) => acc + ws[i] * y, 0) / totalWeight;
+  let num = 0;
+  let den = 0;
+  for (let i = 0; i < n; i += 1) {
+    num += ws[i] * (xs[i] - meanX) * (ys[i] - meanY);
+    den += ws[i] * (xs[i] - meanX) ** 2;
+  }
+  if (den === 0) throw new RangeError('成交樣本需涵蓋不同月份');
+  const slope = num / den;
+  const intercept = meanY - slope * meanX;
+  return { k: -intercept, d: -slope };
+}
+
+/**
+ * 計算動態信度權重 Z、混合估價與 ±10%～±20% 浮動區間
+ */
+function blendWithUncertainty({
+  formulaPrice,
+  marketPrice = null,
+  sampleCount = 0,
+  marketStdDev = 0,
+  kCred = DEFAULT_K_CRED
+}) {
+  const n = Math.max(0, Number(sampleCount) || 0);
+  const z = n > 0 ? n / (n + kCred) : 0;
+  const rawPrice = (marketPrice !== null && n > 0)
+    ? z * marketPrice + (1 - z) * formulaPrice
+    : formulaPrice;
+  const price = Math.max(0, Math.round(rawPrice));
+
+  const cv = (marketPrice && marketPrice > 0) ? (marketStdDev / marketPrice) : 0;
+  const radius = clamp(0.10 + 0.10 * (1 - z) + 0.5 * cv * z, 0.10, 0.20);
+
+  return {
+    price,
+    range: {
+      min: Math.round(price * (1 - radius)),
+      max: Math.round(price * (1 + radius))
+    },
+    z: Number(z.toFixed(4)),
+    formulaWeight: Number((1 - z).toFixed(4)),
+    radius: Number(radius.toFixed(4))
+  };
+}
+
+function enrichProxyMeta(item, fallbackCategory = null) {
+  const inferred = extractHardwareTaxonomy({
+    category: item.category || fallbackCategory,
+    model: item.model,
+    manufacturer: item.manufacturer,
+    series: item.series,
+    gen: item.gen,
+    vramGb: item.vramGb
+  });
+  return {
+    chipVendor: item.chipVendor ?? inferred.chipVendor,
+    chipFamily: item.chipFamily ?? inferred.chipFamily,
+    gen: Number.isFinite(Number(item.gen)) ? Number(item.gen) : inferred.gen,
+    launchPrice: Number(item.launchPrice)
+  };
+}
+
+/**
+ * 三層分層代理選取：
+ * 1. 同晶片家族優先（跨板卡廠，例如 ASUS RTX 4070 可借用 MSI RTX 4070 或同晶片彙總）
+ * 2. 同晶片陣營／平台之同世代次之（嚴禁跨陣營污染，例如 NVIDIA 不借 AMD）
+ * 3. 同陣營最近世代且原價最接近者
+ */
+function selectColdStartProxy(target, catalog) {
+  const targetMeta = enrichProxyMeta(target, target.category);
+  const candidates = catalog
+    .filter(item => item && item.model !== target.model && Number(item.launchPrice) > 0)
+    .map(item => ({ item, meta: enrichProxyMeta(item, target.category) }))
+    .filter(({ meta }) => {
+      if (targetMeta.chipVendor && meta.chipVendor && targetMeta.chipVendor !== meta.chipVendor) {
+        return false;
+      }
+      return true;
+    });
+
+  if (!candidates.length) return undefined;
+
+  const sameChipFamily = ({ meta }) => Boolean(targetMeta.chipFamily && meta.chipFamily && meta.chipFamily === targetMeta.chipFamily);
+  const sameGen = ({ meta }) => Number.isFinite(meta.gen) && Number.isFinite(targetMeta.gen) && meta.gen === targetMeta.gen;
+  const generationDistance = ({ meta }) => Number.isFinite(meta.gen) && Number.isFinite(targetMeta.gen)
+    ? Math.abs(meta.gen - targetMeta.gen) : Infinity;
+  const priceDistance = ({ meta }) => Number.isFinite(meta.launchPrice) && Number.isFinite(targetMeta.launchPrice)
+    ? Math.abs(meta.launchPrice - targetMeta.launchPrice) : Infinity;
+
+  candidates.sort((a, b) =>
+    Number(sameChipFamily(b)) - Number(sameChipFamily(a)) ||
+    Number(Boolean(b.item.isChipFamilyAggregate)) - Number(Boolean(a.item.isChipFamilyAggregate)) ||
+    Number(sameGen(b)) - Number(sameGen(a)) ||
+    generationDistance(a) - generationDistance(b) ||
+    priceDistance(a) - priceDistance(b)
+  );
+  return candidates[0].item;
+}
+
+/**
+ * 零成交冷啟動：分層代理選取（同晶片優先 → 同陣營同世代次之）
+ * 並套用 Agent 1 離散微調檔位 [-2, -1, 0, +1, +2]
+ */
+function coldStartEstimate({ target, catalog, agent1Level = 0 }) {
+  const clampedLevel = clamp(Math.round(agent1Level), -2, 2);
+
+  const proxy = selectColdStartProxy(target, catalog);
+  if (!proxy) throw new RangeError('資料庫必須至少有一款可參考的代理型號');
+
+  const proxyParams = fitExponentialDecay(proxy.launchPrice, proxy.samples);
+  const k = proxyParams.k + clampedLevel * DISCRETE_STEP_K;
+  const d = proxyParams.d + clampedLevel * DISCRETE_STEP_D;
+
+  return {
+    proxyModel: proxy.model,
+    proxyGen: proxy.gen,
+    k,
+    d,
+    estimateAtMonth(t) {
+      const formulaPrice = target.launchPrice * Math.exp(-k - d * t);
+      return blendWithUncertainty({ formulaPrice, marketPrice: null, sampleCount: 0 });
+    }
+  };
+}
+
+/**
+ * 排程自動修正公式（含 10% 二手雜訊容忍帶 Deadband）
+ */
+function calibrateWithDeadband({
+  currentDecayRate,
+  formulaPrice,
+  marketPrice,
+  sampleCount,
+  minSamples = 5,
+  deadband = 0.10,
+  learningRate = 0.08,
+  maxNetError = 0.15
+}) {
+  if (sampleCount < minSamples) {
+    return { updated: false, decayRate: currentDecayRate, reason: '樣本數不足' };
+  }
+  if (!Number.isFinite(marketPrice) || marketPrice <= 0) {
+    throw new RangeError('市場價格須為正數');
+  }
+  const error = (formulaPrice - marketPrice) / marketPrice;
+  if (Math.abs(error) <= deadband) {
+    return { updated: false, decayRate: currentDecayRate, error, reason: '落於 10% 二手浮動容忍帶內，不修正' };
+  }
+  const netError = Math.sign(error) * Math.min(Math.abs(error) - deadband, maxNetError);
+  const decayRate = Math.max(0.0005, Number((currentDecayRate + learningRate * netError).toFixed(6)));
+  return { updated: true, decayRate, error, netError };
+}
+
 module.exports = {
+  DEFAULT_HALF_LIFE_DAYS,
+  computeTimeDecayWeight,
+  selectColdStartProxy,
+  fitExponentialDecay,
+  blendWithUncertainty,
+  coldStartEstimate,
+  calibrateWithDeadband,
   TEST_WARNING,
   UNSUPPORTED_MODEL_MESSAGE,
   calculateValuation,

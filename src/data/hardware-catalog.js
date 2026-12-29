@@ -171,7 +171,20 @@ const brandAliases = {
   ASRock: ['ASRock', '華擎'],
   PowerColor: ['PowerColor', '撼訊'],
   PNY: ['PNY'],
-  SAPPHIRE: ['SAPPHIRE', '藍寶石']
+  SAPPHIRE: ['SAPPHIRE', '藍寶石'],
+  INNO3D: ['INNO3D', '映眾'],
+  EVGA: ['EVGA', '艾維克'],
+  Acer: ['Acer', '宏碁'],
+  ADATA: ['ADATA', '威剛', 'XPG'],
+  Kingston: ['Kingston', '金士頓', 'FURY'],
+  Crucial: ['Crucial', 'Micron', '美光'],
+  Corsair: ['Corsair', '海盜船'],
+  'G.SKILL': ['G.SKILL', 'GSKILL', '芝奇'],
+  KLEVV: ['KLEVV', '科賦'],
+  Team: ['Team', 'TeamGroup', '十銓'],
+  NZXT: ['NZXT', '恩傑'],
+  UMAX: ['UMAX', '世成'],
+  BIWIN: ['BIWIN', '佰維']
 };
 
 const warrantyRules = [

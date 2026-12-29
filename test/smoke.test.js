@@ -601,30 +601,23 @@ test('型號查詢涵蓋指定 CPU 與顯示卡世代', async () => {
   result = await response.json();
   assert.deepEqual(result.data, []);
 
+  // 決策 2A：66 款概括型號於估價搜尋與選單軟隱藏，改顯示具體板卡型號
   response = await request('/api/valuation/models?category=gpu&q=RTX%205070&brand=ZOTAC');
   assert.equal(response.status, 200);
   result = await response.json();
-  assert.ok(result.data.some(item => item.canonicalModel === 'RTX 5070'));
+  assert.ok(result.data.some(item => item.canonicalModel.includes('RTX5070')));
+  assert.ok(!result.data.some(item => item.canonicalModel === 'RTX 5070'));
 
-  response = await request('/api/valuation/models?category=gpu&q=RX%209070&brand=PowerColor');
+  response = await request('/api/valuation/models?category=gpu&q=RX%209060%20XT&brand=PowerColor');
   assert.equal(response.status, 200);
   result = await response.json();
-  assert.ok(result.data.some(item => item.canonicalModel === 'RX 9070 XT'));
-  const rx9070 = result.data.find(item => item.canonicalModel === 'RX 9070');
-  assert.equal(rx9070.gpuPricing.launchPriceNtd, 18990);
-
-  response = await request(
-    '/api/valuation/models?category=gpu&q=ASUS%20TUF%20AMD%20Radeon%20RX%209070%20XT&brand=ASUS'
-  );
-  assert.equal(response.status, 200);
-  result = await response.json();
-  const rx9070xt = result.data.find(item => item.canonicalModel === 'RX 9070 XT');
-  assert.equal(rx9070xt.gpuPricing.launchPriceNtd, 21990);
+  assert.ok(result.data.some(item => /RX9060XT/i.test(item.canonicalModel) && item.gpuPricing));
+  assert.ok(!result.data.some(item => item.canonicalModel === 'RX 9060 XT'));
 
   response = await request('/api/valuation/models?category=gpu&q=RX%206950%20XT&brand=ASUS');
   assert.equal(response.status, 200);
   result = await response.json();
-  assert.ok(result.data.some(item => item.canonicalModel === 'RX 6950 XT'));
+  assert.deepEqual(result.data, []);
 });
 
 test('估價助手依分類提供資料庫型號清單', async () => {
@@ -667,7 +660,7 @@ test('估價助手依分類提供資料庫型號清單', async () => {
   assert.equal(response.status, 400);
 });
 
-test('同學的 AMD 顯示卡動態定價公式可由 API 使用', async () => {
+test('缺少同型號行情時以鄰近 AMD 顯示卡冷啟動', async () => {
   const response = await jsonRequest('POST', '/api/valuation', {
     category: 'gpu',
     brand: '',
@@ -678,11 +671,12 @@ test('同學的 AMD 顯示卡動態定價公式可由 API 使用', async () => {
   });
   assert.equal(response.status, 200);
   const result = await response.json();
-  assert.equal(result.pricingFormula, 'amd_dynamic_v9');
-  assert.equal(result.price, 17605);
+  assert.equal(result.pricingFormula, 'proxy_exponential');
+  assert.equal(result.proxyModel, 'RX 7800 XT');
+  assert.equal(result.blending.radius, 0.2);
   assert.equal(result.hardware.canonicalModel, 'RX 9070 XT');
   assert.equal(result.calculation.originalPrice, 21990);
-  assert.equal(result.calculation.floorPrice, 9500);
+  assert.equal(result.blending.sampleCount, 0);
 });
 
 test('估價 API 不再接受滑鼠與鍵盤分類', async () => {

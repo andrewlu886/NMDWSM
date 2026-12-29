@@ -24,13 +24,19 @@ test('匯入報價能查型號、取得正確價格，重跑不重複且不混�
     for (const [category, query, price] of [
       ['gpu', 'GIGABYTE RTX3090Ti GAMING OC 24G', 39990],
       ['cpu', 'Ryzen 7 9800X3D', 15900],
-      ['motherboard', 'AMD AM5 B650', 2400]
+      ['motherboard', 'ASUS TUF GAMING B550M-PLUS', 1700]
     ]) {
       const items = await catalog.HardwareCatalog.searchModels({ category, query });
       const item = items.find(i => i.canonicalModel === query);
       assert.equal(item.referencePrice.priceNtd, price, query);
       if (category === 'motherboard') assert.equal(item.referencePrice.basis, 'chipset_base');
     }
+    // 概括型號在預設搜尋中軟隱藏，但透過 includeUnselectable 或 resolveValuationInput 仍可存取基準價
+    const hiddenMb = await catalog.HardwareCatalog.searchModels({ category: 'motherboard', query: 'AMD AM5 B650' });
+    assert.ok(!hiddenMb.some(i => i.canonicalModel === 'AMD AM5 B650'));
+    const resolvedBaseMb = await catalog.HardwareCatalog.resolveValuationInput({ category: 'motherboard', model: 'AMD AM5 B650' });
+    assert.equal(resolvedBaseMb.referencePrice.priceNtd, 2400);
+    assert.equal(resolvedBaseMb.referencePrice.basis, 'chipset_base');
     const chinese = await catalog.HardwareCatalog.searchModels({ category: 'gpu', query: '微星 RTX3090Ti SUPRIM' });
     assert.ok(chinese.some(i => i.referencePrice?.priceNtd === 47990));
     const missing = await catalog.HardwareCatalog.searchModels({ category: 'gpu', query: '不存在的型號xyz123' });
