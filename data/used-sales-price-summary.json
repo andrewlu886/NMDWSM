@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T14:09:17.374Z",
+ "generatedAt": "2026-12-29T11:34:03.334Z",
  "minimumSales": 3,
  "models": {
   "i512400": {
@@ -91,24 +91,28 @@
    "count": 6
   },
   "rtx5060": {
-   "median": 9450,
-   "count": 4
-  },
-  "rtx5060ti": {
-   "median": 15250,
+   "median": 10000,
    "count": 6
   },
+  "rtx5060ti": {
+   "median": 15750,
+   "count": 12
+  },
   "rtx5070": {
-   "median": 18500,
-   "count": 10
+   "median": 21500,
+   "count": 15
   },
   "rtx5070ti": {
-   "median": 29500,
-   "count": 5
+   "median": 29750,
+   "count": 6
   },
   "rtx5080": {
    "median": 41500,
    "count": 6
+  },
+  "rx9060xt": {
+   "median": 13000,
+   "count": 7
   },
   "ryzen33200g": {
    "median": 750,
