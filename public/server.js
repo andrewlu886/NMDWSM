@@ -143,51 +143,94 @@ function archiveUsedListings(items, keyword, category) {
 }
 
 async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], priceBounds = {}) {
-    const q = String(keyword || '').trim();
-    if (!q) return [];
-    const wantAll = requestedPlatforms.includes('all') || requestedPlatforms.length === 0;
-    const wantPtt = wantAll || requestedPlatforms.includes('ptt');
-    const wantEbay = wantAll || requestedPlatforms.includes('ebay_sold');
-    const wantCoolaler = wantAll || requestedPlatforms.includes('coolaler');
-    if (!wantPtt && !wantEbay && !wantCoolaler) return [];
+const USED_CRAWL_INTERVAL_MS = 3 * 24 * 60 * 60 * 1000; // 每三天執行一次
+const USED_LOOKBACK_DAYS = 180; // 放寬回溯時間至半年（180 天）
+const PTT_MAX_PAGES_PER_KEYWORD = 6; // PTT 單一關鍵字最多翻 6 頁（避免過度請求）
 
-    const minPrice = Number(priceBounds.minPrice) || 1000;
-    const maxPrice = Number(priceBounds.maxPrice) || 150000;
+function parsePttPostTimeMs(url) {
+    const match = String(url || '').match(/\/M\.(\d{10})\./);
+    return match ? Number(match[1]) * 1000 : null;
+}
 
-    const results = [];
-    const baseHeaders = {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
-        'Accept-Language': 'zh-TW,zh;q=0.9,en;q=0.8'
-    };
+function normalizeListingDedupKey(item) {
+    const rawUrl = String(item?.url || '').trim();
+    if (rawUrl) {
+        try {
+            const parsed = new URL(rawUrl);
+            parsed.hash = '';
+            return `url:${parsed.origin}${parsed.pathname}`.toLowerCase();
+        } catch (_) {
+            return `url:${rawUrl.split('#')[0].split('?')[0]}`.toLowerCase();
+        }
+    }
+    const platform = String(item?.platform || '').trim().toLowerCase();
+    const name = String(item?.name || item?.productName || '').trim().toLowerCase();
+    const price = String(item?.priceNtd ?? item?.price ?? '').replace(/[^\d]/g, '');
+    return `fallback:${platform}|${name}|${price}`;
+}
 
+function dedupeListings(items, seenKeys = new Set()) {
+    const output = [];
+    for (const item of Array.isArray(items) ? items : []) {
+        if (!item) continue;
+        const key = normalizeListingDedupKey(item);
+        if (seenKeys.has(key)) continue;
+        seenKeys.add(key);
+        output.push(item);
+    }
+    return output;
+}
+
+async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], priceBounds = {}) {
     if (wantPtt) {
         try {
-            const pttUrl = `https://www.ptt.cc/bbs/HardwareSale/search?q=${encodeURIComponent(q)}`;
-            const html = await fetchTextWithTimeout(pttUrl, { ...baseHeaders, Cookie: 'over18=1' }, 8000);
-            const entryRegex = /<div class="r-ent">([\s\S]*?)<\/div>\s*<\/div>/g;
-            let match;
-            while ((match = entryRegex.exec(html)) !== null) {
-                const block = match[1];
-                const linkMatch = block.match(/<a href="([^"]+)">([^<]+)<\/a>/);
-                if (!linkMatch) continue;
-                const href = linkMatch[1];
-                const title = linkMatch[2].trim();
-                if (!/^\[賣\//.test(title) || !/已售|售出/.test(title)) continue;
-                const price = extractRealisticSoldPrice(title, minPrice, maxPrice);
-                if (!price || !isRelevantHardwareListing(title, q, price, minPrice, maxPrice)) continue;
-                results.push({
-                    platform: 'PTT 硬體版 (已成交)',
-                    name: title,
-                    price: `NT$ ${price.toLocaleString('en-US')}`,
-                    currency: 'TWD',
-                    condition: 'used',
-                    isSold: true,
-                    url: `https://www.ptt.cc${href}`
-                });
+            let nextUrl = `https://www.ptt.cc/bbs/HardwareSale/search?q=${encodeURIComponent(q)}`;
+            let reachedCutoff = false;
+            for (let page = 1; page <= maxPages && nextUrl && !reachedCutoff; page++) {
+                const html = await fetchTextWithTimeout(nextUrl, { ...baseHeaders, Cookie: 'over18=1' }, 8000);
+                const entryRegex = /<div class="r-ent">([\s\S]*?)<\/div>\s*<\/div>/g;
+                let match;
+                while ((match = entryRegex.exec(html)) !== null) {
+                    const block = match[1];
+                    const linkMatch = block.match(/<a href="([^"]+)">([^<]+)<\/a>/);
+                    if (!linkMatch) continue;
+                    const href = linkMatch[1];
+                    const fullUrl = `https://www.ptt.cc${href}`;
+                    const postTimeMs = parsePttPostTimeMs(fullUrl);
+                    if (postTimeMs && postTimeMs < cutoffMs) {
+                        reachedCutoff = true;
+                        continue;
+                    }
+                    const title = linkMatch[2].trim();
+                    if (!/^\[賣\//.test(title) || !/已售|售出/.test(title)) continue;
+                    const price = extractRealisticSoldPrice(title, minPrice, maxPrice);
+                    if (!price || !isRelevantHardwareListing(title, q, price, minPrice, maxPrice)) continue;
+                    const item = {
+                        platform: 'PTT 硬體版 (已成交)',
+                        name: title,
+                        price: `NT$ ${price.toLocaleString('en-US')}`,
+                        currency: 'TWD',
+                        condition: 'used',
+                        isSold: true,
+                        url: fullUrl,
+                        postedAt: postTimeMs ? new Date(postTimeMs).toISOString() : undefined
+                    };
+                    const key = normalizeListingDedupKey(item);
+                    if (!seenKeys.has(key)) {
+                        seenKeys.add(key);
+                        results.push(item);
+                    }
+                }
+                const prevMatch = html.match(/<a class="btn wide" href="([^"]+)">[^<]*上頁/);
+                nextUrl = prevMatch ? `https://www.ptt.cc${prevMatch[1].replace(/&amp;/g, '&')}` : null;
+                if (nextUrl && !reachedCutoff) {
+                    await new Promise(r => setTimeout(r, 800));
+                }
             }
-        } catch (_) {}
+        } catch (err) {
+            console.warn(`[PTT 補抓] ${q} 略過: ${err.message}`);
+        }
     }
-
     if (wantEbay) {
         try {
             const rateInfo = await getUsdNtdRate().catch(() => null);
@@ -264,33 +307,76 @@ const WATCHED_USED_TARGETS = [
     { keyword: 'Ryzen 7 7800X3D', category: 'cpu', minPrice: 8000, maxPrice: 16500, exclude: '套裝 主機 主機板 散熱器 風扇 空盒 故障' },
     { keyword: 'DDR5 32GB', category: 'ram', minPrice: 1800, maxPrice: 6500, exclude: '筆電 SO-DIMM SODIMM ECC 伺服器 套裝 主機 散熱片 故障' }
 ];
-
 let isScheduledCrawlRunning = false;
 async function runUsedPriceBackgroundCrawl() {
     if (isScheduledCrawlRunning) return;
     isScheduledCrawlRunning = true;
     try {
         await databaseReady;
+        const runSeenKeys = new Set();
         for (const target of WATCHED_USED_TARGETS) {
             try {
-                const priceBounds = { minPrice: target.minPrice, maxPrice: target.maxPrice };
+                const priceBounds = {
+                    minPrice: target.minPrice,
+                    maxPrice: target.maxPrice,
+                    maxAgeDays: USED_LOOKBACK_DAYS,
+                    maxPages: PTT_MAX_PAGES_PER_KEYWORD
+                };
+                // 優先使用專案原本的爬蟲抓取 PTT，搭配其他二手平台，並放寬至半年（180 天）
                 const searchOut = await searchProductsWithMeta({
                     keyword: target.keyword,
                     platforms: 'ptt,mobile01,ruten,yahoo-auction,carousell',
                     condition: 'used',
                     precise: true,
-                    exclude: target.exclude
+                    exclude: target.exclude,
+                    maxAgeDays: USED_LOOKBACK_DAYS
                 });
                 const baseItems = Array.isArray(searchOut?.data)
                     ? searchOut.data
                     : (Array.isArray(searchOut?.items) ? searchOut.items : []);
-                const soldItems = await fetchSoldListingsSupplement(
+
+                // PTT 補抓半年內多頁已成交文章
+                const pttSoldSupplement = await fetchSoldListingsSupplement(
+                    target.keyword,
+                    ['ptt'],
+                    priceBounds
+                );
+                const otherSoldItems = await fetchSoldListingsSupplement(
                     target.keyword,
                     ['ebay_sold', 'coolaler'],
                     priceBounds
                 );
-                await archiveUsedListings([...baseItems, ...soldItems], target.keyword, target.category);
-                console.log(`[定時爬蟲] ${target.keyword}: 原生爬蟲 ${baseItems.length} 筆（含 PTT/Mobile01/露天/Y拍/旋轉）+ 補充 ${soldItems.length} 筆`);
+
+                // 跨來源去重後再歸檔
+                const dedupedItems = dedupeListings(
+                    [...baseItems, ...pttSoldSupplement, ...otherSoldItems],
+                    runSeenKeys
+                );
+                const pttRows = dedupedItems
+                .filter(it => /ptt/i.test(String(it.platform || '')) || /ptt\.cc/i.test(String(it.url || '')))
+                .map(it => ({
+                    keyword: target.keyword,
+                    category: target.category,
+                    platform: it.platform || 'PTT 硬體版',
+                    name: it.name || it.productName || '',
+                    price: it.price,
+                    priceNtd: it.priceNtd,
+                    isSold: Boolean(it.isSold || /已售|售出|已成交/.test(String(it.name || it.platform || ''))),
+                    postedAt: it.postedAt || null,
+                    url: it.url || ''
+                }));
+            const otherRows = dedupedItems
+                .filter(it => !(/ptt/i.test(String(it.platform || '')) || /ptt\.cc/i.test(String(it.url || ''))));
+
+            if (pttRows.length > 0) {
+                await db.savePttPriceHistoryBatch(pttRows);
+            }
+            if (otherRows.length > 0) {
+                await archiveUsedListings(otherRows, target.keyword, target.category);
+            }
+                console.log(
+                    `[定時爬蟲] ${target.keyword}: 原生 ${baseItems.length} 筆 + PTT 半年補抓 ${pttSoldSupplement.length} 筆 + 其他 ${otherSoldItems.length} 筆 -> 去重後送交歸檔 ${dedupedItems.length} 筆`
+                );
             } catch (itemErr) {
                 console.warn(`[定時爬蟲] ${target.keyword} 略過: ${itemErr.message}`);
             }
@@ -302,7 +388,6 @@ async function runUsedPriceBackgroundCrawl() {
         isScheduledCrawlRunning = false;
     }
 }
-
 // --- SQLite 資料庫初始化 ---
 const databaseReady = db.initDatabase().then(() => {
     console.log('✅ 資料庫已連接');
@@ -979,8 +1064,7 @@ server.listen(PORT, () => {
 
         const firstUsedCrawlTimer = setTimeout(runUsedPriceBackgroundCrawl, 15000);
         firstUsedCrawlTimer.unref();
-        const repeatUsedCrawlTimer = setInterval(runUsedPriceBackgroundCrawl, 24 * 60 * 60 * 1000);
-        repeatUsedCrawlTimer.unref();
+        const repeatUsedCrawlTimer = setInterval(runUsedPriceBackgroundCrawl, USED_CRAWL_INTERVAL_MS);
     });
     console.log(`
     ==========================================
@@ -991,3 +1075,4 @@ server.listen(PORT, () => {
     ==========================================
     `);
 });
+}
