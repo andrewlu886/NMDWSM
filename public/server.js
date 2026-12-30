@@ -276,7 +276,7 @@ async function runUsedPriceBackgroundCrawl() {
                 const priceBounds = { minPrice: target.minPrice, maxPrice: target.maxPrice };
                 const searchOut = await searchProductsWithMeta({
                     keyword: target.keyword,
-                    platforms: 'ruten,yahoo-auction,carousell',
+                    platforms: 'ptt,mobile01,ruten,yahoo-auction,carousell',
                     condition: 'used',
                     precise: true,
                     exclude: target.exclude
@@ -286,10 +286,11 @@ async function runUsedPriceBackgroundCrawl() {
                     : (Array.isArray(searchOut?.items) ? searchOut.items : []);
                 const soldItems = await fetchSoldListingsSupplement(
                     target.keyword,
-                    ['ptt', 'ebay_sold', 'coolaler'],
+                    ['ebay_sold', 'coolaler'],
                     priceBounds
                 );
                 await archiveUsedListings([...baseItems, ...soldItems], target.keyword, target.category);
+                console.log(`[定時爬蟲] ${target.keyword}: 原生爬蟲 ${baseItems.length} 筆（含 PTT/Mobile01/露天/Y拍/旋轉）+ 補充 ${soldItems.length} 筆`);
             } catch (itemErr) {
                 console.warn(`[定時爬蟲] ${target.keyword} 略過: ${itemErr.message}`);
             }
