@@ -99,13 +99,13 @@ function isRelevantHardwareListing(title, keyword, priceNtd, minPrice = 0, maxPr
     if (!Number.isFinite(priceNtd) || priceNtd < minPrice || priceNtd > maxPrice) return false;
     if (NON_COMPONENT_TITLE_REGEX.test(cleanTitle)) return false;
 
-    const normalizedTitle = cleanTitle.toLowerCase().replace(/[-_]/g, ' ');
-    const tokens = String(keyword || '')
+    const normalizedTitle = cleanTitle.toLowerCase().replace(/[-_\s]/g, '');
+    const coreTokens = String(keyword || '')
         .toLowerCase()
         .replace(/[-_]/g, ' ')
         .split(/\s+/)
-        .filter(Boolean);
-    if (tokens.length > 0 && !tokens.every(tok => normalizedTitle.includes(tok))) {
+        .filter(tok => /\d/.test(tok)); // 只要求含數字的核心型號（如 4060、7800x3d、13600k、32gb）
+    if (coreTokens.length > 0 && !coreTokens.every(tok => normalizedTitle.includes(tok))) {
         return false;
     }
 
@@ -145,7 +145,7 @@ function archiveUsedListings(items, keyword, category) {
 async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], priceBounds = {}) {
 const USED_CRAWL_INTERVAL_MS = 3 * 24 * 60 * 60 * 1000; // 每三天執行一次
 const USED_LOOKBACK_DAYS = 180; // 放寬回溯時間至半年（180 天）
-const PTT_MAX_PAGES_PER_KEYWORD = 6; // PTT 單一關鍵字最多翻 6 頁（避免過度請求）
+const PTT_MAX_PAGES_PER_KEYWORD = 15; // PTT 單一關鍵字最多翻 6 頁（避免過度請求）
 
 function parsePttPostTimeMs(url) {
     const match = String(url || '').match(/\/M\.(\d{10})\./);
@@ -182,12 +182,15 @@ function dedupeListings(items, seenKeys = new Set()) {
 }
 
 async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], priceBounds = {}) {
-    if (wantPtt) {
+if (wantPtt) {
         try {
-            let nextUrl = `https://www.ptt.cc/bbs/HardwareSale/search?q=${encodeURIComponent(q)}`;
+            const pttQuery = String(priceBounds.pttQuery || q).trim();
+            let nextUrl = `https://www.ptt.cc/bbs/HardwareSale/search?q=${encodeURIComponent(pttQuery)}`;
             let reachedCutoff = false;
+            const pttHeaders = { ...baseHeaders, Cookie: 'over18=1' };
+
             for (let page = 1; page <= maxPages && nextUrl && !reachedCutoff; page++) {
-                const html = await fetchTextWithTimeout(nextUrl, { ...baseHeaders, Cookie: 'over18=1' }, 8000);
+                const html = await fetchTextWithTimeout(nextUrl, pttHeaders, 8000);
                 const entryRegex = /<div class="r-ent">([\s\S]*?)<\/div>\s*<\/div>/g;
                 let match;
                 while ((match = entryRegex.exec(html)) !== null) {
@@ -202,16 +205,36 @@ async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], pri
                         continue;
                     }
                     const title = linkMatch[2].trim();
-                    if (!/^\[賣\//.test(title) || !/已售|售出/.test(title)) continue;
-                    const price = extractRealisticSoldPrice(title, minPrice, maxPrice);
-                    if (!price || !isRelevantHardwareListing(title, q, price, minPrice, maxPrice)) continue;
+                    // 放寬：只要是 [賣/ 開頭就收（不再要求標題一定要有「已售/售出」）
+                    if (!/^\[賣\//.test(title)) continue;
+                    if (NON_COMPONENT_TITLE_REGEX.test(title)) continue;
+
+                    const isSold = /已售|售出|已成交/.test(title);
+                    let price = extractRealisticSoldPrice(title, minPrice, maxPrice);
+
+                    // 標題沒有價格時，進入內文抓「欲售價格」
+                    if (!price) {
+                        try {
+                            const postHtml = await fetchTextWithTimeout(fullUrl, pttHeaders, 6000);
+                            const bodyMatch = postHtml.match(/(?:欲售價格|售價|價格|出售價)\s*[:：]?\s*(?:NT\$?|NTD|\$)?\s*([\d,]{3,7})/i);
+                            if (bodyMatch) {
+                                const val = Number(bodyMatch[1].replace(/,/g, ''));
+                                if (Number.isFinite(val) && val >= minPrice && val <= maxPrice) {
+                                    price = val;
+                                }
+                            }
+                            await new Promise(r => setTimeout(r, 250)); // 禮貌間隔避免被限流
+                        } catch (_) {}
+                    }
+
+                    if (!price || !isRelevantHardwareListing(title, pttQuery, price, minPrice, maxPrice)) continue;
                     const item = {
-                        platform: 'PTT 硬體版 (已成交)',
+                        platform: isSold ? 'PTT 硬體版 (已成交)' : 'PTT 硬體版',
                         name: title,
                         price: `NT$ ${price.toLocaleString('en-US')}`,
                         currency: 'TWD',
                         condition: 'used',
-                        isSold: true,
+                        isSold,
                         url: fullUrl,
                         postedAt: postTimeMs ? new Date(postTimeMs).toISOString() : undefined
                     };
@@ -224,7 +247,7 @@ async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], pri
                 const prevMatch = html.match(/<a class="btn wide" href="([^"]+)">[^<]*上頁/);
                 nextUrl = prevMatch ? `https://www.ptt.cc${prevMatch[1].replace(/&amp;/g, '&')}` : null;
                 if (nextUrl && !reachedCutoff) {
-                    await new Promise(r => setTimeout(r, 800));
+                    await new Promise(r => setTimeout(r, 600));
                 }
             }
         } catch (err) {
@@ -298,14 +321,14 @@ async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], pri
 }
 
 const WATCHED_USED_TARGETS = [
-    { keyword: 'RTX 4060', category: 'gpu', minPrice: 5500, maxPrice: 13500, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
-    { keyword: 'RTX 4070', category: 'gpu', minPrice: 10000, maxPrice: 22000, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
-    { keyword: 'RTX 5070', category: 'gpu', minPrice: 14000, maxPrice: 28000, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
-    { keyword: 'RTX 3080', category: 'gpu', minPrice: 7000, maxPrice: 17000, exclude: 'Ti 筆電 套裝 主機 空盒 支架 延長線 故障' },
-    { keyword: 'RX 9070 XT', category: 'gpu', minPrice: 15000, maxPrice: 30000, exclude: '筆電 套裝 主機 空盒 支架 延長線 故障' },
-    { keyword: 'i5-13600K', category: 'cpu', minPrice: 4000, maxPrice: 10500, exclude: '13600KF 套裝 主機 主機板 散熱器 風扇 空盒 故障' },
-    { keyword: 'Ryzen 7 7800X3D', category: 'cpu', minPrice: 8000, maxPrice: 16500, exclude: '套裝 主機 主機板 散熱器 風扇 空盒 故障' },
-    { keyword: 'DDR5 32GB', category: 'ram', minPrice: 1800, maxPrice: 6500, exclude: '筆電 SO-DIMM SODIMM ECC 伺服器 套裝 主機 散熱片 故障' }
+    { keyword: 'RTX 4060', pttQuery: '4060', category: 'gpu', minPrice: 5500, maxPrice: 13500, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'RTX 4070', pttQuery: '4070', category: 'gpu', minPrice: 10000, maxPrice: 22000, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'RTX 5070', pttQuery: '5070', category: 'gpu', minPrice: 14000, maxPrice: 28000, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'RTX 3080', pttQuery: '3080', category: 'gpu', minPrice: 7000, maxPrice: 17000, exclude: 'Ti 筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'RX 9070 XT', pttQuery: '9070', category: 'gpu', minPrice: 15000, maxPrice: 30000, exclude: '筆電 套裝 主機 空盒 支架 延長線 故障' },
+    { keyword: 'i5-13600K', pttQuery: '13600K', category: 'cpu', minPrice: 4000, maxPrice: 10500, exclude: '13600KF 套裝 主機 主機板 散熱器 風扇 空盒 故障' },
+    { keyword: 'Ryzen 7 7800X3D', pttQuery: '7800X3D', category: 'cpu', minPrice: 8000, maxPrice: 16500, exclude: '套裝 主機 主機板 散熱器 風扇 空盒 故障' },
+    { keyword: 'DDR5 32GB', pttQuery: 'DDR5', category: 'ram', minPrice: 1800, maxPrice: 6500, exclude: '筆電 SO-DIMM SODIMM ECC 伺服器 套裝 主機 散熱片 故障' }
 ];
 let isScheduledCrawlRunning = false;
 async function runUsedPriceBackgroundCrawl() {
@@ -319,6 +342,7 @@ async function runUsedPriceBackgroundCrawl() {
                 const priceBounds = {
                     minPrice: target.minPrice,
                     maxPrice: target.maxPrice,
+                    pttQuery: target.pttQuery || target.keyword,
                     maxAgeDays: USED_LOOKBACK_DAYS,
                     maxPages: PTT_MAX_PAGES_PER_KEYWORD
                 };
