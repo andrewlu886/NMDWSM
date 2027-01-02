@@ -182,6 +182,11 @@ function dedupeListings(items, seenKeys = new Set()) {
 }
 
 async function fetchSoldListingsSupplement(keyword, requestedPlatforms = [], priceBounds = {}) {
+const wantPcdvd = wantAll || requestedPlatforms.includes('pcdvd');
+    const wantOcbid = wantAll || requestedPlatforms.includes('ocbid');
+    const wantCoolaler = wantAll || requestedPlatforms.includes('coolaler');
+    const wantMobile01 = wantAll || requestedPlatforms.includes('mobile01_sold');
+    if (!wantPtt && !wantEbay && !wantCoolaler && !wantPcdvd && !wantOcbid && !wantMobile01) return [];
 if (wantPtt) {
         try {
             const pttQuery = String(priceBounds.pttQuery || q).trim();
@@ -290,36 +295,156 @@ if (wantPtt) {
         } catch (_) {}
     }
 
+    // 滄者極限：只抓含「成交 / 已售」的文章
     if (wantCoolaler) {
         try {
-            const coolalerUrl = `https://www.coolaler.com/forums/search/1/?q=${encodeURIComponent(q)}&o=date`;
+            const coolalerQuery = `${q} 成交`;
+            const coolalerUrl = `https://www.coolaler.com/forums/search/1/?q=${encodeURIComponent(coolalerQuery)}&o=date`;
             const html = await fetchTextWithTimeout(coolalerUrl, baseHeaders, 8000);
             const topicRegex = /contentRow-title[\s\S]*?<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g;
             let match;
             let count = 0;
-            while ((match = topicRegex.exec(html)) !== null && count < 12) {
+            while ((match = topicRegex.exec(html)) !== null && count < 20) {
                 count++;
                 const href = match[1];
+                const fullUrl = href.startsWith('http') ? href : `https://www.coolaler.com${href}`;
                 const title = match[2].replace(/<[^>]+>/g, '').trim();
-                if (!title || !/已售出|已成交|售出/.test(title)) continue;
+                if (!title || !/已售出|已成交|成交|售出/.test(title)) continue;
                 const price = extractRealisticSoldPrice(title, minPrice, maxPrice);
                 if (!price || !isRelevantHardwareListing(title, q, price, minPrice, maxPrice)) continue;
-                results.push({
+                const item = {
                     platform: '滄者極限 (已成交)',
                     name: title,
                     price: `NT$ ${price.toLocaleString('en-US')}`,
                     currency: 'TWD',
                     condition: 'used',
                     isSold: true,
-                    url: href.startsWith('http') ? href : `https://www.coolaler.com${href}`
-                });
+                    url: fullUrl
+                };
+                const key = normalizeListingDedupKey(item);
+                if (!seenKeys.has(key)) {
+                    seenKeys.add(key);
+                    results.push(item);
+                }
             }
-        } catch (_) {}
+        } catch (err) {
+            console.warn(`[Coolaler 成交] ${q} 略過: ${err.message}`);
+        }
     }
 
-    return results;
-}
+    // PCDVD 二手硬體區（forumdisplay.php?f=35）：只抓已售／成交
+    if (wantPcdvd) {
+        try {
+            const maxPcdvdPages = 3;
+            for (let page = 1; page <= maxPcdvdPages; page++) {
+                const pcdvdUrl = `https://www.pcdvd.com.tw/forumdisplay.php?f=35&page=${page}`;
+                const html = await fetchTextWithTimeout(pcdvdUrl, baseHeaders, 8000);
+                const threadRegex = /<a[^>]+href="(showthread\.php\?[^"]*t=\d+[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi;
+                let match;
+                while ((match = threadRegex.exec(html)) !== null) {
+                    const relUrl = match[1].replace(/&amp;/g, '&');
+                    const fullUrl = `https://www.pcdvd.com.tw/${relUrl}`;
+                    const title = match[2].replace(/<[^>]+>/g, '').trim();
+                    if (!title || !/已售出|已成交|已售|售出|成交/.test(title)) continue;
+                    const price = extractRealisticSoldPrice(title, minPrice, maxPrice);
+                    if (!price || !isRelevantHardwareListing(title, q, price, minPrice, maxPrice)) continue;
+                    const item = {
+                        platform: 'PCDVD (已成交)',
+                        name: title,
+                        price: `NT$ ${price.toLocaleString('en-US')}`,
+                        currency: 'TWD',
+                        condition: 'used',
+                        isSold: true,
+                        url: fullUrl
+                    };
+                    const key = normalizeListingDedupKey(item);
+                    if (!seenKeys.has(key)) {
+                        seenKeys.add(key);
+                        results.push(item);
+                    }
+                }
+                await new Promise(r => setTimeout(r, 800));
+            }
+        } catch (err) {
+            console.warn(`[PCDVD 成交] ${q} 略過: ${err.message}`);
+        }
+    }
 
+    // ocbid.tw：依關鍵字查詢，僅保留標記為已售／已結標／成交的紀錄
+    if (wantOcbid) {
+        try {
+            const ocbidUrl = `https://ocbid.tw/?s=${encodeURIComponent(q)}`;
+            const html = await fetchTextWithTimeout(ocbidUrl, baseHeaders, 8000);
+            const linkRegex = /<a[^>]+href="(https?:\/\/ocbid\.tw\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
+            let match;
+            let count = 0;
+            while ((match = linkRegex.exec(html)) !== null && count < 40) {
+                const fullUrl = match[1].split('#')[0];
+                const title = match[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+                if (!title || title.length < 5) continue;
+                if (!/已售出|已成交|已售|售出|已結標|結標|成交/.test(title)) continue;
+                const price = extractRealisticSoldPrice(title, minPrice, maxPrice);
+                if (!price || !isRelevantHardwareListing(title, q, price, minPrice, maxPrice)) continue;
+                count++;
+                const item = {
+                    platform: 'OCBid (已成交)',
+                    name: title,
+                    price: `NT$ ${price.toLocaleString('en-US')}`,
+                    currency: 'TWD',
+                    condition: 'used',
+                    isSold: true,
+                    url: fullUrl
+                };
+                const key = normalizeListingDedupKey(item);
+                if (!seenKeys.has(key)) {
+                    seenKeys.add(key);
+                    results.push(item);
+                }
+            }
+        } catch (err) {
+            console.warn(`[OCBid 成交] ${q} 略過: ${err.message}`);
+        }
+    }
+// Mobile01 市集（篩選電腦硬體關鍵字，只抓已售／成交）
+    if (wantMobile01) {
+        try {
+            const pcCategoryRegex = /電腦|硬體|顯卡|顯示卡|CPU|處理器|主機板|記憶體|RAM|DDR4|DDR5|RTX|GTX|RX\s*\d|Ryzen|Core\s*i|Intel|AMD/i;
+            const maxPages = 3;
+            for (let page = 1; page <= maxPages; page++) {
+                // 若要鎖定特定分類編號，可自行在網址後加上 &c=分類編號
+                const m01Url = `https://www.mobile01.com/marketlist.php?q=${encodeURIComponent(q)}&p=${page}`;
+                const html = await fetchTextWithTimeout(m01Url, baseHeaders, 8000);
+                const itemRegex = /<a[^>]+href="(\/?marketcommodity\.php\?id=\d+[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi;
+                let match;
+                while ((match = itemRegex.exec(html)) !== null) {
+                    const relUrl = match[1].replace(/&amp;/g, '&').replace(/^\//, '');
+                    const fullUrl = `https://www.mobile01.com/${relUrl}`;
+                    const title = match[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+                    if (!title || !pcCategoryRegex.test(title)) continue;
+                    if (!/已售出|已成交|已售|售出|成交|已關閉/.test(title)) continue;
+                    const price = extractRealisticSoldPrice(title, minPrice, maxPrice);
+                    if (!price || !isRelevantHardwareListing(title, q, price, minPrice, maxPrice)) continue;
+                    const item = {
+                        platform: 'Mobile01 市集 (已成交)',
+                        name: title,
+                        price: `NT$ ${price.toLocaleString('en-US')}`,
+                        currency: 'TWD',
+                        condition: 'used',
+                        isSold: true,
+                        url: fullUrl
+                    };
+                    const key = normalizeListingDedupKey(item);
+                    if (!seenKeys.has(key)) {
+                        seenKeys.add(key);
+                        results.push(item);
+                    }
+                }
+                await new Promise(r => setTimeout(r, 800));
+            }
+        } catch (err) {
+            console.warn(`[Mobile01 成交] ${q} 略過: ${err.message}`);
+        }
+    }
 const WATCHED_USED_TARGETS = [
     { keyword: 'RTX 4060', pttQuery: '4060', category: 'gpu', minPrice: 5500, maxPrice: 13500, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
     { keyword: 'RTX 4070', pttQuery: '4070', category: 'gpu', minPrice: 10000, maxPrice: 22000, exclude: 'Ti SUPER 筆電 套裝 主機 空盒 支架 延長線 故障' },
@@ -365,12 +490,11 @@ async function runUsedPriceBackgroundCrawl() {
                     ['ptt'],
                     priceBounds
                 );
-                const otherSoldItems = await fetchSoldListingsSupplement(
+               const otherSoldItems = await fetchSoldListingsSupplement(
                     target.keyword,
-                    ['ebay_sold', 'coolaler'],
+                    ['ebay_sold', 'coolaler', 'pcdvd', 'ocbid', 'mobile01_sold'],
                     priceBounds
                 );
-
                 // 跨來源去重後再歸檔
                 const dedupedItems = dedupeListings(
                     [...baseItems, ...pttSoldSupplement, ...otherSoldItems],
@@ -1098,5 +1222,4 @@ server.listen(PORT, () => {
     ▶️ 工具頁面: http://localhost:${server.address().port}/tools
     ==========================================
     `);
-});
-}
+});}
