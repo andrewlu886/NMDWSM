@@ -4,6 +4,7 @@ const path = require('node:path');
 const { isComputerProduct, matchesComputerSearch } = require('./computer-product');
 const policy = require('../../public/market-search-policy');
 const { createDailyPttSearch, isRecentPttArticle } = require('./ptt-market-cache');
+const { parsePttItems, pttSearchPlan, titleClosed, SALE_TITLE } = require('./ptt-listing');
 const { mobile01Url, searchMobile01Catalog, withoutBaitModels } = require('./mobile01-market');
 
 const SOURCES = Object.freeze({
@@ -107,53 +108,34 @@ async function checkedMap(values, task, concurrency = 3, signal) {
   return { items, scanned: values.length, verificationFailed: failures };
 }
 
+// 板規禁止販售未拆封新品，所以沒寫「二手」也視為二手；寫明全新未使用的仍由 eligible 排除。
+function parsePttListings(html, title, url) {
+  return parsePttItems(html, title).map(({ name, price, ...extra }) => verified('ptt', name, price, url, { ...extra, usedCondition: true }));
+}
 function parsePttArticle(html, title, url) {
-  const $ = cheerio.load(html), content = $('#main-content').clone();
-  if (!content.length) throw new Error('文章內容無法讀取');
-  const currentTitle = $('.article-metaline').filter((_, node) => $(node).find('.article-meta-tag').text() === '標題').find('.article-meta-value').text();
-  const seller = content.find('.article-metaline').filter((_, node) => $(node).find('.article-meta-tag').text() === '作者')
-    .find('.article-meta-value').text().trim().split(/\s+/)[0];
-  if (!/^\[賣(?:\/|\])/.test(plain(title)) || (currentTitle && (!/^\[賣(?:\/|\])/.test(plain(currentTitle)) || sold(currentTitle)))) return null;
-  if (seller && content.find('.push').toArray().some(node => $(node).find('.push-userid').text().trim() === seller &&
-      sold($(node).find('.push-content').text()))) return null;
-  content.find('.push, .article-metaline, .article-metaline-right, .f2').remove();
-  // Board template warnings mention sold prices, new goods and penalty numbers.
-  // They are instructions, not the seller's product or transaction status.
-  const body = content.text().normalize('NFKC').split(/\n--\s*\n/)[0]
-    .replace(/\((?:禁止販售未拆封|沒有明確價格|購買日期、保固有無)[^\n)]*\)?/g, '');
-  if (sold(`${title} ${body.replace(/換卡售出|升級售出/g, '')}`)) return null;
-  const section = label => {
-    const pattern = new RegExp(`(?:${label})[ \\t]*:[ \\t]*([\\s\\S]*?)(?=\\n[ \\t]*[◎○●]|$)`);
-    return body.match(pattern)?.[1].trim() || '';
-  };
-  const priceText = section('欲售價格|售價|價格');
-  if (!priceText || VARIABLE_PRICE.test(priceText) || /沒了|已無|已賣|已收訂|暫訂|暫定|(?:\d|元)\s*起/.test(priceText)) return null;
-  const numbers = [...priceText.matchAll(/(?:\d{1,3}(?:,\d{3})+|\d{1,6})(?:\.\d+)?/g)]
-    .map(match => Number(match[0].replace(/,/g, '')));
-  if (numbers.length !== 1 || !Number.isSafeInteger(numbers[0]) || numbers[0] <= 0) return null;
-  const condition = section('品樣狀況|商品狀況|使用狀況');
-  return verified('ptt', title.replace(/^\[[^\]]+\]\s*/, ''), numbers[0], url, {
-    evidence: `${title} ${condition}`,
-    specificationText: `${section('硬體型號|商品名稱|產品名稱')} ${condition}`
-  });
+  const items = parsePttListings(html, title, url);
+  return items.length === 1 ? items[0] : null;
 }
 async function searchPttDirect(keyword, { timeoutMs = 25000, now = Date.now } = {}) {
   const signal = AbortSignal.timeout(timeoutMs);
   const posts = new Map();
-  let url = `https://www.ptt.cc/bbs/HardwareSale/search?q=${encodeURIComponent(keyword)}`;
+  const plan = pttSearchPlan(keyword);
+  let url = `https://www.ptt.cc/bbs/HardwareSale/search?q=${encodeURIComponent(plan.query)}`;
   for (let page = 0; page < 3 && url; page += 1) {
     const $ = cheerio.load(await get(url, 10000, signal));
     if (!$('.r-ent').length && !$('.btn-group-paging').length) throw new Error('PTT 公開搜尋頁無法讀取');
     $('.r-ent .title a').each((_, node) => {
       const title = plain($(node).text()), href = safeUrl('ptt', $(node).attr('href'));
-      if (href && isRecentPttArticle(href, now()) && /^\[賣(?:\/|\])/.test(title) && matchesKeyword(title, keyword) && !sold(title)) posts.set(href, { title, url: href });
+      if (href && isRecentPttArticle(href, now()) && SALE_TITLE.test(title) && (plan.fits ? plan.fits(title) : matchesKeyword(title, keyword)) && !titleClosed(title)) posts.set(href, { title, url: href });
     });
     const next = $('.btn-group-paging a').filter((_, node) => $(node).text().includes('上頁')).attr('href');
     const nextUrl = next ? new URL(next, 'https://www.ptt.cc') : null;
     url = nextUrl?.hostname === 'www.ptt.cc' && nextUrl.pathname === '/bbs/HardwareSale/search' ? nextUrl.href : null;
-    if (posts.size >= 30) break;
   }
-  const result = await checkedMap([...posts.values()].slice(0, 30), async post => parsePttArticle(await get(post.url, 8000, signal), post.title, post.url), 3, signal);
+  // 標題型號完全相符的先核對，其餘（例如只寫數字或可能是別的規格）排後面。
+  const candidates = [...posts.values()].sort((a, b) => plan.exact(b.title) - plan.exact(a.title)).slice(0, 30);
+  const result = await checkedMap(candidates, async post => parsePttListings(await get(post.url, 8000, signal), post.title, post.url), 3, signal);
+  result.items = result.items.flat();
   if (signal.aborted) result.failureMessage = 'PTT 文章核對逾時，未確認的刊登已略過，請稍後再試';
   return result;
 }
@@ -355,5 +337,5 @@ async function searchUsedProducts({ keyword, platforms = 'all', exclude = '', pr
   data.sort((left, right) => left.price - right.price);
   return { data, meta: { updatedAt: Date.now(), sourceStatus, mode: 'used' } };
 }
-module.exports = { SOURCES, eligible, fixedPrice, parsePttArticle, searchPttDirect, searchCarousellDirect, searchMobile01Direct,
+module.exports = { SOURCES, eligible, fixedPrice, parsePttArticle, parsePttListings, searchPttDirect, searchCarousellDirect, searchMobile01Direct,
   parseYahoo, parseYahooDetail, parseCarousell, parseCarousellDetail, searchUsedProducts };
