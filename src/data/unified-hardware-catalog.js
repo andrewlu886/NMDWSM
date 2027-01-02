@@ -79,6 +79,14 @@ const SOFT_HIDDEN_GENERIC_MODELS = [
   ['motherboard', 'Intel LGA1700 Z790']
 ];
 
+// 名稱未標 DDR 世代，且庫內已有明確標示世代版本的重複主機板，同樣只從選單隱藏。
+const SOFT_HIDDEN_DUPLICATE_MODELS = [
+  ['motherboard', 'ASUS PRIME H610I-PLUS-CSM'],
+  ['motherboard', 'ASUS PRIME H610M-E-CSM'],
+  ['motherboard', 'ASUS PRIME H610M-K-CSM'],
+  ['motherboard', 'MSI PRO H610M-S']
+];
+
 const RM5NRW_OLD_MODEL = 'Trident Z5 RGB White 64GB (2x32GB) DDR5-6000 CL36 F5-6000J3636F32GX2-RM5NRW';
 const RM5NRW_NEW_MODEL = 'Ripjaws M5 Neo RGB White 64GB (2x32GB) DDR5-6000 CL36 F5-6000J3636F32GX2-RM5NRW';
 
@@ -192,7 +200,7 @@ async function seedUnifiedHardwareCatalog(runUpdate, runQueryOne) {
     }
   }
 
-  for (const [category, canonicalModel] of SOFT_HIDDEN_GENERIC_MODELS) {
+  for (const [category, canonicalModel] of [...SOFT_HIDDEN_GENERIC_MODELS, ...SOFT_HIDDEN_DUPLICATE_MODELS]) {
     await runUpdate(
       `UPDATE hardware_models SET is_selectable = 0
        WHERE category = ? AND normalized_model = ? AND is_selectable != 0`,
@@ -203,6 +211,7 @@ async function seedUnifiedHardwareCatalog(runUpdate, runQueryOne) {
 
 module.exports = {
   SOFT_HIDDEN_GENERIC_MODELS,
+  SOFT_HIDDEN_DUPLICATE_MODELS,
   unifiedCatalogModels,
   seedUnifiedHardwareCatalog
 };

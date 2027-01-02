@@ -1,6 +1,13 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
 const { once } = require('node:events');
+// used-search reads this path when it loads; a temporary file keeps test results out of the real daily PTT cache.
+const cacheDir = fs.mkdtempSync(path.join(os.tmpdir(), 'nmdwsm-ptt-gateway-'));
+process.env.PTT_MARKET_CACHE_PATH = path.join(cacheDir, 'ptt.json');
+test.after(() => fs.rmSync(cacheDir, { recursive: true, force: true }));
 const { createAiGateway } = require('../scripts/ai-gateway');
 const { searchUsedProducts } = require('../src/services/used-search');
 const axios = require('axios');
@@ -54,7 +61,8 @@ test('Render routes PTT through the existing authenticated AI tunnel', async () 
     assert.equal(calls[0][2].headers.Authorization, 'Bearer ' + token);
     assert.equal(calls[0][2].maxRedirects, 0);
     process.env.PTT_GATEWAY_URL = 'http://unsafe.example.test';
-    const rejected = await searchUsedProducts({ keyword: 'rtx4080', platforms: 'ptt' });
+    // A different keyword, because successful searches are reused for a day.
+    const rejected = await searchUsedProducts({ keyword: 'rtx4090', platforms: 'ptt' });
     assert.equal(rejected.meta.sourceStatus.ptt.status, 'unavailable'); assert.equal(calls.length, 1);
   } finally { axios.post = original; for (const key of Object.keys(process.env)) if (!(key in previous)) delete process.env[key]; Object.assign(process.env, previous); }
 });

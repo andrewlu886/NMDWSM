@@ -12,7 +12,9 @@ const publicDir = path.resolve(__dirname, '../public');
 const baseOptions = { budget: 20000, productType: 'desktop', usage: 'gaming' };
 const newDesktop = { platform: 'PChome', name: '桌機 i5-12400 / RTX3060 / 16GB', price: '15,000', url: 'https://24h.pchome.com.tw/prod/NEW-PC' };
 const usedDesktop = { platform: '露天', name: '二手桌機 i5-12400 / RTX3060 / 16GB', price: '7,000', url: 'https://www.ruten.com.tw/item/show?123456789' };
-const usedPtt = { platform: 'PTT 硬體版', name: '桌機 i5-11400 / GTX1660 / 16GB', price: 4500, condition: 'used', url: 'https://www.ptt.cc/bbs/HardwareSale/M.1800000000.A.123.html' };
+// Only PTT articles from the last 90 days count, so the sample is always dated yesterday.
+const yesterday = Math.floor(Date.now() / 1000) - 86_400;
+const usedPtt = { platform: 'PTT 硬體版', name: '桌機 i5-11400 / GTX1660 / 16GB', price: 4500, condition: 'used', url: `https://www.ptt.cc/bbs/HardwareSale/M.${yesterday}.A.123.html` };
 
 test('condition classification distinguishes verified used data, second-hand descriptions and conflicting labels', () => {
   assert.equal(classifyProductCondition(newDesktop), 'unknown');

@@ -110,7 +110,7 @@ test('POST /api/valuation 支援市場實價、730天時間窗＋衰減權重、
     return [response.status, await response.json()];
   }
 
-  // 驗證統一型號表（1,266 款可選具體型號、66 款概括型號軟隱藏、RM5NRW 名稱已校正）
+  // 驗證統一型號表（1,262 款可選具體型號、66 款概括型號與 4 款重複主機板軟隱藏、RM5NRW 名稱已校正）
   const [cpuOpts, gpuOpts, mbOpts, ramOpts] = await Promise.all(
     ['cpu', 'gpu', 'motherboard', 'ram'].map(cat =>
       fetch(`${base}/api/valuation/model-options?category=${cat}`).then(r => r.json())
@@ -118,10 +118,13 @@ test('POST /api/valuation 支援市場實價、730天時間窗＋衰減權重、
   );
   assert.equal(cpuOpts.data.length, 119);
   assert.equal(gpuOpts.data.length, 458);
-  assert.equal(mbOpts.data.length, 398);
+  assert.equal(mbOpts.data.length, 394);
   assert.equal(ramOpts.data.length, 291);
   assert.ok(!gpuOpts.data.some(item => item.canonicalModel === 'RTX 4090' || item.canonicalModel === 'RX 7800 XT'));
   assert.ok(!mbOpts.data.some(item => item.canonicalModel === 'AMD AM5 B650'));
+  assert.ok(!mbOpts.data.some(item =>
+    ['ASUS PRIME H610I-PLUS-CSM', 'ASUS PRIME H610M-E-CSM', 'ASUS PRIME H610M-K-CSM', 'MSI PRO H610M-S'].includes(item.canonicalModel)
+  ));
   assert.ok(ramOpts.data.some(item =>
     item.canonicalModel.includes('Ripjaws M5 Neo RGB White') && item.canonicalModel.includes('RM5NRW')
   ));

@@ -354,6 +354,8 @@ test('the 全部／新品／二手 switch searches again where it settles, and d
     await settle();
     assert.deepEqual(requests, []);
     await page.click('#market-condition button[data-condition="all"]');
+    // The switch searches 300 ms after it settles; typing before that would add a second search.
+    await settle();
     await page.type('#keyword-input', 'rtx 4060');
     await page.click('.btn-search');
     await page.waitForSelector('.result-card');

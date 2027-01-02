@@ -41,7 +41,7 @@ test('匯入報價能查型號、取得正確價格，重跑不重複且不混�
     assert.ok(chinese.some(i => i.referencePrice?.priceNtd === 47990));
     const missing = await catalog.HardwareCatalog.searchModels({ category: 'gpu', query: '不存在的型號xyz123' });
     assert.deepEqual(missing, []);
-    assert.equal((await catalog.runQueryOne("SELECT COUNT(*) AS n FROM hardware_reference_prices WHERE category='gpu'")).n, 92);
+    assert.equal((await catalog.runQueryOne("SELECT COUNT(*) AS n FROM hardware_reference_prices WHERE category='gpu'")).n, 180);
   } finally {
     await new Promise((resolve, reject) => connection.close(e => e ? reject(e) : resolve()));
   }

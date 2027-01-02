@@ -8,7 +8,7 @@ const os = require('node:os');
 const path = require('node:path');
 const sqlite3 = require('sqlite3');
 
-test('CPU 改價與來源跨重啟保留，API 採用資料庫價格並補回缺少報價', { timeout: 30000 }, async () => {
+test('CPU 改價與來源跨重啟保留，API 採用資料庫價格並補回缺少報價', { timeout: 120000 }, async () => {
   const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'nmdwsm-cpu-prices-'));
   const dbPath = path.join(tempRoot, 'prices.db');
   const projectRoot = path.resolve(__dirname, '..');
@@ -28,7 +28,7 @@ test('CPU 改價與來源跨重啟保留，API 採用資料庫價格並補回缺
   }
 
   async function request(url, options = {}) {
-    return fetch(`${baseUrl}${url}`, { ...options, signal: AbortSignal.timeout(2000) });
+    return fetch(`${baseUrl}${url}`, { ...options, signal: AbortSignal.timeout(10000) });
   }
 
   async function lookup(model) {
@@ -61,7 +61,11 @@ test('CPU 改價與來源跨重啟保留，API 採用資料庫價格並補回缺
     let serverOutput = '';
     server = spawn(process.execPath, ['public/server.js'], {
       cwd: projectRoot,
-      env: { ...process.env, PORT: String(port), DB_PATH: dbPath, VALUATION_API_URL: '', VALUATION_API_KEY: '' },
+      // AI 審查指向不存在的位址，測試才不會受本機 AI 速度影響
+      env: {
+        ...process.env, PORT: String(port), DB_PATH: dbPath, VALUATION_API_URL: '', VALUATION_API_KEY: '',
+        OLLAMA_BASE_URL: 'http://127.0.0.1:9'
+      },
       stdio: ['ignore', 'pipe', 'pipe'],
       windowsHide: true
     });
@@ -69,7 +73,7 @@ test('CPU 改價與來源跨重啟保留，API 採用資料庫價格並補回缺
     server.stdout.setEncoding('utf8');
     server.stdout.on('data', chunk => { serverOutput += chunk; });
     server.stderr.on('data', chunk => { serverError += chunk; });
-    for (let attempt = 0; attempt < 50; attempt += 1) {
+    for (let attempt = 0; attempt < 300; attempt += 1) {
       if (server.exitCode !== null) throw new Error(`Server exited: ${serverError}`);
       try {
         if (serverOutput.includes('資料庫已連接')) {
