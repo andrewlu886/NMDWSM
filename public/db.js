@@ -153,10 +153,24 @@ function initDatabase() {
 
         CREATE INDEX IF NOT EXISTS idx_warranty_rules_category_priority
           ON hardware_warranty_rules(category, priority DESC);
-        CREATE INDEX IF NOT EXISTS idx_used_price_keyword_time
-          ON used_price_history(keyword, recorded_at);
         CREATE INDEX IF NOT EXISTS idx_used_price_sold
           ON used_price_history(is_sold, recorded_at);
+
+        CREATE TABLE IF NOT EXISTS ptt_price_history (
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          keyword TEXT NOT NULL,
+          category TEXT NOT NULL DEFAULT 'general',
+          platform TEXT NOT NULL,
+          product_name TEXT NOT NULL,
+          price_ntd INTEGER NOT NULL,
+          is_sold INTEGER NOT NULL DEFAULT 0,
+          posted_at TEXT,
+          url TEXT NOT NULL UNIQUE,
+          recorded_at TEXT NOT NULL
+        );
+
+        CREATE INDEX IF NOT EXISTS idx_ptt_price_keyword_time
+          ON ptt_price_history(keyword, posted_at);
 
         CREATE TABLE IF NOT EXISTS used_price_events (
           id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -1042,8 +1056,40 @@ async function valuationSampleCatalog(category, options = {}) {
   }
   return result;
 }
-
+function savePttPriceHistoryBatch(rows = []) {
+  return new Promise((resolve) => {
+    if (!db || !Array.isArray(rows) || rows.length === 0) return resolve(0);
+    const nowIso = new Date().toISOString();
+    const stmt = db.prepare(`
+      INSERT OR IGNORE INTO ptt_price_history
+        (keyword, category, platform, product_name, price_ntd, is_sold, posted_at, url, recorded_at)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `);
+    let inserted = 0;
+    db.serialize(() => {
+      for (const r of rows) {
+        const price = Math.round(Number(r.priceNtd ?? r.price_ntd ?? String(r.price ?? '').replace(/[^\d.]/g, '')));
+        const url = String(r.url || '').trim();
+        if (!url || !Number.isFinite(price) || price <= 0) continue;
+        stmt.run(
+          String(r.keyword || '').trim(),
+          String(r.category || 'general').trim(),
+          String(r.platform || 'PTT 硬體版').trim(),
+          String(r.productName || r.name || '').trim(),
+          price,
+          r.isSold ? 1 : 0,
+          r.postedAt || null,
+          url,
+          nowIso
+        );
+        inserted++;
+      }
+      stmt.finalize(() => resolve(inserted));
+    });
+  });
+}
 module.exports = {
+  savePttPriceHistoryBatch,
   VALUATION_MARKET_WINDOW_DAYS,
   valuationSampleCatalog,
   initDatabase,
